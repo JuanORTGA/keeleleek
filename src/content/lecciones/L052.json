@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L052",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Pronombres interrogativos: kes, mis en todos los casos",
+  "objetivos": [
+    "Dominar la declinación de los dos pronombres interrogativos principales: *kes* (¿quién?) y *mis* (¿qué?)."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn el idioma estonio, cuando realizamos preguntas relacionadas con la dirección, el origen, la posesión o el instrumento de una acción, el pronombre interrogativo mismo debe declinarse en el caso correspondiente.\n\nHaciendo una analogía con la arquitectura de bases de datos, esto equivale a realizar una **consulta parametrizada con tipos estrictos (Typed Query Parameters)**: si la función del software espera recibir un argumento en caso Elativo (origen/tema), la variable de consulta (el pronombre interrogativo) debe ser obligatoriamente de tipo Elativo.\n\nAnalizaremos la declinación completa de los dos pronombres interrogativos esenciales:\n\n**1. KES? (¿Quién? - utilizado para personas/seres vivos):**\nSu raíz de declinación se construye sobre el Genitivo **`kelle-`** y el Partitivo **`keda`**:\n- Nominativo: *kes?* (¿quién?)\n- Genitivo: *kelle?* (¿de quién?)\n- Partitivo: *keda?* (¿a quién?)\n- Inesivo: *kelles?* (¿en quién?)\n- Elativo: *kellest?* (¿de/sobre quién?)\n- Alativo: *kellele?* (¿a quién / para quién?)\n- Adesivo: *kellel?* (¿sobre quién? / ¿quién tiene?)\n- Ablativo: *kellelt?* (¿de quién? - procedencia)\n- Comitativo: *kellega?* (¿con quién?)\n\n**2. MIS? (¿Qué? - utilizado para objetos, conceptos y cosas):**\nSu raíz de declinación se construye sobre el Genitivo **`mille-`** y el Partitivo **`mida`**:\n- Nominativo: *mis?* (¿qué?)\n- Genitivo: *mille?* (¿de qué?)\n- Partitivo: *mida?* (¿qué? - objeto parcial)\n- Inesivo: *milles?* (¿en qué?)\n- Elativo: *millest?* (¿de/sobre qué?)\n- Alativo: *millele?* (¿a qué / para qué?)\n- Adesivo: *millel?* (¿en qué? / sobre qué?)\n- Ablativo: *millelt?* (¿de qué? - procedencia)\n- Comitativo: *millega?* (¿con qué?)\n\n```\nPregunta:  ¿Con qué programas?   -->  Mille + ga  =  Millega sa programmeerid?\nPregunta:  ¿De quién es esto?   -->  Kelle + ø   =  Kelle see on? (Genitivo)\n```\n\nResponder a estas preguntas requiere utilizar exactamente el mismo caso gramatical en la respuesta.\n\n#### Vocabulario nuevo\n- **küsiv asesõna** (pronombre interrogativo): *küsiv asesõna, küsiva asesõna, küsivat asesõna* (pronunciación: [ky-siv a-se-se-na])\n- **kes** (quién): *kes, kelle, keda* (pronunciación: [kes])\n- **mis** (qué): *mis, mille, mida* (pronunciación: [mis])\n- **kellega** (con quién): *kellega* (caso comitativo de kes) (pronunciación: [kel-le-ga])\n- **millega** (con qué / por qué medio): *millega* (caso comitativo de mis) (pronunciación: [mil-le-ga])\n\n#### Ejemplos\n1. **Kellega sa täna koosolekuruumis räägid?** (¿Con quién hablas hoy en la sala de reuniones? *kellega* = Comitativo).\n2. **Millega sa seda koodi kirjutad? Kirjutan klaviatuuriga.** (¿Con qué escribes este código? Lo escribo con el teclado. *millega* = Comitativo instrumental).\n3. **Kellele sa selle e-kirja ja failid saatsid?** (¿A quién le enviaste este correo y los archivos? *kellele* = Alativo).\n4. **Millest te koosolekul räägite? Me räägime uuest projektist.** (¿De qué habláis en la reunión? Hablamos del proyecto nuevo. *millest* y *projektist* = Elativos).\n5. **Kellel on andmebaasi administraatori parool?** (¿Quién tiene la contraseña del administrador de la base de datos? *kellel* = Adesivo de posesión).\n6. **Kellelt sa selle uue teabe said? Sain seda kolleegilt.** (¿De quién obtuviste esta información nueva? La obtuve de un colega. *kellelt* y *kolleegilt* = Ablativos).\n\n#### Diálogo contextualizado\n* **Martin:** Kellega (Comitativo) sa eile kontoris uut lahendust testisid? (¿Con quién probaste ayer la nueva solución en la oficina?)\n* **Laura:** Ma testisin seda koos uue spetsialistiga. (La probé junto con el nuevo especialista.)\n* **Martin:** Ja kellele (Alativo) te tulemused saatsite? (¿Y a quién le enviasteis los resultados?)\n* **Laura:** Me saatsime need otse disainerile ja projektijuhile. (Se los enviamos directamente al diseñador y al director de proyecto.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "küsiv asesõna",
+        "traduccion": "pronombre interrogativo",
+        "nota_fonetica": "[küsiv asesõna]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kes",
+        "traduccion": "quién",
+        "nota_fonetica": "[kes]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "mis",
+        "traduccion": "qué",
+        "nota_fonetica": "[mis]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kellega",
+        "traduccion": "con quién",
+        "nota_fonetica": "[kellega]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "millega",
+        "traduccion": "con qué / por qué medio",
+        "nota_fonetica": "[millega]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Pronombres interrogativos: kes, mis en todos los casos",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "küsiv asesõna",
+            "küsiv asesõna",
+            "pronombre interrogativo"
+          ],
+          [
+            "kes",
+            "kes",
+            "quién"
+          ],
+          [
+            "mis",
+            "mis",
+            "qué"
+          ],
+          [
+            "kellega",
+            "kellega",
+            "con quién"
+          ],
+          [
+            "millega",
+            "millega",
+            "con qué / por qué medio"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "küsiv asesõna",
+      "traduccion": "pronombre interrogativo",
+      "pronunciacion_ipa": "[küsiv asesõna]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "küsiv asesõna",
+        "genitivo": "küsiva asesõna",
+        "partitivo": "küsivat asesõna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kes",
+      "traduccion": "quién",
+      "pronunciacion_ipa": "[kes]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kes",
+        "genitivo": "kelle",
+        "partitivo": "keda"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "mis",
+      "traduccion": "qué",
+      "pronunciacion_ipa": "[mis]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "mis",
+        "genitivo": "mille",
+        "partitivo": "mida"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kellega",
+      "traduccion": "con quién",
+      "pronunciacion_ipa": "[kellega]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kellega",
+        "genitivo": "kellega",
+        "partitivo": "kellega"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "millega",
+      "traduccion": "con qué / por qué medio",
+      "pronunciacion_ipa": "[millega]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "millega",
+        "genitivo": "millega",
+        "partitivo": "millega"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el pronombre interrogativo correcto para la pregunta: \"¿Con qué herramienta trabajas?\" (herramienta en comitativo: *tööriistaga*).",
+      "pregunta": "Frase: `________ sa töötad? - Tööriistaga.` Opciones: `Millega`, `Millest`, `Millele`.",
+      "opciones": [
+        "Millega",
+        "Millest",
+        "Millele."
+      ],
+      "respuesta_correcta": "Millega",
+      "feedback": "Opción `Millega` es correcta. Feedback: *\"¡Perfecto! La respuesta 'tööriistaga' está en comitativo, por lo que la pregunta debe ser 'Millega'\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el interrogativo \"kes\" declinado en Alativo (*Kellele*) para preguntar: \"¿A quién le das soporte?\"",
+      "pregunta": "Frase: `____________ sa abi annad?`",
+      "respuesta_correcta": "Kellele",
+      "feedback": "Entrada esperada: `Kellele`. Feedback: *\"¡Correcto! El alativo 'Kellele' interroga sobre el destinatario de la acción (a quién)\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Empareja el pronombre interrogativo declinado con la relación que investiga.",
+      "pregunta": "- `kellega` -> `Compañía o Asociación (Con quién)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado con éxito la matriz de parámetros interrogativos\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "küsiv asesõna [[küsiv asesõna]]",
+      "kes [[kes]]",
+      "mis [[mis]]",
+      "kellega [[kellega]]",
+      "millega [[millega]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

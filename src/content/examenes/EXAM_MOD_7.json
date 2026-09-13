@@ -1,0 +1,91 @@
+{
+  "file": "EXAM_MOD_7.json",
+  "id_examen": "EXAM_MOD_7",
+  "nivel": "C1",
+  "modulo": "Especialización IT y Certificación C1",
+  "puntuacion_minima_aprobar": 80,
+  "tiempo_estimado": "20 minutos",
+  "lecciones_incluidas": [
+    "L083",
+    "L084",
+    "L085",
+    "L086",
+    "L087",
+    "L088",
+    "L089",
+    "L090",
+    "L091",
+    "L092",
+    "L093",
+    "L094",
+    "L095",
+    "L096",
+    "L097",
+    "L098",
+    "L099",
+    "L100",
+    "L101",
+    "L102",
+    "L103",
+    "L104",
+    "L105",
+    "L106",
+    "L107",
+    "L108",
+    "L109",
+    "L110"
+  ],
+  "preguntas": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el término técnico correcto en estonio:",
+      "pregunta": "Como se dice balanceador de carga en estonio?",
+      "opciones": [
+        "koormusjaotur",
+        "virtuaalmasin",
+        "salvestusruum",
+        "tulemüür"
+      ],
+      "respuesta_correcta": "koormusjaotur",
+      "feedback": "Koormusjaotur = balanceador de carga (koormus = carga, jaotur = distribuidor)."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el término estonio para la profesión:",
+      "pregunta": "Desarrollador de software en estonio es: tarkvara ________",
+      "respuesta_correcta": "arendaja",
+      "feedback": "Arendaja = desarrollador. Tarkvara arendaja = desarrollador de software."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la voz pasiva impersonal correcta:",
+      "pregunta": "El código se prueba automáticamente. Cual es la forma pasiva de testima?",
+      "opciones": [
+        "kood testitakse automaatselt",
+        "kood testib automaatselt",
+        "koodi testida",
+        "kood testitud"
+      ],
+      "respuesta_correcta": "kood testitakse automaatselt",
+      "feedback": "Testitakse es la pasiva impersonal de testima. kood testitakse = el código se prueba."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Es correcta esta afirmación sobre el vocabulario técnico estonio?",
+      "pregunta": "En estonio tecnológico, küberturvalisus significa ciberseguridad y andmebaas significa base de datos.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Correcto. andme (dato) + baas (base) = andmebaas = base de datos."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Completa el término de infraestructura en estonio:",
+      "pregunta": "Máquina virtual en estonio es: virtuaal + ________ (máquina)",
+      "respuesta_correcta": "masin",
+      "feedback": "Virtuaalmasin = máquina virtual. Masin = máquina en estonio."
+    }
+  ]
+}

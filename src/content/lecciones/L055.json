@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L055",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Adverbios de modo y lugar: hästi, kiiresti, siin, seal",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Adverbios de modo y lugar: hästi, kiiresti, siin, seal"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nLos adverbios son palabras invariables que modifican la acción del verbo, describiendo las circunstancias de **cómo** (modo) o **dónde** (lugar) ocurre un evento.\n\nEn términos de compilación de código, los adverbios actúan como **parámetros de configuración o banderas de ejecución (Execution Flags / System Configuration)**: determinan las condiciones operativas de una función (`speed = fast`, `scope = local`).\n\n**1. Formación de Adverbios de Modo:**\nLa mayoría de los adverbios de modo en estonio se derivan directamente del Genitivo singular del adjetivo calificativo, agregando la terminación **`-sti`** o **`-lt`**:\n- *kiire* (rápido) -> *kiire* + **`-sti`** = **kiiresti** (rápidamente).\n- *aeglane* (lento) -> *aeglase* + **`-lt`** = **aeglaselt** (lentamente).\n- *hea* (bueno) -> **hästi** (bien - forma irregular muy común).\n\n**2. Adverbios de Lugar de Tres Direcciones:**\nEl estonio es sumamente estricto con las coordenadas espaciales. No podemos utilizar un único adverbio como *\"aquí\"* para todo. Debemos seleccionar el adverbio según el vector de movimiento:\n\n| Vector Espacial | Cercano (Aquí) | Lejano (Allí) |\n|---|---|---|\n| **¿Hacia dónde? (Kuhu?)** | **`siia`** (hacia aquí / ingresar) | **`sinna`** (hacia allá / egresar) |\n| **¿Dónde? (Kus?)** | **`siin`** (aquí / estático) | **`seal`** (allí / estático) |\n| **¿De dónde? (Kust?)** | **`siit`** (de aquí / salir) | **`sealt`** (de allí / salir) |\n\n- *Tule **siia** kontorisse.* (Ven aquí a la oficina. Movimiento -> *siia*).\n- *Ma olen **siin**.* (Estoy aquí. Estático -> *siin*).\n- *Võta laadija **sealt**.* (Saca el cargador de allí. Salida -> *sealt*).\n\n```\n  [ SIIT / SEALT ]  <─── (de aquí/allí) ───  [ SIIN / SEAL ]  <─── (hacia aquí/allí) ─── [ SIIA / SINNA ]\n```\n\n#### Vocabulario nuevo\n- **määrsõna** (adverbio): *määrsõna, määrsõna, määrsõna* (pronunciación: [mæːr-se-na])\n- **kiiresti** (rápidamente): *kiiresti* (pronunciación: [kiː-res-ti])\n- **aeglaselt** (lentamente): *aeglaselt* (pronunciación: [ɑeg-la-selt])\n- **siin / seal** (aquí / allí): *siin / seal* (pronunciación: [siːn / seɑl])\n- **siia / sinna** (hacia aquí / hacia allí): *siia / sinna* (pronunciación: [siː-a / sin-na])\n\n#### Ejemplos\n1. **Minu uus sülearvuti käivitub väga kiiresti.** (Mi portátil nuevo arranca muy rápido / rápidamente.)\n2. **Palun räägi koosolekul aeglaselt ja selgelt.** (Por favor, habla despacio y claro en la reunión.)\n3. **Me töötame praegu siin, teises ruumis.** (Estamos trabajando aquí ahora, en la otra habitación. *siin* = estático).\n4. **Viige need vanad seadmed sinna serveriruumi.** (Llevad estos dispositivos viejos a aquella sala de servidores. *sinna* = hacia allá).\n5. **Jaan teeb oma tööd alati väga hästi.** (Jaan hace su trabajo siempre muy bien. *hästi* = modo).\n6. **Andmebaas jooksis kokku, kopeeri andmed sealt ära.** (La base de datos crasheó, copia los datos de allí. *sealt* = de allí).\n\n#### Diálogo contextualizado\n* **Martin:** Tere! Kas sa oled juba siin (aquí) kontoris? (¡Hola! ¿Estás ya aquí en la oficina?)\n* **Laura:** Jah, ma olen siin (aquí) ja kirjutan kiiresti (rápidamente) uut koodi. (Sí, estoy aquí y escribiendo rápidamente el código nuevo.)\n* **Martin:** Suurepärane! Kas me saame failid sealt (de allí) vanast serverist kätte? (¡Excelente! ¿Podemos obtener los archivos de aquel servidor viejo?)\n* **Laura:** Jah, ma laadin need failid otse siia (hacia aquí) arvutisse. (Sí, descargaré esos archivos directamente a esta computadora.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "määrsõna",
+        "traduccion": "adverbio",
+        "nota_fonetica": "[määrsõna]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kiiresti",
+        "traduccion": "rápidamente",
+        "nota_fonetica": "[kiiresti]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "aeglaselt",
+        "traduccion": "lentamente",
+        "nota_fonetica": "[aeglaselt]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "siin / seal",
+        "traduccion": "aquí / allí",
+        "nota_fonetica": "[siin / seal]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "siia / sinna",
+        "traduccion": "hacia aquí / hacia allí",
+        "nota_fonetica": "[siia / sinna]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Adverbios de modo y lugar: hästi, kiiresti, siin, seal",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "määrsõna",
+            "määrsõna",
+            "adverbio"
+          ],
+          [
+            "kiiresti",
+            "kiiresti",
+            "rápidamente"
+          ],
+          [
+            "aeglaselt",
+            "aeglaselt",
+            "lentamente"
+          ],
+          [
+            "siin / seal",
+            "siin / seal",
+            "aquí / allí"
+          ],
+          [
+            "siia / sinna",
+            "siia / sinna",
+            "hacia aquí / hacia allí"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "määrsõna",
+      "traduccion": "adverbio",
+      "pronunciacion_ipa": "[määrsõna]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "määrsõna",
+        "genitivo": "määrsõna",
+        "partitivo": "määrsõna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kiiresti",
+      "traduccion": "rápidamente",
+      "pronunciacion_ipa": "[kiiresti]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kiiresti",
+        "genitivo": "kiiresti",
+        "partitivo": "kiiresti"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "aeglaselt",
+      "traduccion": "lentamente",
+      "pronunciacion_ipa": "[aeglaselt]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "aeglaselt",
+        "genitivo": "aeglaselt",
+        "partitivo": "aeglaselt"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "siin / seal",
+      "traduccion": "aquí / allí",
+      "pronunciacion_ipa": "[siin / seal]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "siin / seal",
+        "genitivo": "siin / seal",
+        "partitivo": "siin / seal"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "siia / sinna",
+      "traduccion": "hacia aquí / hacia allí",
+      "pronunciacion_ipa": "[siia / sinna]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "siia / sinna",
+        "genitivo": "siia / sinna",
+        "partitivo": "siia / sinna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el adverbio de modo correcto para completar la frase: \"El software carga lentamente\".",
+      "pregunta": "Frase: `Tarkvara laadib ________.` Opciones: `aeglane`, `aeglaselt`, `aeglasem`.",
+      "opciones": [
+        "aeglane",
+        "aeglaselt",
+        "aeglasem."
+      ],
+      "respuesta_correcta": "aeglaselt",
+      "feedback": "Opción `aeglaselt` es correcta. Feedback: *\"¡Excelente! El adverbio de modo 'aeglaselt' describe cómo se realiza la acción de cargar\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el adverbio de lugar \"hacia aquí\" (*siia*) para completar la frase: \"Copia los archivos hacia aquí\".",
+      "pregunta": "Frase: `Kopeeri need failid ____________.`",
+      "respuesta_correcta": "siia",
+      "feedback": "Entrada esperada: `siia`. Feedback: *\"¡Correcto! 'siia' indica dirección de entrada hacia el lugar donde se encuentra el hablante\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el adverbio de lugar en estonio con su vector de dirección en español.",
+      "pregunta": "- `siin` -> `Aquí (Ubicación estática)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las tres coordenadas espaciales de los adverbios locales\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "määrsõna [[määrsõna]]",
+      "kiiresti [[kiiresti]]",
+      "aeglaselt [[aeglaselt]]",
+      "siin / seal [[siin / seal]]",
+      "siia / sinna [[siia / sinna]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

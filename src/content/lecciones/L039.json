@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L039",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Pasado compuesto (täisminevik): olema + -nud",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Pasado compuesto (täisminevik): olema + -nud"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEl tiempo pasado compuesto (**täisminevik**) se utiliza para describir acciones pasadas que se han realizado en un período de tiempo que aún no ha terminado, o cuyos efectos o resultados tienen una relevancia directa en el **presente (Active/Current State)**.\n\nEn el desarrollo de software, equivale a **consultar el estado actual de una variable en memoria (State Verification)**: la función que alteró su valor ya se ejecutó en el pasado, pero el resultado de esa alteración define las propiedades del sistema en este preciso instante.\n\nPara formar el pasado compuesto afirmativo, combinamos el verbo auxiliar **olema** (conjugado en presente) con el **participio en `-nud`** de la palabra (que permanece invariable para todas las personas):\n\n| Persona | Auxiliar olema | Participio en -nud | Ejemplo: kirjutama | Traducción |\n|---|---|---|---|---|\n| Mina / Ma | **`olen`** | raíz de -ma + `-nud` | *Ma olen kirjutanud* | Yo he escrito |\n| Sina / Sa | **`oled`** | raíz de -ma + `-nud` | *Sa oled kirjutanud* | Tú has escrito |\n| Tema / Ta | **`on`** | raíz de -ma + `-nud` | *Ta on kirjutanud* | Él/Ella ha escrito |\n| Meie / Me | **`oleme`** | raíz de -ma + `-nud` | *Me oleme kirjutanud* | Nosotros hemos escrito |\n| Teie / Te | **`olete`** | raíz de -ma + `-nud` | *Te olete kirjutanud* | Vosotros habéis escrito |\n| Nemad / Nad | **`on`** | raíz de -ma + `-nud` | *Nad on kirjutanud* | Ellos/Ellas han escrito |\n\n**La Negación en Pasado Compuesto:**\nPara estructurar la negación, simplemente negamos el verbo auxiliar *olema* en presente (es decir, usando **`ei ole`** o su contracción habitual **`pole`**) y lo acompañamos del participio en `-nud`:\n- *Ma **pole kirjutanud**.* (Yo no he escrito).\n- *Nad **pole töötanud**.* (Ellos no han trabajado).\n\nEsta estructura simplifica las cosas, ya que el participio nunca cambia de forma, concentrando toda la carga temporal y de persona en el auxiliar.\n\n#### Vocabulario nuevo\n- **täisminevik** (pasado compuesto / perfecto): *täisminevik, täismineviku, täisminevikku* (pronunciación: [tæis-mi-ne-vik])\n- **olema** (ser / estar / haber): *olema / olla* (presente: *olen*) (pronunciación: [o-le-ma / ol-la])\n- **teinud** (hecho - participio de *tegema*): *tegema / teha* (pronunciación: [tei-nud])\n- **kirjutanud** (escrito - participio de *kirjutama*): *kirjutama / kirjutada* (pronunciación: [kir-ju-ta-nud])\n- **saanud** (obtenido / podido - participio de *saama*): *saama / saada* (pronunciación: [sɑː-nud])\n\n#### Ejemplos\n1. **Ma olen selle faili arvutisse salvestanud.** (He guardado este archivo en el ordenador. *Efecto: El archivo ya está a salvo en el disco*).\n2. **Kas sa oled juba eesti keelt õppinud?** (¿Has estudiado ya estonio?)\n3. **Arendaja on uue koodi valmis kirjutanud.** (El desarrollador ha terminado de escribir el código nuevo.)\n4. **Me pole täna kontoris kohvi joonud.** (No hemos bebido café en la oficina hoy. *pole* = *ei ole*).\n5. **Nad on juba Tallinnasse tulnud.** (Ellos ya han venido a Tallin. *tulnud* = Participio de *tulema*).\n6. **Kas te olete seda uut tarkvara näinud?** (¿Habéis visto este nuevo software? *näinud* = Participio de *nägema*).\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa oled uue andmebaasi valmis teinud (täisminevik)? (¿Has terminado de hacer la base de datos nueva?)\n* **Laura:** Jah, ma olen selle valmis teinud ja serverisse üles laadinud. (Sí, la he terminado de hacer y la he subido al servidor.)\n* **Martin:** Väga hea! Kas projektijuht on seda andmebaasi näinud? (¡Muy bien! ¿Ha visto el jefe de proyecto esta base de datos?)\n* **Laura:** Ei, ta pole veel täna kontorisse tulnud. (No, él no ha venido a la oficina todavía hoy.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "täisminevik",
+        "traduccion": "pasado compuesto / perfecto",
+        "nota_fonetica": "[täisminevik]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "olema",
+        "traduccion": "ser / estar / haber",
+        "nota_fonetica": "[olema]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "teinud",
+        "traduccion": "hecho - participio de *tegema*",
+        "nota_fonetica": "[teinud]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kirjutanud",
+        "traduccion": "escrito - participio de *kirjutama*",
+        "nota_fonetica": "[kirjutanud]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "saanud",
+        "traduccion": "obtenido / podido - participio de *saama*",
+        "nota_fonetica": "[saanud]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Pasado compuesto (täisminevik): olema + -nud",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "täisminevik",
+            "täisminevik",
+            "pasado compuesto / perfecto"
+          ],
+          [
+            "olema",
+            "olema / olla",
+            "ser / estar / haber"
+          ],
+          [
+            "teinud",
+            "tegema / teha",
+            "hecho - participio de *tegema*"
+          ],
+          [
+            "kirjutanud",
+            "kirjutama / kirjutada",
+            "escrito - participio de *kirjutama*"
+          ],
+          [
+            "saanud",
+            "saama / saada",
+            "obtenido / podido - participio de *saama*"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "täisminevik",
+      "traduccion": "pasado compuesto / perfecto",
+      "pronunciacion_ipa": "[täisminevik]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "täisminevik",
+        "genitivo": "täismineviku",
+        "partitivo": "täisminevikku"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "olema",
+      "traduccion": "ser / estar / haber",
+      "pronunciacion_ipa": "[olema]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "olema / olla",
+        "genitivo": "olema / olla",
+        "partitivo": "olema / olla"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "teinud",
+      "traduccion": "hecho - participio de *tegema*",
+      "pronunciacion_ipa": "[teinud]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tegema / teha",
+        "genitivo": "tegema / teha",
+        "partitivo": "tegema / teha"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kirjutanud",
+      "traduccion": "escrito - participio de *kirjutama*",
+      "pronunciacion_ipa": "[kirjutanud]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kirjutama / kirjutada",
+        "genitivo": "kirjutama / kirjutada",
+        "partitivo": "kirjutama / kirjutada"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "saanud",
+      "traduccion": "obtenido / podido - participio de *saama*",
+      "pronunciacion_ipa": "[saanud]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "saama / saada",
+        "genitivo": "saama / saada",
+        "partitivo": "saama / saada"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la frase correcta en pasado compuesto para: \"Tú has estudiado\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Sa oled õppisin.*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta: *\"¡Correcto! El pasado compuesto combina el auxiliar 'oled' con el participio en -nud ('õppinud')\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la contracción del negativo del auxiliar *olema* (*pole*) para completar la oración: \"No hemos guardado los datos\".",
+      "pregunta": "Frase: `Me ____________ andmeid salvestanud.`",
+      "respuesta_correcta": "pole",
+      "feedback": "Entrada esperada: `pole`. Feedback: *\"¡Perfecto! 'pole' es la forma abreviada y habitual de 'ei ole'\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Asocia el verbo en infinitivo con su correspondiente participio en `-nud`.",
+      "pregunta": "- `tegema` -> `teinud`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las formas de participio de los verbos irregulares clave\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "täisminevik [[täisminevik]]",
+      "olema [[olema]]",
+      "teinud [[teinud]]",
+      "kirjutanud [[kirjutanud]]",
+      "saanud [[saanud]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

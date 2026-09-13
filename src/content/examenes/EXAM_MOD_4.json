@@ -1,0 +1,81 @@
+{
+  "file": "EXAM_MOD_4.json",
+  "id_examen": "EXAM_MOD_4",
+  "nivel": "B1",
+  "modulo": "Adjetivos, Adverbios y Pronombres",
+  "puntuacion_minima_aprobar": 80,
+  "tiempo_estimado": "15 minutos",
+  "lecciones_incluidas": [
+    "L047",
+    "L048",
+    "L049",
+    "L050",
+    "L051",
+    "L052",
+    "L053",
+    "L054",
+    "L055",
+    "L056",
+    "L057",
+    "L058"
+  ],
+  "preguntas": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el demostrativo en caso Inesivo:",
+      "pregunta": "En este ordenador. Que forma toma see (este) en caso Inesivo?",
+      "opciones": [
+        "selles",
+        "selle",
+        "seda",
+        "sellest"
+      ],
+      "respuesta_correcta": "selles",
+      "feedback": "Selles es el Inesivo de see. Ej: selles arvutis = en este ordenador."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el comparativo del adjetivo:",
+      "pregunta": "El comparativo de kiire (rápido) es: ________ (más rápido)",
+      "respuesta_correcta": "kiirem",
+      "feedback": "El comparativo en estonio añade el sufijo -m al adjetivo: kiire → kiirem."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige el adverbio de modo correcto:",
+      "pregunta": "Como se dice bien (adverbio de modo) en estonio?",
+      "opciones": [
+        "hästi",
+        "hea",
+        "parim",
+        "parem"
+      ],
+      "respuesta_correcta": "hästi",
+      "feedback": "Hästi es el adverbio de modo (bien). Hea es el adjetivo (bueno)."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Es correcta esta afirmación sobre el superlativo en estonio?",
+      "pregunta": "El superlativo en estonio se forma con koige + comparativo. Ej: koige kiirem = el más rápido.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Exacto. Koige equivale a el más del superlativo español."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el pronombre posesivo de primera persona singular:",
+      "pregunta": "Como se dice mi ordenador en estonio?",
+      "opciones": [
+        "minu arvuti",
+        "sinu arvuti",
+        "tema arvuti",
+        "meie arvuti"
+      ],
+      "respuesta_correcta": "minu arvuti",
+      "feedback": "Minu es el pronombre posesivo de 1a persona singular (mi/mío)."
+    }
+  ]
+}

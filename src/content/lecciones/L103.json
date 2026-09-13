@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L103",
+  "nivel": "C1",
+  "modulo": "Módulo 10 – Cultura, Modismos y Expresión Avanzada",
+  "titulo": "Modismos culturales y lenguaje figurado II",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Modismos culturales y lenguaje figurado II"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEl uso de modismos avanzados permite establecer una comunicación empática y natural con tus colegas estonios en la oficina de Tallin, lo que facilita enormemente la integración en equipos de desarrollo ágiles nativos.\n\nEn términos informáticos, el uso de estas metáforas culturales equivale a **crear abstracciones arquitectónicas de alto nivel (Architectural Abstractions / Analogy patterns)**: nos permiten sintetizar y comunicar un problema de rendimiento de red, disparidad de datos o fatiga laboral agrupándolos bajo una analogía conocida por todos los miembros del equipo.\n\nAnalizaremos cuatro modismos avanzados del estonio profesional:\n\n1. **Nagu seinast seina (Como de pared a pared):** Expresa una variedad extrema, dispersión o gran disparidad en un conjunto de resultados:\n   - *Testi tulemused on **nagu seinast seina**.* (Los resultados de las pruebas varían enormemente / son muy dispares).\n2. **Kivi südamelt langema (Caer una piedra del corazón):** Sentir un profundo alivio tras resolver un bug complejo o finalizar una entrega tensa:\n   - *Mul **langes kivi südamelt**, kui server tööle hakkas.* (Sentí un gran alivio cuando el servidor empezó a funcionar).\n3. **Hagu andma (Dar leña / meter caña):** Poner el máximo esfuerzo o acelerar drásticamente el ritmo de trabajo para cumplir una meta:\n   - *Me peame **andma hagu**, et tähtaeg jõuda.* (Tenemos que meter caña para llegar al plazo de entrega).\n4. **Silma peal hoidma (Mantener el ojo sobre algo / vigilar):** Monitorear de cerca un proceso o un servidor:\n   - *Palun **hoia uuel andmebaasil silma peal**.* (Por favor, vigila de cerca la base de datos nueva. *andmebaasil* = Adesivo).\n\n```\n   Variación: [ seinast seina ]  (De pared a pared - Dispersión)\n   Alivio:    [ kivi südamelt ] (Piedra del corazón - Éxito de entrega)\n   Esfuerzo:  [ hagu andma ]    (Dar leña - Acelerar el sprint)\n```\n\n#### Vocabulario nuevo\n- **kõnekäänd** (modismo / dicho): *kõnekäänd, kõnekäänu, kõnekäändu* (pronunciación: [ke-ne-kæːnt])\n- **seinast seina** (dispar / variar enormemente): *seinast seina* (pronunciación: [sei-nast sei-na])\n- **kivi südamelt** (alivio / quitarse un peso de encima): *kivi südamelt* (pronunciación: [ki-vi sy-da-melt])\n- **hagu andma** (meter caña / esforzarse al máximo): *hagu andma / hagu anda* (presente: *annan hagu*) (pronunciación: [ha-gu and-ma])\n- **silma peal hoidma** (monitorear / vigilar de cerca): *silma peal hoidma* (pronunciación: [sil-ma peɑl heit-ma])\n\n#### Ejemplos\n1. **Uue virtuaalmasina kiiruse testid olid nagu seinast seina.** (Los resultados de las pruebas de velocidad de la nueva máquina virtual variaron enormemente.)\n2. **Mul langes kivi südamelt, kui andmed olid pilves turvaliselt salvestatud.** (Sentí un gran alivio cuando los datos quedaron guardados de forma segura en la nube. *langes* = Pasado).\n3. **Me peame täna kõvasti hagu andma, sest projekti esitlus on homme.** (Tenemos que meter mucha caña hoy porque la presentación del proyecto es mañana.)\n4. **Palun hoia uuel andmeedastuse koormusjaoturil kogu aeg silma peal.** (Por favor, vigila de cerca el nuevo balanceador de carga de transmisión de datos todo el tiempo. *koormusjaoturil* = Adesivo).\n5. **Arendaja andis hagu ja lõpetas lähtekoodi silumise enne tähtaega.** (El desarrollador metió caña y terminó la depuración del código fuente antes del plazo.)\n6. **Pärast rasket ja pikka turvaauditit langes kogu meie tiimil kivi südamelt.** (Después de la larga y difícil auditoría de seguridad, todo nuestro equipo sintió un gran alivio.)\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kuidas edeneb meie uue andmebaasi kiiruse testimine? (Laura, how is the speed testing of our new database progressing?)\n* **Laura:** Testi tulemused on praegu nagu seinast seina (muy dispares). Mõnikord laadib kiiresti, mõnikord aeglaselt. (The test results are like from wall to wall right now. Sometimes it loads fast, sometimes slowly.)\n* **Martin:** Me peame hagu andma (meter caña) ja süsteemi koormusel silma peal hoidma (vigilarla). (We must give wood [give it our all] and keep an eye on the system load.)\n* **Laura:** Nõus. Kui kõik vead on parandatud, langeb mul kindlasti kivi südamelt (sentiré un gran alivio). (Agreed. When all errors are fixed, a stone will definitely fall from my heart [I will feel a big relief].)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "kõnekäänd",
+        "traduccion": "modismo / dicho",
+        "nota_fonetica": "[kõnekäänd]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "seinast seina",
+        "traduccion": "dispar / variar enormemente",
+        "nota_fonetica": "[seinast seina]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kivi südamelt",
+        "traduccion": "alivio / quitarse un peso de encima",
+        "nota_fonetica": "[kivi südamelt]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "hagu andma",
+        "traduccion": "meter caña / esforzarse al máximo",
+        "nota_fonetica": "[hagu andma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "silma peal hoidma",
+        "traduccion": "monitorear / vigilar de cerca",
+        "nota_fonetica": "[silma peal hoidma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Modismos culturales y lenguaje figurado II",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "kõnekäänd",
+            "kõnekäänd",
+            "modismo / dicho"
+          ],
+          [
+            "seinast seina",
+            "seinast seina",
+            "dispar / variar enormemente"
+          ],
+          [
+            "kivi südamelt",
+            "kivi südamelt",
+            "alivio / quitarse un peso de encima"
+          ],
+          [
+            "hagu andma",
+            "hagu andma / hagu anda",
+            "meter caña / esforzarse al máximo"
+          ],
+          [
+            "silma peal hoidma",
+            "silma peal hoidma",
+            "monitorear / vigilar de cerca"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "kõnekäänd",
+      "traduccion": "modismo / dicho",
+      "pronunciacion_ipa": "[kõnekäänd]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kõnekäänd",
+        "genitivo": "kõnekäänu",
+        "partitivo": "kõnekäändu"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "seinast seina",
+      "traduccion": "dispar / variar enormemente",
+      "pronunciacion_ipa": "[seinast seina]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "seinast seina",
+        "genitivo": "seinast seina",
+        "partitivo": "seinast seina"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kivi südamelt",
+      "traduccion": "alivio / quitarse un peso de encima",
+      "pronunciacion_ipa": "[kivi südamelt]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kivi südamelt",
+        "genitivo": "kivi südamelt",
+        "partitivo": "kivi südamelt"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "hagu andma",
+      "traduccion": "meter caña / esforzarse al máximo",
+      "pronunciacion_ipa": "[hagu andma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "hagu andma / hagu anda",
+        "genitivo": "hagu andma / hagu anda",
+        "partitivo": "hagu andma / hagu anda"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "silma peal hoidma",
+      "traduccion": "monitorear / vigilar de cerca",
+      "pronunciacion_ipa": "[silma peal hoidma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "silma peal hoidma",
+        "genitivo": "silma peal hoidma",
+        "partitivo": "silma peal hoidma"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el caso correcto para el servidor que estás vigilando: \"Vigila el servidor\".",
+      "pregunta": "Frase: `Hoia ________ silma peal.` Opciones: `serveri`, `serveril`, `serverisse`.",
+      "opciones": [
+        "serveri",
+        "serveril",
+        "serverisse."
+      ],
+      "respuesta_correcta": "serveril",
+      "feedback": "Opción `serveril` es correcta. Feedback: *\"¡Perfecto! La expresión 'silma peal hoidma' exige que el objeto de vigilancia vaya en caso Adesivo (-l)\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el sustantivo \"corazón\" declinado en Ablativo (*südamelt*) para completar: \"Me cayó una piedra del corazón\".",
+      "pregunta": "Frase: `Mul langes kivi ____________.`",
+      "respuesta_correcta": "südamelt",
+      "feedback": "Entrada esperada: `südamelt`. Feedback: *\"¡Correcto! 'kivi südamelt langema' describe el profundo alivio al finalizar una tarea compleja\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Conecta el modismo estonio con la analogía técnica que mejor describe su significado.",
+      "pregunta": "- `hagu andma` -> `Aceleración extrema del flujo de trabajo (Overclocking / Sprinting)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el lenguaje figurado y los modismos de la cultura tecnológica estonia C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "kõnekäänd [[kõnekäänd]]",
+      "seinast seina [[seinast seina]]",
+      "kivi südamelt [[kivi südamelt]]",
+      "hagu andma [[hagu andma]]",
+      "silma peal hoidma [[silma peal hoidma]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

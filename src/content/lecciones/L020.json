@@ -1,0 +1,239 @@
+{
+  "id_leccion": "L020",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Casos semánticos adicionales: Translativo, Terminativo, Esivo, Abesivo, Comitativo",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Casos semánticos adicionales: Translativo, Terminativo, Esivo, Abesivo, Comitativo"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nAdemás de los casos gramaticales y de ubicación física (locativos), el estonio posee un conjunto de **casos semánticos o circunstanciales** que expresan condiciones de tiempo, límites, roles, exclusiones o asociaciones instrumentales.\n\nPara un desarrollador, la lógica de estos 5 casos adicionales equivale a aplicar **operadores de tipado, estructuras de control de flujo o decoradores** dentro de un script:\n\n- **Translativo (Sufijo `-ks`):** Expresa una **conversión de tipo (Type Casting)** o transformación de estado (\"convertirse en\", \"para un plazo de tiempo\").\n  - *fail* (archivo) -> Genitivo: *faili* -> *failiks* (convertirse en/guardar como archivo).\n  - *reede* (viernes) -> Genitivo: *reede* -> *reedeks* (para el viernes - plazo de entrega).\n- **Terminativo (Sufijo `-ni`):** Funciona como la condición de parada de un bucle **`while`** o un límite de iteración de rango (\"hasta un lugar\", \"hasta una hora\").\n  - *Tallinn* -> Gen: *Tallinna* -> *Tallinnani* (hasta Tallin).\n  - *kell viis* (las cinco) -> *kella viieni* (hasta las cinco).\n- **Esivo (Sufijo `-na`):** Funciona como la implementación de una **interfaz o rol** temporal dentro de la arquitectura de la frase (\"actuar en calidad de\", \"como\").\n  - *programmeerija* -> Gen: *programmeerija* -> *programmeerijana* (como programador / en calidad de programador).\n- **Abesivo (Sufijo `-ta`):** Equivale a un estado **`null`** o a la ausencia de una dependencia indispensable (\"sin\").\n  - *suhkur* (azúcar) -> Gen: *suhkru* -> *suhkruta* (sin azúcar).\n  - *parool* (contraseña) -> Gen: *parooli* -> *paroolita* (sin contraseña).\n- **Comitativo (Sufijo `-ga`):** Equivale a añadir una dependencia (**`import`** o herencia) o el uso de un instrumento/compañía para realizar una tarea (\"con\").\n  - *kaabel* (cable) -> Gen: *kaabli* -> *kaabliga* (con un cable).\n  - *sõber* (amigo) -> Gen: *sõbra* -> *sõbraga* (con un amigo).\n\n```\n  -ks [Translativo] -> Transformar / Para\n  -ni [Terminativo] -> Límite (Hasta)\n  -na [Esivo]       -> Rol (Como)\n  -ta [Abesivo]     -> Ausencia (Sin)\n  -ga [Comitativo]  -> Instrumento/Compañía (Con)\n```\n\nRecuerda que todas estas terminaciones se concatenan directamente a la segunda forma básica del sustantivo (Genitivo singular).\n\n#### Vocabulario nuevo\n- **saav** (caso translativo): *saav, saava, saavat* (pronunciación: [sɑːv])\n- **rajav** (caso terminativo): *rajav, rajava, rajavat* (pronunciación: [rɑ-yɑv])\n- **olev** (caso esivo): *olev, oleva, olevat* (pronunciación: [o-lev])\n- **ilmaütlev** (caso abesivo): *ilmaütlev, ilmaütleva, ilmaütlevat* (pronunciación: [il-mɑ-yt-lev])\n- **kaasaütlev** (caso comitativo): *kaasaütlev, kaasaütleva, kaasaütlevat* (pronunciación: [kɑː-sɑ-yt-lev])\n- **tõlkima** (traducir): *tõlkima / tõlkida* (presente: *tõlgin*) (pronunciación: [tel-ki-ma])\n\n#### Ejemplos\n1. **Ma salvestasin koodi failiks.** (Guardé el código como un archivo. *failiks* = Translativo).\n2. **Me töötame esmaspäevast reedeni.** (Trabajamos de lunes a viernes. *reedeni* = Terminativo).\n3. **Ta töötab selles firmas disainerina.** (Él trabaja en esta empresa como diseñador. *disainerina* = Esivo).\n4. **Ma ei saa töötada arvutita.** (No puedo trabajar sin ordenador. *arvutita* = Abesivo).\n5. **Juhan ühendab hiire arvutiga kaabli abil.** (Juhan conecta el ratón al ordenador con un cable. *arvutiga* y *kaabliga* = Comitativos).\n6. **See projekt peab olema valmis esmaspäevaks.** (Este proyecto debe estar listo para el lunes. *esmaspäevaks* = Translativo de plazo).\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa lähed koosolekule üksi või kolleegiga (Comitativo)? (¿Vas a la reunión solo o con un colega?)\n* **Laura:** Ma lähen koos Martiniga. Koosolek kestab kella kaheni (Terminativo). (Voy junto con Martin. La reunión dura hasta las dos.)\n* **Martin:** Kas me saame siseneda süsteemi paroolita (Abesivo)? (¿Podemos entrar al sistema sin contraseña?)\n* **Laura:** Ei, süsteem ei tööta turvalise koodita. (No, el sistema no funciona sin código seguro.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "saav",
+        "traduccion": "caso translativo",
+        "nota_fonetica": "[saav]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "rajav",
+        "traduccion": "caso terminativo",
+        "nota_fonetica": "[rajav]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "olev",
+        "traduccion": "caso esivo",
+        "nota_fonetica": "[olev]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "ilmaütlev",
+        "traduccion": "caso abesivo",
+        "nota_fonetica": "[ilmaütlev]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kaasaütlev",
+        "traduccion": "caso comitativo",
+        "nota_fonetica": "[kaasaütlev]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tõlkima",
+        "traduccion": "traducir",
+        "nota_fonetica": "[tõlkima]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Casos semánticos adicionales: Translativo, Terminativo, Esivo, Abesivo, Comitativo",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "saav",
+            "saav",
+            "caso translativo"
+          ],
+          [
+            "rajav",
+            "rajav",
+            "caso terminativo"
+          ],
+          [
+            "olev",
+            "olev",
+            "caso esivo"
+          ],
+          [
+            "ilmaütlev",
+            "ilmaütlev",
+            "caso abesivo"
+          ],
+          [
+            "kaasaütlev",
+            "kaasaütlev",
+            "caso comitativo"
+          ],
+          [
+            "tõlkima",
+            "tõlkima / tõlkida",
+            "traducir"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "saav",
+      "traduccion": "caso translativo",
+      "pronunciacion_ipa": "[saav]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "saav",
+        "genitivo": "saava",
+        "partitivo": "saavat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "rajav",
+      "traduccion": "caso terminativo",
+      "pronunciacion_ipa": "[rajav]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "rajav",
+        "genitivo": "rajava",
+        "partitivo": "rajavat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "olev",
+      "traduccion": "caso esivo",
+      "pronunciacion_ipa": "[olev]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "olev",
+        "genitivo": "oleva",
+        "partitivo": "olevat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "ilmaütlev",
+      "traduccion": "caso abesivo",
+      "pronunciacion_ipa": "[ilmaütlev]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "ilmaütlev",
+        "genitivo": "ilmaütleva",
+        "partitivo": "ilmaütlevat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kaasaütlev",
+      "traduccion": "caso comitativo",
+      "pronunciacion_ipa": "[kaasaütlev]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kaasaütlev",
+        "genitivo": "kaasaütleva",
+        "partitivo": "kaasaütlevat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tõlkima",
+      "traduccion": "traducir",
+      "pronunciacion_ipa": "[tõlkima]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "tõlkima / tõlkida",
+        "genitivo": "tõlkima / tõlkida",
+        "partitivo": "tõlkima / tõlkida"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige el sufijo correcto para indicar el rol: \"Trabajo como desarrollador\". (desarrollador: *arendaja*, Gen: *arendaja*).",
+      "pregunta": "Frase: `Ma töötan arendaja____.` Opciones: `-ks`, `-na`, `-ga`.",
+      "opciones": [
+        "-ks",
+        "-na",
+        "-ga."
+      ],
+      "respuesta_correcta": "-na",
+      "feedback": "Opción `-na` es correcta: *\"¡Excelente! El sufijo -na representa el caso Esivo, que define roles o funciones\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la palabra \"mañana\" en caso Terminativo (*homseni*) para completar la frase: \"Hasta mañana\". (mañana: *homme*, Gen: *homse*).",
+      "pregunta": "Frase: `Head aega! ____________ (homme).`",
+      "respuesta_correcta": "homseni",
+      "feedback": "Entrada esperada: `homseni`. Feedback: *\"¡Correcto! El sufijo -ni expresa límite temporal o espacial (Terminativo)\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Conecta la frase en español con su traducción lógica que excluye una dependencia.",
+      "pregunta": "- *Sin internet* -> `internetita`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has asimilado la diferencia entre Abesivo, Comitativo y Translativo\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "saav [[saav]]",
+      "rajav [[rajav]]",
+      "olev [[olev]]",
+      "ilmaütlev [[ilmaütlev]]",
+      "kaasaütlev [[kaasaütlev]]",
+      "tõlkima [[tõlkima]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

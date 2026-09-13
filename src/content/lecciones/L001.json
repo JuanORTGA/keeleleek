@@ -1,0 +1,183 @@
+{
+  "id_leccion": "L001",
+  "nivel": "INTRO",
+  "modulo": "Fundamentos Esenciales",
+  "titulo": "El alfabeto y la pronunciación",
+  "objetivos": [
+    "Estudiar los fundamentos de la clase: El alfabeto y la pronunciación.",
+    "Aprender el vocabulario y términos específicos relacionados.",
+    "Completar la práctica escrita para el cuaderno y las pruebas interactivas."
+  ],
+  "explicacion": {
+    "texto": "# Clase L001: El Alfabeto Estonio y la Pronunciación\n\nEl idioma estonio es parte de la familia de lenguas **urálicas** (emparentado con el finés y el húngaro). El alfabeto oficial estonio consta de 32 letras y es fundamental entenderlo a nivel fonético para no cometer errores de pronunciación.\n\n## 1. El Alfabeto Completo (Häälikud ja tähed)\nA continuación se detalla la lista de letras de la A a la Z, clasificando la pronunciación fonética y añadiendo las vocales específicas que definen al estonio:\n\n* **A, a** – Pronunciación: [a]. Corto como en español.\n* **B, b** – Pronunciación: [b] sorda o suave. A menudo suena como una 'P' suave.\n* **C, c** – Letra extranjera. Se usa solo en nombres extranjeros y suena como [ts].\n* **D, d** – Pronunciación: [d] suave. Suena casi como una 'T' suave.\n* **E, e** – Pronunciación: [e]. Igual que en español.\n* **F, f** – Letra extranjera. Sonido fricativo labiodental [f].\n* **G, g** – Sonido suave [g], a menudo sordo. Suena como una 'K' extremadamente suave.\n* **H, h** – Sonido aspirado suave, como la 'h' del inglés.\n* **I, i** – Pronunciación: [i]. Igual que en español.\n* **J, j** – Pronunciación: [y]. Suena como la 'y' en español en \"yo\" o la 'j' alemana.\n* **K, k** – Pronunciación: [k]. Oclusiva sorda fuerte.\n* **L, l** – Pronunciación: [l]. Alveolar lateral.\n* **M, m** – Pronunciación: [m]. Bilabial nasal.\n* **N, n** – Pronunciación: [n]. Alveolar nasal.\n* **O, o** – Pronunciación: [o]. Corta y abierta.\n* **P, p** – Pronunciación: [p]. Oclusiva bilabial sorda fuerte.\n* **Q, q** – Letra extranjera. Usada en préstamos lingüísticos.\n* **R, r** – Pronunciación: [r]. Vibrante simple, similar a la del español en \"pero\".\n* **S, s** – Pronunciación: [s]. Fricativa alveolar sorda.\n* **Š, š** – Letra especial para palabras prestadas. Suena como la 'sh' en inglés (ej. *šokolaad*).\n* **Z, z** – Letra extranjera. Suena como una 's' zumbada [z].\n* **Ž, ž** – Letra especial para palabras prestadas. Suena como la 'j' en francés (ej. *žanr*).\n* **T, t** – Pronunciación: [t]. Oclusiva alveolar sorda fuerte.\n* **U, u** – Pronunciación: [u]. Vocal cerrada posterior.\n* **V, v** – Pronunciación: [v]. Fricativa labiodental sonora.\n* **W, w** – Letra extranjera. Equivale a la V.\n* **Õ, õ** – Vocal típica estonia. Suena como una vocal posterior alta no redondeada. **Truco de pronunciación:** coloca la lengua como si fueras a decir \"O\", pero di \"E\".\n* **Ä, ä** – Vocal abierta anterior. Suena exactamente como la 'a' en la palabra inglesa \"cat\" u \"hat\".\n* **Ö, ö** – Vocal redondeada anterior. Coloca los labios en forma de \"O\" pero pronuncia una \"E\" (similar a la 'ö' en alemán).\n* **Ü, ü** – Vocal redondeada anterior cerrada. Coloca los labios en forma de \"U\" e intenta pronunciar una \"I\" (similar a la 'ü' en alemán).\n* **X, x** – Letra extranjera. Suena [ks].\n* **Y, y** – Letra extranjera. Equivale a la I o la Ü.\n\n## 2. Las Tres Longitudes Fonéticas (Välteastmed)\nUna característica única del estonio es que la duración de los sonidos (tanto vocales como consonantes) cambia el significado de la palabra. Existen 3 duraciones:\n1. **Corto (Lühike):** Representado por una sola letra. Ej: *sada* [cien].\n2. **Largo (Pikk):** Representado por dos letras idénticas. Ej: *saada* [enviar].\n3. **Extra largo (Ülipikk):** Se escribe también con dos letras, pero se pronuncia con mayor tensión y duración silábica. Ej: *saada!* [¡recibe/consigue!].\n\n---\n\n### Ejercicios para el Cuaderno\n\n1. **Escritura del Alfabeto:** Copia en tu cuaderno el abecedario estonio completo. Circula las 4 vocales especiales (`õ, ä, ö, ü`) y escribe a mano la descripción de su sonido.\n2. **Deletreo Personal:** Deletrea tu nombre completo escribiendo la pronunciación de cada letra en estonio. Ejemplo: *Pedro* -> P (pee) - E (ee) - D (dee) - R (err) - O (oo).\n3. **Clasificación de Longitud:** Traduce y copia las siguientes palabras en tu cuaderno. Subraya e identifica si tienen vocales cortas o largas:\n   a) *kool* (escuela)\n   b) *ema* (madre)\n   c) *jää* (hielo)\n   d) *arvuti* (ordenador)\n",
+    "ejemplos": [
+      {
+        "estonio": "See on eesti keele täht.",
+        "traduccion": "Esta es una letra del idioma estonio.",
+        "nota_fonetica": "[tæht]",
+        "contexto": "Práctica académica y profesional en Tallin",
+        "porque_cambia": "Uso del caso gramatical o conjugación de 'täht'"
+      },
+      {
+        "estonio": "Õige hääldus on oluline.",
+        "traduccion": "La pronunciación correcta es importante.",
+        "nota_fonetica": "[hæːldus]",
+        "contexto": "Práctica académica y profesional en Tallin",
+        "porque_cambia": "Uso del caso gramatical o conjugación de 'hääldus'"
+      },
+      {
+        "estonio": "Eesti tähestikus on 32 tähte.",
+        "traduccion": "En el alfabeto estonio hay 32 letras.",
+        "nota_fonetica": "[tæhestik]",
+        "contexto": "Práctica académica y profesional en Tallin",
+        "porque_cambia": "Uso del caso gramatical o conjugación de 'tähestik'"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Muestrario de Casos: 'täht'",
+        "encabezados": [
+          "Caso",
+          "Singular",
+          "Significado"
+        ],
+        "filas": [
+          [
+            "Nominativo (Nimetav)",
+            "täht",
+            "letra / estrella"
+          ],
+          [
+            "Genitivo (Omastav)",
+            "tähe",
+            "de letra / estrella"
+          ],
+          [
+            "Partitivo (Osastav)",
+            "tähte",
+            "a/con/de letra / estrella"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el lenguaje técnico e informático convive de forma cotidiana debido a la completa digitalización de la administración pública y su fuerte ecosistema de startups tecnológicas."
+  },
+  "vocabulario": [
+    {
+      "palabra": "täht",
+      "traduccion": "letra / estrella",
+      "pronunciacion_ipa": "[tæht]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "täht",
+        "genitivo": "tähe",
+        "partitivo": "tähte"
+      },
+      "frase_ejemplo": "See on eesti keele täht.",
+      "traduccion_ejemplo": "Esta es una letra del idioma estonio."
+    },
+    {
+      "palabra": "hääldus",
+      "traduccion": "pronunciación",
+      "pronunciacion_ipa": "[hæːldus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "hääldus",
+        "genitivo": "häälduse",
+        "partitivo": "hääldust"
+      },
+      "frase_ejemplo": "Õige hääldus on oluline.",
+      "traduccion_ejemplo": "La pronunciación correcta es importante."
+    },
+    {
+      "palabra": "tähestik",
+      "traduccion": "alfabeto",
+      "pronunciacion_ipa": "[tæhestik]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tähestik",
+        "genitivo": "tähestiku",
+        "partitivo": "tähestikku"
+      },
+      "frase_ejemplo": "Eesti tähestikus on 32 tähte.",
+      "traduccion_ejemplo": "En el alfabeto estonio hay 32 letras."
+    },
+    {
+      "palabra": "vokaal",
+      "traduccion": "vocal",
+      "pronunciacion_ipa": "[vokɑːl]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "vokaal",
+        "genitivo": "vokaali",
+        "partitivo": "vokaali"
+      },
+      "frase_ejemplo": "Õ on eesti keele vokaal.",
+      "traduccion_ejemplo": "La Õ es una vocal del idioma estonio."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación práctica sobre El alfabeto y la pronunciación",
+      "contexto": "Dos profesionales hablan en su oficina en Tallin",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas see kood töötab?",
+          "traduccion": "¡Hola! ¿Cómo funciona este código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "See töötab hästi. Kontrollime koos.",
+          "traduccion": "Funciona bien. Revisemos juntos.",
+          "tiempo": "presente"
+        }
+      ],
+      "notes_gramaticales": "El verbo 'töötama' (trabajar/funcionar) se conjuga en tercera persona singular como 'töötab'."
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige la opción correcta sobre la vocal especial estonia.",
+      "pregunta": "¿Qué vocal especial estonia se pronuncia colocando la lengua en la posición de \"O\" pero intentando decir \"E\"?",
+      "opciones": [
+        "Õ",
+        "Ä",
+        "Ö",
+        "Ü"
+      ],
+      "respuesta_correcta": "Õ",
+      "feedback": "¡Exacto! La Õ es una vocal posterior alta no redondeada exclusiva del estonio."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Completa la frase sobre las longitudes fonéticas.",
+      "pregunta": "La longitud fonética intermedia (larga) se representa en la escritura repitiendo _____ (dos) letras idénticas.",
+      "respuesta_correcta": "dos",
+      "feedback": "¡Correcto! En estonio las vocales y consonantes se duplican en la escritura para indicar que su duración es larga."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Responde si la siguiente afirmación es correcta.",
+      "pregunta": "Las letras Š y Ž del alfabeto estonio son de uso común y tradicional en palabras nativas del estonio antiguo.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Falso",
+      "feedback": "¡Correcto! Las letras Š y Ž se usan exclusivamente para transliteraciones y palabras de origen extranjero."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "Recuerda que en estonio la primera sílaba siempre lleva el acento tónico principal y la duración de las letras cambia el significado de la palabra.",
+    "examples_audio": [
+      "täht [[tæht]]",
+      "hääldus [[hæːldus]]",
+      "tähestik [[tæhestik]]",
+      "vokaal [[vokɑːl]]"
+    ]
+  },
+  "referencias": "EIS / Keeleleek Educational Guide for IT Professionals"
+}

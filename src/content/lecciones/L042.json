@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L042",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Verbos con cambio de raíz (vokaalivaheldus): sööma/söön/sõi",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Verbos con cambio de raíz (vokaalivaheldus): sööma/söön/sõi"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn el idioma estonio, existe un grupo de verbos con raíces monosílabas muy cortas que experimentan una alteración en su vocal al cambiar de tiempo verbal. A este fenómeno morfológico lo denominamos **alternancia vocálica (vokaalivaheldus)**.\n\nHaciendo una analogía con la programación orientada a objetos, este comportamiento es equivalente a una **mutación de estado interno de la clase (Internal Property Mutation)**: la vocal principal que define la clase base (el infinitivo) se reescribe o altera dinámicamente dependiendo del método (presente o pasado) que estemos invocando.\n\nAnalizaremos la firma y los tres estados clave de los tres verbos más comunes de este grupo:\n\n| Significado | Infinitivo -ma | Infinitivo -da | Presente (Raíz/Yo) | Pasado Simple (Yo) |\n|---|---|---|---|---|\n| **Comer** | *sööma* | *süüa* (Irregular) | **`söön`** (raíz: *söö-*) | **`sõin`** (vocal cambia a *õi*) |\n| **Beber** | *jooma* | *juua* (Irregular) | **`joon`** (raíz: *joo-*) | **`jõin`** (vocal cambia a *õi*) |\n| **Crear** | *looma* | *luua* (Irregular) | **`loon`** (raíz: *loo-*) | **`loin`** (vocal cambia a *oi*) |\n\nLas terminaciones personales del presente afirmativo (`-n`, `-d`, `-b`...) y del pasado simple (`-sin`, `-sid`, `-s`...) se añaden directamente a estas raíces mutadas:\n- Presente: *Ma joon* (Yo bebo) -> Pasado: *Ma jõin* (Yo bebí).\n- Presente: *Ta sööb* (Él come) -> Pasado: *Ta sõi* (Él comió).\n- Presente: *Me loome* (Nosotros creamos) -> Pasado: *Me loime* (Nosotros creamos [en pasado]).\n\n#### Vocabulario nuevo\n- **sööma** (comer): *sööma / süüa* (presente: *söön*) (pronunciación: [seː-ma / syː-a])\n- **jooma** (beber): *jooma / juua* (presente: *joon*) (pronunciación: [yoː-ma / yu-a])\n- **looma** (crear / fundar): *looma / luua* (presente: *loon*) (pronunciación: [loː-ma / lu-a])\n- **vokaalivaheldus** (alternancia vocálica): *vokaalivaheldus, vokaalivahelduse, vokaalivaheldust* (pronunciación: [vo-kɑː-li-va-hel-dus])\n- **disain** (diseño): *disain, disaini, disaini* (pronunciación: [di-sɑin])\n\n#### Ejemplos\n1. **Ma joon igal hommikul tassi kuuma kohvi.** (Bebo una taza de café caliente cada mañana.)\n2. **Me sööme kolleegidega lõunat kontoris.** (Comemos el almuerzo con los colegas en la oficina.)\n3. **Arendaja loob uut andmebaasi.** (El desarrollador está creando una base de datos nueva.)\n4. **Eile ma sõin kala ja jõin head eesti õlut.** (Ayer comí pescado y bebí buena cerveza estonia. *sõin* y *jõin* = Pasados).\n5. **Disainer lõi uue mobiilirakenduse disaini.** (El diseñador creó el diseño de la nueva aplicación móvil. *lõi* = Pasado de *looma*).\n6. **Kas sa jood teed või kohvi?** (¿Bebes té o café?)\n\n#### Diálogo contextualizado\n* **Martin:** Mida te koosoleku ajal sööte ja joote? (¿Qué coméis y bebéis durante la reunión?)\n* **Laura:** Me joome tavaliselt vett ja sööme puuvilju (Partitivo Plural). (Bebemos agua usualmente y comemos frutas.)\n* **Martin:** Kas disainer loob juba uue projekti ikoone? (¿Está el diseñador creando ya los iconos del nuevo proyecto?)\n* **Laura:** Jah, ta lõi (pasado) esimesed ikoonid eile õhtul. (Sí, él creó los primeros iconos ayer por la tarde.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "sööma",
+        "traduccion": "comer",
+        "nota_fonetica": "[sööma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "jooma",
+        "traduccion": "beber",
+        "nota_fonetica": "[jooma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "looma",
+        "traduccion": "crear / fundar",
+        "nota_fonetica": "[looma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "vokaalivaheldus",
+        "traduccion": "alternancia vocálica",
+        "nota_fonetica": "[vokaalivaheldus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "disain",
+        "traduccion": "diseño",
+        "nota_fonetica": "[disain]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Verbos con cambio de raíz (vokaalivaheldus): sööma/söön/sõi",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "sööma",
+            "sööma / süüa",
+            "comer"
+          ],
+          [
+            "jooma",
+            "jooma / juua",
+            "beber"
+          ],
+          [
+            "looma",
+            "looma / luua",
+            "crear / fundar"
+          ],
+          [
+            "vokaalivaheldus",
+            "vokaalivaheldus",
+            "alternancia vocálica"
+          ],
+          [
+            "disain",
+            "disain",
+            "diseño"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "sööma",
+      "traduccion": "comer",
+      "pronunciacion_ipa": "[sööma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "sööma / süüa",
+        "genitivo": "sööma / süüa",
+        "partitivo": "sööma / süüa"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "jooma",
+      "traduccion": "beber",
+      "pronunciacion_ipa": "[jooma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "jooma / juua",
+        "genitivo": "jooma / juua",
+        "partitivo": "jooma / juua"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "looma",
+      "traduccion": "crear / fundar",
+      "pronunciacion_ipa": "[looma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "looma / luua",
+        "genitivo": "looma / luua",
+        "partitivo": "looma / luua"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "vokaalivaheldus",
+      "traduccion": "alternancia vocálica",
+      "pronunciacion_ipa": "[vokaalivaheldus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "vokaalivaheldus",
+        "genitivo": "vokaalivahelduse",
+        "partitivo": "vokaalivaheldust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "disain",
+      "traduccion": "diseño",
+      "pronunciacion_ipa": "[disain]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "disain",
+        "genitivo": "disaini",
+        "partitivo": "disaini"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la frase correcta en pasado simple para: \"Ayer comí pescado\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Eile ma söön kala.* (presente)"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! El pasado del verbo sööma es sõin (comí)\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el infinitivo irregular en -da del verbo \"sööma\" (*süüa*) para completar: \"Quiero comer\".",
+      "pregunta": "Frase: `Ma tahan midagi ____________ (sööma).`",
+      "respuesta_correcta": "süüa",
+      "feedback": "Entrada esperada: `süüa`. Feedback: *\"¡Correcto! El infinitivo -da del verbo sööma es süüa\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une la forma conjugada del verbo *jooma* con el tiempo gramatical que representa.",
+      "pregunta": "- `ma joon` -> `Presente (Bebo / Bebo mañana)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Identificas con precisión los tres estados de alternancia vocálica\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "sööma [[sööma]]",
+      "jooma [[jooma]]",
+      "looma [[looma]]",
+      "vokaalivaheldus [[vokaalivaheldus]]",
+      "disain [[disain]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

@@ -1,0 +1,212 @@
+{
+  "id_leccion": "L033",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Introducción a los verbos: persona, terminaciones del presente (-n, -d, -b...)",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Introducción a los verbos: persona, terminaciones del presente (-n, -d, -b...)"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn estonio, conjugar verbos en presente afirmativo es un proceso que se asemeja a estructurar una **función condicional (switch-case o Key-value Mapping)** basada en el sujeto de la oración. \n\nA diferencia del español, que cuenta con múltiples paradigmas de conjugación muy complejos e irregulares, el estonio es extraordinariamente sistemático: las terminaciones para cada persona gramatical en el presente afirmativo son fijas y se aplican de la misma manera a casi todos los verbos del idioma.\n\nLas **desinencias personales de presente** son:\n\n| Persona (Pronombre) | Sufijo del Verbo | Ejemplo: rääkima (hablar) | Traducción |\n|---|---|---|---|\n| 1a Sing (Mina / Ma) | **`-n`** | *räägi* + **`n`** = *räägin* | Yo hablo |\n| 2a Sing (Sina / Sa) | **`-d`** | *räägi* + **`d`** = *räägid* | Tú hablas |\n| 3a Sing (Tema / Ta) | **`-b`** | *räägi* + **`b`** = *räägib* | Él/Ella habla |\n| 1a Plur (Meie / Me) | **`-me`** | *räägi* + **`me`** = *räägime* | Nosotros hablamos |\n| 2a Plur (Teie / Te) | **`-te`** | *räägi* + **`te`** = *räägite* | Vosotros habláis |\n| 3a Plur (Nemad / Nad) | **`-vad`** | *räägi* + **`vad`** = *räägivad* | Ellos/Ellas hablan |\n\nLa raíz a la que se le adhieren estas terminaciones se conoce como **raíz de presente** (*pöördetüvi*). Esta raíz siempre se obtiene al tomar la primera persona del singular (*räägin*) y remover la letra **`-n`** final: la raíz de presente de *rääkima* es **`räägi-`**. Una vez que tienes esta raíz, la conjugación es completamente modular.\n\n#### Vocabulario nuevo\n- **tegusõna** (verbo): *tegusõna, tegusõna, tegusõna* (pronunciación: [te-gu-se-na])\n- **pööre** (persona / conjugación verbal): *pööre, pöörde, pööret* (pronunciación: [peː-re])\n- **olevik** (presente): *olevik, oleviku, olevikku* (pronunciación: [o-le-vik])\n- **pöördeline** (conjugado): *pöördeline, pöördelise, pöördelist* (pronunciación: [peːr-de-li-ne])\n- **rääkima** (hablar): *rääkima / rääkida* (presente: *räägin*) (pronunciación: [ræː-ki-ma])\n\n#### Ejemplos\n1. **Ma räägin eesti keelt.** (Yo hablo estonio.)\n2. **Sa räägid väga kiiresti.** (Tú hablas muy rápido.)\n3. **Ta räägib uue kolleegiga.** (Él/Ella habla con el colega nuevo.)\n4. **Me räägime koosolekul projektist.** (Nosotros hablamos del proyecto en la reunión.)\n5. **Te räägite hästi, aga vaikselt.** (Vosotros habláis bien, pero bajo.)\n6. **Nad räägivad andmebaasi probleemist.** (Ellos/Ellas hablan sobre el problema de la base de datos.)\n\n#### Diálogo contextualizado\n* **Martin:** Tere! Kas te räägite inglise keelt? (¡Hola! ¿Habláis inglés?)\n* **Laura:** Ei, me räägime eesti keelt. Me õpime seda iga päev. (No, nosotros hablamos estonio. Lo estudiamos todos los días.)\n* **Martin:** Väga hea! Kas sinu kolleeg räägib ka eesti keelt? (¡Muy bien! ¿Tu colega también habla estonio?)\n* **Laura:** Jah, ta räägib hästi ja kirjutab ka koodi eestikeelsete kommentaaridega. (Sí, él habla bien y también escribe código con comentarios en estonio.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "tegusõna",
+        "traduccion": "verbo",
+        "nota_fonetica": "[tegusõna]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "pööre",
+        "traduccion": "persona / conjugación verbal",
+        "nota_fonetica": "[pööre]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "olevik",
+        "traduccion": "presente",
+        "nota_fonetica": "[olevik]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "pöördeline",
+        "traduccion": "conjugado",
+        "nota_fonetica": "[pöördeline]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "rääkima",
+        "traduccion": "hablar",
+        "nota_fonetica": "[rääkima]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Introducción a los verbos: persona, terminaciones del presente (-n, -d, -b...)",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "tegusõna",
+            "tegusõna",
+            "verbo"
+          ],
+          [
+            "pööre",
+            "pööre",
+            "persona / conjugación verbal"
+          ],
+          [
+            "olevik",
+            "olevik",
+            "presente"
+          ],
+          [
+            "pöördeline",
+            "pöördeline",
+            "conjugado"
+          ],
+          [
+            "rääkima",
+            "rääkima / rääkida",
+            "hablar"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "tegusõna",
+      "traduccion": "verbo",
+      "pronunciacion_ipa": "[tegusõna]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tegusõna",
+        "genitivo": "tegusõna",
+        "partitivo": "tegusõna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "pööre",
+      "traduccion": "persona / conjugación verbal",
+      "pronunciacion_ipa": "[pööre]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "pööre",
+        "genitivo": "pöörde",
+        "partitivo": "pööret"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "olevik",
+      "traduccion": "presente",
+      "pronunciacion_ipa": "[olevik]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "olevik",
+        "genitivo": "oleviku",
+        "partitivo": "olevikku"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "pöördeline",
+      "traduccion": "conjugado",
+      "pronunciacion_ipa": "[pöördeline]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "pöördeline",
+        "genitivo": "pöördelise",
+        "partitivo": "pöördelist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "rääkima",
+      "traduccion": "hablar",
+      "pronunciacion_ipa": "[rääkima]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "rääkima / rääkida",
+        "genitivo": "rääkima / rääkida",
+        "partitivo": "rääkima / rääkida"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el pronombre personal con el sufijo correcto del verbo en presente afirmativo.",
+      "pregunta": "- `ma` -> `-n`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Excelente! Dominas las desinencias personales del presente afirmativo\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Completa la frase escribiendo el verbo \"hablar\" (*räägib*) conjugado para la tercera persona singular.",
+      "pregunta": "Frase: `Tema ____________ (rääkima) kiiresti.`",
+      "respuesta_correcta": "räägib",
+      "feedback": "Entrada esperada: `räägib`. Feedback: *\"¡Correcto! La tercera persona singular (tema/ta) añade el sufijo -b\"*."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "¿La raíz de presente para conjugar el verbo \"töötama\" (trabajar) es \"tööta-\"?",
+      "pregunta": "Declaración para validación.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Respuesta correcta: *Verdadero*. Feedback: *\"¡Correcto! Al quitar la -n a 'töötan' (trabajo), obtenemos la raíz regular 'tööta-'\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "tegusõna [[tegusõna]]",
+      "pööre [[pööre]]",
+      "olevik [[olevik]]",
+      "pöördeline [[pöördeline]]",
+      "rääkima [[rääkima]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

@@ -1,0 +1,215 @@
+{
+  "id_leccion": "L030",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Práctica integral con declinaciones: textos con huecos",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Práctica integral con declinaciones: textos con huecos"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn el desarrollo de software, a menudo nos enfrentamos a **código con marcadores de posición (placeholders / TODOs)** que debemos rellenar con variables del tipo y ámbito correctos para que el programa compile. Rellenar huecos en un texto es el equivalente sintáctico de esta tarea.\n\nPara completar un texto con huecos de forma exitosa, sigue este procedimiento analítico:\n\n1. **Lee el párrafo completo:** No te detengas en el primer hueco. Lee el texto entero para comprender el contexto global y el flujo de la información (el ámbito del código).\n2. **Identifica la función sintáctica:** Determina qué papel juega la palabra que falta. ¿Es el sujeto (Nominativo)? ¿Expresa posesión (Genitivo)? ¿Indica dirección o destino (Ilativo/Alativo)?\n3. **Verifica la concordancia y sus excepciones:** Si la palabra que falta está acompañada de un adjetivo, comprueba si debe concordar en su totalidad o si es uno de los cuatro casos excepcionales (Terminativo, Esivo, Abesivo, Comitativo) donde el adjetivo se mantiene en Genitivo.\n4. **Aplica el sufijo sobre la raíz adecuada:** Recupera la segunda forma básica (Genitivo) y agrégale la terminación del caso correspondiente.\n\n```\nTexto: \"Ma elan suures [linn]...\"\n1. \"linn\" es una ciudad (contenedor tridimensional).\n2. \"suures\" está en Inesivo singular.\n3. El sustantivo debe concordar en Inesivo -> Gen: linna + s = linnas.\nResultado: \"Ma elan suures linnas.\"\n```\n\n#### Vocabulario nuevo\n- **lünk** (hueco / espacio en blanco): *lünk, lünga, lünka* (pronunciación: [lynk])\n- **täitma** (rellenar / completar): *täitma / täita* (presente: *täidan*) (pronunciación: [tæit-ma])\n- **kontekst** (contexto): *kontekst, konteksti, konteksti* (pronunciación: [kon-tekst])\n- **harjutama** (practicar / entrenar): *harjutama / harjutada* (presente: *harjutan*) (pronunciación: [har-yu-ta-ma])\n- **oskus** (habilidad / competencia): *oskus, oskuse, oskust* (pronunciación: [os-kus])\n\n#### Ejemplos\n1. **Täida lüngad sobivate sõnadega.** (Completa los huecos con las palabras adecuadas.)\n2. **Me peame lünka täitma õige käändega.** (Tenemos que rellenar el hueco con el caso correcto.)\n3. **Kontekst aitab valida õiget käänet.** (El contexto ayuda a seleccionar el caso correcto.)\n4. **Harjutamine parandab kirjutamise oskust.** (Practicar mejora la habilidad de escritura.)\n5. **Arendaja arendab oma oskusi iga päev.** (El desarrollador desarrolla sus habilidades cada día. *oskusi* = Partitivo plural).\n6. **See harjutus testib käänete reegleid.** (Este ejercicio comprueba las reglas de los casos.)\n\n#### Diálogo contextualizado\n* **Martin:** Kuidas sa seda harjutust lahendad? (¿Cómo resuelves este ejercicio?)\n* **Laura:** Ma loen lauset ja täidan lüngad (Nom. pl.) sobivate käändsõnadega. (Leo la oración y completo los huecos con palabras declinadas adecuadas.)\n* **Martin:** Kas sa vaatad ka lause konteksti (Partitivo)? (¿Miras también el contexto de la oración?)\n* **Laura:** Jah, kontekst näitab, kas suund on sisse või välja. (Sí, el contexto indica si la dirección es hacia adentro o hacia afuera.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "lünk",
+        "traduccion": "hueco / espacio en blanco",
+        "nota_fonetica": "[lünk]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "täitma",
+        "traduccion": "rellenar / completar",
+        "nota_fonetica": "[täitma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kontekst",
+        "traduccion": "contexto",
+        "nota_fonetica": "[kontekst]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "harjutama",
+        "traduccion": "practicar / entrenar",
+        "nota_fonetica": "[harjutama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "oskus",
+        "traduccion": "habilidad / competencia",
+        "nota_fonetica": "[oskus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Práctica integral con declinaciones: textos con huecos",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "lünk",
+            "lünk",
+            "hueco / espacio en blanco"
+          ],
+          [
+            "täitma",
+            "täitma / täita",
+            "rellenar / completar"
+          ],
+          [
+            "kontekst",
+            "kontekst",
+            "contexto"
+          ],
+          [
+            "harjutama",
+            "harjutama / harjutada",
+            "practicar / entrenar"
+          ],
+          [
+            "oskus",
+            "oskus",
+            "habilidad / competencia"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "lünk",
+      "traduccion": "hueco / espacio en blanco",
+      "pronunciacion_ipa": "[lünk]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lünk",
+        "genitivo": "lünga",
+        "partitivo": "lünka"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "täitma",
+      "traduccion": "rellenar / completar",
+      "pronunciacion_ipa": "[täitma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "täitma / täita",
+        "genitivo": "täitma / täita",
+        "partitivo": "täitma / täita"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kontekst",
+      "traduccion": "contexto",
+      "pronunciacion_ipa": "[kontekst]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kontekst",
+        "genitivo": "konteksti",
+        "partitivo": "konteksti"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "harjutama",
+      "traduccion": "practicar / entrenar",
+      "pronunciacion_ipa": "[harjutama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "harjutama / harjutada",
+        "genitivo": "harjutama / harjutada",
+        "partitivo": "harjutama / harjutada"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "oskus",
+      "traduccion": "habilidad / competencia",
+      "pronunciacion_ipa": "[oskus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "oskus",
+        "genitivo": "oskuse",
+        "partitivo": "oskust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el sufijo correcto para completar el texto.",
+      "pregunta": "Frase: `Dokumendid on riiuli____ (sobre el estante) ja võtmed on tasku____ (en el bolsillo).`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Respuestas esperadas: `l` (para *riiulil*) y `s` (para *taskus*). Feedback: *\"¡Correcto! Riiulil es Adesivo (superficie) y taskus es Inesivo (interior)\"*."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Arrastra la palabra correctamente declinada para llenar el espacio en blanco.",
+      "pregunta": "Frase: `Arendaja töötab uues ________ (oficina).` Opciones: `kontor`, `kontoris`, `kontorist`.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Opción correcta: `kontoris`. Feedback: *\"¡Excelente! El adjetivo 'uues' está en Inesivo, por lo que el sustantivo debe ser 'kontoris'\"*."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el caso adecuado para rellenar: \"El plazo de entrega es para el lunes\" (esmaspäev).",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *esmaspäevani* (Terminativo)"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Estupendo! El translativo -ks expresa plazos u objetivos temporales\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "lünk [[lünk]]",
+      "täitma [[täitma]]",
+      "kontekst [[kontekst]]",
+      "harjutama [[harjutama]]",
+      "oskus [[oskus]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

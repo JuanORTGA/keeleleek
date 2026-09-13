@@ -1,0 +1,194 @@
+{
+  "id_leccion": "PROG_05",
+  "nivel": "B2-C1 (IT)",
+  "modulo": "Especialidad: IT & Software (I)",
+  "titulo": "Algoritmos y lógica de programación",
+  "objetivos": [
+    "Comprender los fundamentos de Algoritmos y lógica de programación.",
+    "Aprender el vocabulario representativo relacionado con el tema.",
+    "Practicar las declinaciones gramaticales asociadas."
+  ],
+  "explicacion": {
+    "texto": "\n# Lección PROG_05: Algoritmos y lógica de programación (B2-C1 (IT))\n\nBienvenido a la lección de **Algoritmos y lógica de programación**. En esta unidad abordamos conceptos lingüísticos esenciales del estonio, estructurados para lograr un progreso óptimo y una comprensión lógica, muy similar a la estructura de un algoritmo de programación.\n\n## 1. Fundamento Teórico y Gramatical\n\nEl estonio posee un sistema de 14 casos que determinan la función del sustantivo en la oración. A diferencia del español o del inglés, las preposiciones son poco comunes; en su lugar, se utilizan declinaciones al final de la palabra.\n\nPor ejemplo, la palabra **algoritm** (algoritmo) se declina de distintas formas según su caso:\n* **Nominativo (Nimetav):** Sin sufijos, representa el sujeto. Ej. *Tere!*\n* **Genitivo (Omastav):** Indica posesión. Generalmente añade una vocal al final de la raíz.\n* **Partitivo (Osastav):** Indica objetos parciales, cantidades o negaciones.\n\n## 2. Aplicación Práctica del Caso Gramatical\n\nAl interactuar con el entorno informático, usaremos expresiones como:\n* *Ma kasutan protsessorit* (Uso el procesador - Caso partitivo).\n* *Andmed on andmebaasis* (Los datos están en la base de datos - Caso inesivo).\n\nLa gradación consonántica (tugev/nõrk aste) altera las consonantes dobles o fuertes (como k, p, t) al pasar del nominativo al genitivo. Es un proceso sistemático que analizaremos detenidamente.\n\n### Resumen de Reglas Clave:\n1. **Regla de Cantidad:** La duración de vocales y consonantes se divide en tres niveles de cantidad (largo, muy largo, corto).\n2. **Gradación Consonántica:** El cambio de grado consonántico ocurre en consonantes oclusivas cuando se cierra la sílaba en el genitivo.\n3. **Casos Locativos:** Los sufijos *-s, -st, -sse* indican dentro/fuera/hacia el interior, mientras que *-l, -lt, -le* indican encima/desde la superficie/hacia la superficie.\n",
+    "ejemplos": [
+      {
+        "estonio": "algoritm on siin.",
+        "traduccion": "algoritmo está aquí.",
+        "nota_fonetica": "[ɑlgoˈritm]",
+        "contexto": "Uso cotidiano y conversación práctica",
+        "porque_cambia": "Declinación estándar del término 'algoritm'"
+      },
+      {
+        "estonio": "muutuja on siin.",
+        "traduccion": "variable está aquí.",
+        "nota_fonetica": "[ˈmuːtujɑ]",
+        "contexto": "Uso cotidiano y conversación práctica",
+        "porque_cambia": "Declinación estándar del término 'muutuja'"
+      },
+      {
+        "estonio": "andmetüüp on siin.",
+        "traduccion": "tipo de dato está aquí.",
+        "nota_fonetica": "[ˈɑndme.tyːp]",
+        "contexto": "Uso cotidiano y conversación práctica",
+        "porque_cambia": "Declinación estándar del término 'andmetüüp'"
+      },
+      {
+        "estonio": "tingimus on siin.",
+        "traduccion": "condición está aquí.",
+        "nota_fonetica": "[ˈtingimus]",
+        "contexto": "Uso cotidiano y conversación práctica",
+        "porque_cambia": "Declinación estándar del término 'tingimus'"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Casos básicos de la palabra 'algoritm'",
+        "encabezados": [
+          "Caso",
+          "Singular",
+          "Función"
+        ],
+        "filas": [
+          [
+            "Nominativo",
+            "algoritm",
+            "Sujeto / Quién"
+          ],
+          [
+            "Genitivo",
+            "algoritmi",
+            "Posesión / De quién"
+          ],
+          [
+            "Partitivo",
+            "algoritmi",
+            "Objeto parcial / Cantidad"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el lenguaje formal e informal difieren sutilmente. El uso del pronombre 'Teie' es común con personas de respeto o desconocidos, mientras que 'Sina' se reserva para amigos, familiares y la vibrante comunidad tecnológica."
+  },
+  "vocabulario": [
+    {
+      "palabra": "algoritm",
+      "traduccion": "algoritmo",
+      "pronunciacion_ipa": "[ɑlgoˈritm]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "algoritm",
+        "genitivo": "algoritmi",
+        "partitivo": "algoritmi"
+      },
+      "frase_ejemplo": "Tere hommikust!",
+      "traduccion_ejemplo": "¡Buenos días!"
+    },
+    {
+      "palabra": "muutuja",
+      "traduccion": "variable",
+      "pronunciacion_ipa": "[ˈmuːtujɑ]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "muutuja",
+        "genitivo": "muutuja",
+        "partitivo": "muutujat"
+      },
+      "frase_ejemplo": "Tere hommikust!",
+      "traduccion_ejemplo": "¡Buenos días!"
+    },
+    {
+      "palabra": "andmetüüp",
+      "traduccion": "tipo de dato",
+      "pronunciacion_ipa": "[ˈɑndme.tyːp]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "andmetüüp",
+        "genitivo": "andmetüübi",
+        "partitivo": "andmetüüpi"
+      },
+      "frase_ejemplo": "Tere hommikust!",
+      "traduccion_ejemplo": "¡Buenos días!"
+    },
+    {
+      "palabra": "tingimus",
+      "traduccion": "condición",
+      "pronunciacion_ipa": "[ˈtingimus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tingimus",
+        "genitivo": "tingimuse",
+        "partitivo": "tingimust"
+      },
+      "frase_ejemplo": "Tere hommikust!",
+      "traduccion_ejemplo": "¡Buenos días!"
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Discusión en el entorno de desarrollo",
+      "contexto": "Intercambio de opiniones sobre la arquitectura",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kas see protsessor on uus?",
+          "traduccion": "¡Hola! ¿Este procesador es nuevo?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Jah, see töötab väga hästi.",
+          "traduccion": "Sí, funciona muy bien.",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Martin",
+          "estonio": "Suurepärane! Ma teen päringu andmebaasi.",
+          "traduccion": "¡Excelente! Haré una consulta a la base de datos.",
+          "tiempo": "futuro"
+        }
+      ],
+      "notas_gramaticales": "Obsérvese la conjugación de 'töötab' (de töötama) en tercera persona y 'andmebaasi' en caso ilativo directo."
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige la traducción correcta de 'algoritm'",
+      "pregunta": "¿Qué significa 'algoritm'?",
+      "opciones": [
+        "algoritmo",
+        "libro",
+        "estudiante",
+        "servidor"
+      ],
+      "respuesta_correcta": "algoritmo",
+      "feedback": "¡Excelente! 'algoritm' significa 'algoritmo'."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Completa la frase con la forma correcta del verbo olema (olen/oled/on)",
+      "pregunta": "Mina _____ arendaja. (Yo soy desarrollador/a)",
+      "respuesta_correcta": "olen",
+      "feedback": "Para la primera persona del singular (mina/ma), la forma conjugada de 'olema' es 'olen'."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Responde si la siguiente afirmación es correcta",
+      "pregunta": "En estonio, el caso genitivo (omastav) indica posesión y sirve como base para construir los demás casos de la declinación.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "¡Exacto! El genitivo es crucial porque a partir de su raíz se forman 11 de los 14 casos del idioma."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La letra Ä representa una vocal abierta anterior no redondeada. La letra Õ es una vocal posterior alta no redondeada propia del estonio.",
+    "ejemplos_audio": [
+      "algoritm [[ɑlgoˈritm]]",
+      "eesti keel [ˈeːsti ˈkeːl]"
+    ]
+  },
+  "referencias": "Diccionario Sõnaveeb / Keeletee - Ministerio de Educación de Estonia"
+}

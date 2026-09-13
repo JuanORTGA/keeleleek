@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L085",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Uso de participios avanzados: -nud, -tud como adjetivos",
+  "objetivos": [
+    "Redactar especificaciones de control de calidad de software basadas en estados e históricos de los componentes."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn el idioma estonio, los participios verbales de pasado pueden abandonar su función de verbos auxiliares en los tiempos compuestos (pasado compuesto, pluscuamperfecto) para actuar directamente como **adjetivos calificativos puros** que modifican o describen a un sustantivo.\n\nEn el desarrollo de software, esto equivale a **consultar banderas de estado de sólo lectura en un objeto de datos (Read-only object attributes / State flags)**: el estado interno de la instancia define sus propiedades de funcionamiento actuales (`isTested = true`, `isSaved = true`).\n\nAnalizaremos la declinación de los dos tipos de participios adjetivados:\n\n**1. Participio Activo Pasado como Adjetivo (`-nud`):**\nDescribe un estado que resulta de una acción que el propio sujeto realizó de manera activa en el pasado (ej. *aeguma* -> expirar -> *aegunud* = expirado/obsoleto).\n*¡Atención a la declinación!* Al declinarse en casos oblicuos, la terminación `-nud` cambia a la raíz **`-nu-`**:\n- Nominativo: *aegunud parool* (contraseña expirada).\n- Genitivo: **`aegunud`** *parooli* (de la contraseña expirada).\n- Inesivo: **`aegunud`** *paroolis* (en la contraseña expirada).\n- Comitativo: **`aegunud`** *parooliga* (con la contraseña expirada - *¡Excepción de adjetivo en Genitivo!*).\n- *Nota:* El participio en `-nud` permanece morfológicamente invariable como **`aegunud`** en la gran mayoría de casos ya que coincide con su raíz de adjetivo compuesto.\n\n**2. Participio Pasivo Pasado como Adjetivo (`-tud`):**\nDescribe un estado que resulta de una acción pasiva completada sobre el objeto (ej. *testima* -> probar -> *testitud* = probado). Mantiene su estructura fija al declinarse:\n- Nominativo: *testitud tarkvara* (software probado).\n- Inesivo: **`testitud`** *tarkvaras* (en el software probado).\n- Comitativo: **`testitud`** *tarkvaraga* (con el software probado - *¡Excepción!*).\n\n```\n   Adjetivo Participial Activo:   [ aegunud ] + [ parool ] ──► aegunud parool\n   Adjetivo Participial Pasivo:   [ testitud ] + [ tarkvara ] ──► testitud tarkvara\n```\n\n#### Vocabulario nuevo\n- **kesksõna omadussõnana** (participio como adjetivo): *kesksõna omadussõnana* (pronunciación: [kesk-se-na o-ma-dus-se-na-na])\n- **lahkunud** (retirado / que se ha ido): *lahkunud, lahkunu, lahkunut* (pronunciación: [lah-ku-nud])\n- **aegunud** (expirado / obsoleto / caducado): *aegunud, aegunu, aegunut* (pronunciación: [ɑe-gu-nud])\n- **salvestatud** (guardado): *salvestatud, salvestatud, salvestatut* (pronunciación: [sal-ves-ta-tud])\n- **kontrollitud** (verificado / comprobado): *kontrollitud, kontrollitud, kontrollitut* (pronunciación: [kont-rol-li-tud])\n\n#### Ejemplos\n1. **Me peame kustutama kõik aegunud logifailid serverist.** (Tenemos que borrar todos los archivos de registro expirados del servidor. *aegunud* = Adjetivo).\n2. **Kas sa töötad praegu lahkunud kolleegi koodiga?** (¿Trabajas actualmente con el código del colega retirado? *lahkunud* = Genitivo invariable).\n3. **Kontrollitud andmed on meie süsteemis täiesti turvalised.** (Los datos verificados son completamente seguros en nuestro sistema. *kontrollitud* = Adjetivo).\n4. **Me salvestame tulemused uude kontrollitud andmebaasi.** (Guardamos los resultados en la nueva base de datos verificada. *kontrollitud* = Ilativo concordado).\n5. **Aegunud parooliga ei ole võimalik süsteemi sisse logida.** (Con una contraseña expirada no es posible iniciar sesión en el sistema. *aegunud* = Comitativo).\n6. **Nad eelistavad kasutada ainult testitud ja kontrollitud tarkvara.** (Ellos prefieren utilizar únicamente software probado y verificado. *testitud* = Partitivo).\n\n#### Diálogo contextualizado\n* **Martin:** Mida me teeme nende aegunud (expirados) andmetega (con los datos)? (What do we do with this expired data?)\n* **Laura:** Me peame kõik aegunud (expirados) failid pilvest kiiresti kustutama. (We must delete all expired files from the cloud quickly.)\n* **Martin:** Kas kontrollitud (verificadas) andmebaasid on juba töös? (Are the verified databases already in operation?)\n* **Laura:** Jah, kõik andmed on salvestatud kontrollitud (verificadas) andmebaasidesse. (Yes, all data is saved in verified databases.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "kesksõna omadussõnana",
+        "traduccion": "participio como adjetivo",
+        "nota_fonetica": "[kesksõna omadussõnana]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "lahkunud",
+        "traduccion": "retirado / que se ha ido",
+        "nota_fonetica": "[lahkunud]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "aegunud",
+        "traduccion": "expirado / obsoleto / caducado",
+        "nota_fonetica": "[aegunud]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "salvestatud",
+        "traduccion": "guardado",
+        "nota_fonetica": "[salvestatud]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kontrollitud",
+        "traduccion": "verificado / comprobado",
+        "nota_fonetica": "[kontrollitud]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Uso de participios avanzados: -nud, -tud como adjetivos",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "kesksõna omadussõnana",
+            "kesksõna omadussõnana",
+            "participio como adjetivo"
+          ],
+          [
+            "lahkunud",
+            "lahkunud",
+            "retirado / que se ha ido"
+          ],
+          [
+            "aegunud",
+            "aegunud",
+            "expirado / obsoleto / caducado"
+          ],
+          [
+            "salvestatud",
+            "salvestatud",
+            "guardado"
+          ],
+          [
+            "kontrollitud",
+            "kontrollitud",
+            "verificado / comprobado"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "kesksõna omadussõnana",
+      "traduccion": "participio como adjetivo",
+      "pronunciacion_ipa": "[kesksõna omadussõnana]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kesksõna omadussõnana",
+        "genitivo": "kesksõna omadussõnana",
+        "partitivo": "kesksõna omadussõnana"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "lahkunud",
+      "traduccion": "retirado / que se ha ido",
+      "pronunciacion_ipa": "[lahkunud]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lahkunud",
+        "genitivo": "lahkunu",
+        "partitivo": "lahkunut"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "aegunud",
+      "traduccion": "expirado / obsoleto / caducado",
+      "pronunciacion_ipa": "[aegunud]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "aegunud",
+        "genitivo": "aegunu",
+        "partitivo": "aegunut"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "salvestatud",
+      "traduccion": "guardado",
+      "pronunciacion_ipa": "[salvestatud]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "salvestatud",
+        "genitivo": "salvestatud",
+        "partitivo": "salvestatut"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kontrollitud",
+      "traduccion": "verificado / comprobado",
+      "pronunciacion_ipa": "[kontrollitud]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kontrollitud",
+        "genitivo": "kontrollitud",
+        "partitivo": "kontrollitut"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el adjetivo participial correcto para expresar: \"La contraseña expirada\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *aegunud parool* (participio activo pasado)"
+      ],
+      "respuesta_correcta": "a",
+      "feedback": "Opción a es correcta. Feedback: *\"¡Excelente! 'aegunud' (expirado/obsoleto) describe de forma exacta el estado resultante de caducidad\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el participio pasivo \"verificado\" (*kontrollitud*) para completar: \"Los datos verificados están seguros\".",
+      "pregunta": "Frase: `____________ (kontrollima) andmed on kaitstud.`",
+      "respuesta_correcta": "kontrollitud",
+      "feedback": "Entrada esperada: `kontrollitud`. Feedback: *\"¡Correcto! 'kontrollitud' es el participio pasivo pasado que actúa como adjetivo de estado\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une la bandera de estado del componente en estonio con el estado lógico de ejecución que representa.",
+      "pregunta": "- `testitud kood` -> `Estado verificado pasivo (Test coverage: 100%)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el control de estados de solo lectura de los componentes en C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "kesksõna omadussõnana [[kesksõna omadussõnana]]",
+      "lahkunud [[lahkunud]]",
+      "aegunud [[aegunud]]",
+      "salvestatud [[salvestatud]]",
+      "kontrollitud [[kontrollitud]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

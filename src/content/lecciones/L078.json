@@ -1,0 +1,198 @@
+{
+  "id_leccion": "L078",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Expresiones de cantidad y partitivo avanzado",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Expresiones de cantidad y partitivo avanzado"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn el idioma estonio, cualquier palabra que denote una cantidad, volumen o medida exige obligatoriamente que el sustantivo calificado vaya en **caso Partitivo** (singular o plural, dependiendo del tipo de objeto).\n\nHaciendo una analogía con el desarrollo de software, esto equivale a realizar una **validación de longitud de arrays o recuento de elementos (Element Count / Quantity validation / Array Length)**: el compilador del lenguaje exige que la declaración de datos del objeto coincida estrictamente con los tipos esperados para magnitudes cuantitativas (`datatype = Partitive`).\n\nAnalizaremos la sintaxis de las expresiones de cantidad más comunes:\n\n1. **palju (mucho / muchos):** Se utiliza con Partitivo singular para no contables y Partitivo plural para contables:\n   - *palju vett* (mucha agua - Partitivo singular).\n   - *palju andmeid* (muchos datos - **andmeid** = Partitivo plural de *andmed*).\n2. **veidi / natuke (un poco de):** Exige Partitivo singular:\n   - *veidi aega* (un poco de tiempo - **aega** = Partitivo singular de *aeg*).\n3. **mitu (varios / unos cuantos):** **¡Regla de oro!** Exige obligatoriamente el sustantivo en **Partitivo singular**:\n   - *mitu serverit* (varios servidores - **serverit** = Partitivo singular de *server*).\n4. **hulk (una gran cantidad / multitud):** Se acompaña del sustantivo en Partitivo plural:\n   - *suur hulk faile* (una gran cantidad de archivos - **faile** = Partitivo plural de *fail*).\n5. **osa (una parte de):** Puede acompañarse de Partitivo plural, o de Elativo plural (`-dest`) para indicar \"de entre\":\n   - *osa andmebaase* (una parte de las bases de datos) / *osa failidest* (una parte de los archivos).\n\n#### Vocabulario nuevo\n- **hulk** (cantidad / conjunto / grupo): *hulk, hulga, hulka* (pronunciación: [hulk])\n- **palju** (mucho / muchos): *palju* (pronunciación: [pal-yu])\n- **mitu** (varios / unos cuantos - con partitivo singular): *mitu, mitme, mitut* (pronunciación: [mi-tu])\n- **natuke** (un poco / una pequeña dosis): *natuke, natukese, natukest* (pronunciación: [na-tu-ke])\n- **osa** (parte / porción): *osa, osa, osa* (pronunciación: [o-sa])\n\n#### Ejemplos\n1. **Meie uues andmebaasis on juba liiga palju andmeid.** (En nuestra base de datos nueva hay ya demasiados datos. *andmeid* = Partitivo plural).\n2. **Serveriruumis on praegu mitu serverit maas.** (En la sala de servidores hay varios servidores caídos actualmente. *mitu* + Partitivo singular *serverit*).\n3. **Palun anna mulle natuke aega selle koodi testimiseks.** (Por favor, dame un poco de tiempo para probar este código. *aega* = Partitivo singular).\n4. **Süsteemi tõrke tõttu on suur hulk faile rikutud.** (Debido al fallo del sistema, una gran cantidad de archivos están corruptos. *faile* = Partitivo plural).\n5. **Osa meie tiimi kolleegidest töötab täna Tallinna kontoris.** (Una parte de los colegas de nuestro equipo trabaja hoy en la oficina de Tallin. *kolleegidest* = Elativo plural).\n6. **Me vajame veidi professionaalset abi selle uue lahendusega.** (Necesitamos un poco de ayuda profesional con esta solución nueva. *abi* = Partitivo singular).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas meil on selles andmeserveris veel palju (mucho) vaba ruumi? (Laura, ¿nos queda aún mucho espacio libre en este servidor de datos?)\n* **Laura:** Ei, meil on ainult veidi (un poco) vaba ruumi, sest meil on seal palju suuri faile. (No, nos queda solo un poco de espacio libre porque tenemos muchos archivos grandes allí.)\n* **Martin:** Mitu (varios) faili me peame kettalt ära kustutama? (¿Cuántos archivos tenemos que borrar del disco?)\n* **Laura:** Me peame kustutama mitu (varios) vana andmebaasi ja mõned logid. (Tenemos que borrar varias bases de datos viejas y algunos registros.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "hulk",
+        "traduccion": "cantidad / conjunto / grupo",
+        "nota_fonetica": "[hulk]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "palju",
+        "traduccion": "mucho / muchos",
+        "nota_fonetica": "[palju]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "mitu",
+        "traduccion": "varios / unos cuantos - con partitivo singular",
+        "nota_fonetica": "[mitu]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "natuke",
+        "traduccion": "un poco / una pequeña dosis",
+        "nota_fonetica": "[natuke]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "osa",
+        "traduccion": "parte / porción",
+        "nota_fonetica": "[osa]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Expresiones de cantidad y partitivo avanzado",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "hulk",
+            "hulk",
+            "cantidad / conjunto / grupo"
+          ],
+          [
+            "palju",
+            "palju",
+            "mucho / muchos"
+          ],
+          [
+            "mitu",
+            "mitu",
+            "varios / unos cuantos - con partitivo singular"
+          ],
+          [
+            "natuke",
+            "natuke",
+            "un poco / una pequeña dosis"
+          ],
+          [
+            "osa",
+            "osa",
+            "parte / porción"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "hulk",
+      "traduccion": "cantidad / conjunto / grupo",
+      "pronunciacion_ipa": "[hulk]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "hulk",
+        "genitivo": "hulga",
+        "partitivo": "hulka"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "palju",
+      "traduccion": "mucho / muchos",
+      "pronunciacion_ipa": "[palju]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "palju",
+        "genitivo": "palju",
+        "partitivo": "palju"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "mitu",
+      "traduccion": "varios / unos cuantos - con partitivo singular",
+      "pronunciacion_ipa": "[mitu]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "mitu",
+        "genitivo": "mitme",
+        "partitivo": "mitut"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "natuke",
+      "traduccion": "un poco / una pequeña dosis",
+      "pronunciacion_ipa": "[natuke]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "natuke",
+        "genitivo": "natukese",
+        "partitivo": "natukest"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "osa",
+      "traduccion": "parte / porción",
+      "pronunciacion_ipa": "[osa]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "osa",
+        "genitivo": "osa",
+        "partitivo": "osa"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Responde si la afirmación es correcta.",
+      "pregunta": "¿La lección L078 trata sobre Expresiones de cantidad y partitivo avanzado?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "¡Correcto!"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "hulk [[hulk]]",
+      "palju [[palju]]",
+      "mitu [[mitu]]",
+      "natuke [[natuke]]",
+      "osa [[osa]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

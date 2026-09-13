@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L037",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Verbos con infinitivo en -da: tegema, nägema, tulema",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Verbos con infinitivo en -da: tegema, nägema, tulema"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn el idioma estonio, existen tres verbos de uso constante que presentan irregularidades notables en su conjugación y, sobre todo, en sus formas de **infinitivo en -da**: *tegema* (hacer/crear), *nägema* (ver/percibir) y *tulema* (venir/llegar).\n\nAl igual que en programación trabajamos con **funciones con comportamientos heredados específicos (custom overrides)**, estos tres verbos requieren que memorices sus transformaciones de raíz al conjugarse en presente y al pasar al infinitivo en `-da`:\n\n1. **tegema** (hacer):\n   - Infinitivo en -ma: *tegema*\n   - Infinitivo en -da: **teha** (Irregular)\n   - Raíz de presente: **`tee-`** -> *teen, teed, teeb, teeme, teete, teevad*.\n2. **nägema** (ver):\n   - Infinitivo en -ma: *nägema*\n   - Infinitivo en -da: **näha** (Irregular)\n   - Raíz de presente: **`näe-`** -> *näen, näed, näeb, näeme, näete, näevad*.\n3. **tulema** (venir):\n   - Infinitivo en -ma: *tulema*\n   - Infinitivo en -da: **tulla** (Irregular)\n   - Raíz de presente: **`tule-`** -> *tulen, tuled, tuleb, tuleme, tulete, tulevad*.\n\n```\nVerbo    | Infinitivo -ma | Infinitivo -da | Presente (Yo)\n---------|----------------|----------------|--------------\nHacer    | tegema         | teha           | teen\nVer      | nägema         | näha           | näen\nVenir    | tulema         | tulla          | tulen\n```\n\nEstas formas en infinitivo `-da` (*teha*, *näha*, *tulla*) se emplean cuando actúan como el verbo secundario tras verbos que exigen esta interfaz, como *tahtma* (querer) u *oskama* (saber hacer):\n- *Ma tahan tööd **teha**.* (Quiero hacer trabajo).\n- *Ma oskan koodi **näha**.* (Sé ver el código).\n- *Sa võid siia **tulla**.* (Puedes venir aquí).\n\n#### Vocabulario nuevo\n- **tegema** (hacer / programar / crear): *tegema / teha* (presente: *teen*) (pronunciación: [te-ge-ma / te-ha])\n- **nägema** (ver): *nägema / näha* (presente: *näen*) (pronunciación: [næ-ge-ma / næ-ha])\n- **tulema** (venir): *tulema / tulla* (presente: *tulen*) (pronunciación: [tu-le-ma / tul-la])\n- **oskama** (saber hacer): *oskama / osata* (presente: *oskan*) (pronunciación: [os-ka-ma])\n- **meeldima** (gustar): *meeldima / meeldida* (presente: *meeldib*) (pronunciación: [meːl-di-ma])\n\n#### Ejemplos\n1. **Ma tahan uut tarkvara teha.** (Quiero hacer un software nuevo. *teha* = Infinitivo -da).\n2. **Kas sa võid homme minu kontorisse tulla?** (¿Puedes venir mañana a mi oficina? *tulla* = Infinitivo -da).\n3. **Arendaja ei näe viga ekraanil.** (El desarrollador no ve el error en la pantalla. *nägema* en presente).\n4. **Mulle meeldib suurt süsteemi näha.** (Me gusta ver un sistema grande. *näha* = Infinitivo -da).\n5. **Juhan teeb täna uue veebilehe valmis.** (Juhan terminará de hacer la página web nueva hoy. *teeb* = Presente de *tegema*).\n6. **Me tuleme koosolekule kell kümme.** (Nosotros venimos a la reunión a las diez. *tuleme* = Presente de *tulema*).\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa tahad uut disaini näha (da-inf)? (¿Quieres ver el diseño nuevo?)\n* **Laura:** Jah, ma tahan seda näha. Kas me saame seda koos teha (da-inf)? (Sí, quiero verlo. ¿Podemos hacerlo juntos?)\n* **Martin:** Jah, muidugi. Tule (Imperativo de *tulema*) minu laua juurde. (Sí, claro. Ven a mi mesa.)\n* **Laura:** Olgu, ma tulen. (Está bien, voy.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "tegema",
+        "traduccion": "hacer / programar / crear",
+        "nota_fonetica": "[tegema]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "nägema",
+        "traduccion": "ver",
+        "nota_fonetica": "[nägema]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tulema",
+        "traduccion": "venir",
+        "nota_fonetica": "[tulema]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "oskama",
+        "traduccion": "saber hacer",
+        "nota_fonetica": "[oskama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "meeldima",
+        "traduccion": "gustar",
+        "nota_fonetica": "[meeldima]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Verbos con infinitivo en -da: tegema, nägema, tulema",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "tegema",
+            "tegema / teha",
+            "hacer / programar / crear"
+          ],
+          [
+            "nägema",
+            "nägema / näha",
+            "ver"
+          ],
+          [
+            "tulema",
+            "tulema / tulla",
+            "venir"
+          ],
+          [
+            "oskama",
+            "oskama / osata",
+            "saber hacer"
+          ],
+          [
+            "meeldima",
+            "meeldima / meeldida",
+            "gustar"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "tegema",
+      "traduccion": "hacer / programar / crear",
+      "pronunciacion_ipa": "[tegema]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "tegema / teha",
+        "genitivo": "tegema / teha",
+        "partitivo": "tegema / teha"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "nägema",
+      "traduccion": "ver",
+      "pronunciacion_ipa": "[nägema]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "nägema / näha",
+        "genitivo": "nägema / näha",
+        "partitivo": "nägema / näha"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tulema",
+      "traduccion": "venir",
+      "pronunciacion_ipa": "[tulema]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "tulema / tulla",
+        "genitivo": "tulema / tulla",
+        "partitivo": "tulema / tulla"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "oskama",
+      "traduccion": "saber hacer",
+      "pronunciacion_ipa": "[oskama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "oskama / osata",
+        "genitivo": "oskama / osata",
+        "partitivo": "oskama / osata"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "meeldima",
+      "traduccion": "gustar",
+      "pronunciacion_ipa": "[meeldima]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "meeldima / meeldida",
+        "genitivo": "meeldima / meeldida",
+        "partitivo": "meeldima / meeldida"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la traducción correcta al estonio para la frase: *\"Quiero hacer esto\"*.",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Ma tahan seda tegema.*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! El verbo 'tahtma' (querer) exige la forma en infinitivo -da, que para tegema es 'teha'\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el infinitivo irregular en -da del verbo \"tulema\" (*tulla*) para completar la frase: \"Puedes venir\".",
+      "pregunta": "Frase: `Sa võid ____________ (tulema) siia.`",
+      "respuesta_correcta": "tulla",
+      "feedback": "Entrada esperada: `tulla`. Feedback: *\"¡Correcto! El infinitivo en -da de tulema es tulla\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Asocia el infinitivo en -ma con la conjugación en presente de 3ª persona singular.",
+      "pregunta": "- `tegema` -> `teeb` (Él hace)",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el presente de los tres verbos irregulares clave\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "tegema [[tegema]]",
+      "nägema [[nägema]]",
+      "tulema [[tulema]]",
+      "oskama [[oskama]]",
+      "meeldima [[meeldima]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

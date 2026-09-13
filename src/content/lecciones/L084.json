@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L084",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Conjugación de verbos con doble objeto",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Conjugación de verbos con doble objeto"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nLos verbos de doble objeto (o transitividad doble) describen acciones de transferencia, comunicación o concesión. Requieren obligatoriamente dos argumentos sintácticos: un **objeto directo** (la entidad física o lógica que se transfiere) y un **objeto indirecto** (el destinatario o receptor de dicha entidad).\n\nEn la programación orientada a objetos, equivale a la **declaración de métodos con múltiples argumentos de transferencia de datos (Method Signatures / Data Transfer Objects - DTO)**: enviamos un paquete de datos (objeto directo) a un puerto de red, callback o dirección específica de destinatario (objeto indirecto) -> `send(data, destination)`.\n\n**La Estructura de Casos en Estonio:**\n1. **El Objeto Directo (Sihitis):** Va en Partitivo (si la acción es parcial o continua) o Genitivo/Nominativo (si la acción es total y completada).\n2. **El Objeto Indirecto (Destinatario):** Se coloca por regla general en caso **Alativo** (`-le` / dirección de destino) o en caso **Adesivo** (`-l` / receptor estático):\n\nAnalizaremos la firma sintáctica de los verbos de transferencia principales:\n\n- **saatma (enviar):** *Arendaja saadab **failid** (Part. pl. / Objeto directo) **kliendile** (Alativo / Destinatario).*\n- **andma (dar / entregar):** *Administraator andis **parooli** (Gen. sg. / Objeto total) **arendajale** (Alativo).*\n- **näitama (mostrar / visualizar):** *Süsteem näitab **viga** (Part. sg.) **kasutajale** (Alativo).*\n- **lubama (permitir / prometer):** *Kasutaja lubab **juurdepääsu** (Part. / acceso) **programmile** (Alativo / al programa).*\n\n```\n   [ VERBO ] ──► [ COMPLEMENTO DIRECTO (Partitivo) ] ──► [ DESTINATARIO (Alativo -le) ]\n   saatma    ──► failid                          ──► kliendile\n```\n\n#### Vocabulario nuevo\n- **kahekordne sihitis** (doble objeto / transitividad doble): *kahekordne sihitis* (pronunciación: [ka-he-kort-ne si-hi-tis])\n- **saatma** (enviar): *saatma / saata* (presente: *saadan*) (pronunciación: [sɑːt-ma])\n- **andma** (dar / entregar): *andma / anda* (presente: *annan*) (pronunciación: [and-ma])\n- **näitama** (mostrar / visualizar): *näitama / näidata* (presente: *näitan*) (pronunciación: [näi-ta-ma])\n- **lubama** (permitir / prometer): *lubama / lubada* (presente: *luban*) (pronunciación: [lu-ba-ma])\n\n#### Ejemplos\n1. **Ma saadan täna tehtud töö ja logid meie tiimijuhile.** (Hoy envío el trabajo hecho y los registros a nuestro líder de equipo. *töö* = Objeto directo, *tiimijuhile* = Destinatario en Alativo).\n2. **Kas sa andsid uue andmebaasi parooli ka uuele kolleegile?** (¿Le diste la contraseña de la nueva base de datos también al nuevo colega?)\n3. **Meie süsteem ei näita andmeid ilma paroolita kasutajale.** (Nuestro sistema no muestra los datos al usuario sin contraseña. *andmeid* = Objeto directo, *kasutajale* = Alativo).\n4. **Ta lubas juurdepääsu failiserverile ainult administraatorile.** (Él permitió el acceso al servidor de archivos solo al administrador. *juurdepääsu* = Objeto directo, *administraatorile* = Alativo).\n5. **Palun näita oma sülearvuti ekraani minule.** (Por favor, muéstrame la pantalla de tu portátil. *ekraani* = Objeto directo, *minule* = Alativo de mina).\n6. **Me saatsime kõik kontrollitud logifailid kliendile.** (Enviamos todos los archivos de registro verificados al cliente. *kliendile* = Alativo).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas sa saatsid (enviaste) uue arengukava kliendile (al cliente)? (Laura, did you send the new development plan to the client?)\n* **Laura:** Jah, ma saatsin selle talle täna hommikul ja andsin (di) ka juurdepääsu serverile. (Yes, I sent it to him this morning and also gave him access to the server.)\n* **Martin:** Kas meie tarkvara näitab (muestra) andmeid talle ilma tõrgeteta? (Does our software show the data to him without glitches?)\n* **Laura:** Jah, süsteem töötab hästi ja luba andmete kuvamist kliendile. (Yes, the system works well and allows data rendering to the client.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "kahekordne sihitis",
+        "traduccion": "doble objeto / transitividad doble",
+        "nota_fonetica": "[kahekordne sihitis]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "saatma",
+        "traduccion": "enviar",
+        "nota_fonetica": "[saatma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "andma",
+        "traduccion": "dar / entregar",
+        "nota_fonetica": "[andma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "näitama",
+        "traduccion": "mostrar / visualizar",
+        "nota_fonetica": "[näitama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "lubama",
+        "traduccion": "permitir / prometer",
+        "nota_fonetica": "[lubama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Conjugación de verbos con doble objeto",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "kahekordne sihitis",
+            "kahekordne sihitis",
+            "doble objeto / transitividad doble"
+          ],
+          [
+            "saatma",
+            "saatma / saata",
+            "enviar"
+          ],
+          [
+            "andma",
+            "andma / anda",
+            "dar / entregar"
+          ],
+          [
+            "näitama",
+            "näitama / näidata",
+            "mostrar / visualizar"
+          ],
+          [
+            "lubama",
+            "lubama / lubada",
+            "permitir / prometer"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "kahekordne sihitis",
+      "traduccion": "doble objeto / transitividad doble",
+      "pronunciacion_ipa": "[kahekordne sihitis]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kahekordne sihitis",
+        "genitivo": "kahekordne sihitis",
+        "partitivo": "kahekordne sihitis"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "saatma",
+      "traduccion": "enviar",
+      "pronunciacion_ipa": "[saatma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "saatma / saata",
+        "genitivo": "saatma / saata",
+        "partitivo": "saatma / saata"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "andma",
+      "traduccion": "dar / entregar",
+      "pronunciacion_ipa": "[andma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "andma / anda",
+        "genitivo": "andma / anda",
+        "partitivo": "andma / anda"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "näitama",
+      "traduccion": "mostrar / visualizar",
+      "pronunciacion_ipa": "[näitama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "näitama / näidata",
+        "genitivo": "näitama / näidata",
+        "partitivo": "näitama / näidata"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "lubama",
+      "traduccion": "permitir / prometer",
+      "pronunciacion_ipa": "[lubama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "lubama / lubada",
+        "genitivo": "lubama / lubada",
+        "partitivo": "lubama / lubada"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el caso correcto para el destinatario en: \"Envío los logs al desarrollador\".",
+      "pregunta": "Frase: `Saadan logid ________.` Opciones: `arendajale`, `arendajaga`, `arendajast`.",
+      "opciones": [
+        "arendajale",
+        "arendajaga",
+        "arendajast."
+      ],
+      "respuesta_correcta": "arendajale",
+      "feedback": "Opción `arendajale` es correcta. Feedback: *\"¡Perfecto! El destinatario de la transferencia verbal se coloca en Alativo (-le)\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el objeto directo \"acceso\" en Partitivo (*juurdepääsu*) para completar: \"El sistema permite el acceso al usuario\". (destinatario: *kasutajale*).",
+      "pregunta": "Frase: `Süsteem lubab ____________ kasutajale.`",
+      "respuesta_correcta": "juurdepääsu",
+      "feedback": "Entrada esperada: `juurdepääsu`. Feedback: *\"¡Correcto! 'juurdepääsu' funciona como el objeto directo de la acción de permitir\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el verbo de transferencia con la firma de argumentos que establece en la oración.",
+      "pregunta": "- `saatma` -> `Objeto (cosa enviada) + Alativo (Destinatario -le)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado los parámetros de transitividad doble en estonio C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "kahekordne sihitis [[kahekordne sihitis]]",
+      "saatma [[saatma]]",
+      "andma [[andma]]",
+      "näitama [[näitama]]",
+      "lubama [[lubama]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

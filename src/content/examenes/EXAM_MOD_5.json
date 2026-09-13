@@ -1,0 +1,81 @@
+{
+  "file": "EXAM_MOD_5.json",
+  "id_examen": "EXAM_MOD_5",
+  "nivel": "B2",
+  "modulo": "Modos Verbales y Voz Pasiva",
+  "puntuacion_minima_aprobar": 80,
+  "tiempo_estimado": "15 minutos",
+  "lecciones_incluidas": [
+    "L059",
+    "L060",
+    "L061",
+    "L062",
+    "L063",
+    "L064",
+    "L065",
+    "L066",
+    "L067",
+    "L068",
+    "L069",
+    "L070"
+  ],
+  "preguntas": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la forma correcta de la voz pasiva presente:",
+      "pregunta": "Cual es la voz pasiva presente (umbisikuline) de kirjutama (escribir)?",
+      "opciones": [
+        "kirjutatakse",
+        "kirjutataks",
+        "kirjutati",
+        "kirjutatav"
+      ],
+      "respuesta_correcta": "kirjutatakse",
+      "feedback": "La pasiva presente termina en -takse/-dakse: kirjutatakse = se escribe."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Es correcta esta afirmación sobre el modo condicional?",
+      "pregunta": "El modo condicional en estonio usa el sufijo -ksin para la 1a persona singular. Ej: kirjutaksin = yo escribiría.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Correcto. kirjuta + ksin = kirjutaksin (yo escribiría)."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el sufijo del participio pasivo pasado:",
+      "pregunta": "El participio pasivo pasado de testima (testear) es: testi + ________ = testitud",
+      "respuesta_correcta": "tud",
+      "feedback": "El sufijo del participio pasivo pasado es -tud o -dud: testitud = testeado."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige la forma del modo citativo (kvotatiiv):",
+      "pregunta": "Dicen que el trabaja. Que forma citativa usa el verbo tootama?",
+      "opciones": [
+        "töötavat",
+        "töötaks",
+        "töötagu",
+        "töötanud"
+      ],
+      "respuesta_correcta": "töötavat",
+      "feedback": "El kvotatiiv añade -vat al verbo: töötavat = que (supuestamente) trabaja."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el participio activo presente (-v) correcto:",
+      "pregunta": "El participio activo presente de arendama (desarrollar) es:",
+      "opciones": [
+        "arendav",
+        "arendanud",
+        "arendatav",
+        "arendaks"
+      ],
+      "respuesta_correcta": "arendav",
+      "feedback": "Arendav = que desarrolla. Ej: arendav tarkvara = software en desarrollo."
+    }
+  ]
+}

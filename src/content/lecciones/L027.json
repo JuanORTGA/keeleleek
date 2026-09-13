@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L027",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Repaso de casos I: ejercicios de refuerzo",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Repaso de casos I: ejercicios de refuerzo"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn el desarrollo de software, cada cierto periodo de producción realizamos un **refactoring y pruebas de integración (Integration Testing)** para verificar que los diferentes componentes de nuestra aplicación cooperen adecuadamente y no existan fugas de memoria o variables nulas. \n\nEsta lección funciona exactamente como ese entorno de pruebas: haremos un repaso global y sistemático del sistema de casos antes de proceder a la producción activa en la siguiente unidad.\n\nRepasemos de forma resumida la sintaxis de declinación. Recuerda que todos los casos se construyen pegando los sufijos a la segunda forma básica (Genitivo singular) en singular, y al Genitivo plural en plural:\n\n| Grupo de Casos | Nombre del Caso | Sufijo Sing. | Sufijo Plur. | Función Lógica |\n|---|---|---|---|---|\n| **Gramaticales** | Nominativo / Genitivo / Partitivo | ø / vocal / `-t`, `-d` | `-d` / `-de`, `-te` / `-sid` | Sujeto, Posesión, Objeto Parcial |\n| **Locativos Internos** | Ilativo / Inesivo / Elativo | `-sse` / `-s` / `-st` | `-desse` / `-des` / `-dest` | Destino, Ubicación, Origen (dentro) |\n| **Locativos Externos** | Alativo / Adesivo / Ablativo | `-le` / `-l` / `-lt` | `-dele` / `-del` / `-delt` | Destino, Ubicación, Origen (sobre) |\n| **Semánticos** | Translativo / Terminativo / Esivo / Abesivo / Comitativo | `-ks` / `-ni` / `-na` / `-ta` / `-ga` | `-deks` / `-deni` / `-dena` / `-deta` / `-dega` | Transformación, Límite, Rol, Ausencia, Compañía |\n\nAsegúrate de recordar que en los últimos cuatro casos circunstanciales (Terminativo, Esivo, Abesivo y Comitativo), los adjetivos rompen la regla de concordancia completa y se quedan fijos en Genitivo singular o plural, delegando el sufijo únicamente al sustantivo final.\n\n#### Vocabulario nuevo\n- **kordamine** (repaso / repetición): *kordamine, kordamise, kordamist* (pronunciación: [kor-da-mi-ne])\n- **harjutus** (ejercicio): *harjutus, harjutuse, harjutust* (pronunciación: [har-yu-tus])\n- **meelde tuletama** (recordar / evocar): *meelde tuletama / meelde tuletada* (presente: *tuletan meelde*) (pronunciación: [meːl-de tu-le-ta-ma])\n- **testima** (testear / verificar): *testima / testida* (presente: *testin*) (pronunciación: [tes-ti-ma])\n- **lause** (oración / sentencia): *lause, lause, lauset* (pronunciación: [lɑu-se])\n\n#### Ejemplos\n1. **Täna on käänete kordamine.** (Hoy es el repaso de los casos.)\n2. **Ma teen vihikusse palju harjutusi.** (Hago muchos ejercicios en el cuaderno. *harjutusi* = Partitivo plural).\n3. **Kas sa suudad seda reeglit meelde tuletada?** (¿Puedes recordar esta regla?)\n4. **Me testime oma uut koodi serveris.** (Testeamos nuestro código nuevo en el servidor.)\n5. **Kirjuta need laused lauale paberile.** (Escribe estas oraciones en el papel sobre la mesa.)\n6. **See harjutus aitab meil käänamist mõista.** (Este ejercicio nos ayuda a comprender la declinación.)\n\n#### Diálogo contextualizado\n* **Martin:** Kas me kordame täna kõiki 14 käänet? (¿Repasamos hoy los 14 casos?)\n* **Laura:** Jah, me testime oma teadmisi uute harjutustega (Comitativo pl.). (Sí, testeamos nuestros conocimientos con ejercicios nuevos.)\n* **Martin:** Ma arvan, et ma vajan rohkem praktikat abesiivi ja komitatiiviga. (Creo que necesito más práctica con el abesivo y el comitativo.)\n* **Laura:** Kirjutame koos paar lauset, see aitab meelde tuletada. (Escribamos juntos un par de frases, eso ayudará a recordar.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "kordamine",
+        "traduccion": "repaso / repetición",
+        "nota_fonetica": "[kordamine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "harjutus",
+        "traduccion": "ejercicio",
+        "nota_fonetica": "[harjutus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "meelde tuletama",
+        "traduccion": "recordar / evocar",
+        "nota_fonetica": "[meelde tuletama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "testima",
+        "traduccion": "testear / verificar",
+        "nota_fonetica": "[testima]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "lause",
+        "traduccion": "oración / sentencia",
+        "nota_fonetica": "[lause]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Repaso de casos I: ejercicios de refuerzo",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "kordamine",
+            "kordamine",
+            "repaso / repetición"
+          ],
+          [
+            "harjutus",
+            "harjutus",
+            "ejercicio"
+          ],
+          [
+            "meelde tuletama",
+            "meelde tuletama / meelde tuletada",
+            "recordar / evocar"
+          ],
+          [
+            "testima",
+            "testima / testida",
+            "testear / verificar"
+          ],
+          [
+            "lause",
+            "lause",
+            "oración / sentencia"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "kordamine",
+      "traduccion": "repaso / repetición",
+      "pronunciacion_ipa": "[kordamine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kordamine",
+        "genitivo": "kordamise",
+        "partitivo": "kordamist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "harjutus",
+      "traduccion": "ejercicio",
+      "pronunciacion_ipa": "[harjutus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "harjutus",
+        "genitivo": "harjutuse",
+        "partitivo": "harjutust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "meelde tuletama",
+      "traduccion": "recordar / evocar",
+      "pronunciacion_ipa": "[meelde tuletama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "meelde tuletama / meelde tuletada",
+        "genitivo": "meelde tuletama / meelde tuletada",
+        "partitivo": "meelde tuletama / meelde tuletada"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "testima",
+      "traduccion": "testear / verificar",
+      "pronunciacion_ipa": "[testima]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "testima / testida",
+        "genitivo": "testima / testida",
+        "partitivo": "testima / testida"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "lause",
+      "traduccion": "oración / sentencia",
+      "pronunciacion_ipa": "[lause]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lause",
+        "genitivo": "lause",
+        "partitivo": "lauset"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la frase sintácticamente correcta que traduzca: \"Escribo con un lápiz azul\". (azul: *sinine*, Gen: *sinise*, lápiz: *pliiats*, comitativo: *pliiatsiga*).",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Ma kirjutan sinisega pliiatsiga.*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente depuración! En el comitativo, el adjetivo 'sinise' permanece en Genitivo\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el sustantivo \"viernes\" en caso Terminativo (*reedeni*) para expresar \"Trabajamos de lunes a viernes\".",
+      "pregunta": "Frase: `Me töötame esmaspäevast ____________ (reede).`",
+      "respuesta_correcta": "reedeni",
+      "feedback": "Entrada esperada: `reedeni`. Feedback: *\"¡Correcto! El sufijo -ni marca el límite de parada temporal (Terminativo)\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el sufijo del caso con la relación lógica que representa en la oración.",
+      "pregunta": "- `-ga` -> `Compañía o Instrumento (Con)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado con éxito la matriz de asociación semántica\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "kordamine [[kordamine]]",
+      "harjutus [[harjutus]]",
+      "meelde tuletama [[meelde tuletama]]",
+      "testima [[testima]]",
+      "lause [[lause]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

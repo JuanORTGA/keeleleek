@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 15px;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (min-width: 1280px) {
+    html {
+      font-size: 16px;
+    }
+  }
+
+  body {
+    @apply font-sans bg-white text-slate-900 min-h-screen transition-colors duration-300;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    @apply tracking-tight;
+  }
+
+  /* Custom styling for Merriweather reading texts */
+  .reading-text {
+    font-family: 'Merriweather', Georgia, serif;
+    @apply leading-relaxed text-base sm:text-lg text-black dark:text-slate-200;
+  }
+}
+
+/* Custom Scrollbar for Monospace Explorer and Terminal right panel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-slate-950/20;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-700/50 rounded-full hover:bg-slate-600/50;
+}
+
+/* Grammar terminal design headers */
+.terminal-header {
+  @apply flex items-center gap-1.5 px-3 py-1.5 bg-slate-950/80 border-b border-slate-700/80 rounded-t-lg select-none;
+}
+
+.terminal-dot {
+  @apply w-2.5 h-2.5 rounded-full;
+}
+
+/* Button style with specific bottom border and 3D hover scale */
+.btn-premium {
+  @apply relative overflow-hidden px-4 py-2 bg-gradient-to-r from-cyan-500 to-blue-500 text-slate-950 font-semibold font-mono rounded shadow-lg border-b-4 border-cyan-700 hover:scale-[1.02] active:scale-[0.98] active:border-b-0 active:mt-[4px] transition-all duration-100 flex items-center justify-center gap-2;
+}
+
+/* Badge hover animation */
+.badge-level {
+  @apply font-mono text-xs px-2.5 py-0.5 rounded-full border font-semibold tracking-wider transition-colors duration-200;
+}
+
+/* Card hover animation */
+.card-premium {
+  @apply bg-slate-800/40 border border-slate-700/80 rounded-xl p-6 shadow-xl backdrop-blur-sm hover:border-cyan-500/50 hover:shadow-cyan-500/5 transition-all duration-300;
+}
+
+/* Glassmorphism layouts */
+.glass-panel {
+  @apply bg-slate-900/80 backdrop-blur-md border-r border-slate-800;
+}
+
+/* Keyboard interactive exercises key caps */
+.keycap {
+  @apply bg-slate-800 border border-slate-700 hover:border-cyan-500 text-slate-100 px-3 py-1.5 rounded cursor-pointer select-none font-mono text-sm shadow-md transition-all active:translate-y-0.5;
+}
+
+.keycap-selected {
+  @apply bg-cyan-500 border-cyan-400 text-slate-950;
+}
+
+/* Endless film strip marquee */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 35s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}

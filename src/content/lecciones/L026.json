@@ -1,0 +1,238 @@
+{
+  "id_leccion": "L026",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Gradación consonántica: fuerte/débil, cambios al declinar",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Gradación consonántica: fuerte/débil, cambios al declinar"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn estonio, declinar una palabra no consiste simplemente en pegarle un sufijo al final de una raíz estática. Muchas palabras experimentan un cambio en la longitud o el tipo de consonante en la última sílaba de su raíz. A este fenómeno se le conoce como **gradación consonántica (astmevaheldus)**.\n\nHaciendo una analogía con la arquitectura de software, la gradación es como una **refactorización estructural (Code Refactoring / Word Mutation)** de la raíz de la palabra. Para que el sustantivo pueda implementar de manera segura ciertos métodos (los sufijos de los casos), su hardware interno (las consonantes de la raíz) debe cambiar de estado o intensidad.\n\nExisten dos estados o grados principales:\n- **Grado Fuerte (Tugev aste):** Se caracteriza por una pronunciación más larga o intensa de las consonantes. Aparece generalmente en el caso **Nominativo** singular y en el **Partitivo** singular.\n- **Grado Débil (Nõrk aste):** Se caracteriza por una pronunciación más corta, suave, o por la asimilación o desaparición total de la consonante. Aparece obligatoriamente en el caso **Genitivo** singular (y por extensión, en todos los casos locativos y semánticos que heredan de él).\n\n```\n   [ GRADO FUERTE ]  (Nominativo: kott)   ---> Consonante doble \"tt\"\n          |\n   [  REFACTORIZACIÓN DE RAÍZ  ]          ---> Debilitamiento tt -> t\n          |\n   [  GRADO DÉBIL  ]  (Genitivo: koti)     ---> Consonante simple \"t\"\n```\n\nLos patrones de alternancia más comunes que debes identificar son:\n1. **Reducción de dobles a simples (`kk -> k`, `pp -> p`, `tt -> t`):**\n   - *kott* (bolsa - Nom. Fuerte) -> *koti* (de la bolsa - Gen. Débil)\n   - *tukk* (flequillo - Nom. Fuerte) -> *tuka* (del flequillo - Gen. Débil)\n2. **Paso de oclusiva a sorda/suave o desaparición (`k -> g/ø`, `p -> b/v/ø`, `t -> d/ø`):**\n   - *pank* (banco - Nom. Fuerte) -> *panga* (del banco - Gen. Débil)\n   - *rida* (fila/línea - Nom. Fuerte) -> *rea* (de la fila - Gen. Débil: la *d* desaparece por completo).\n\n#### Vocabulario nuevo\n- **astmevaheldus** (gradación consonántica): *astmevaheldus, astmevahelduse, astmevaheldust* (pronunciación: [ast-me-va-hel-dus])\n- **tugev aste** (grado fuerte): *tugev aste, tugeva astme, tugevat astet* (pronunciación: [tu-gev as-te])\n- **nõrk aste** (grado débil): *nõrk aste, nõrga astme, nõrka astet* (pronunciación: [nerk as-te])\n- **kott** (bolsa / saco): *kott, koti, kotti* (pronunciación: [kott])\n- **pank** (banco): *pank, panga, panka* (pronunciación: [pank])\n- **rida** (fila / línea de código): *rida, rea, rida* (pronunciación: [ri-da])\n\n#### Ejemplos\n1. **Sõnas \"kott\" on tugev aste, aga sõnas \"koti\" on nõrk aste.** (En la palabra \"kott\" hay grado fuerte, pero en la palabra \"koti\" hay grado débil.)\n2. **Mul on pangas (Inesivo) arve.** (Tengo una cuenta en el banco. *pangas* deriva del Genitivo débil *panga*).\n3. **Pane need dokumendid kotti (Partitivo).** (Pon estos documentos en la bolsa.)\n4. **Kirjuta lahendus uuele reale (Alativo).** (Escribe la solución en la nueva línea. *reale* deriva del Genitivo débil *rea*).\n5. **See funktsioon võtab koodist kolm rida ära.** (Esta función quita tres líneas del código. *rida* = Partitivo singular fuerte).\n6. **Õpi selgeks selle sõna astmevaheldus.** (Aprende bien la gradación consonántica de esta palabra.)\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa tead, miks sõna \"kott\" muudab käänamisel oma juurt? (¿Sabes por qué la palabra \"kott\" cambia su raíz al declinar?)\n* **Laura:** Jah, see on astmevahelduse pärast. Topeltkonsonant \"tt\" muutub üheks \"t\"-ks. (Sí, es por la gradación consonántica. La consonante doble \"tt\" cambia a una sola \"t\".)\n* **Martin:** Ahsoo! Ja milline aste on näiteks sõnas \"koti\"? (¡Ah, ya veo! ¿Y qué grado hay en la palabra \"koti\", por ejemplo?)\n* **Laura:** See on nõrk aste. Genitiiv on alati nõrgas astmes. (Es el grado débil. El genitivo está siempre en grado débil.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "astmevaheldus",
+        "traduccion": "gradación consonántica",
+        "nota_fonetica": "[astmevaheldus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tugev aste",
+        "traduccion": "grado fuerte",
+        "nota_fonetica": "[tugev aste]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "nõrk aste",
+        "traduccion": "grado débil",
+        "nota_fonetica": "[nõrk aste]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kott",
+        "traduccion": "bolsa / saco",
+        "nota_fonetica": "[kott]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "pank",
+        "traduccion": "banco",
+        "nota_fonetica": "[pank]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "rida",
+        "traduccion": "fila / línea de código",
+        "nota_fonetica": "[rida]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Gradación consonántica: fuerte/débil, cambios al declinar",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "astmevaheldus",
+            "astmevaheldus",
+            "gradación consonántica"
+          ],
+          [
+            "tugev aste",
+            "tugev aste",
+            "grado fuerte"
+          ],
+          [
+            "nõrk aste",
+            "nõrk aste",
+            "grado débil"
+          ],
+          [
+            "kott",
+            "kott",
+            "bolsa / saco"
+          ],
+          [
+            "pank",
+            "pank",
+            "banco"
+          ],
+          [
+            "rida",
+            "rida",
+            "fila / línea de código"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "astmevaheldus",
+      "traduccion": "gradación consonántica",
+      "pronunciacion_ipa": "[astmevaheldus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "astmevaheldus",
+        "genitivo": "astmevahelduse",
+        "partitivo": "astmevaheldust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tugev aste",
+      "traduccion": "grado fuerte",
+      "pronunciacion_ipa": "[tugev aste]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tugev aste",
+        "genitivo": "tugeva astme",
+        "partitivo": "tugevat astet"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "nõrk aste",
+      "traduccion": "grado débil",
+      "pronunciacion_ipa": "[nõrk aste]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "nõrk aste",
+        "genitivo": "nõrga astme",
+        "partitivo": "nõrka astet"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kott",
+      "traduccion": "bolsa / saco",
+      "pronunciacion_ipa": "[kott]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kott",
+        "genitivo": "koti",
+        "partitivo": "kotti"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "pank",
+      "traduccion": "banco",
+      "pronunciacion_ipa": "[pank]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "pank",
+        "genitivo": "panga",
+        "partitivo": "panka"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "rida",
+      "traduccion": "fila / línea de código",
+      "pronunciacion_ipa": "[rida]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "rida",
+        "genitivo": "rea",
+        "partitivo": "rida"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une la forma en Grado Fuerte (Nominativo) con su correspondiente forma en Grado Débil (Genitivo).",
+      "pregunta": "- `kott` -> `koti`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al completar las parejas: *\"¡Excelente! Identificas con precisión el debilitamiento de la raíz\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el Genitivo de la palabra *tukk* aplicando la gradación consonántica `kk -> k`.",
+      "pregunta": "Palabra base: `tukk`. Campo de escritura.",
+      "respuesta_correcta": "tuka",
+      "feedback": "Entrada esperada: `tuka`. Feedback: *\"¡Correcto! El grado débil de tukk es tuka\"*."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "¿La palabra \"pangas\" (en el banco) está en grado fuerte?",
+      "pregunta": "Declaración para validación.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Respuesta correcta: *Falso*. Feedback: *\"¡Correcto! 'pangas' deriva de la raíz genitiva débil 'panga'. Las formas derivadas de ubicación siempre usan el grado débil\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "astmevaheldus [[astmevaheldus]]",
+      "tugev aste [[tugev aste]]",
+      "nõrk aste [[nõrk aste]]",
+      "kott [[kott]]",
+      "pank [[pank]]",
+      "rida [[rida]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

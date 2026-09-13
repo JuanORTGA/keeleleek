@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L043",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Verbos irregulares comunes: minema, tooma, viima",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Verbos irregulares comunes: minema, tooma, viima"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn el idioma estonio, los verbos que expresan movimiento físico o transferencia de objetos y datos poseen raíces altamente irregulares. Estos verbos no siguen las reglas de declinación y conjugación regulares y deben memorizarse como **clases personalizadas (Custom classes/overrides)**.\n\nEn el desarrollo de software y administración de redes, los verbos **tooma (traer)** y **viima (llevar)** son fundamentales para describir los procesos de **importar y exportar datos (Import/Export, Pull/Push requests)**: traemos recursos desde el repositorio local o remoto y los llevamos a producción.\n\nAnalizaremos la estructura morfológica de estos tres verbos clave:\n\n**1. minema (ir):** Es el verbo más irregular del estonio. Su raíz cambia por completo según el tiempo:\n- Infinitivo -ma: *minema*, Infinitivo -da: *minna*.\n- Presente: raíz **`lähe-`** -> *lähen, lähed, läheb, läheme, lähete, lähevad*.\n- Pasado: raíz **`läks-`** -> *läksin, läksid, läks, läksime, läksite, läksid*.\n\n**2. tooma (traer / importar):**\n- Infinitivo -ma: *tooma*, Infinitivo -da: *tuua*.\n- Presente: raíz **`too-`** -> *toon, tood, toob, toome, toote, toovad*.\n- Pasado: raíz **`tõi-`** -> *tõin, tõid, tõi, tõime, tõite, tõid*.\n\n**3. viima (llevar / exportar):**\n- Infinitivo -ma: *viima*, Infinitivo -da: *viia*.\n- Presente: raíz **`vii-`** -> *viin, viid, viib, viime, viite, viivad*.\n- Pasado: raíz **`vii-`** + **`si`** -> *viisin, viisid, viis, viisime, viisite, viisid*.\n\n```\nVerbo  | Infinitivo -ma | Infinitivo -da | Presente (Yo) | Pasado (Yo)\n-------|----------------|----------------|---------------|------------\nIr     | minema         | minna          | lähen         | läksin\nTraer  | tooma          | tuua           | toon          | tõin\nLlevar | viima          | viia           | viin          | viisin\n```\n\n#### Vocabulario nuevo\n- **minema** (ir): *minema / minna* (presente: *lähen*) (pronunciación: [mi-ne-ma / min-na])\n- **tooma** (traer / importar / descargar): *tooma / tuua* (presente: *toon*) (pronunciación: [toː-ma / tu-a])\n- **viima** (llevar / exportar / subir): *viima / viia* (presente: *viin*) (pronunciación: [viː-ma / vi-a])\n- **andmed** (datos / información): *andmed* (sustantivo plural obligatorio) (pronunciación: [and-med])\n- **server** (servidor): *server, serveri, serverit* (pronunciación: [ser-ver])\n\n#### Ejemplos\n1. **Ma lähen homme uude kontorisse tööle.** (Mañana iré a trabajar a la oficina nueva.)\n2. **Palun too andmed vanast serverist ära.** (Por favor, trae los datos del servidor viejo. *too* = Imperativo).\n3. **Arendajad viivad koodi uude serverisse.** (Los desarrolladores llevan el código al servidor nuevo.)\n4. **Eile ma läksin koosolekule kell kümme.** (Ayer fui a la reunión a las diez. *läksin* = Pasado).\n5. **Ta tõi mulle uue programmeeritava klaviatuuri.** (Él/Ella me trajo un teclado programable nuevo. *tõi* = Pasado).\n6. **Nad viisid vanad monitorid teise ruumi.** (Ellos llevaron los monitores viejos a la otra habitación.)\n\n#### Diálogo contextualizado\n* **Martin:** Kuhu sa lähed, Laura? (¿A dónde vas, Laura?)\n* **Laura:** Ma lähen teise ruumi uut kuvarit tooma (ma-inf). (Voy a la otra habitación a traer el monitor nuevo. *tooma* es exigido por *lähen*).\n* **Martin:** Kas sa viid oma vana kuvari ka sinna? (¿Llevarás tu monitor viejo también allá?)\n* **Laura:** Jah, ma viin selle ära, sest see on katki. (Sí, lo llevaré, porque está roto.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "minema",
+        "traduccion": "ir",
+        "nota_fonetica": "[minema]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tooma",
+        "traduccion": "traer / importar / descargar",
+        "nota_fonetica": "[tooma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "viima",
+        "traduccion": "llevar / exportar / subir",
+        "nota_fonetica": "[viima]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "andmed",
+        "traduccion": "datos / información",
+        "nota_fonetica": "[andmed]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "server",
+        "traduccion": "servidor",
+        "nota_fonetica": "[server]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Verbos irregulares comunes: minema, tooma, viima",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "minema",
+            "minema / minna",
+            "ir"
+          ],
+          [
+            "tooma",
+            "tooma / tuua",
+            "traer / importar / descargar"
+          ],
+          [
+            "viima",
+            "viima / viia",
+            "llevar / exportar / subir"
+          ],
+          [
+            "andmed",
+            "andmed",
+            "datos / información"
+          ],
+          [
+            "server",
+            "server",
+            "servidor"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "minema",
+      "traduccion": "ir",
+      "pronunciacion_ipa": "[minema]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "minema / minna",
+        "genitivo": "minema / minna",
+        "partitivo": "minema / minna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tooma",
+      "traduccion": "traer / importar / descargar",
+      "pronunciacion_ipa": "[tooma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "tooma / tuua",
+        "genitivo": "tooma / tuua",
+        "partitivo": "tooma / tuua"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "viima",
+      "traduccion": "llevar / exportar / subir",
+      "pronunciacion_ipa": "[viima]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "viima / viia",
+        "genitivo": "viima / viia",
+        "partitivo": "viima / viia"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "andmed",
+      "traduccion": "datos / información",
+      "pronunciacion_ipa": "[andmed]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "andmed",
+        "genitivo": "andmed",
+        "partitivo": "andmed"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "server",
+      "traduccion": "servidor",
+      "pronunciacion_ipa": "[server]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "server",
+        "genitivo": "serveri",
+        "partitivo": "serverit"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la frase correcta en presente para: \"Voy a trabajar\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Ma minen tööle.*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Correcto! El presente del verbo irregular minema es 'lähen'\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el infinitivo irregular en -da del verbo \"tooma\" (*tuua*) tras el verbo de deseo \"tahan\".",
+      "pregunta": "Frase: `Ma tahan uut andmebaasi ____________ (tooma) kontorisse.`",
+      "respuesta_correcta": "tuua",
+      "feedback": "Entrada esperada: `tuua`. Feedback: *\"¡Perfecto! El infinitivo en -da de tooma es tuua\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el verbo en infinitivo con su correspondiente conjugación de pasado en 3ª persona singular.",
+      "pregunta": "- `minema` -> `läks` (él fue)",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las raíces de pasado de estos tres verbos irregulares\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "minema [[minema]]",
+      "tooma [[tooma]]",
+      "viima [[viima]]",
+      "andmed [[andmed]]",
+      "server [[server]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

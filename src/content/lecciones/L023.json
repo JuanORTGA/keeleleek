@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L023",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Plural en casos locativos",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Plural en casos locativos"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nDeclinar sustantivos en casos locativos plurales sigue un proceso sumamente lógico y procedimental. En lugar de aprender terminaciones aisladas para cada combinación, aplicamos una regla algorítmica constante a partir del **Genitivo plural** (la forma que termina en `-de` o `-te`).\n\nEn programación, esto equivale a aplicar un **mapeo en bucle (Map/Iterator)** sobre una lista de variables: tomamos la colección de sustantivos, extraemos su raíz colectiva en Genitivo plural, y concatenamos el sufijo del caso requerido.\n\nEl algoritmo paso a paso es el siguiente:\n1. Toma el Genitivo plural de la palabra: *majade* (de las casas).\n2. Elimina la vocal final **`-e`**: *majad-*\n3. Agrega la terminación del caso locativo singular que desees:\n   - Inesivo plural (en las...): *majad-* + **`-s`** = *majades* (en las casas).\n   - Elativo plural (de las...): *majad-* + **`-st`** = *majadest* (de las casas).\n   - Ilativo plural (a las...): *majad-* + **`-sse`** = *majadesse* (a las casas).\n   - Adesivo plural (sobre las...): *majad-* + **`-l`** = *majadel* (sobre las casas).\n   - Ablativo plural (de sobre las...): *majad-* + **`-lt`** = *majadelt* (de sobre las casas).\n   - Alativo plural (a las...): *majad-* + **`-le`** = *majadele* (a las casas).\n\n```\nGenitivo Plural: [majade]  -->  Quita \"-e\"  -->  [majad-]\nAplica Sufijo:   [majad-]  +  -s  =  [majades] (Inesivo Plural)\n                 [majad-]  +  -le =  [majadele] (Alativo Plural)\n```\n\nEste procedimiento se aplica de manera idéntica a todas las palabras que forman el Genitivo plural con `-te` (ej. *seadmete* -> *seadmetes*).\n\n#### Vocabulario nuevo\n- **mitmuse kohakäänded** (casos locativos en plural): *mitmuse kohakäänded* (forma nominativa plural) (pronunciación: [mit-mu-se ko-ha-cæːn-tet])\n- **seade** (dispositivo / equipo): *seade, seadme, seadet* (pronunciación: [seɑ-de])\n- **riik** (país / estado): *riik, riigi, riiki* (pronunciación: [riːk])\n- **kast** (caja): *kast, kasti, kasti* (pronunciación: [kast])\n- **lahendus** (solución): *lahendus, lahenduse, lahendust* (pronunciación: [la-hen-dus])\n\n#### Ejemplos\n1. **Andmed on nendes seadmetes.** (Los datos están en estos dispositivos. *seadmetes* = Inesivo plural de *seade*).\n2. **Ma reisin erinevatesse riikidesse.** (Viajo a diferentes países. *riikidesse* = Ilativo plural de *riik*).\n3. **Võta uued kaablid kastidest välja.** (Saca los cables nuevos de las cajas. *kastidest* = Elativo plural de *kast*).\n4. **Programmid on salvestatud nendel sülearvutitel.** (Los programas están guardados en estos portátiles. *sülearvutitel* = Adesivo plural).\n5. **Me saime tagasisidet uutelt klientidelt.** (Recibimos comentarios de los nuevos clientes. *klientidelt* = Ablativo plural).\n6. **Saada koodi uuendused kõikidele arendajatele.** (Envía las actualizaciones de código a todos los desarrolladores. *arendajatele* = Alativo plural).\n\n#### Diálogo contextualizado\n* **Martin:** Kus on uued monitorid ja klaviatuurid? (¿Dónde están los monitores y teclados nuevos?)\n* **Laura:** Need on nendes suurtes kastides (Inesivo pl.). (Están en esas cajas grandes.)\n* **Martin:** Kas ma viin need arendajate töölaudadele (Alativo pl.)? (¿Los llevo a las mesas de trabajo de los desarrolladores?)\n* **Laura:** Jah, võta need kastidest (Elativo pl.) välja ja vii kohale. (Sí, sácalos de las cajas y llévalos allá.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "mitmuse kohakäänded",
+        "traduccion": "casos locativos en plural",
+        "nota_fonetica": "[mitmuse kohakäänded]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "seade",
+        "traduccion": "dispositivo / equipo",
+        "nota_fonetica": "[seade]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "riik",
+        "traduccion": "país / estado",
+        "nota_fonetica": "[riik]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kast",
+        "traduccion": "caja",
+        "nota_fonetica": "[kast]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "lahendus",
+        "traduccion": "solución",
+        "nota_fonetica": "[lahendus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Plural en casos locativos",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "mitmuse kohakäänded",
+            "mitmuse kohakäänded",
+            "casos locativos en plural"
+          ],
+          [
+            "seade",
+            "seade",
+            "dispositivo / equipo"
+          ],
+          [
+            "riik",
+            "riik",
+            "país / estado"
+          ],
+          [
+            "kast",
+            "kast",
+            "caja"
+          ],
+          [
+            "lahendus",
+            "lahendus",
+            "solución"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "mitmuse kohakäänded",
+      "traduccion": "casos locativos en plural",
+      "pronunciacion_ipa": "[mitmuse kohakäänded]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "mitmuse kohakäänded",
+        "genitivo": "mitmuse kohakäänded",
+        "partitivo": "mitmuse kohakäänded"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "seade",
+      "traduccion": "dispositivo / equipo",
+      "pronunciacion_ipa": "[seade]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "seade",
+        "genitivo": "seadme",
+        "partitivo": "seadet"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "riik",
+      "traduccion": "país / estado",
+      "pronunciacion_ipa": "[riik]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "riik",
+        "genitivo": "riigi",
+        "partitivo": "riiki"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kast",
+      "traduccion": "caja",
+      "pronunciacion_ipa": "[kast]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kast",
+        "genitivo": "kasti",
+        "partitivo": "kasti"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "lahendus",
+      "traduccion": "solución",
+      "pronunciacion_ipa": "[lahendus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lahendus",
+        "genitivo": "lahenduse",
+        "partitivo": "lahendust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la opción correcta para decir \"en los dispositivos\". (dispositivo: *seade*, Gen. Plural: *seadmete*).",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *seadmetel*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! Seadmetes es el Inesivo plural (dentro de los dispositivos)\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la palabra \"desarrolladores\" en caso Alativo plural (*arendajatele*) para completar: \"Doy soporte a los desarrolladores\". (Gen. pl: *arendajate*).",
+      "pregunta": "Frase: `Ma annan abi ____________ (arendaja).`",
+      "respuesta_correcta": "arendajatele",
+      "feedback": "Entrada esperada: `arendajatele`. Feedback: *\"¡Correcto! El alativo plural -tele indica destinatarios plurales\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Empareja la dirección en español con su respectivo caso locativo plural en estonio.",
+      "pregunta": "- *Desde las cajas* -> `kastidest` (Elativo Plural)",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las tres coordenadas espaciales en plural\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "mitmuse kohakäänded [[mitmuse kohakäänded]]",
+      "seade [[seade]]",
+      "riik [[riik]]",
+      "kast [[kast]]",
+      "lahendus [[lahendus]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

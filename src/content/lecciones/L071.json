@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L071",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Conjunciones: ja, aga, või, sest, et",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Conjunciones: ja, aga, või, sest, et"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nLas conjunciones (**sidesõnad**) tienen la función de conectar palabras, sintagmas u oraciones enteras para establecer relaciones lógicas de adición, contraposición, opción, causa o subordinación completiva.\n\nEn la programación y el diseño de algoritmos, las conjunciones equivalen directamente a los **operadores lógicos de control de flujo (`&&`, `||`, `if / else`)**: conectan diferentes expresiones y determinan el camino de ejecución del script.\n\nAnalizaremos la sintaxis de las conjunciones esenciales de uso diario:\n\n1. **ja (y):** Conexión copulativa de adición. Por regla general, no lleva coma antes cuando une elementos de una enumeración simple.\n   - *Mul on arvuti **ja** kuvar.* (Tengo un ordenador y un monitor).\n2. **aga (pero / sin embargo):** Conexión adversativa de contraposición. Exige el uso de coma previa cuando introduce una oración coordinada.\n   - *Süsteem on kiire, **aga** see on ka kallis.* (El sistema es rápido, pero también es caro).\n3. **või (o):** Conexión disyuntiva de opción.\n   - *Kas sa kirjutad koodi **või** testid andmeid?* (¿Escribes código o pruebas los datos?)\n4. **sest (porque / ya que):** Conexión causal. **¡Regla de oro de puntuación!** En estonio, **siempre** debe colocarse una coma antes de *sest*.\n   - *Ma õpin keelt, **sest** ma elan Eestis.* (Estudio el idioma porque vivo en Estonia).\n5. **et (que / para que):** Conexión completiva o de finalidad. **¡Regla de oro de puntuación!** En estonio, **siempre** debe colocarse una coma antes de *et*.\n   - *Ta teab, **et** kood on valmis.* (Él sabe que el código está listo).\n\n```\n   [ ORACIÓN PRINCIPAL ] ──► ( , et / , sest ) ──► [ ORACIÓN SUBORDINADA ]\n   ¡El uso de la coma antes de \"et\" y \"sest\" es una regla de compilación sintáctica obligatoria!\n```\n\n#### Vocabulario nuevo\n- **sidesõna** (conjunción): *sidesõna, sidesõna, sidesõna* (pronunciación: [side-se-na])\n- **koma** (coma - signo de puntuación): *koma, koma, koma* (pronunciación: [ko-ma])\n- **lauseehitus** (estructura de la oración / sintaxis): *lauseehitus, lauseehituse, lauseehitust* (pronunciación: [lɑu-se-e-hi-tus])\n- **sest** (porque / ya que): *sest* (pronunciación: [sest])\n- **et** (que / para que): *et* (pronunciación: [et])\n\n#### Ejemplos\n1. **Ma õpin eesti keelt iga päev, sest ma tahan Tallinnas töötada.** (Estudio estonio todos los días porque quiero trabajar en Tallin. *sest* con coma previa).\n2. **Projektijuht teab, et meie kood on valmis.** (El director de proyecto sabe que nuestro código está listo. *et* con coma previa).\n3. **Kas sa kirjutad uut funktsiooni või sa testid andmebaasi?** (¿Escribes una función nueva o pruebas la base de datos?)\n4. **Uus server on kiirem, aga see on ka palju kallim kui vana.** (El servidor nuevo es más rápido, pero también es mucho más caro que el viejo.)\n5. **Meil on vaja osta uus klaviatuur ja juhtmeta hiir.** (Necesitamos comprar un teclado nuevo y un ratón inalámbrico.)\n6. **Ma tahan, et sa kontrolliksid andmeid enne koosolekut.** (Quiero que compruebes los datos antes de la reunión. *et* con condicional de cortesía).\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa tead, et (et) meil on täna koosolek kell kümme? (¿Sabes que hoy tenemos una reunión a las diez?)\n* **Laura:** Jah, ma tean, aga (pero) mul on veel palju tööd teha. (Sí, lo sé, pero aún tengo mucho trabajo que hacer.)\n* **Martin:** Kiirusta palun, sest (porque) klient ootab meie esitlust. (Date prisa, por favor, porque el cliente está esperando nuestra presentación.)\n* **Laura:** Olgu, ma võtan sülearvuti ja (y) tulen kohe koosolekuruumi. (Está bien, tomo el portátil y voy de inmediato a la sala de reuniones.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "sidesõna",
+        "traduccion": "conjunción",
+        "nota_fonetica": "[sidesõna]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "koma",
+        "traduccion": "coma - signo de puntuación",
+        "nota_fonetica": "[koma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "lauseehitus",
+        "traduccion": "estructura de la oración / sintaxis",
+        "nota_fonetica": "[lauseehitus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "sest",
+        "traduccion": "porque / ya que",
+        "nota_fonetica": "[sest]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "et",
+        "traduccion": "que / para que",
+        "nota_fonetica": "[et]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Conjunciones: ja, aga, või, sest, et",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "sidesõna",
+            "sidesõna",
+            "conjunción"
+          ],
+          [
+            "koma",
+            "koma",
+            "coma - signo de puntuación"
+          ],
+          [
+            "lauseehitus",
+            "lauseehitus",
+            "estructura de la oración / sintaxis"
+          ],
+          [
+            "sest",
+            "sest",
+            "porque / ya que"
+          ],
+          [
+            "et",
+            "et",
+            "que / para que"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "sidesõna",
+      "traduccion": "conjunción",
+      "pronunciacion_ipa": "[sidesõna]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "sidesõna",
+        "genitivo": "sidesõna",
+        "partitivo": "sidesõna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "koma",
+      "traduccion": "coma - signo de puntuación",
+      "pronunciacion_ipa": "[koma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "koma",
+        "genitivo": "koma",
+        "partitivo": "koma"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "lauseehitus",
+      "traduccion": "estructura de la oración / sintaxis",
+      "pronunciacion_ipa": "[lauseehitus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lauseehitus",
+        "genitivo": "lauseehituse",
+        "partitivo": "lauseehitust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "sest",
+      "traduccion": "porque / ya que",
+      "pronunciacion_ipa": "[sest]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "sest",
+        "genitivo": "sest",
+        "partitivo": "sest"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "et",
+      "traduccion": "que / para que",
+      "pronunciacion_ipa": "[et]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "et",
+        "genitivo": "et",
+        "partitivo": "et"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la opción que tenga la puntuación correcta para: \"Uso el portátil porque es rápido\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Ma kasutan sülearvutit sest see on kiire.*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! En estonio la coma siempre antecede a la conjunción causal 'sest'\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la conjunción completiva \"que\" con su respectiva coma (*, et*) para conectar las oraciones.",
+      "pregunta": "Frase: `Ma arvan ____________ see lahendus on turvaline.`",
+      "respuesta_correcta": ", et",
+      "feedback": "Entrada esperada: `, et`. Feedback: *\"¡Perfecto! El verbo de pensamiento 'arvan' (pienso) introduce la cláusula con ', et'\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une la conjunción en estonio con la relación de control que establece en la frase.",
+      "pregunta": "- `ja` -> `Adición Copulativa (&& / AND)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado con éxito la matriz de control de flujo sidesõnad\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "sidesõna [[sidesõna]]",
+      "koma [[koma]]",
+      "lauseehitus [[lauseehitus]]",
+      "sest [[sest]]",
+      "et [[et]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

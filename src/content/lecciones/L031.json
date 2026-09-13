@@ -1,0 +1,215 @@
+{
+  "id_leccion": "L031",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Práctica con textos cortos: lectura y análisis de casos",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Práctica con textos cortos: lectura y análisis de casos"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn la ingeniería de software, la mayor parte de tu tiempo no la pasarás escribiendo líneas de código desde cero, sino **leyendo, depurando y analizando código existente (Code Review / Reverse Engineering)** creado por otros miembros de tu equipo. \n\nLa lectura y el análisis sintáctico de textos nativos es el equivalente lingüístico exacto a esta tarea: te enseña a decodificar las estructuras gramaticales en producción real.\n\nPara analizar un texto en estonio de manera eficiente, sigue estos pasos:\n\n1. **Lectura conceptual:** Lee el texto completo sin detenerte en las palabras individuales que no conozcas. Intenta captar la idea general (el comportamiento del algoritmo completo).\n2. **Mapeo de variables (Identificación de casos):** Localiza las palabras declinadas en casos locativos o circunstanciales prestando atención a sus sufijos.\n3. **Ingeniería inversa (Deducción del Triángulo Base):** Toma la palabra declinada, remueve el sufijo para encontrar el Genitivo singular y luego deduce el Nominativo (la forma que buscarías en el diccionario).\n4. **Análisis semántico:** Explica por qué el autor utilizó ese caso específico: ¿hay dirección?, ¿indica una relación posesiva?, ¿es una excepción de concordancia?\n\nEste análisis sistemático reforzará tu agilidad mental para estructurar tus propias frases cuando hables o escribas en tu entorno laboral.\n\n#### Vocabulario nuevo\n- **lugemine** (lectura): *lugemine, lugemise, lugemist* (pronunciación: [lu-ge-mi-ne])\n- **analüüsimine** (análisis): *analüüsimine, analüüsimise, analüüsimist* (pronunciación: [a-na-lyː-si-mi-ne])\n- **mõistma** (comprender / entender): *mõistma / mõista* (presente: *mõistan*) (pronunciación: [meist-ma])\n- **lauseehitus** (estructura de la oración): *lauseehitus, lauseehituse, lauseehitust* (pronunciación: [lɑu-se-e-hi-tus])\n- **esitlus** (presentación / demo): *esitlus, esitluse, esitlust* (pronunciación: [e-sit-lus])\n\n#### Ejemplos\n1. **Lugemine on parim viis uute käänete õppimiseks.** (Leer es la mejor forma de aprender casos nuevos.)\n2. **Koodi analüüsimine võtab palju aega.** (Analizar el código toma mucho tiempo.)\n3. **Ma mõistan selle lause struktuuri hästi.** (Comprendo bien la estructura de esta oración.)\n4. **Eesti keele lauseehitus on paindlik.** (La estructura de la oración en estonio es flexible.)\n5. **See lühike tekst räägib e-residentsusest.** (Este texto corto habla sobre la e-residencia.)\n6. **Loe tekst läbi ja leia kõik genitiivi vormid.** (Lee el texto por completo y encuentra todas las formas en genitivo.)\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa loed seda uut artiklit e-Eesti kohta? (¿Estás leyendo este nuevo artículo sobre e-Estonia?)\n* **Laura:** Jah, ma analüüsin selle artikli lauseehitust. Siin on palju huvitavaid käändeid. (Sí, estoy analizando la estructura de las frases de este artículo. Aquí hay muchos casos interesantes.)\n* **Martin:** Kas sa leiad kõik kohakäänded üles? (¿Encuentras todos los casos locativos?)\n* **Laura:** Enamasti jah, sest sufiksid nagu \"-s\" ja \"-st\" on väga selged. (La mayoría sí, porque los sufijos como \"-s\" y \"-st\" son muy claros.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "lugemine",
+        "traduccion": "lectura",
+        "nota_fonetica": "[lugemine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "analüüsimine",
+        "traduccion": "análisis",
+        "nota_fonetica": "[analüüsimine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "mõistma",
+        "traduccion": "comprender / entender",
+        "nota_fonetica": "[mõistma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "lauseehitus",
+        "traduccion": "estructura de la oración",
+        "nota_fonetica": "[lauseehitus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "esitlus",
+        "traduccion": "presentación / demo",
+        "nota_fonetica": "[esitlus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Práctica con textos cortos: lectura y análisis de casos",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "lugemine",
+            "lugemine",
+            "lectura"
+          ],
+          [
+            "analüüsimine",
+            "analüüsimine",
+            "análisis"
+          ],
+          [
+            "mõistma",
+            "mõistma / mõista",
+            "comprender / entender"
+          ],
+          [
+            "lauseehitus",
+            "lauseehitus",
+            "estructura de la oración"
+          ],
+          [
+            "esitlus",
+            "esitlus",
+            "presentación / demo"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "lugemine",
+      "traduccion": "lectura",
+      "pronunciacion_ipa": "[lugemine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lugemine",
+        "genitivo": "lugemise",
+        "partitivo": "lugemist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "analüüsimine",
+      "traduccion": "análisis",
+      "pronunciacion_ipa": "[analüüsimine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "analüüsimine",
+        "genitivo": "analüüsimise",
+        "partitivo": "analüüsimist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "mõistma",
+      "traduccion": "comprender / entender",
+      "pronunciacion_ipa": "[mõistma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "mõistma / mõista",
+        "genitivo": "mõistma / mõista",
+        "partitivo": "mõistma / mõista"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "lauseehitus",
+      "traduccion": "estructura de la oración",
+      "pronunciacion_ipa": "[lauseehitus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lauseehitus",
+        "genitivo": "lauseehituse",
+        "partitivo": "lauseehitust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "esitlus",
+      "traduccion": "presentación / demo",
+      "pronunciacion_ipa": "[esitlus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "esitlus",
+        "genitivo": "esitluse",
+        "partitivo": "esitlust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Lee el texto corto: \"Mari võtab laadija taskust ja paneb lauale.\" ¿Hacia dónde se mueve el objeto (llave/cargador)?",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) Hacia dentro del bolsillo."
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente análisis! 'lauale' (Alativo) indica destino sobre la superficie de la mesa\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la forma básica de diccionario (Nominativo singular) de la palabra declinada `failidest` (de los archivos).",
+      "pregunta": "Entrada de texto.",
+      "respuesta_correcta": "fail",
+      "feedback": "Entrada esperada: `fail`. Feedback: *\"¡Perfecto! La forma de diccionario (Nominativo) de 'failidest' es 'fail'\"*."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "En la frase: \"Ma elan suures linnas\", el adjetivo 'suures' concuerda en caso Inesivo con 'linnas'.",
+      "pregunta": "Declaración para análisis.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Respuesta correcta: *Verdadero*. Feedback: *\"¡Correcto! Tanto el adjetivo como el sustantivo adoptan la terminación del inesivo -s\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "lugemine [[lugemine]]",
+      "analüüsimine [[analüüsimine]]",
+      "mõistma [[mõistma]]",
+      "lauseehitus [[lauseehitus]]",
+      "esitlus [[esitlus]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

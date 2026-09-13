@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L109",
+  "nivel": "C1",
+  "modulo": "Módulo 11 – Consolidación y Certificación Final C1",
+  "titulo": "Repaso general del curso",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Repaso general del curso"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn la ingeniería de desarrollo de sistemas, antes de realizar la entrega definitiva y el cierre del proyecto al cliente (Project Delivery Sign-off), realizamos una **retrospectiva global del proyecto y consolidación de la base de código (Project Retrospective & Codebase Consolidation)**. Repasamos todos los hitos del desarrollo, eliminamos el código en desuso y nos aseguramos de que la documentación cubra todo el ciclo de vida del software.\n\nEsta lección de repaso general funciona como esa retrospectiva global de todo tu camino en Keeleleek, preparando el compilador de tu cerebro para el examen de certificación final.\n\nRecopilemos los hitos de tu backend lingüístico del estonio:\n\n**1. El Módulo de los Casos (L011-L032):**\n- El **Triángulo Base (Nominativo, Genitivo, Partitivo)** es la clase base. De la segunda forma (Genitivo) derivan los 11 casos restantes añadiendo los sufijos directamente.\n- Excepciones de concordancia adjetival: En los casos Terminativo (`-ni`), Esivo (`-na`), Abesivo (`-ta`) y Comitativo (`-ga`), el adjetivo no cambia; se queda en Genitivo.\n\n**2. El Módulo de los Verbos (L033-L046):**\n- El presente se conjuga con terminaciones (`-n`, `-d`, `-b`...). El futuro sintáctico no existe; se expresa con presente o la estructura analítica *saama* + infinitivo en `-da`.\n- Diferenciación de infinitivos en `-ma` (acción/movimiento) y `-da` (objeto/modalidad).\n\n**3. El Módulo de Modos y Pasiva (L047-L070):**\n- Condicional (`-ks-` + terminaciones), Imperativo (raíz / `-ge`-`-ke`), Citativo o Kvotatiiv (`-vat` invariable) y Voz Impersonal (`-takse`/`-dakse`, pasado `-ti`/`-di`).\n\n**4. Módulo Técnico, Cultura y Modismos (L071-L106):**\n- Requisitos (*nõuded*), SRE (*krahh*, *intsidendi raport*), modismos (*hambaid murdma*, *kivi südamelt*) y correspondencia comercial (*lugupeetud*).\n\n#### Vocabulario nuevo\n- **kordamine** (repaso / retrospectiva): *kordamine, kordamise, kordamist* (pronunciación: [kor-da-mi-ne])\n- **kokkuvõte** (resumen / conclusión): *kokkuvõte, kokkuvõtte, kokkuvõtet* (pronunciación: [kok-ku-vet-te])\n- **areng** (desarrollo / evolución): *areng, arengu, arengut* (pronunciación: [a-renk])\n- **saavutus** (logro / éxito alcanzado): *saavutus, saavutuse, saavutust* (pronunciación: [sɑː-vu-tus])\n- **teekond** (camino / trayectoria / ruta): *teekond, teekonna, teekonda* (pronunciación: [teː-kont])\n\n#### Ejemplos\n1. **See viimane tund on kogu meie kursuse lõplik kordamine.** (Esta última clase es el repaso final de todo nuestro curso.)\n2. **Me koostame täna uue meeskonna õppimise teekonna kokkuvõtte.** (Hoy elaboramos el resumen de la trayectoria de aprendizaje del nuevo equipo. *teekonna* = Genitivo).\n3. **Keeleline areng nõuab arendajalt pidevat ja süsteemset tööd.** (El desarrollo lingüístico requiere del desarrollador un trabajo constante y sistemático. *areng* = Sujeto).\n4. **C1 taseme sertifikaat on sinu kõige suurem saavutus sel aastal.** (El certificado de nivel C1 es tu logro más grande este año. *saavutus* = Sujeto).\n5. **Me oleme koos läbinud pika, eduka ja huvitava õppimise teekonna.** (Hemos recorrido juntos una trayectoria de aprendizaje larga, exitosa e interesante.)\n6. **Kas sa oled täielikult valmis kogu Keeleleegi kursuse lõpueksamiks?** (¿Estás completamente listo para el examen final de todo el curso de Keeleleek?)\n\n#### Diálogo contextualizado\n* **Martin:** Palju õnne! Me oleme jõudnud Keeleleegi teekonna (camino) edukasse lõppu. (Congratulations! We have reached the successful end of the Keeleleek journey.)\n* **Laura:** Aitäh! See kordamine (repaso) näitab tõesti, et me õppisime väga palju tehnilisi teemasid. (Thanks! This review really shows that we learned very many technical topics.)\n* **Martin:** Mis on sinu jaoks selle kursuse kõige suurem saavutus (logro)? (What is the greatest achievement of this course for you?)\n* **Laura:** Minu saavutus (logro) on see, et ma saan nüüd kirjutada lähtekoodi seletusi ja rääkida eesti keeles ilma probleemiteta. (My achievement is that I can now write source code explanations and speak in Estonian without problems.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "kordamine",
+        "traduccion": "repaso / retrospectiva",
+        "nota_fonetica": "[kordamine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kokkuvõte",
+        "traduccion": "resumen / conclusión",
+        "nota_fonetica": "[kokkuvõte]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "areng",
+        "traduccion": "desarrollo / evolución",
+        "nota_fonetica": "[areng]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "saavutus",
+        "traduccion": "logro / éxito alcanzado",
+        "nota_fonetica": "[saavutus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "teekond",
+        "traduccion": "camino / trayectoria / ruta",
+        "nota_fonetica": "[teekond]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Repaso general del curso",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "kordamine",
+            "kordamine",
+            "repaso / retrospectiva"
+          ],
+          [
+            "kokkuvõte",
+            "kokkuvõte",
+            "resumen / conclusión"
+          ],
+          [
+            "areng",
+            "areng",
+            "desarrollo / evolución"
+          ],
+          [
+            "saavutus",
+            "saavutus",
+            "logro / éxito alcanzado"
+          ],
+          [
+            "teekond",
+            "teekond",
+            "camino / trayectoria / ruta"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "kordamine",
+      "traduccion": "repaso / retrospectiva",
+      "pronunciacion_ipa": "[kordamine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kordamine",
+        "genitivo": "kordamise",
+        "partitivo": "kordamist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kokkuvõte",
+      "traduccion": "resumen / conclusión",
+      "pronunciacion_ipa": "[kokkuvõte]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kokkuvõte",
+        "genitivo": "kokkuvõtte",
+        "partitivo": "kokkuvõtet"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "areng",
+      "traduccion": "desarrollo / evolución",
+      "pronunciacion_ipa": "[areng]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "areng",
+        "genitivo": "arengu",
+        "partitivo": "arengut"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "saavutus",
+      "traduccion": "logro / éxito alcanzado",
+      "pronunciacion_ipa": "[saavutus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "saavutus",
+        "genitivo": "saavutuse",
+        "partitivo": "saavutust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "teekond",
+      "traduccion": "camino / trayectoria / ruta",
+      "pronunciacion_ipa": "[teekond]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "teekond",
+        "genitivo": "teekonna",
+        "partitivo": "teekonda"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la opción que traduzca correctamente: \"Sin estas contraseñas seguras\". (excepción de abesivo).",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *nendeta turvalisteta paroolideta*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente regresión! En el abesivo plural, el demostrativo y el adjetivo se mantienen en Genitivo plural ('nende turvaliste')\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el término \"camino/trayectoria\" (*teekond*) en Nominativo para completar la frase.",
+      "pregunta": "Frase: `Meie õppimise ____________ on jõudnud lõpule.`",
+      "respuesta_correcta": "teekond",
+      "feedback": "Entrada esperada: `teekond`. Feedback: *\"¡Correcto! 'teekond' (camino/trayectoria) representa el trayecto de aprendizaje finalizado\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el concepto de retrospectiva en estonio con el hito de desarrollo que representa.",
+      "pregunta": "- `teekond` -> `Trayectoria y fases del aprendizaje del curso (Roadmap)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado con éxito la retrospectiva global de Keeleleek\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "kordamine [[kordamine]]",
+      "kokkuvõte [[kokkuvõte]]",
+      "areng [[areng]]",
+      "saavutus [[saavutus]]",
+      "teekond [[teekond]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L057",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Repaso de adjetivos y adverbios",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Repaso de adjetivos y adverbios"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nAntes de realizar una entrega mayor (Major Release) o migración de bases de datos, los desarrolladores realizamos una **auditoría y depuración general del sistema (System Audit & Linting)** para asegurar que todas las declaraciones de tipos de datos, variables y parámetros cumplan con los estándares de calidad establecidos. \n\nEsta lección de repaso funciona como esa auditoría general para el bloque de adjetivos, pronombres y adverbios.\n\nRepasemos los puntos críticos de sintaxis que debes validar:\n\n1. **Concordancia de Adjetivos y Demostrativos:**\n   Adjetivos y demostrativos (*see*, *need*) concuerdan en caso y número con el sustantivo.\n   - *selles uues kontoris* (en esta oficina nueva - Inesivo singular concordado).\n2. **Excepciones de No-Concordancia (Últimos 4 casos):**\n   Adjetivos, demostrativos y posesivos se mantienen fijos en Genitivo (singular/plural) en los casos: Terminativo (`-ni`), Esivo (`-na`), Abesivo (`-ta`) y Comitativo (`-ga`).\n   - *nende uute seadmetega* (con estos dispositivos nuevos).\n3. **Invariabilidad de los Posesivos (*minu*, *sinu*, *tema*...):**\n   Los posesivos **nunca** concuerdan en caso. Permanecen invariables en Genitivo.\n   - *minu arvutis* (en mi ordenador).\n4. **Coordenadas de Adverbios Locales:**\n   Debes seleccionar con precisión la dirección del adverbio de lugar según el vector de movimiento:\n   - Kuhu? (¿Hacia dónde?) -> *siia* (hacia aquí), *sinna* (hacia allá).\n   - Kus? (¿Dónde?) -> *siin* (aquí), *seal* (allí).\n   - Kust? (¿De dónde?) -> *siit* (de aquí), *sealt* (de allí).\n\n#### Vocabulario nuevo\n- **kordamine** (repaso / repetición): *kordamine, kordamise, kordamist* (pronunciación: [kor-da-mi-ne])\n- **omadussõnad** (adjetivos): *omadussõna* (Nom. pl: *omadussõnad*) (pronunciación: [o-ma-dus-se-nat])\n- **määrsõnad** (adverbios): *määrsõna* (Nom. pl: *määrsõnad*) (pronunciación: [mæːr-se-nat])\n- **süsteemne** (sistemático / estructurado): *süsteemne, süsteemse, süsteemset* (pronunciación: [sys-teːm-ne])\n- **seos** (enlace / relación / asociación): *seos, seose, seost* (pronunciación: [se-os])\n\n#### Ejemplos\n1. **Täna me teeme B1 taseme käänete süsteemset kordamist.** (Hoy hacemos un repaso sistemático de los casos del nivel B1.)\n2. **Me analüüsime omadussõnade ja määrsõnade seoseid.** (Analizamos las relaciones de los adjetivos y los adverbios.)\n3. **Selles koodis oli üks suur süsteemne viga.** (En este código había un gran error sistemático.)\n4. **Leia seos selle demonstratiivi ja substantiivi vahel.** (Encuentra la relación entre este demostrativo y el sustantivo.)\n5. **Kirjuta laused kiiresti ja tee oma tööd hästi.** (Escribe las oraciones rápidamente y haz bien tu trabajo.)\n6. **Kas kõik need adverbsed suunad on sulle selged?** (¿Están claras para ti todas estas direcciones adverbiales?)\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa saad aru, miks adjetiivid komitatiivis ei ühildu? (¿Entiendes por qué los adjetivos en el comitativo no concuerdan?)\n* **Laura:** Jah, see on reegel, mis lihtsustab hääldust. Me hoiame adjetivi lihtsalt genitiivis. (Sí, es una regla que simplifica la pronunciación. Mantenemos el adjetivo simplemente en Genitivo.)\n* **Martin:** Ja kuidas on määrsõnadega? Kas need muutuvad? (¿Y cómo es con los adverbios? ¿Cambian?)\n* **Laura:** Ei, määrsõnad on alati muutumatud, aga me peame valima õige suuna. (No, los adverbios son siempre invariables, pero debemos elegir la dirección correcta.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "kordamine",
+        "traduccion": "repaso / repetición",
+        "nota_fonetica": "[kordamine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "omadussõnad",
+        "traduccion": "adjetivos",
+        "nota_fonetica": "[omadussõnad]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "määrsõnad",
+        "traduccion": "adverbios",
+        "nota_fonetica": "[määrsõnad]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "süsteemne",
+        "traduccion": "sistemático / estructurado",
+        "nota_fonetica": "[süsteemne]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "seos",
+        "traduccion": "enlace / relación / asociación",
+        "nota_fonetica": "[seos]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Repaso de adjetivos y adverbios",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "kordamine",
+            "kordamine",
+            "repaso / repetición"
+          ],
+          [
+            "omadussõnad",
+            "omadussõna",
+            "adjetivos"
+          ],
+          [
+            "määrsõnad",
+            "määrsõna",
+            "adverbios"
+          ],
+          [
+            "süsteemne",
+            "süsteemne",
+            "sistemático / estructurado"
+          ],
+          [
+            "seos",
+            "seos",
+            "enlace / relación / asociación"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "kordamine",
+      "traduccion": "repaso / repetición",
+      "pronunciacion_ipa": "[kordamine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kordamine",
+        "genitivo": "kordamise",
+        "partitivo": "kordamist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "omadussõnad",
+      "traduccion": "adjetivos",
+      "pronunciacion_ipa": "[omadussõnad]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "omadussõna",
+        "genitivo": "omadussõna",
+        "partitivo": "omadussõna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "määrsõnad",
+      "traduccion": "adverbios",
+      "pronunciacion_ipa": "[määrsõnad]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "määrsõna",
+        "genitivo": "määrsõna",
+        "partitivo": "määrsõna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "süsteemne",
+      "traduccion": "sistemático / estructurado",
+      "pronunciacion_ipa": "[süsteemne]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "süsteemne",
+        "genitivo": "süsteemse",
+        "partitivo": "süsteemset"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "seos",
+      "traduccion": "enlace / relación / asociación",
+      "pronunciacion_ipa": "[seos]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "seos",
+        "genitivo": "seose",
+        "partitivo": "seost"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la opción que traduzca correctamente: \"Sin estas contraseñas seguras\". (excepción de abesivo).",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *nendeta turvalisteta paroolideta*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente depuración! En el abesivo plural, el demostrativo y el adjetivo permanecen en Genitivo plural ('nende turvaliste')\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el adverbio de lugar \"de aquí\" (*siit*) para completar la frase: \"Saca los datos de aquí\".",
+      "pregunta": "Frase: `Võta andmed ____________ ära.`",
+      "respuesta_correcta": "siit",
+      "feedback": "Entrada esperada: `siit`. Feedback: *\"¡Correcto! 'siit' indica dirección de salida u origen desde el lugar del hablante\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Asocia la estructura en estonio con la regla gramatical que ejemplifica.",
+      "pregunta": "- `uute kolleegidega` -> `Excepción de Comitativo (Adjetivo en Genitivo Plural)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las reglas de integración del bloque B1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "kordamine [[kordamine]]",
+      "omadussõnad [[omadussõnad]]",
+      "määrsõnad [[määrsõnad]]",
+      "süsteemne [[süsteemne]]",
+      "seos [[seos]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

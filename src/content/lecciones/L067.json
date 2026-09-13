@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L067",
+  "nivel": "B2",
+  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
+  "titulo": "Negación: ei + forma negativa del verbo",
+  "objetivos": [
+    "Dominar de forma integral las estructuras de negación del estonio en todos los tiempos y modos verbales."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn el idioma estonio, la negación no es un simple adverbio que se coloca antes de la frase. Es un **operador lógico estructurado (NOT Operator / Inversion)** que altera no solo el valor de verdad, sino también la morfología del verbo principal.\n\nPara programar y depurar de manera efectiva tus frases en estonio, repasa esta **matriz de control de negación** que resume cómo se comporta cada tiempo y modo verbal:\n\n1. **Presente Negativo:** Partícula **`ei`** + raíz de presente (1ª persona sin `-n`).\n   - *Ma **ei kirjuta**.* (Yo no escribo).\n2. **Pasado Simple Negativo:** Partícula **`ei`** + participio en **`-nud`** (o `-tud` en pasiva).\n   - *Ma **ei kirjutanud**.* (Yo no escribí).\n3. **Pasado Compuesto Negativo:** Auxiliar **`pole`** (o *ei ole*) + participio en **`-nud`**.\n   - *Ma **pole kirjutanud**.* (Yo no he escrito).\n4. **Pretérito Anterior Negativo:** Auxiliar **`polnud`** (o *ei olnud*) + participio en **`-nud`**.\n   - *Ma **polnud kirjutanud**.* (Yo no había escrito).\n5. **Condicional Negativo:** Partícula **`ei`** + condicional en tercera persona singular (**`-ks`**).\n   - *Ma **ei kirjutaks**.* (Yo no escribiría).\n6. **Imperativo Negativo:** Partícula **`ära`** (singular) / **`ärge`** (plural) + raíz.\n   - *Ära kirjuta!* / *Ärge kirjutage!* (¡No escribas! / ¡No escribáis!).\n\n**Dobles Negaciones con Indefinidos:**\n*¡Muy importante!* A diferencia del inglés (donde no se permite la doble negación), en estonio, si la frase contiene un indefinido que expresa exclusión absoluta como **mitte kunagi** (nunca), **keegi** (nadie / en contexto negativo) o **miski** (nada / en contexto negativo), **el verbo debe ir obligatoriamente en forma negativa**:\n- *Ma **ei näe kedagi**.* (No veo a nadie. *ei näe* = negativo, *kedagi* = partitivo negativo).\n- *Ta **ei tööta mitte kunagi** nädalavahetusel.* (Él nunca trabaja el fin de semana).\n\n#### Vocabulario nuevo\n- **eitus** (negación): *eitus, eituse, eitust* (pronunciación: [ei-tus])\n- **eitav** (negativo): *eitav, eitava, eitavat* (pronunciación: [ei-tav])\n- **mitte kunagi** (nunca): *mitte kunagi* (pronunciación: [mit-te ku-na-gi])\n- **keegi** (alguien / nadie): *keegi, kellegi, kedagi* (pronunciación: [keː-gi])\n- **miski** (algo / nada): *miski, millegi, midagi* (pronunciación: [mis-ki])\n\n#### Ejemplos\n1. **Ma ei kirjuta uut koodi enne reede koosolekut.** (Hoy no escribo/escribiré código nuevo antes de la reunión del viernes.)\n2. **Me ei testinud seda andmebaasi eile, sest server oli maas.** (Ayer no probamos esta base de datos porque el servidor estaba caído.)\n3. **Arendaja pole seda uut funktsiooni veel salvestanud.** (El desarrollador no ha guardado esta función nueva todavía. *pole* = *ei ole*).\n4. **Ma polnud seda veateadet varem mitte kunagi näinud.** (Yo no había visto este mensaje de error antes nunca. *polnud* = *ei olnud*).\n5. **Ta ei parandaks koodi ilma uute failideta.** (Él/Ella no corregiría el código sin los archivos nuevos. *ei parandaks* = Condicional negativo).\n6. **Ärge muutke süsteemi administraatori seadistusi!** (¡No cambiéis las configuraciones del administrador del sistema!)\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa oled juba uue andmebaasi käivitanud? (¿Has arrancado ya la base de datos nueva?)\n* **Laura:** Ei, ma pole (Pasado compuesto neg.) seda veel teinud. Ma ei käivitaks (Condicional neg.) seda ilma testimiseta. (No, no lo he hecho aún. No la arrancaría sin probarla.)\n* **Martin:** Kas keegi on faile vaadanud? (¿Ha mirado alguien los archivos?)\n* **Laura:** Ei, keegi ei ole (nadie ha) neid vaadanud ja ma ei näe andmebaasis midagi (nada). (No, nadie los ha mirado y no veo nada en la base de datos.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "eitus",
+        "traduccion": "negación",
+        "nota_fonetica": "[eitus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "eitav",
+        "traduccion": "negativo",
+        "nota_fonetica": "[eitav]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "mitte kunagi",
+        "traduccion": "nunca",
+        "nota_fonetica": "[mitte kunagi]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "keegi",
+        "traduccion": "alguien / nadie",
+        "nota_fonetica": "[keegi]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "miski",
+        "traduccion": "algo / nada",
+        "nota_fonetica": "[miski]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Negación: ei + forma negativa del verbo",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "eitus",
+            "eitus",
+            "negación"
+          ],
+          [
+            "eitav",
+            "eitav",
+            "negativo"
+          ],
+          [
+            "mitte kunagi",
+            "mitte kunagi",
+            "nunca"
+          ],
+          [
+            "keegi",
+            "keegi",
+            "alguien / nadie"
+          ],
+          [
+            "miski",
+            "miski",
+            "algo / nada"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "eitus",
+      "traduccion": "negación",
+      "pronunciacion_ipa": "[eitus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "eitus",
+        "genitivo": "eituse",
+        "partitivo": "eitust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "eitav",
+      "traduccion": "negativo",
+      "pronunciacion_ipa": "[eitav]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "eitav",
+        "genitivo": "eitava",
+        "partitivo": "eitavat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "mitte kunagi",
+      "traduccion": "nunca",
+      "pronunciacion_ipa": "[mitte kunagi]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "mitte kunagi",
+        "genitivo": "mitte kunagi",
+        "partitivo": "mitte kunagi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "keegi",
+      "traduccion": "alguien / nadie",
+      "pronunciacion_ipa": "[keegi]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "keegi",
+        "genitivo": "kellegi",
+        "partitivo": "kedagi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "miski",
+      "traduccion": "algo / nada",
+      "pronunciacion_ipa": "[miski]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "miski",
+        "genitivo": "millegi",
+        "partitivo": "midagi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la frase correcta en pasado simple negativo para: \"Nosotros no trabajamos ayer\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Me ei tööta eile.* (presente)"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! El pasado simple negativo combina 'ei' con el participio en -nud ('töötanud')\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la partícula de prohibición en plural (*Ärge*) para completar: \"No borren el archivo\". (verbo: *kustutage*).",
+      "pregunta": "Frase: `____________ kustutage faili!`",
+      "respuesta_correcta": "Ärge",
+      "feedback": "Entrada esperada: `Ärge` (o `ärge`). Feedback: *\"¡Correcto! 'Ärge' se utiliza antes del imperativo en -ge/-ke para prohibir en plural\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el tiempo o modo verbal con su correspondiente estructura de negación lógica.",
+      "pregunta": "- `ma ei kirjuta` -> `Presente Negativo (ei + raíz)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado la matriz completa de negación del estonio B2\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "eitus [[eitus]]",
+      "eitav [[eitav]]",
+      "mitte kunagi [[mitte kunagi]]",
+      "keegi [[keegi]]",
+      "miski [[miski]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

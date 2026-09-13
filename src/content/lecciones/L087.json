@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L087",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Repaso de declinaciones y conjugaciones avanzadas",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Repaso de declinaciones y conjugaciones avanzadas"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn el aseguramiento de la calidad de software (QA), antes de emitir la certificación final de salida a producción (Production Release Sign-off), los ingenieros realizamos una **suite de pruebas de regresión completa (Regression Testing Suite)**. El objetivo es certificar que todos los subsistemas lógicos (declinaciones, transitividad, estructuras pasivas, autoreferencias) sigan operando sin errores tras los últimos cambios del sprint.\n\nEsta lección de repaso está diseñada para funcionar como esa suite de pruebas de regresión en tu gramática avanzada de nivel C1.\n\nRepasemos los componentes clave que debes validar en tu sintaxis:\n\n1. **Punteros Reflexivos (*enda* vs *ennast*):**\n   - *enda* se utiliza para posesión reflexiva propia (*minu enda kood*).\n   - *ennast* se utiliza como el objeto directo de la acción sobre uno mismo (*ma testin ennast*).\n2. **Transitividad Doble (DTOs verbales):**\n   El objeto de datos transferido va en Partitivo o Genitivo (objeto directo), mientras que el destinatario de la acción va en caso **Alativo** (`-le`) o **Adesivo** (`-l`) (objeto indirecto).\n   - *Ma saadan raporti (directo) kliendile (indirecto).*\n3. **Pasivas Históricas Compuestas:**\n   - Pretérito compuesto (acción con impacto actual): **on** / **pole** + `-tud` (ej. *on salvestatud*).\n   - Pluscuamperfecto (acción previa a otro pasado): **oli** / **olid** / **polnud** + `-tud` (ej. *olid salvestatud*).\n\n#### Vocabulario nuevo\n- **kordamine** (repaso / prueba de regresión): *kordamine, kordamise, kordamist* (pronunciación: [kor-da-mi-ne])\n- **sihitis** (objeto directo): *sihitis, sihitise, sihitist* (pronunciación: [si-hi-tis])\n- **umbisikuline** (impersonal / pasivo): *umbisikuline, umbisikulise, umbisikulist* (pronunciación: [umb-i-si-ku-li-ne])\n- **seadistus** (configuración): *seadistus, seadistuse, seadistust* (pronunciación: [sea-dis-tus])\n- **logi** (registro / bitácora): *logi, logi, logi* (pronunciación: [lo-gi])\n\n#### Ejemplos\n1. **Täna me teeme C1 taseme grammatika ja käänete põhjalikku kordamist.** (Hoy hacemos un repaso exhaustivo de la gramática y los casos de nivel C1.)\n2. **Sihitise õige määramine on eesti keele lauseehituses väga tähtis.** (La correcta determinación del objeto directo es muy importante en la sintaxis estonia.)\n3. **Selles raportis on kasutatud ainult umbisikulisi vorme.** (En este reporte se han utilizado únicamente formas impersonales/pasivas. *kasutatud* = Adjetivo participio).\n4. **Kõik uued seadistused on juba meie andmebaasi salvestatud.** (Todas las configuraciones nuevas ya han sido guardadas en nuestra base de datos.)\n5. **Arendaja kontrollis selle seadme logisid uuesti pärast tõrget.** (El desarrollador comprobó los registros de este dispositivo de nuevo después del fallo.)\n6. **Kas kõik need keerulised reeglid on meie tiimile nüüd selged?** (¿Están claras para nuestro equipo todas estas reglas complejas ahora?)\n\n#### Diálogo contextualizado\n* **Martin:** Kas me kordame täna uue süsteemi mineviku umbisikulisi (pasivas) vorme? (¿Repasamos hoy las formas impersonales de pasado del sistema nuevo?)\n* **Laura:** Jah, me teeme regressiooniteste harjutuste abil, et kontrollida sihitist ja ennemineviku passiivi. (Sí, hacemos pruebas de regresión con la ayuda de ejercicios para comprobar el objeto directo y la pasiva del pluscuamperfecto.)\n* **Martin:** Minu jaoks on ennemineviku passiiv (pluscuamperfecto pasivo) kõige keerulisem struktuur. (Para mí el pluscuamperfecto pasivo es la estructura más compleja.)\n* **Laura:** Kui me seda andmete abil harjutame, muutub see süsteemseks ja loogiliseks. (Si lo practicamos con la ayuda de datos, se volverá sistemático y lógico.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "kordamine",
+        "traduccion": "repaso / prueba de regresión",
+        "nota_fonetica": "[kordamine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "sihitis",
+        "traduccion": "objeto directo",
+        "nota_fonetica": "[sihitis]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "umbisikuline",
+        "traduccion": "impersonal / pasivo",
+        "nota_fonetica": "[umbisikuline]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "seadistus",
+        "traduccion": "configuración",
+        "nota_fonetica": "[seadistus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "logi",
+        "traduccion": "registro / bitácora",
+        "nota_fonetica": "[logi]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Repaso de declinaciones y conjugaciones avanzadas",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "kordamine",
+            "kordamine",
+            "repaso / prueba de regresión"
+          ],
+          [
+            "sihitis",
+            "sihitis",
+            "objeto directo"
+          ],
+          [
+            "umbisikuline",
+            "umbisikuline",
+            "impersonal / pasivo"
+          ],
+          [
+            "seadistus",
+            "seadistus",
+            "configuración"
+          ],
+          [
+            "logi",
+            "logi",
+            "registro / bitácora"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "kordamine",
+      "traduccion": "repaso / prueba de regresión",
+      "pronunciacion_ipa": "[kordamine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kordamine",
+        "genitivo": "kordamise",
+        "partitivo": "kordamist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "sihitis",
+      "traduccion": "objeto directo",
+      "pronunciacion_ipa": "[sihitis]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "sihitis",
+        "genitivo": "sihitise",
+        "partitivo": "sihitist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "umbisikuline",
+      "traduccion": "impersonal / pasivo",
+      "pronunciacion_ipa": "[umbisikuline]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "umbisikuline",
+        "genitivo": "umbisikulise",
+        "partitivo": "umbisikulist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "seadistus",
+      "traduccion": "configuración",
+      "pronunciacion_ipa": "[seadistus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "seadistus",
+        "genitivo": "seadistuse",
+        "partitivo": "seadistust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "logi",
+      "traduccion": "registro / bitácora",
+      "pronunciacion_ipa": "[logi]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "logi",
+        "genitivo": "logi",
+        "partitivo": "logi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la opción que traduzca de forma correcta: \"Habían sido creados\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *on loodud* (presente compuesto)"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente regresión! El pluscuamperfecto pasivo plural combina 'olid' con el participio en -tud ('loodud')\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el genitivo reflexivo \"enda\" para completar: \"Mi propio código\".",
+      "pregunta": "Frase: `Minu ____________ kood töötab kiiresti.`",
+      "respuesta_correcta": "enda",
+      "feedback": "Entrada esperada: `enda`. Feedback: *\"¡Correcto! 'enda' es el genitivo posesivo reflexivo que califica a kood\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une la estructura gramatical en estonio con el componente de arquitectura lingüística que representa.",
+      "pregunta": "- `saadan faili kolleegile` -> `Transitividad Doble (Objeto directo + Destinatario -le)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has superado con éxito la suite de regresión gramatical C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "kordamine [[kordamine]]",
+      "sihitis [[sihitis]]",
+      "umbisikuline [[umbisikuline]]",
+      "seadistus [[seadistus]]",
+      "logi [[logi]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

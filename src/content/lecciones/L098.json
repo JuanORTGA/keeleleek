@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L098",
+  "nivel": "C1",
+  "modulo": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
+  "titulo": "Repaso de comunicación de negocios",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Repaso de comunicación de negocios"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn la gestión de proyectos de software, antes de abrir una aplicación al público en general (Public Release / General Availability), el equipo de ingeniería realiza una **reunión de revisión de lanzamiento (Launch Readiness Review - LRR)** para verificar que todos los canales de soporte, interfaces de usuario y APIs de comunicación operen con absoluta fluidez. \n\nEsta lección de repaso funciona como esa revisión de lanzamiento para tu capacidad de comunicación de negocios en el ecosistema informático de Estonia.\n\nHagamos una auditoría rápida de los términos clave y sus firmas sintácticas de caso:\n\n1. **valdama (dominar):** Rige obligatoriamente caso **Partitivo** directo para los conocimientos o lenguajes dominados.\n   - *Ma valdan eesti keelt.* (Domino el estonio).\n2. **läbi rääkima (negociar):** Rige la posposición **üle** (sobre) acompañada del sustantivo en caso **Genitivo** (singular o plural).\n   - *Me räägime läbi uue palga üle.* (Negociamos sobre el salario nuevo).\n3. **esitlema (presentar):** Rige caso **Alativo** (`-le`) para marcar al receptor o destinatario de la demostración.\n   - *Arendaja esitleb koodi kliendile.* (El desarrollador presenta el código al cliente).\n\n```\n   Estructura: [ Pronombre ] + [ valdan ] + [ Lenguaje en Partitivo ] ──► Ma valdan Pythonit\n   Estructura: [ Verbo ] + [ ülevaade ] + [ Genitivo + üle ]         ──► palga üle läbi rääkima\n```\n\n#### Vocabulario nuevo\n- **ärikommunikatsioon** (comunicación de negocios): *ärikommunikatsioon, ärikommunikatsiooni, ärikommunikatsiooni* (pronunciación: [æ-ri-kom-mu-ni-kat-si-on])\n- **tööandja** (empleador / patrono): *tööandja, tööandja, tööandjat* (pronunciación: [teː-and-ya])\n- **töövõtja** (empleado / contratista): *töövõtja, töövõtja, töövõtjat* (pronunciación: [teː-vet-ya])\n- **pakkumine** (propuesta / oferta): *pakkumine, pakkumise, pakkumist* (pronunciación: [pak-ku-mi-ne])\n- **esinema** (hacer una presentación / actuar): *esinema / esineda* (presente: *esinen*) (pronunciación: [e-si-ne-ma])\n\n#### Ejemplos\n1. **Täna me analüüsime eesti keele ärikommunikatsiooni peamisi reegleid.** (Hoy analizamos las reglas principales de la comunicación de negocios del estonio.)\n2. **Tööandja tegi kogenud arendajale uue ja väga hea pakkumise.** (El empleador le hizo una oferta nueva y muy buena al desarrollador experimentado. *pakkumise* = Genitivo total).\n3. **Pikaajaliste läbirääkimiste tulemus on töövõtjale väga kasulik.** (El resultado de las largas negociaciones es muy beneficioso para el empleado.)\n4. **Ma pean homme suure ja olulise kliendi ees edukalt esinema.** (Tengo que hacer una presentación con éxito ante un cliente grande e importante mañana. *ees* = Posposición).\n5. **Kas sa oled uue lepingu pakkumise andmed juba üle vaadanud?** (¿Has revisado ya los datos de la propuesta del nuevo contrato? *üle vaadanud* = Verbo compuesto).\n6. **See suurepärane äripakkumine tekitab meie meeskonnas palju huvi.** (Esta excelente propuesta de negocio genera mucho interés en nuestro equipo.)\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas sa oled valmis alustama uute läbirääkimistega tööandjaga (con el empleador)? (Laura, are you ready to start new negotiations with the employer?)\n* **Laura:** Jah, ma vaatasin pakkumise (la propuesta) uuesti üle ja kirjutasin oma palgasoovi valmis. (Yes, I reviewed the offer again and wrote my salary expectation.)\n* **Martin:** Kuidas on teiste tingimustega? Kas sa soovid ka paindlikku kodukontorit? (How about other conditions? Do you also want a flexible home office?)\n* **Laura:** Jah, see sisaldub meie ärikommunikatsioonis (comunicación de negocios) ja on kirjas lepingus. (Yes, that is included in our business communication and is written in the contract.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "ärikommunikatsioon",
+        "traduccion": "comunicación de negocios",
+        "nota_fonetica": "[ärikommunikatsioon]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tööandja",
+        "traduccion": "empleador / patrono",
+        "nota_fonetica": "[tööandja]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "töövõtja",
+        "traduccion": "empleado / contratista",
+        "nota_fonetica": "[töövõtja]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "pakkumine",
+        "traduccion": "propuesta / oferta",
+        "nota_fonetica": "[pakkumine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "esinema",
+        "traduccion": "hacer una presentación / actuar",
+        "nota_fonetica": "[esinema]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Repaso de comunicación de negocios",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "ärikommunikatsioon",
+            "ärikommunikatsioon",
+            "comunicación de negocios"
+          ],
+          [
+            "tööandja",
+            "tööandja",
+            "empleador / patrono"
+          ],
+          [
+            "töövõtja",
+            "töövõtja",
+            "empleado / contratista"
+          ],
+          [
+            "pakkumine",
+            "pakkumine",
+            "propuesta / oferta"
+          ],
+          [
+            "esinema",
+            "esinema / esineda",
+            "hacer una presentación / actuar"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "ärikommunikatsioon",
+      "traduccion": "comunicación de negocios",
+      "pronunciacion_ipa": "[ärikommunikatsioon]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "ärikommunikatsioon",
+        "genitivo": "ärikommunikatsiooni",
+        "partitivo": "ärikommunikatsiooni"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tööandja",
+      "traduccion": "empleador / patrono",
+      "pronunciacion_ipa": "[tööandja]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tööandja",
+        "genitivo": "tööandja",
+        "partitivo": "tööandjat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "töövõtja",
+      "traduccion": "empleado / contratista",
+      "pronunciacion_ipa": "[töövõtja]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "töövõtja",
+        "genitivo": "töövõtja",
+        "partitivo": "töövõtjat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "pakkumine",
+      "traduccion": "propuesta / oferta",
+      "pronunciacion_ipa": "[pakkumine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "pakkumine",
+        "genitivo": "pakkumise",
+        "partitivo": "pakkumist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "esinema",
+      "traduccion": "hacer una presentación / actuar",
+      "pronunciacion_ipa": "[esinema]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "esinema / esineda",
+        "genitivo": "esinema / esineda",
+        "partitivo": "esinema / esineda"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el término correcto para \"empleador\" como sujeto en: \"El empleador ofrece teletrabajo\".",
+      "pregunta": "Frase: `________ pakub kodukontorit.` Opciones: `tööandja`, `töövõtja`, `pakkumine`.",
+      "opciones": [
+        "tööandja",
+        "töövõtja",
+        "pakkumine."
+      ],
+      "respuesta_correcta": "tööandja",
+      "feedback": "Opción `tööandja` es correcta. Feedback: *\"¡Excelente! 'tööandja' es el empleador (quien da el trabajo), a diferencia de 'töövõtja' (quien lo toma)\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el término \"propuesta/oferta\" en Genitivo (*pakkumise*) para completar: \"Acepto la propuesta\".",
+      "pregunta": "Frase: `Ma võtan uue ____________ vastu.`",
+      "respuesta_correcta": "pakkumise",
+      "feedback": "Entrada esperada: `pakkumise`. Feedback: *\"¡Correcto! El objeto directo total del verbo compuesto 'vastu võtma' (aceptar) va en Genitivo\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el rol o término corporativo en estonio con su equivalente en la dinámica laboral.",
+      "pregunta": "- `tööandja` -> `Entidad que contrata y paga (Employer)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has superado con éxito la auditoría de comunicación de negocios C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "ärikommunikatsioon [[ärikommunikatsioon]]",
+      "tööandja [[tööandja]]",
+      "töövõtja [[töövõtja]]",
+      "pakkumine [[pakkumine]]",
+      "esinema [[esinema]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

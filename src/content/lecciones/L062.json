@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L062",
+  "nivel": "B2",
+  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
+  "titulo": "Modo citativo (kvotatiiv): -vat, discurso referido indirecto",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Modo citativo (kvotatiiv): -vat, discurso referido indirecto"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEl modo **Citativo o de reporte indirecto (kvotatiiv / tunnistuskõneviis)** se utiliza cuando el hablante transmite una información de la cual no ha sido testigo directo y que proviene de una tercera fuente o rumor (*\"dicen que\"*, *\"según se informa\"*, *\"supuestamente\"*).\n\nEn la arquitectura de sistemas, se asemeja a una **redirección de peticiones o proxy (Forwarded Response / Proxy Pattern)**: no somos la fuente de origen de los datos ni garantizamos su veracidad directamente; simplemente reenviamos un paquete de información externa manteniendo las cabeceras intactas.\n\nPara formar el modo citativo en estonio, añadimos la terminación **`-vat`** a la raíz de presente del verbo (la primera persona singular sin la `-n` final). Lo más práctico de este modo es que es **invariable**: adopta la misma forma para todas las personas gramaticales:\n\n- *rääkima* (hablar) -> raíz: *räägi-* -> **räägivat** (dicen que habla / supuestamente habla).\n- *olema* (ser/estar) -> raíz: *ole-* -> **olevat** (dicen que es/está).\n- *tegema* (hacer) -> raíz de infinitivo/presente -> **tegevat** (se dice que hace).\n\n*Ejemplo:*\n- *Ta **õppivat** eesti keelt.* (Dicen que él estudia estonio / Supuestamente estudia estonio).\n- *Nad **töötavat** kodus.* (Se dice que ellos trabajan en casa).\n\nEl uso del citativo evita que tengas que repetir constantemente fórmulas como *\"he oído que\"* o *\"según dice X\"*, integrando el origen indirecto directamente en la morfología del verbo.\n\n#### Vocabulario nuevo\n- **kvotatiiv** (modo citativo): *kvotatiiv* (forma nominativa) (pronunciación: [kvo-ta-tiːv])\n- **väitma** (afirmar / sostener): *väitma / väita* (presente: *väidan*) (pronunciación: [væit-ma])\n- **kuuldus** (rumor / reporte no confirmado): *kuuldus, kuuldusel, kuuldust* (pronunciación: [kuːl-dus])\n- **kuulma** (oír / escuchar): *kuulma / kuulda* (presente: *kuulen*) (pronunciación: [kuːl-ma])\n- **olevat** (dicen que es/está - citativo de *olema*): *olevat* (pronunciación: [o-le-vat])\n\n#### Ejemplos\n1. **Andmebaas olevat rikutud, aga ma ei ole kindel.** (Dicen que la base de datos está corrupta, pero no estoy seguro. *olevat* = Citativo).\n2. **Ta räägivat suurepäraselt eesti keelt.** (Supuestamente él habla estonio de forma excelente.)\n3. **Kolleegid tegevat uut projekti teises ruumis.** (Se dice que los colegas están haciendo el proyecto nuevo en la otra habitación.)\n4. **See tarkvara töötavat väga aeglaselt.** (Según informan, este software funciona de manera muy lenta.)\n5. **Jüri väitvat, et kood on juba valmis.** (Jüri afirma [supuestamente] que el código ya está listo. *väitvat* = Citativo).\n6. **Nad saavat andmed homme kätte.** (Dicen que ellos recibirán los datos mañana. *saavat* = Citativo de *saama*).\n\n#### Diálogo contextualizado\n* **Martin:** Ma kuulsin, et andmeserver olevat (Citativo) katki. Kas see vastab tõele? (Escuché que el servidor de datos supuestamente está roto. ¿Es eso verdad?)\n* **Laura:** Jah, Jüri väitvat (Citativo), et võrguühendus jooksvat (Citativo) pidevalt kokku. (Sí, Jüri afirma que la conexión de red supuestamente se cae constantemente.)\n* **Martin:** Kas meie varukoopiad olevat (Citativo) siis turvalises kohas? (¿Dicen entonces que nuestras copias de seguridad están en un lugar seguro?)\n* **Laura:** Tema sõnul olevat kõik failid pilves salvestatud. (Según sus palabras, supuestamente todos los archivos están guardados en la nube.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "kvotatiiv",
+        "traduccion": "modo citativo",
+        "nota_fonetica": "[kvotatiiv]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "väitma",
+        "traduccion": "afirmar / sostener",
+        "nota_fonetica": "[väitma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kuuldus",
+        "traduccion": "rumor / reporte no confirmado",
+        "nota_fonetica": "[kuuldus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kuulma",
+        "traduccion": "oír / escuchar",
+        "nota_fonetica": "[kuulma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "olevat",
+        "traduccion": "dicen que es/está - citativo de *olema*",
+        "nota_fonetica": "[olevat]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Modo citativo (kvotatiiv): -vat, discurso referido indirecto",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "kvotatiiv",
+            "kvotatiiv",
+            "modo citativo"
+          ],
+          [
+            "väitma",
+            "väitma / väita",
+            "afirmar / sostener"
+          ],
+          [
+            "kuuldus",
+            "kuuldus",
+            "rumor / reporte no confirmado"
+          ],
+          [
+            "kuulma",
+            "kuulma / kuulda",
+            "oír / escuchar"
+          ],
+          [
+            "olevat",
+            "olevat",
+            "dicen que es/está - citativo de *olema*"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "kvotatiiv",
+      "traduccion": "modo citativo",
+      "pronunciacion_ipa": "[kvotatiiv]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kvotatiiv",
+        "genitivo": "kvotatiiv",
+        "partitivo": "kvotatiiv"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "väitma",
+      "traduccion": "afirmar / sostener",
+      "pronunciacion_ipa": "[väitma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "väitma / väita",
+        "genitivo": "väitma / väita",
+        "partitivo": "väitma / väita"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kuuldus",
+      "traduccion": "rumor / reporte no confirmado",
+      "pronunciacion_ipa": "[kuuldus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kuuldus",
+        "genitivo": "kuuldusel",
+        "partitivo": "kuuldust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kuulma",
+      "traduccion": "oír / escuchar",
+      "pronunciacion_ipa": "[kuulma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "kuulma / kuulda",
+        "genitivo": "kuulma / kuulda",
+        "partitivo": "kuulma / kuulda"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "olevat",
+      "traduccion": "dicen que es/está - citativo de *olema*",
+      "pronunciacion_ipa": "[olevat]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "olevat",
+        "genitivo": "olevat",
+        "partitivo": "olevat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la opción que traduzca de forma correcta el reporte indirecto: \"Dicen que ellos escriben código\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Nad kirjutavad koodi.* (hecho directo)"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! El sufijo -vat indica que la información se reporta de terceros y es invariable\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el citativo del verbo *olema* (*olevat*) para completar: \"Dicen que el teclado está roto\".",
+      "pregunta": "Frase: `Klaviatuur ____________ katki.`",
+      "respuesta_correcta": "olevat",
+      "feedback": "Entrada esperada: `olevat`. Feedback: *\"¡Correcto! 'olevat' representa la forma citativa de olema para reportar estados no confirmados\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une la forma verbal con el nivel de testigo que expresa en el mensaje.",
+      "pregunta": "- `kood töötab` -> `Testigo directo (Hecho verificado / Directo)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las cabeceras de testigo verbal en estonio\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "kvotatiiv [[kvotatiiv]]",
+      "väitma [[väitma]]",
+      "kuuldus [[kuuldus]]",
+      "kuulma [[kuulma]]",
+      "olevat [[olevat]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

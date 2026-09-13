@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L077",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Números ordinales avanzados y fechas",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Números ordinales avanzados y fechas"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nLos números ordinales se utilizan para indicar el orden, la jerarquía o la secuencia cronológica de los elementos en un conjunto.\n\nEn informática, equivalen directamente a los **índices de matrices o numeración de versiones de software (Array Indices / Version Keys)**: definen el índice exacto de un elemento dentro de una colección o cola de peticiones (`index = 0` -> `esimene`).\n\n**1. Formación de los Ordinales Básicos:**\nLos tres primeros números ordinales tienen raíces irregulares que deben memorizarse:\n- *üks* (1) -> **esimene** (primero) -> Gen: *esimese* -> Part: *esimest*\n- *kaks* (2) -> **teine** (segundo) -> Gen: *teise* -> Part: *teist*\n- *kolm* (3) -> **kolmas** (tercero) -> Gen: **`kolmanda`** -> Part: *kolmandat*\n\nA partir del 4, los ordinales se construyen añadiendo el sufijo **`-das`** (o `-es` según el número) a la raíz de Genitivo del número cardinal correspondiente:\n- *neli* (4 -> Gen: *nelja*) -> **neljas** (cuarto) -> Gen: **`neljanda`**\n- *viis* (5 -> Gen: *viie*) -> **viies** (quinto) -> Gen: **`viienda`**\n- *kümme* (10 -> Gen: *kümne*) -> **kümnes** (décimo) -> Gen: **`kümnenda`**\n\n**2. Lectura y Escritura de Fechas:**\nPara formular una fecha del tipo *\"el 5 de julio\"*, el estonio emplea la siguiente estructura: **Número Ordinal en caso Adesivo (`-l`) + Mes en caso Genitivo** (o Adesivo también para concordar):\n- el 5 de julio -> **viiendal juulil** (*viiendal* = Adesivo de *viies*, *juulil* = Adesivo de *juuli* / mes de julio).\n- En la escritura técnica se representa con un punto después del número: **5. juuli** (el punto indica que se lee como número ordinal).\n\n```\nOrdinal en Adesivo + Mes en Adesivo ──► viies + juuli  =  viiendal juulil\n  (Coordenada de día)   (Coordenada de mes)\n```\n\n#### Vocabulario nuevo\n- **järgarv** (número ordinal): *järgarv, järgarvu, järgarvu* (pronunciación: [yærk-arf])\n- **kuupäev** (fecha): *kuupäev, kuupäeva, kuupäeva* (pronunciación: [kuː-pæev])\n- **esimene** (primero): *esimene, esimese, esimest* (pronunciación: [e-si-me-ne])\n- **teine** (segundo): *teine, teise, teist* (pronunciación: [tei-ne])\n- **kolmas** (tercero): *kolmas, kolmanda, kolmandat* (pronunciación: [kol-mas])\n\n#### Ejemplos\n1. **Meie uus IT projekt algab esimesel septembril.** (Nuestro nuevo proyecto de TI comienza el primero de septiembre. *esimesel septembril* = Ambos en Adesivo).\n2. **See on juba meie teine koosolek täna pärastlõunal.** (Esta ya es nuestra segunda reunión hoy por la tarde. *teine* = Ordinal concordado).\n3. **Andmebaasi kolmas viga oli süsteemile kõige kriitilisem.** (El tercer error de la base de datos era el más crítico para el sistema.)\n4. **Meie töölaud asub selle kontori viiendas ruumis.** (Nuestra mesa de trabajo se encuentra en la quinta habitación de esta oficina. *viiendas* = Inesivo de *viies*).\n5. **Mis kuupäev täna on? Täna on viies juuli.** (¿Qué fecha es hoy? Hoy es cinco de julio. *viies juuli* = Nominativos).\n6. **Süsteemi audit toimub kahekümnendal detsembril.** (La auditoría del sistema se celebrará el veinte de diciembre. *kahekümnendal* = Adesivo de *kahekümnes*).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, mis kuupäeval (Adesivo) uus arendaja meie tiimiga liitub? (Laura, ¿en qué fecha se une el desarrollador nuevo a nuestro equipo?)\n* **Laura:** Ta alustab tööd esimesel (Adesivo) oktoobril. (Empieza a trabajar el primero de octubre.)\n* **Martin:** Kas see on tema esimene (primer) tööpäev Eestis? (¿Es este su primer día de trabajo en Estonia?)\n* **Laura:** Jah, see on tema esimene päev meie arendusmeeskonnas ja Tallinna kontoris. (Sí, es su primer día en nuestro equipo de desarrollo y en la oficina de Tallin.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "järgarv",
+        "traduccion": "número ordinal",
+        "nota_fonetica": "[järgarv]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kuupäev",
+        "traduccion": "fecha",
+        "nota_fonetica": "[kuupäev]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "esimene",
+        "traduccion": "primero",
+        "nota_fonetica": "[esimene]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "teine",
+        "traduccion": "segundo",
+        "nota_fonetica": "[teine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kolmas",
+        "traduccion": "tercero",
+        "nota_fonetica": "[kolmas]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Números ordinales avanzados y fechas",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "järgarv",
+            "järgarv",
+            "número ordinal"
+          ],
+          [
+            "kuupäev",
+            "kuupäev",
+            "fecha"
+          ],
+          [
+            "esimene",
+            "esimene",
+            "primero"
+          ],
+          [
+            "teine",
+            "teine",
+            "segundo"
+          ],
+          [
+            "kolmas",
+            "kolmas",
+            "tercero"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "järgarv",
+      "traduccion": "número ordinal",
+      "pronunciacion_ipa": "[järgarv]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "järgarv",
+        "genitivo": "järgarvu",
+        "partitivo": "järgarvu"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kuupäev",
+      "traduccion": "fecha",
+      "pronunciacion_ipa": "[kuupäev]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kuupäev",
+        "genitivo": "kuupäeva",
+        "partitivo": "kuupäeva"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "esimene",
+      "traduccion": "primero",
+      "pronunciacion_ipa": "[esimene]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "esimene",
+        "genitivo": "esimese",
+        "partitivo": "esimest"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "teine",
+      "traduccion": "segundo",
+      "pronunciacion_ipa": "[teine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "teine",
+        "genitivo": "teise",
+        "partitivo": "teist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kolmas",
+      "traduccion": "tercero",
+      "pronunciacion_ipa": "[kolmas]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kolmas",
+        "genitivo": "kolmanda",
+        "partitivo": "kolmandat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el número ordinal correcto para completar: \"Esta es la tercera versión\".",
+      "pregunta": "Frase: `See on juba tarkvara ________ versioon.` Opciones: `kolm`, `kolmas`, `kolmandal`.",
+      "opciones": [
+        "kolm",
+        "kolmas",
+        "kolmandal."
+      ],
+      "respuesta_correcta": "kolmas",
+      "feedback": "Opción `kolmas` es correcta. Feedback: *\"¡Excelente! El ordinal nominativo para concordar con 'versioon' es 'kolmas'\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el ordinal \"teine\" en caso Adesivo (*teisel*) para indicar: \"El dos de noviembre\". (noviembre: *novembril*).",
+      "pregunta": "Frase: `Sprint lõppeb ____________ novembril.`",
+      "respuesta_correcta": "teisel",
+      "feedback": "Entrada esperada: `teisel`. Feedback: *\"¡Perfecto! 'teisel novembril' expresa de forma correcta la coordenada del día en Adesivo\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el número cardinal en estonio con su correspondiente ordinal en caso Genitivo.",
+      "pregunta": "- `üks (1)` -> `esimese (del primero)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las raíces de declinación de los números ordinales\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "järgarv [[järgarv]]",
+      "kuupäev [[kuupäev]]",
+      "esimene [[esimene]]",
+      "teine [[teine]]",
+      "kolmas [[kolmas]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

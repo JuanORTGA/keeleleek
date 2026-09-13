@@ -1,0 +1,83 @@
+{
+  "file": "EXAM_MOD_3.json",
+  "id_examen": "EXAM_MOD_3",
+  "nivel": "B1",
+  "modulo": "Sistema Verbal",
+  "puntuacion_minima_aprobar": 80,
+  "tiempo_estimado": "15 minutos",
+  "lecciones_incluidas": [
+    "L033",
+    "L034",
+    "L035",
+    "L036",
+    "L037",
+    "L038",
+    "L039",
+    "L040",
+    "L041",
+    "L042",
+    "L043",
+    "L044",
+    "L045",
+    "L046"
+  ],
+  "preguntas": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la conjugación correcta en presente:",
+      "pregunta": "Como se conjuga el verbo tegema (hacer) en primera persona singular del presente?",
+      "opciones": [
+        "teen",
+        "teeb",
+        "teeme",
+        "teed"
+      ],
+      "respuesta_correcta": "teen",
+      "feedback": "Teen = yo hago. La 1a persona singular de tegema es irregular: teen."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Es verdadera esta afirmación sobre el lihtminevik (pasado simple)?",
+      "pregunta": "El pasado simple en estonio se forma añadiendo el sufijo -si- al radical del verbo.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Correcto. Ej: kirjuta + si + n = kirjutasin (yo escribí)."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige la frase en taisminevik (pasado compuesto) correcta:",
+      "pregunta": "Cual de estas frases usa el taisminevik correctamente?",
+      "opciones": [
+        "Ma olen kirjutanud",
+        "Ma kirjutasin",
+        "Ma kirjutan",
+        "Ma kirjutan homme"
+      ],
+      "respuesta_correcta": "Ma olen kirjutanud",
+      "feedback": "El taisminevik usa olema + participio en -nud: olen kirjutanud = he escrito."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la partícula negativa correcta del verbo:",
+      "pregunta": "La negación de Ma toottan (Yo trabajo) es: Ma ________ toota.",
+      "respuesta_correcta": "ei",
+      "feedback": "Ei es la partícula negativa en estonio. El verbo toma su forma negativa sin la terminación -n."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la forma imperativa singular correcta:",
+      "pregunta": "Cual es la forma imperativa para tu del verbo kirjutama (escribir)?",
+      "opciones": [
+        "kirjuta",
+        "kirjutage",
+        "kirjutame",
+        "kirjutasin"
+      ],
+      "respuesta_correcta": "kirjuta",
+      "feedback": "El imperativo singular de kirjutama es kirjuta. Para plural/formal: kirjutage."
+    }
+  ]
+}

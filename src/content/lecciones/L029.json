@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L029",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Repaso de casos III: dictados y traducción",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Repaso de casos III: dictados y traducción"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn el desarrollo de software, la tarea de **analizar e interpretar logs de red (Log Parsing / Logging)** consiste en tomar cadenas de caracteres sin procesar (raw strings), estructurarlas y traducirlas a un formato legible con semántica clara. \n\nEl dictado escrito y la traducción actúan exactamente como este parser auditivo y semántico en nuestro cerebro: entrenan la capacidad de decodificar sonidos estonios rápidos y traducirlos a relaciones lógicas precisas.\n\nA la hora de realizar traducciones y transcripciones en estonio, ten siempre presentes estas dos directrices fundamentales:\n\n1. **No traduzcas preposiciones de forma literal:** La preposición en español *\"con\"* no siempre se mapea con el caso comitativo `-ga`. Por ejemplo, *\"estoy conectado a la red\"* requiere el caso alativo (`võrgule`) o el comitativo según la jerga, pero *\"hablo con mi amigo\"* es comitativo (*sõbraga*). Siempre debes analizar el verbo y su régimen de caso correspondiente.\n2. **Presta atención a las consonantes dobles:** Al transcribir un dictado, la diferencia entre una consonante simple y una doble define el grado de la palabra (Fuerte vs Débil) y puede cambiar por completo el caso y el significado.\n   - *koti* (del saco / bolsa - Genitivo débil)\n   - *kotti* (hacia el saco / bolsa - Ilativo fuerte)\n\n#### Vocabulario nuevo\n- **diktaat** (dictado): *diktaat, diktaadi, diktaati* (pronunciación: [dik-tɑːt])\n- **tõlkimine** (traducción): *tõlkimine, tõlkimise, tõlkimist* (pronunciación: [tel-ki-mi-ne])\n- **kuulamine** (comprensión auditiva): *kuulamine, kuulamise, kuulamist* (pronunciación: [kuː-lɑ-mi-ne])\n- **tekst** (texto): *tekst, teksti, teksti* (pronunciación: [tekst])\n- **viga** (error / fallo): *viga, vea, viga* (pronunciación: [vi-ga])\n\n#### Ejemplos\n1. **Kirjuta see harjutus diktaadi järgi.** (Escribe este ejercicio según el dictado.)\n2. **Tõlkimine hispaania keelest eesti keelde võtab aega.** (Traducir del español al estonio toma tiempo.)\n3. **Kuulamine aitab parandada hääldust.** (Escuchar ayuda a mejorar la pronunciación.)\n4. **Selles tõlkes on üks väike viga.** (En esta traducción hay un pequeño error. *tõlkes* = Inesivo de *tõlge*).\n5. **Me peame selle teksti arvutisse kirjutama.** (Debemos escribir este texto en el ordenador.)\n6. **Loe laused ette ja kontrolli vigu.** (Lee las oraciones en voz alta y comprueba los errores.)\n\n#### Diálogo contextualizado\n* **Jaan:** Kas sa teed täna eesti keele diktaati (Partitivo)? (¿Estás haciendo hoy el dictado de estonio?)\n* **Mari:** Jah, see kuulamine on üsna raske, sest mõned sõnad kõlavad sarnaselt. (Sí, esta audición es bastante difícil porque algunas palabras suenan similar.)\n* **Jaan:** Kas tõlkimine on juba valmis? (¿Ya está lista la traducción?)\n* **Mari:** Peaaegu, mul on vaja veel kaks lauset tõlkida. (Casi, necesito traducir dos frases más.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "diktaat",
+        "traduccion": "dictado",
+        "nota_fonetica": "[diktaat]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tõlkimine",
+        "traduccion": "traducción",
+        "nota_fonetica": "[tõlkimine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kuulamine",
+        "traduccion": "comprensión auditiva",
+        "nota_fonetica": "[kuulamine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tekst",
+        "traduccion": "texto",
+        "nota_fonetica": "[tekst]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "viga",
+        "traduccion": "error / fallo",
+        "nota_fonetica": "[viga]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Repaso de casos III: dictados y traducción",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "diktaat",
+            "diktaat",
+            "dictado"
+          ],
+          [
+            "tõlkimine",
+            "tõlkimine",
+            "traducción"
+          ],
+          [
+            "kuulamine",
+            "kuulamine",
+            "comprensión auditiva"
+          ],
+          [
+            "tekst",
+            "tekst",
+            "texto"
+          ],
+          [
+            "viga",
+            "viga",
+            "error / fallo"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "diktaat",
+      "traduccion": "dictado",
+      "pronunciacion_ipa": "[diktaat]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "diktaat",
+        "genitivo": "diktaadi",
+        "partitivo": "diktaati"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tõlkimine",
+      "traduccion": "traducción",
+      "pronunciacion_ipa": "[tõlkimine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tõlkimine",
+        "genitivo": "tõlkimise",
+        "partitivo": "tõlkimist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kuulamine",
+      "traduccion": "comprensión auditiva",
+      "pronunciacion_ipa": "[kuulamine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kuulamine",
+        "genitivo": "kuulamise",
+        "partitivo": "kuulamist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tekst",
+      "traduccion": "texto",
+      "pronunciacion_ipa": "[tekst]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tekst",
+        "genitivo": "teksti",
+        "partitivo": "teksti"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "viga",
+      "traduccion": "error / fallo",
+      "pronunciacion_ipa": "[viga]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "viga",
+        "genitivo": "vea",
+        "partitivo": "viga"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escucha el audio y escribe la oración que escuchas prestando atención a las dobles consonantes.",
+      "pregunta": "Audio que reproduce: `Pane failid kotti.` (Pon los archivos en la bolsa).",
+      "respuesta_correcta": "Pane failid kotti.",
+      "feedback": "Entrada esperada: `Pane failid kotti.` Feedback: *\"¡Excelente oído! Has escrito correctamente 'kotti' en caso ilativo fuerte\"*."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la traducción correcta al estonio para la frase: *\"Trabajamos con los nuevos dispositivos\"*. (dispositivo nuevo: *uus seade*, Gen. pl: *uute seadmete*).",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Me töötame uutes seadmetes.*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Perfecto! El comitativo plural se forma con -tega, y el adjetivo 'uute' se mantiene en Genitivo plural\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Conecta la frase en español con su traducción correspondiente en estonio.",
+      "pregunta": "- *En el ordenador* -> `arvutis` (Inesivo)",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado el mapeo sintáctico\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "diktaat [[diktaat]]",
+      "tõlkimine [[tõlkimine]]",
+      "kuulamine [[kuulamine]]",
+      "tekst [[tekst]]",
+      "viga [[viga]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

@@ -1,0 +1,239 @@
+{
+  "id_leccion": "L025",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Declinación de adjetivos: concordancia en caso y número",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Declinación de adjetivos: concordancia en caso y número"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn estonio, por regla general, los adjetivos **concuerdan (ühilduma)** en caso y número con el sustantivo al que acompañan. Si el sustantivo cambia su estado (por ejemplo, pasa a ser un objeto indirecto en Alativo plural), el adjetivo que lo califica debe sufrir **exactamente la misma mutación**.\n\nEn términos informáticos, esto funciona como un **enlace bidireccional de datos (Two-way Data Binding)** o una propagación en cascada: si la propiedad del objeto principal (sustantivo) muta de caso, esta mutación se propaga de manera automática y obligatoria al atributo asociado (adjetivo).\n\n*Ejemplo de declinación paralela en singular:*\n- Nominativo: *uus maja* (casa nueva)\n- Genitivo: *uue maja* (de la casa nueva)\n- Inesivo: *uues majas* (en la casa nueva)\n\n*Ejemplo de declinación paralela en plural:*\n- Nominativo plural: *uued majad* (casas nuevas)\n- Genitivo plural: *uute majade* (de las casas nuevas)\n- Inesivo plural: *uutes majades* (en las casas nuevas)\n\n**Las Cuatro Excepciones de Caso (Terminativo, Esivo, Abesivo, Comitativo):**\nPara simplificar la fonética y evitar una repetición excesiva de sufijos pesados al final de la frase, los adjetivos **no toman las terminaciones** de los últimos cuatro casos circunstanciales (`-ni`, `-na`, `-ta`, `-ga`). En su lugar, el adjetivo se queda estancado en **Genitivo** (singular o plural) y únicamente el sustantivo final porta el sufijo.\n\n*Ejemplo del Comitativo singular:*\n- Genitivo adjetivo (*suure*) + Comitativo sustantivo (*majaga*) = **suure majaga** (con la casa grande). *¡Nunca digas \"suurega majaga\"!*\n\n*Ejemplo del Comitativo plural:*\n- Genitivo plural adjetivo (*uute*) + Comitativo plural sustantivo (*programmidega*) = **uute programmidega** (con programas nuevos).\n\n#### Vocabulario nuevo\n- **omadussõna** (adjetivo): *omadussõna, omadussõna, omadussõna* (pronunciación: [o-ma-dus-se-na])\n- **ühildumine** (concordancia): *ühildumine, ühildumise, ühildumist* (pronunciación: [y-hil-du-mi-ne])\n- **suur** (grande): *suur, suure, suurt* (pronunciación: [suːr])\n- **väike** (pequeño): *väike, väikse, väikest* (pronunciación: [væi-ke])\n- **uus** (nuevo): *uus, uue, uut* (pronunciación: [uːs])\n- **ilus** (hermoso / bonito): *ilus, ilusa, ilusat* (pronunciación: [i-lus])\n\n#### Ejemplos\n1. **Ma elan suures linnas.** (Vivo en una ciudad grande. *suures linnas* = Inesivo singular concordado).\n2. **Me töötame uute disainidega.** (Trabajamos con diseños nuevos. *uute* = Gen. pl, *disainidega* = Comitativo pl. *¡Excepción!*).\n3. **Ta leidis lahenduse kiireks arenduseks.** (Encontró la solución para un desarrollo rápido. *kiireks* = Translativo sg. concordado).\n4. **Süsteem ei tööta vanade seadmeteta.** (El sistema no funciona sin los dispositivos viejos. *vanade* = Gen. pl, *seadmeteta* = Abesivo pl. *¡Excepción!*).\n5. **Õpilased tulevad uuest koolist.** (Los estudiantes vienen de la escuela nueva. *uuest koolist* = Elativo sg. concordado).\n6. **Ta töötab firmas hea spetsialistina.** (Trabaja en la empresa como buen especialista. *hea* = Gen. sg, *spetsialistina* = Esivo sg. *¡Excepción!*).\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa kirjutad koodi sellele uuele veebilehele (Alativo)? (¿Estás escribiendo código para esta página web nueva?)\n* **Laura:** Jah, uuele lehele (Alativo) on vaja väga ilusat disaini (Partitivo). (Sí, para la página nueva se necesita un diseño muy hermoso.)\n* **Martin:** Kas sa oled rahul uute kolleegidega (Comitativo pl.)? (¿Estás satisfecha con los nuevos colegas?)\n* **Laura:** Jah, nad on suurepäraste inimestega sarnased. (Sí, son similares a personas excelentes.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "omadussõna",
+        "traduccion": "adjetivo",
+        "nota_fonetica": "[omadussõna]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "ühildumine",
+        "traduccion": "concordancia",
+        "nota_fonetica": "[ühildumine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "suur",
+        "traduccion": "grande",
+        "nota_fonetica": "[suur]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "väike",
+        "traduccion": "pequeño",
+        "nota_fonetica": "[väike]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "uus",
+        "traduccion": "nuevo",
+        "nota_fonetica": "[uus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "ilus",
+        "traduccion": "hermoso / bonito",
+        "nota_fonetica": "[ilus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Declinación de adjetivos: concordancia en caso y número",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "omadussõna",
+            "omadussõna",
+            "adjetivo"
+          ],
+          [
+            "ühildumine",
+            "ühildumine",
+            "concordancia"
+          ],
+          [
+            "suur",
+            "suur",
+            "grande"
+          ],
+          [
+            "väike",
+            "väike",
+            "pequeño"
+          ],
+          [
+            "uus",
+            "uus",
+            "nuevo"
+          ],
+          [
+            "ilus",
+            "ilus",
+            "hermoso / bonito"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "omadussõna",
+      "traduccion": "adjetivo",
+      "pronunciacion_ipa": "[omadussõna]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "omadussõna",
+        "genitivo": "omadussõna",
+        "partitivo": "omadussõna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "ühildumine",
+      "traduccion": "concordancia",
+      "pronunciacion_ipa": "[ühildumine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "ühildumine",
+        "genitivo": "ühildumise",
+        "partitivo": "ühildumist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "suur",
+      "traduccion": "grande",
+      "pronunciacion_ipa": "[suur]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "suur",
+        "genitivo": "suure",
+        "partitivo": "suurt"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "väike",
+      "traduccion": "pequeño",
+      "pronunciacion_ipa": "[väike]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "väike",
+        "genitivo": "väikse",
+        "partitivo": "väikest"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "uus",
+      "traduccion": "nuevo",
+      "pronunciacion_ipa": "[uus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "uus",
+        "genitivo": "uue",
+        "partitivo": "uut"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "ilus",
+      "traduccion": "hermoso / bonito",
+      "pronunciacion_ipa": "[ilus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "ilus",
+        "genitivo": "ilusa",
+        "partitivo": "ilusat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Completa la frase: \"Trabajamos en una oficina nueva\". (oficina: *kontor*, Inesivo: *kontoris*, nuevo: *uus*, Inesivo: *uues*).",
+      "pregunta": "Frase: `Me töötame ________ kontoris.` Opciones: `uue`, `uues`, `uuest`.",
+      "opciones": [
+        "uue",
+        "uues",
+        "uuest."
+      ],
+      "respuesta_correcta": "uues",
+      "feedback": "Opción `uues` es correcta: *\"¡Correcto! El adjetivo debe concordar en caso Inesivo (-s) con el sustantivo kontoris\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el adjetivo \"nuevo\" en la forma correcta para completar: \"Escribo con el teclado nuevo\". (teclado: *klaviatuuriga*, nuevo: *uus*, Genitivo: *uue*).",
+      "pregunta": "Frase: `Ma kirjutan ____________ klaviatuuriga.`",
+      "respuesta_correcta": "uue",
+      "feedback": "Entrada esperada: `uue`. Feedback: *\"¡Excelente! Como es el caso comitativo, el adjetivo se mantiene en Genitivo ('uue')\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el adjetivo declinado con su correspondiente sustantivo en plural.",
+      "pregunta": "- `uutes` (inesivo pl.) -> `seadmetes` (inesivo pl.)",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las reglas de propagación de casos y sus excepciones\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "omadussõna [[omadussõna]]",
+      "ühildumine [[ühildumine]]",
+      "suur [[suur]]",
+      "väike [[väike]]",
+      "uus [[uus]]",
+      "ilus [[ilus]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

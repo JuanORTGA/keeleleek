@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L089",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Vocabulario técnico: desarrollo de software y lenguajes",
+  "objetivos": [
+    "Dominar el léxico especializado en desarrollo de software, compilación, depuración y lenguajes de programación en estonio."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEl desarrollo de software profesional exige precisión terminológica. En Estonia, pionera global en gobernanza digital y tecnologías de la información, el sector tecnológico utiliza términos específicos muy consolidados para cada concepto de programación, los cuales conviven en el día a día junto a los anglicismos técnicos adaptados a la fonética báltica.\n\nEn informática, este vocabulario técnico avanzado actúa como **las palabras reservadas o palabras clave de un lenguaje (Keywords / Reserved Words / Built-in Types)**: definen las sentencias lógicas y los tipos de datos exactos que el compilador procesará en tiempo de ejecución.\n\nAnalizaremos la morfología y el régimen de casos de los cinco términos de desarrollo más importantes:\n\n1. **tarkvara** (software): *tarkvara, tarkvara, tarkvara* (invariable en los tres casos básicos).\n   - *Kasutame uut **tarkvara**.* (Usamos software nuevo - Partitivo).\n2. **lähtekood** (código fuente): *lähtekood, lähtekoodi, lähtekoodi* (declinación temática en `-i`).\n   - *Ma salvestan **lähtekoodi**.* (Guardo el código fuente - Partitivo).\n3. **silumine** (depuración / debugging): *silumine, silumise, silumist* (sufijo `-mine` de proceso).\n   - *Koodi **silumine** võtab aega.* (La depuración del código toma tiempo - Nominativo).\n4. **kompilaator** (compilador): *kompilaator, kompilaatori, kompilaatorit*.\n   - *Kompilaator otsib vigu.* (El compilador busca errores).\n5. **muutuja** (variable): *muutuja, muutuja, muutujat* (sufijo `-ja` de agente).\n   - *Deklareerin uue **muutuja**.* (Declaro una variable nueva - Genitivo total).\n\n```\n   Cardinals:   [ lähtekood ] (Nominativo)  ──►  [ lähtekoodi ] (Genitivo)\n   Uso en TI:   \"Lähtekoodi silumine on vajalik\" (La depuración del código fuente es necesaria)\n```\n\n#### Vocabulario nuevo\n- **tarkvaraarendus** (desarrollo de software): *tarkvaraarendus, tarkvaraarenduse, tarkvaraarendust* (pronunciación: [tark-va-ra-a-ren-dus])\n- **silumine** (depuración / debugging): *silumine, silumise, silumist* (pronunciación: [si-lu-mi-ne])\n- **lähtekood** (código fuente): *lähtekood, lähtekoodi, lähtekoodi* (pronunciación: [læh-te-koːt])\n- **kompilaator** (compilador): *kompilaator, kompilaatori, kompilaatorit* (pronunciación: [kom-pi-lɑː-tor])\n- **muutujad** (variables): *muutuja* (Nom. pl: *muutujad*) (pronunciación: [muː-tu-yat])\n\n#### Ejemplos\n1. **Meie meeskond tegeleb iga päev keerulise tarkvaraarendusega.** (Nuestro equipo se dedica al desarrollo de software complejo todos los días. *tarkvaraarendusega* = Comitativo).\n2. **Uue programmi lähtekoodi silumine võtab tavaliselt palju aega.** (La depuración del código fuente del nuevo programa toma usualmente mucho tiempo. *lähtekoodi* = Genitivo).\n3. **Kompilaator leidis koodi ridadest mitu kriitilist viga.** (El compilador encontró varios errores críticos en las líneas del código. *kompilaator* = Sujeto).\n4. **Kas sa oled juba kõik uued muutujad koodis deklareerinud?** (¿Has declarado ya todas las variables nuevas en el código?)\n5. **Me peame kirjutama uue funktsiooni uude faili.** (Tenemos que escribir una función nueva en el archivo nuevo. *funktsiooni* = Genitivo total).\n6. **Raporti lähtekood on salvestatud meie Tallinna pilveserveris.** (El código fuente del reporte está guardado en nuestro servidor en la nube de Tallin.)\n\n#### Diálogo contextualizado\n* **Martin:** Jüri, kuidas edeneb meie uue tarkvara lähtekoodi (código fuente) kirjutamine? (Jüri, how is the writing of our new software's source code progressing?)\n* **Jüri:** Lähtekood on valmis ja salvestatud, aga praegu tegeleme me koodi silumisega (depuración). (The source code is ready and saved, but currently we are working on debugging the code.)\n* **Martin:** Kas kompilaator (compilador) näitab veel uusi vigu meie ridadel? (Does the compiler show new errors on our lines still?)\n* **Jüri:** Ei, kõik muutujad (variables) ja funktsioonid on parandatud ja töötavad hästi. (No, all variables and functions are corrected and work well.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "tarkvaraarendus",
+        "traduccion": "desarrollo de software",
+        "nota_fonetica": "[tarkvaraarendus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "silumine",
+        "traduccion": "depuración / debugging",
+        "nota_fonetica": "[silumine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "lähtekood",
+        "traduccion": "código fuente",
+        "nota_fonetica": "[lähtekood]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kompilaator",
+        "traduccion": "compilador",
+        "nota_fonetica": "[kompilaator]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "muutujad",
+        "traduccion": "variables",
+        "nota_fonetica": "[muutujad]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Vocabulario técnico: desarrollo de software y lenguajes",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "tarkvaraarendus",
+            "tarkvaraarendus",
+            "desarrollo de software"
+          ],
+          [
+            "silumine",
+            "silumine",
+            "depuración / debugging"
+          ],
+          [
+            "lähtekood",
+            "lähtekood",
+            "código fuente"
+          ],
+          [
+            "kompilaator",
+            "kompilaator",
+            "compilador"
+          ],
+          [
+            "muutujad",
+            "muutuja",
+            "variables"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "tarkvaraarendus",
+      "traduccion": "desarrollo de software",
+      "pronunciacion_ipa": "[tarkvaraarendus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tarkvaraarendus",
+        "genitivo": "tarkvaraarenduse",
+        "partitivo": "tarkvaraarendust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "silumine",
+      "traduccion": "depuración / debugging",
+      "pronunciacion_ipa": "[silumine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "silumine",
+        "genitivo": "silumise",
+        "partitivo": "silumist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "lähtekood",
+      "traduccion": "código fuente",
+      "pronunciacion_ipa": "[lähtekood]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lähtekood",
+        "genitivo": "lähtekoodi",
+        "partitivo": "lähtekoodi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kompilaator",
+      "traduccion": "compilador",
+      "pronunciacion_ipa": "[kompilaator]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kompilaator",
+        "genitivo": "kompilaatori",
+        "partitivo": "kompilaatorit"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "muutujad",
+      "traduccion": "variables",
+      "pronunciacion_ipa": "[muutujad]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "muutuja",
+        "genitivo": "muutuja",
+        "partitivo": "muutuja"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el término correcto para \"código fuente\" en la frase: \"Revisamos el código fuente\".",
+      "pregunta": "Frase: `Me vaatame ________ üle.` Opciones: `lähtekood`, `lähtekoodi`, `lähtekoodist`.",
+      "opciones": [
+        "lähtekood",
+        "lähtekoodi",
+        "lähtekoodist."
+      ],
+      "respuesta_correcta": "lähtekoodi",
+      "feedback": "Opción `lähtekoodi` es correcta. Feedback: *\"¡Excelente! El objeto directo del verbo compuesto 'üle vaatama' exige caso Genitivo ('lähtekoodi') para indicar totalidad\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el término \"depuración\" (*silumine*) en Nominativo para completar: \"La depuración es obligatoria\".",
+      "pregunta": "Frase: `Koodi ____________ on kohustuslik.`",
+      "respuesta_correcta": "silumine",
+      "feedback": "Entrada esperada: `silumine`. Feedback: *\"¡Correcto! El sustantivo derivado 'silumine' indica el proceso de depurar errores\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el término técnico en estonio con su respectiva función semántica en el desarrollo.",
+      "pregunta": "- `muutuja` -> `Elemento que almacena datos (Variable)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas las palabras reservadas de la programación en estonio C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "tarkvaraarendus [[tarkvaraarendus]]",
+      "silumine [[silumine]]",
+      "lähtekood [[lähtekood]]",
+      "kompilaator [[kompilaator]]",
+      "muutujad [[muutujad]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

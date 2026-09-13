@@ -1,0 +1,214 @@
+{
+  "id_leccion": "L090",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Vocabulario técnico: bases de datos y SQL",
+  "objetivos": [
+    "Dominar el vocabulario técnico de bases de datos, consultas SQL, índices, tablas y registros en estonio.",
+    "Redactar consultas técnicas e informes de rendimiento de bases de datos de nivel profesional."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nLa persistencia de datos y el diseño relacional son el núcleo de cualquier aplicación. En estonio, los conceptos de base de datos, tablas, índices y registros poseen traducciones muy precisas que son utilizadas diariamente por los administradores de sistemas y desarrolladores (*andmebaasi administraatorid*).\n\nEn términos de arquitectura de software, este vocabulario técnico funciona como **la definición del esquema de la base de datos (Database Schema / DDL / Entity relations)**: define las entidades, las tablas y las relaciones físicas y lógicas que darán soporte a la persistencia del sistema.\n\nAnalizaremos la morfología y el régimen de casos de los cinco términos clave de bases de datos:\n\n1. **andmebaas** (base de datos): *andmebaas, andmebaasi, andmebaasi* (declinación temática en `-i`).\n   - *Me loome uue **andmebaasi**.* (Creamos una base de datos nueva - Genitivo).\n2. **tabel** (tabla): *tabel, tabeli, tabelit* (gradación consonántica por pérdida de *l*? No: *tabel*, Gen: *tabeli*, Part: *tabelit*).\n   - *Kustutan selle **tabeli**.* (Borro esta tabla - Genitivo total).\n3. **päring** (consulta / query): *päring, päringu, päringut* (declinación temática en `-u`).\n   - *SQL-**päring** töötab hästi.* (La consulta SQL funciona bien - Nominativo).\n4. **indeks** (índice): *indeks, indeksi, indeksit*.\n   - *Loon uue **indeksi**.* (Creo un índice nuevo - Genitivo total).\n5. **kirje** (registro / fila / row): *kirje, kirje, kirjet* (raíz invariable en Nominativo y Genitivo).\n   - *Tabel sisaldab palju **kirjeid**.* (La tabla contiene muchos registros - Partitivo plural).\n\n```\n   Cardinals:   [ andmebaas ] (Nominativo)  ──►  [ andmebaasi ] (Genitivo)\n   Uso en TI:   \"SQL-päring tehakse andmebaasi\" (La consulta SQL se realiza a la base de datos)\n```\n\n#### Vocabulario nuevo\n- **relatsiooniline andmebaas** (base de datos relacional): *relatsiooniline andmebaas* (pronunciación: [re-lat-si-oː-ni-li-ne and-me-bɑːs])\n- **päring** (consulta / query): *päring, päringu, päringut* (pronunciación: [pæ-rink])\n- **indeks** (índice): *indeks, indeksi, indeksit* (pronunciación: [in-teks])\n- **tabel** (tabla): *tabel, tabeli, tabelit* (pronunciación: [ta-pel])\n- **kirje** (registro / fila / row): *kirje, kirje, kirjet* (pronunciación: [kir-ye])\n\n#### Ejemplos\n1. **Me kasutame relatsioonilist andmebaasi suurte andmete salvestamiseks.** (Usamos una base de datos relacional para guardar datos grandes. *andmebaasi* = Partitivo).\n2. **SQL-päring töötab väga kiiresti pärast uue indeksi loomist.** (La consulta SQL funciona muy rápido después de la creación del índice nuevo. *päring* = Sujeto).\n3. **Andmebaasi tabelis on praegu palju uusi ja olulisi kirjeid.** (En la tabla de la base de datos hay actualmente muchos registros nuevos e importantes. *kirjeid* = Partitivo plural).\n4. **Me peame lisama uue ja kiirema indeksi sellele andmebaasi veerule.** (Tenemos que añadir un índice nuevo y más rápido a esta columna de la base de datos. *veerule* = Alativo).\n5. **See päring tagastab kiiresti kõik aktiivsete kasutajate andmed.** (Esta consulta devuelve rápido todos los datos de los usuarios activos. *tagastab* = Devuelve).\n6. **Palun kustuta see vana tabel ja logid andmebaasist ära!** (¡Por favor, borra esta tabla vieja y los registros de la base de datos! *kustuta ära* = Imperativo).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas sa kirjutasid uue SQL-päringu (consulta) meie andmebaasi jaoks? (Laura, did you write the new SQL query for our database?)\n* **Laura:** Jah, ma lõin päringu, mis otsib kõik kasutajate kirjed (registros) sellest tabelist (tabla). (Yes, I created a query that searches for all user rows from this table.)\n* **Martin:** Kas sellel tabelil (tabla) on olemas vajalik indeks (índice)? (Does this table have the necessary index available?)\n* **Laura:** Ei, ma pean looma uue indeksi, et andmete andmeedastus oleks palju kiirem. (No, I must create a new index so that the data transmission is much faster.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "relatsiooniline andmebaas",
+        "traduccion": "base de datos relacional",
+        "nota_fonetica": "[relatsiooniline andmebaas]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "päring",
+        "traduccion": "consulta / query",
+        "nota_fonetica": "[päring]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "indeks",
+        "traduccion": "índice",
+        "nota_fonetica": "[indeks]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tabel",
+        "traduccion": "tabla",
+        "nota_fonetica": "[tabel]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kirje",
+        "traduccion": "registro / fila / row",
+        "nota_fonetica": "[kirje]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Vocabulario técnico: bases de datos y SQL",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "relatsiooniline andmebaas",
+            "relatsiooniline andmebaas",
+            "base de datos relacional"
+          ],
+          [
+            "päring",
+            "päring",
+            "consulta / query"
+          ],
+          [
+            "indeks",
+            "indeks",
+            "índice"
+          ],
+          [
+            "tabel",
+            "tabel",
+            "tabla"
+          ],
+          [
+            "kirje",
+            "kirje",
+            "registro / fila / row"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "relatsiooniline andmebaas",
+      "traduccion": "base de datos relacional",
+      "pronunciacion_ipa": "[relatsiooniline andmebaas]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "relatsiooniline andmebaas",
+        "genitivo": "relatsiooniline andmebaas",
+        "partitivo": "relatsiooniline andmebaas"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "päring",
+      "traduccion": "consulta / query",
+      "pronunciacion_ipa": "[päring]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "päring",
+        "genitivo": "päringu",
+        "partitivo": "päringut"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "indeks",
+      "traduccion": "índice",
+      "pronunciacion_ipa": "[indeks]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "indeks",
+        "genitivo": "indeksi",
+        "partitivo": "indeksit"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tabel",
+      "traduccion": "tabla",
+      "pronunciacion_ipa": "[tabel]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tabel",
+        "genitivo": "tabeli",
+        "partitivo": "tabelit"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kirje",
+      "traduccion": "registro / fila / row",
+      "pronunciacion_ipa": "[kirje]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kirje",
+        "genitivo": "kirje",
+        "partitivo": "kirjet"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el término correcto para \"consulta SQL\" en la frase: \"La consulta ha sido ejecutada\".",
+      "pregunta": "Frase: `SQL-________ on käivitatud.` Opciones: `päring`, `päringu`, `päringut`.",
+      "opciones": [
+        "päring",
+        "päringu",
+        "päringut."
+      ],
+      "respuesta_correcta": "päring",
+      "feedback": "Opción `päring` es correcta. Feedback: *\"¡Excelente! Como sujeto de la oración pasiva, se requiere el caso Nominativo 'päring'\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el término \"registros/filas\" en Partitivo plural (*kirjeid*) para completar la frase.",
+      "pregunta": "Frase: `Tabel sisaldab palju ____________.`",
+      "respuesta_correcta": "kirjeid",
+      "feedback": "Entrada esperada: `kirjeid`. Feedback: *\"¡Correcto! 'kirjeid' es el partitivo plural de kirje y acompaña a la expresión de cantidad 'palju'\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el término técnico en estonio con el componente relacional de base de datos que representa.",
+      "pregunta": "- `andmebaas` -> `Contenedor global de persistencia (Database)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las entidades lógicas de persistencia en estonio C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "relatsiooniline andmebaas [[relatsiooniline andmebaas]]",
+      "päring [[päring]]",
+      "indeks [[indeks]]",
+      "tabel [[tabel]]",
+      "kirje [[kirje]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

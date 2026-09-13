@@ -1,0 +1,169 @@
+{
+  "id_leccion": "L003",
+  "nivel": "INTRO",
+  "modulo": "Fundamentos Esenciales",
+  "titulo": "El alfabeto y el uso de mayúsculas",
+  "objetivos": [
+    "Estudiar los fundamentos de la clase: El alfabeto y el uso de mayúsculas.",
+    "Aprender el vocabulario y términos específicos relacionados.",
+    "Completar la práctica escrita para el cuaderno y las pruebas interactivas."
+  ],
+  "explicacion": {
+    "texto": "# Clase L003: El Alfabeto, Letras Extranjeras y Reglas de Mayúsculas\n\nHoy estudiaremos el comportamiento de las letras prestadas y las reglas ortográficas de las mayúsculas en el estonio escrito.\n\n## 1. Letras Extranjeras (Võõrtähed)\nLetras como f, š, z, ž ocurren casi exclusivamente en palabras de origen extranjero (préstamos). \n* *šokolaad* (chocolate), *žanr* (género), *taks* (tarifa).\n\n## 2. Reglas de Mayúsculas (Suur algustäht)\nA diferencia del español:\n* Los nombres de países van en mayúsculas (*Eesti*), pero los idiomas y nacionalidades van estrictamente en minúsculas (*eesti keel* - idioma estonio, *eestlane* - persona estonia).\n* Los meses y días de la semana se escriben siempre en minúsculas (*esmaspäev* - lunes, *juuli* - julio).\n\n---\n\n### Ejercicios para el Cuaderno\n1. Copia y corrige las mayúsculas de este texto: \"Ma elan eesti riigis ja räägin Eesti Keelt.\"\n2. Escribe los días de la semana en estonio en minúsculas en tu cuaderno.\n3. Copia 3 palabras de origen extranjero que usen la letra `š` o `ž`.\n",
+    "ejemplos": [
+      {
+        "estonio": "Lause algab suurtähega.",
+        "traduccion": "La oración comienza con mayúscula.",
+        "nota_fonetica": "[suːrtæht]",
+        "contexto": "Práctica académica y profesional en Tallin",
+        "porque_cambia": "Uso del caso gramatical o conjugación de 'suurtäht'"
+      },
+      {
+        "estonio": "See on võõrsõna.",
+        "traduccion": "Esta es una palabra extranjera.",
+        "nota_fonetica": "[vɤːrsɤnɑ]",
+        "contexto": "Práctica académica y profesional en Tallin",
+        "porque_cambia": "Uso del caso gramatical o conjugación de 'võõrsõna'"
+      },
+      {
+        "estonio": "See on tähtis reegel.",
+        "traduccion": "Esta es una regla importante.",
+        "nota_fonetica": "[reːgel]",
+        "contexto": "Práctica académica y profesional en Tallin",
+        "porque_cambia": "Uso del caso gramatical o conjugación de 'reegel'"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Muestrario de Casos: 'suurtäht'",
+        "encabezados": [
+          "Caso",
+          "Singular",
+          "Significado"
+        ],
+        "filas": [
+          [
+            "Nominativo (Nimetav)",
+            "suurtäht",
+            "letra mayúscula"
+          ],
+          [
+            "Genitivo (Omastav)",
+            "suurtähe",
+            "de letra mayúscula"
+          ],
+          [
+            "Partitivo (Osastav)",
+            "suurtähte",
+            "a/con/de letra mayúscula"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el lenguaje técnico e informático convive de forma cotidiana debido a la completa digitalización de la administración pública y su fuerte ecosistema de startups tecnológicas."
+  },
+  "vocabulario": [
+    {
+      "palabra": "suurtäht",
+      "traduccion": "letra mayúscula",
+      "pronunciacion_ipa": "[suːrtæht]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "suurtäht",
+        "genitivo": "suurtähe",
+        "partitivo": "suurtähte"
+      },
+      "frase_ejemplo": "Lause algab suurtähega.",
+      "traduccion_ejemplo": "La oración comienza con mayúscula."
+    },
+    {
+      "palabra": "võõrsõna",
+      "traduccion": "palabra extranjera / préstamo",
+      "pronunciacion_ipa": "[vɤːrsɤnɑ]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "võõrsõna",
+        "genitivo": "võõrsõna",
+        "partitivo": "võõrsõna"
+      },
+      "frase_ejemplo": "See on võõrsõna.",
+      "traduccion_ejemplo": "Esta es una palabra extranjera."
+    },
+    {
+      "palabra": "reegel",
+      "traduccion": "regla",
+      "pronunciacion_ipa": "[reːgel]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "reegel",
+        "genitivo": "reegli",
+        "partitivo": "reeglit"
+      },
+      "frase_ejemplo": "See on tähtis reegel.",
+      "traduccion_ejemplo": "Esta es una regla importante."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación práctica sobre El alfabeto y el uso de mayúsculas",
+      "contexto": "Dos profesionales hablan en su oficina en Tallin",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas see kood töötab?",
+          "traduccion": "¡Hola! ¿Cómo funciona este código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "See töötab hästi. Kontrollime koos.",
+          "traduccion": "Funciona bien. Revisemos juntos.",
+          "tiempo": "presente"
+        }
+      ],
+      "notes_gramaticales": "El verbo 'töötama' (trabajar/funcionar) se conjuga en tercera persona singular como 'töötab'."
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige la traducción correcta para la palabra de esta lección: 'suurtäht'",
+      "pregunta": "¿Cuál es el significado de 'suurtäht'?",
+      "opciones": [
+        "letra mayúscula",
+        "computadora",
+        "perro",
+        "libro"
+      ],
+      "respuesta_correcta": "letra mayúscula",
+      "feedback": "¡Excelente! 'suurtäht' significa 'letra mayúscula'."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la palabra 'suurtäht' en el espacio en blanco.",
+      "pregunta": "En estonio se escribe: ________ (suurtäht).",
+      "respuesta_correcta": "suurtäht",
+      "feedback": "¡Muy bien escrito! La palabra es 'suurtäht'."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Responde si la afirmación es correcta.",
+      "pregunta": "¿La traducción de 'suurtäht' es 'letra mayúscula'?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "¡Correcto! 'suurtäht' se traduce exactamente como 'letra mayúscula'."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "Recuerda que en estonio la primera sílaba siempre lleva el acento tónico principal y la duración de las letras cambia el significado de la palabra.",
+    "examples_audio": [
+      "suurtäht [[suːrtæht]]",
+      "võõrsõna [[vɤːrsɤnɑ]]",
+      "reegel [[reːgel]]"
+    ]
+  },
+  "referencias": "EIS / Keeleleek Educational Guide for IT Professionals"
+}

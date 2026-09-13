@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L061",
+  "nivel": "B2",
+  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
+  "titulo": "Modo potencial (kaheldav): -ne, probabilidad",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Modo potencial (kaheldav): -ne, probabilidad"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEl modo **Potencial o de duda (kaheldav / võimalikkuse kõneviis)** se utiliza cuando el hablante no está cien por cien seguro de una afirmación o cuando reporta un hecho con cierto grado de probabilidad, escepticismo o basado en aproximaciones.\n\nEn el ámbito informático, equivale a realizar un **análisis probabilístico, simulaciones de pruebas o control de incertidumbre (Probability analysis / Fuzzing)**: evaluamos el comportamiento del sistema bajo un porcentaje de latencia o probabilidad de éxito estimado.\n\nEn el estonio formal, la probabilidad se puede expresar morfológicamente mediante el infijo **`-ne-`** insertado antes de la desinencia del presente (muy común en verbos como **tuleneda** - derivar / provenir):\n- *tulenema* (deberse a / derivar) -> *Süsteemi tõrge tule**ne**b vanast koodist.* (El fallo del sistema probablemente se debe a / deriva del código viejo).\n\nSin embargo, en el estonio hablado y profesional contemporáneo, el modo potencial se estructura de forma analítica combinando el verbo en tiempo presente o condicional con **adverbios de probabilidad**:\n\n- **tõenäoliselt** (probablemente): Indica alta certidumbre aproximada.\n- **võib-olla** (tal vez / quizás): Indica posibilidad abierta.\n- **tundub** (parece / dar la impresión): Expresa una observación de estado no confirmada oficialmente.\n\n```\nCertidumbre 100%:  [ Ma teen seda ]     (Hago esto - Hecho)\nProbabilidad Alta: [ Ma tõenäoliselt teen ] (Probablemente lo haga)\nPosibilidad:       [ Võib-olla ma teen ]    (Tal vez lo haga)\n```\n\nSaber matizar el nivel de certeza en tus reportes semanales evitará que asumas compromisos absolutos antes de realizar las pruebas unitarias pertinentes.\n\n#### Vocabulario nuevo\n- **kaheldav kõneviis** (modo potencial / de duda): *kaheldav kõneviis* (forma nominativa) (pronunciación: [ka-hel-dav ke-ne-viːs])\n- **tõenäoliselt** (probablemente): *tõenäoliselt* (adverbio) (pronunciación: [teː-næ-o-li-selt])\n- **võib-olla** (tal vez / quizás): *võib-olla* (adverbio) (pronunciación: [veib-ol-la])\n- **tunduma** (parecer / dar la impresión): *tunduma / tunduda* (presente: *tundub*) (pronunciación: [tun-du-ma])\n- **tuleneda** (deberse a / provenir de): *tuleneda / tuleneda* (presente: *tuleneb*) (pronunciación: [tu-le-ne-da])\n\n#### Ejemplos\n1. **See andmebaasi viga laheneb tõenäoliselt täna õhtuks.** (Este error de la base de datos probablemente se resolverá para hoy por la tarde.)\n2. **Võib-olla peame me uue serveri käivitama.** (Tal vez tengamos que arrancar un servidor nuevo.)\n3. **Süsteemi tõrge tuleneb sellest vanast koodist.** (El fallo del sistema se debe / probablemente proviene de este código viejo.)\n4. **See lahendus tundub olevat kõige parem ja turvalisem.** (Esta solución parece ser la mejor y más segura. *tundub olevat* = parece ser).\n5. **Tõenäoliselt me saame projekti esmaspäevaks valmis.** (Probablemente terminemos el proyecto para el lunes.)\n6. **Võib-olla ei ole see fail õiges kaustas salvestatud.** (Tal vez este archivo no esté guardado en la carpeta correcta.)\n\n#### Diálogo contextualizado\n* **Jaan:** Mis sa arvad, millest see võrguühenduse tõrge tuleneb (Potencial)? (¿Qué piensas, de dónde proviene este fallo de conexión de red?)\n* **Mari:** See tuleneb tõenäoliselt (probablemente) uue andmebaasi seadistusest. (Probablemente se deba a la configuración de la base de datos nueva.)\n* **Jaan:** Võib-olla (tal vez) me peaksime uuesti teste käivitama? (¿Tal vez deberíamos ejecutar las pruebas de nuevo?)\n* **Mari:** Jah, see tundub olevat hea oletus. Alustame kohe. (Sí, parece ser una buena suposición. Empecemos de inmediato.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "kaheldav kõneviis",
+        "traduccion": "modo potencial / de duda",
+        "nota_fonetica": "[kaheldav kõneviis]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tõenäoliselt",
+        "traduccion": "probablemente",
+        "nota_fonetica": "[tõenäoliselt]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "võib-olla",
+        "traduccion": "tal vez / quizás",
+        "nota_fonetica": "[võib-olla]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tunduma",
+        "traduccion": "parecer / dar la impresión",
+        "nota_fonetica": "[tunduma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tuleneda",
+        "traduccion": "deberse a / provenir de",
+        "nota_fonetica": "[tuleneda]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Modo potencial (kaheldav): -ne, probabilidad",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "kaheldav kõneviis",
+            "kaheldav kõneviis",
+            "modo potencial / de duda"
+          ],
+          [
+            "tõenäoliselt",
+            "tõenäoliselt",
+            "probablemente"
+          ],
+          [
+            "võib-olla",
+            "võib-olla",
+            "tal vez / quizás"
+          ],
+          [
+            "tunduma",
+            "tunduma / tunduda",
+            "parecer / dar la impresión"
+          ],
+          [
+            "tuleneda",
+            "tuleneda / tuleneda",
+            "deberse a / provenir de"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "kaheldav kõneviis",
+      "traduccion": "modo potencial / de duda",
+      "pronunciacion_ipa": "[kaheldav kõneviis]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kaheldav kõneviis",
+        "genitivo": "kaheldav kõneviis",
+        "partitivo": "kaheldav kõneviis"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tõenäoliselt",
+      "traduccion": "probablemente",
+      "pronunciacion_ipa": "[tõenäoliselt]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tõenäoliselt",
+        "genitivo": "tõenäoliselt",
+        "partitivo": "tõenäoliselt"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "võib-olla",
+      "traduccion": "tal vez / quizás",
+      "pronunciacion_ipa": "[võib-olla]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "võib-olla",
+        "genitivo": "võib-olla",
+        "partitivo": "võib-olla"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tunduma",
+      "traduccion": "parecer / dar la impresión",
+      "pronunciacion_ipa": "[tunduma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "tunduma / tunduda",
+        "genitivo": "tunduma / tunduda",
+        "partitivo": "tunduma / tunduda"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tuleneda",
+      "traduccion": "deberse a / provenir de",
+      "pronunciacion_ipa": "[tuleneda]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "tuleneda / tuleneda",
+        "genitivo": "tuleneda / tuleneda",
+        "partitivo": "tuleneda / tuleneda"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la opción que traduzca correctamente: \"Probablemente vendré\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Ma kindlasti tulen.* (con seguridad)"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Correcto! 'tõenäoliselt' indica una probabilidad elevada de que ocurra la acción\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la tercera persona singular del verbo \"tulenema\" (*tuleneb*) para expresar \"proviene de\".",
+      "pregunta": "Frase: `Probleem ____________ (tulenema) vanast seadmest.`",
+      "respuesta_correcta": "tuleneb",
+      "feedback": "Entrada esperada: `tuleneb`. Feedback: *\"¡Perfecto! 'tuleneb' expresa que el problema se debe o deriva probabilísticamente de una causa específica\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une la expresión en estonio con el nivel de seguridad que transmite.",
+      "pregunta": "- `Süsteem töötab` -> `Certeza Absoluta (Hecho / 100%)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has asimilado la gradación del potencial en la comunicación técnica\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "kaheldav kõneviis [[kaheldav kõneviis]]",
+      "tõenäoliselt [[tõenäoliselt]]",
+      "võib-olla [[võib-olla]]",
+      "tunduma [[tunduma]]",
+      "tuleneda [[tuleneda]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

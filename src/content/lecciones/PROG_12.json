@@ -1,0 +1,154 @@
+{
+  "id_leccion": "PROG_12",
+  "nivel": "B2-C1 (IT)",
+  "modulo": "Especialidad: IT & Software (II)",
+  "titulo": "Frameworks y dependencias",
+  "objetivos": [
+    "Comprender los fundamentos de Frameworks y dependencias.",
+    "Aprender el vocabulario representativo relacionado con el tema.",
+    "Practicar las declinaciones gramaticales asociadas."
+  ],
+  "explicacion": {
+    "texto": "\n# Lección PROG_12: Frameworks y dependencias (B2-C1 (IT))\n\nBienvenido a la lección de **Frameworks y dependencias**. En esta unidad abordamos conceptos lingüísticos esenciales del estonio, estructurados para lograr un progreso óptimo y una comprensión lógica, muy similar a la estructura de un algoritmo de programación.\n\n## 1. Fundamento Teórico y Gramatical\n\nEl estonio posee un sistema de 14 casos que determinan la función del sustantivo en la oración. A diferencia del español o del inglés, las preposiciones son poco comunes; en su lugar, se utilizan declinaciones al final de la palabra.\n\nPor ejemplo, la palabra **raamistik** (framework) se declina de distintas formas según su caso:\n* **Nominativo (Nimetav):** Sin sufijos, representa el sujeto. Ej. *Tere!*\n* **Genitivo (Omastav):** Indica posesión. Generalmente añade una vocal al final de la raíz.\n* **Partitivo (Osastav):** Indica objetos parciales, cantidades o negaciones.\n\n## 2. Aplicación Práctica del Caso Gramatical\n\nAl interactuar con el entorno informático, usaremos expresiones como:\n* *Ma kasutan protsessorit* (Uso el procesador - Caso partitivo).\n* *Andmed on andmebaasis* (Los datos están en la base de datos - Caso inesivo).\n\nLa gradación consonántica (tugev/nõrk aste) altera las consonantes dobles o fuertes (como k, p, t) al pasar del nominativo al genitivo. Es un proceso sistemático que analizaremos detenidamente.\n\n### Resumen de Reglas Clave:\n1. **Regla de Cantidad:** La duración de vocales y consonantes se divide en tres niveles de cantidad (largo, muy largo, corto).\n2. **Gradación Consonántica:** El cambio de grado consonántico ocurre en consonantes oclusivas cuando se cierra la sílaba en el genitivo.\n3. **Casos Locativos:** Los sufijos *-s, -st, -sse* indican dentro/fuera/hacia el interior, mientras que *-l, -lt, -le* indican encima/desde la superficie/hacia la superficie.\n",
+    "ejemplos": [
+      {
+        "estonio": "raamistik on siin.",
+        "traduccion": "framework está aquí.",
+        "nota_fonetica": "[ˈrɑːmistik]",
+        "contexto": "Uso cotidiano y conversación práctica",
+        "porque_cambia": "Declinación estándar del término 'raamistik'"
+      },
+      {
+        "estonio": "sõltuvus on siin.",
+        "traduccion": "dependencia está aquí.",
+        "nota_fonetica": "[ˈsøltuvus]",
+        "contexto": "Uso cotidiano y conversación práctica",
+        "porque_cambia": "Declinación estándar del término 'sõltuvus'"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Casos básicos de la palabra 'raamistik'",
+        "encabezados": [
+          "Caso",
+          "Singular",
+          "Función"
+        ],
+        "filas": [
+          [
+            "Nominativo",
+            "raamistik",
+            "Sujeto / Quién"
+          ],
+          [
+            "Genitivo",
+            "raamistiku",
+            "Posesión / De quién"
+          ],
+          [
+            "Partitivo",
+            "raamistikku",
+            "Objeto parcial / Cantidad"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el lenguaje formal e informal difieren sutilmente. El uso del pronombre 'Teie' es común con personas de respeto o desconocidos, mientras que 'Sina' se reserva para amigos, familiares y la vibrante comunidad tecnológica."
+  },
+  "vocabulario": [
+    {
+      "palabra": "raamistik",
+      "traduccion": "framework",
+      "pronunciacion_ipa": "[ˈrɑːmistik]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "raamistik",
+        "genitivo": "raamistiku",
+        "partitivo": "raamistikku"
+      },
+      "frase_ejemplo": "Tere hommikust!",
+      "traduccion_ejemplo": "¡Buenos días!"
+    },
+    {
+      "palabra": "sõltuvus",
+      "traduccion": "dependencia",
+      "pronunciacion_ipa": "[ˈsøltuvus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "sõltuvus",
+        "genitivo": "sõltuvuse",
+        "partitivo": "sõltuvust"
+      },
+      "frase_ejemplo": "Tere hommikust!",
+      "traduccion_ejemplo": "¡Buenos días!"
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Discusión en el entorno de desarrollo",
+      "contexto": "Intercambio de opiniones sobre la arquitectura",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kas see protsessor on uus?",
+          "traduccion": "¡Hola! ¿Este procesador es nuevo?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Jah, see töötab väga hästi.",
+          "traduccion": "Sí, funciona muy bien.",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Martin",
+          "estonio": "Suurepärane! Ma teen päringu andmebaasi.",
+          "traduccion": "¡Excelente! Haré una consulta a la base de datos.",
+          "tiempo": "futuro"
+        }
+      ],
+      "notas_gramaticales": "Obsérvese la conjugación de 'töötab' (de töötama) en tercera persona y 'andmebaasi' en caso ilativo directo."
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige la traducción correcta de 'raamistik'",
+      "pregunta": "¿Qué significa 'raamistik'?",
+      "opciones": [
+        "framework",
+        "libro",
+        "estudiante",
+        "servidor"
+      ],
+      "respuesta_correcta": "framework",
+      "feedback": "¡Excelente! 'raamistik' significa 'framework'."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Completa la frase con la forma correcta del verbo olema (olen/oled/on)",
+      "pregunta": "Mina _____ arendaja. (Yo soy desarrollador/a)",
+      "respuesta_correcta": "olen",
+      "feedback": "Para la primera persona del singular (mina/ma), la forma conjugada de 'olema' es 'olen'."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Responde si la siguiente afirmación es correcta",
+      "pregunta": "En estonio, el caso genitivo (omastav) indica posesión y sirve como base para construir los demás casos de la declinación.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "¡Exacto! El genitivo es crucial porque a partir de su raíz se forman 11 de los 14 casos del idioma."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La letra Ä representa una vocal abierta anterior no redondeada. La letra Õ es una vocal posterior alta no redondeada propia del estonio.",
+    "ejemplos_audio": [
+      "raamistik [[ˈrɑːmistik]]",
+      "eesti keel [ˈeːsti ˈkeːl]"
+    ]
+  },
+  "referencias": "Diccionario Sõnaveeb / Keeletee - Ministerio de Educación de Estonia"
+}

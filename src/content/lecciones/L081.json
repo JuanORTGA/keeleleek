@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L081",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Práctica de redacción de textos largos",
+  "objetivos": [
+    "Redactar informes, análisis post-mortem y propuestas de arquitectura de gran longitud en estonio formal."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEscribir reportes técnicos detallados o planes de migración en estonio requiere aplicar una **estrategia de modularización y flujo de control (Paragraph Modularization / Structured flow)**: cada párrafo debe actuar como un módulo independiente con una funcionalidad bien definida, conectándose con los demás bloques a través de interfaces semánticas estandarizadas (conectores lógicos).\n\nPara redactar un informe técnico largo de nivel C1, estructuramos el texto siguiendo estos cuatro módulos obligatorios:\n\n1. **Sissejuhatus (Introducción):** Declaración del estado inicial y planteamiento de la situación u objetivo del documento.\n2. **Analüüs (Análisis):** Descripción minuciosa del rendimiento, fallos detectados y variables analizadas (empleando voz pasiva y oraciones de relativo).\n3. **Lahendus (Solución):** Presentación del plan de resolución, propuestas de arquitectura y requerimientos (utilizando condicionales y sustantivos derivados).\n4. **Kokkuvõte (Resumen / Conclusión):** Cierre del reporte, estimación temporal de entregas e impacto esperado (empleando ordinales de fecha y modismos profesionales).\n\n```\n   [ SISSEJUHATUS ] ──► [ ANALÜÜS (Pasiva) ] ──► [ LAHENDUS (Condicional) ] ──► [ KOKKUVÕTE (Fechas) ]\n   ¡Cada módulo lógico del texto debe interconectarse con conectores fluidos de nivel C1!\n```\n\n#### Vocabulario nuevo\n- **kirjutamine** (escritura): *kirjutamine, kirjutamise, kirjutamist* (pronunciación: [kir-ju-ta-mi-ne])\n- **sissejuhatus** (introducción): *sissejuhatus, sissejuhatuse, sissejuhatust* (pronunciación: [sis-se-yu-ha-tus])\n- **analüüs** (análisis): *analüüs, analüüsi, analüüsi* (pronunciación: [a-na-lyːs])\n- **kokkuvõte** (resumen / conclusión): *kokkuvõte, kokkuvõtte, kokkuvõtet* (pronunciación: [kok-ku-vet-te])\n- **arengukava** (plan de desarrollo / roadmap): *arengukava, arengukava, arengukava* (pronunciación: [a-ren-gu-ka-va])\n\n#### Ejemplos\n1. **Raporti sissejuhatus kirjeldab üksikasjalikult süsteemi praegust seisukorda.** (La introducción del reporte describe en detalle el estado actual del sistema.)\n2. **Me vajame andmebaasi jõudluse põhjalikku analüüsi enne migreerimist.** (Necesitamos un análisis exhaustivo del rendimiento de la base de datos antes de la migración.)\n3. **Kirjuta kokkuvõte ja saada see arendusmeeskonnale ülevaatamiseks.** (Escribe la conclusión y envíala al equipo de desarrollo para su revisión.)\n4. **Meie meeskond koostas uue arengukava järgmise aasta projektidele.** (Nuestro equipo elaboró un nuevo plan de desarrollo para los proyectos del próximo año.)\n5. **Pikkade ja keeruliste tekstide kirjutamine nõuab C1 tasemel suurt tähelepanu.** (La escritura de textos largos y complejos requiere gran atención en el nivel C1.)\n6. **Kuidas sa kavatsed seda uut arengukava ja tähtaegu kliendile esitleda?** (¿Cómo tienes pensado presentar este nuevo plan de desarrollo y los plazos al cliente?)\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas sa oled valmis alustama uue andmebaasi raporti kirjutamist (escritura)? (Laura, ¿estás lista para comenzar la escritura del nuevo reporte de la base de datos?)\n* **Laura:** Jah, ma lõpetasin sissejuhatuse (introducción) ja teen praegu andmete analüüsi (análisis). (Sí, terminé la introducción y estoy haciendo actualmente el análisis de datos.)\n* **Martin:** Ära unusta lisada kokkuvõtet (resumen) ja arengukava (plan de desarrollo) lõppu. (No olvides añadir la conclusión y el plan de desarrollo al final.)\n* **Laura:** Muidugi. Kokkuvõte sisaldab ka uusi kuupäevi ja näitab, kuidas me saame kiiresti järje peale (al día). (Por supuesto. La conclusión incluye también las nuevas fechas y muestra cómo nos pondremos al día rápidamente.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "kirjutamine",
+        "traduccion": "escritura",
+        "nota_fonetica": "[kirjutamine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "sissejuhatus",
+        "traduccion": "introducción",
+        "nota_fonetica": "[sissejuhatus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "analüüs",
+        "traduccion": "análisis",
+        "nota_fonetica": "[analüüs]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kokkuvõte",
+        "traduccion": "resumen / conclusión",
+        "nota_fonetica": "[kokkuvõte]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "arengukava",
+        "traduccion": "plan de desarrollo / roadmap",
+        "nota_fonetica": "[arengukava]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Práctica de redacción de textos largos",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "kirjutamine",
+            "kirjutamine",
+            "escritura"
+          ],
+          [
+            "sissejuhatus",
+            "sissejuhatus",
+            "introducción"
+          ],
+          [
+            "analüüs",
+            "analüüs",
+            "análisis"
+          ],
+          [
+            "kokkuvõte",
+            "kokkuvõte",
+            "resumen / conclusión"
+          ],
+          [
+            "arengukava",
+            "arengukava",
+            "plan de desarrollo / roadmap"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "kirjutamine",
+      "traduccion": "escritura",
+      "pronunciacion_ipa": "[kirjutamine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kirjutamine",
+        "genitivo": "kirjutamise",
+        "partitivo": "kirjutamist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "sissejuhatus",
+      "traduccion": "introducción",
+      "pronunciacion_ipa": "[sissejuhatus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "sissejuhatus",
+        "genitivo": "sissejuhatuse",
+        "partitivo": "sissejuhatust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "analüüs",
+      "traduccion": "análisis",
+      "pronunciacion_ipa": "[analüüs]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "analüüs",
+        "genitivo": "analüüsi",
+        "partitivo": "analüüsi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kokkuvõte",
+      "traduccion": "resumen / conclusión",
+      "pronunciacion_ipa": "[kokkuvõte]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kokkuvõte",
+        "genitivo": "kokkuvõtte",
+        "partitivo": "kokkuvõtet"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "arengukava",
+      "traduccion": "plan de desarrollo / roadmap",
+      "pronunciacion_ipa": "[arengukava]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "arengukava",
+        "genitivo": "arengukava",
+        "partitivo": "arengukava"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el nombre del bloque que representa el \"roadmap o plan de desarrollo\" en un texto técnico.",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *sissejuhatus*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! 'arengukava' es el término estonio para un plan de desarrollo u hoja de ruta técnica\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el término \"conclusión / resumen\" (*kokkuvõte*) para completar la frase: \"La conclusión del análisis\".",
+      "pregunta": "Frase: `Raporti ____________ (kokkuvõte) on valmis.`",
+      "respuesta_correcta": "kokkuvõte",
+      "feedback": "Entrada esperada: `kokkuvõte`. Feedback: *\"¡Correcto! 'kokkuvõte' representa el resumen o conclusión final del reporte\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Conecta el bloque del informe con su función analítica en el documento.",
+      "pregunta": "- `Sissejuhatus` -> `Presentar el problema y el entorno inicial`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el flujo modular de documentos técnicos en C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "kirjutamine [[kirjutamine]]",
+      "sissejuhatus [[sissejuhatus]]",
+      "analüüs [[analüüs]]",
+      "kokkuvõte [[kokkuvõte]]",
+      "arengukava [[arengukava]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

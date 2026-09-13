@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L063",
+  "nivel": "B2",
+  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
+  "titulo": "Voz pasiva (umbisikuline tegumood): -takse/-dakse",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Voz pasiva (umbisikuline tegumood): -takse/-dakse"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn el idioma estonio, la voz pasiva se define morfológicamente como **impersonal (umbisikuline tegumood)**. Se utiliza cuando el sujeto de la acción (el agente que realiza el trabajo) no es relevante, no se conoce, o se desea describir un proceso operativo estándar de carácter general (*\"se hace\"*, *\"se escribe\"*, *\"se ejecuta\"*).\n\nEn el desarrollo de aplicaciones, equivale a un **servicio en segundo plano o daemon (Background Worker / Daemon Process)**: la acción se ejecuta de manera global en el backend de la app, sin importar qué usuario o cliente instanció la llamada. Es un proceso global del sistema.\n\n**Formación del Presente Pasivo (Afirmativo):**\nPara construir la forma pasiva en presente, añadimos los sufijos **`-takse`** o **`-dakse`** a la raíz de infinitivo de la palabra:\n\n1. **Sufijo `-takse`:** Se aplica a la gran mayoría de los verbos regulares cuya raíz termina en consonante o vocal larga:\n   - *kirjutada* -> *kirjuta-* + *takse* = **kirjutatakse** (se escribe).\n   - *testida* -> *testi-* + *takse* = **testitakse** (se prueba / se testea).\n2. **Sufijo `-dakse`:** Se aplica a verbos de raíz monosílaba corta terminados en vocal en su infinitivo `-da`:\n   - *teha* (hacer) -> **tehakse** (se hace / irregular).\n   - *tulla* (venir) -> **tullakse** (se viene / la gente viene).\n   - *süüa* (comer) -> **süüakse** (se come).\n   - *juua* (beber) -> **juuakse** (se bebe).\n\n**La Negación en Voz Pasiva:**\nPara construir la forma negativa impersonal, colocamos la partícula invariable **ei** seguida del verbo pasivo desprovisto del sufijo `-kse` (terminando en **`-ta`** o **`-da`**):\n- *Koodi **ei kirjutata**.* (No se escribe el código / El código no se escribe).\n- *Seda tööd **ei tehta**.* (Este trabajo no se hace).\n\n#### Vocabulario nuevo\n- **umbisikuline tegumood** (voz impersonal / pasiva): *umbisikuline tegumood* (pronunciación: [umb-i-si-ku-li-ne te-gu-moːd])\n- **kirjutatakse** (se escribe / es escrito): *kirjutatakse* (pronunciación: [kir-ju-ta-tak-se])\n- **tehakse** (se hace / es hecho): *tehakse* (pronunciación: [te-hak-se])\n- **testitakse** (se prueba / se testea): *testitakse* (pronunciación: [tes-ti-tak-se])\n- **luuakse** (se crea / es creado): *luuakse* (pronunciación: [luː-ak-se])\n\n#### Ejemplos\n1. **Meie ettevõttes kirjutatakse puhast koodi.** (En nuestra empresa se escribe código limpio.)\n2. **Uut tarkvara testitakse uues serveris.** (El software nuevo se prueba en el servidor nuevo.)\n3. **Logifailid luuakse automaatselt pärast testi.** (Los archivos de registro se crean automáticamente después de la prueba. *luuakse* = Pasiva de *looma*).\n4. **Seda andmebaasi viga ei parandata täna.** (Este error de la base de datos no se corregirá hoy. *ei parandata* = Pasiva negativa).\n5. **Eestis juuakse igal hommikul palju kohvi.** (En Estonia se bebe mucho café. *juuakse* = Pasiva de *jooma*).\n6. **Kuidas seda uut rakendust käivitatakse?** (¿Cómo se ejecuta esta nueva aplicación? *käivitatakse* = Pasiva).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kuidas selles uues projektis koodi testitakse (Pasiva)? (Laura, ¿cómo se prueba el código en este nuevo proyecto?)\n* **Laura:** Koodi testitakse (Pasiva) automaatselt serveris iga kord, kui andmed salvestatakse (Pasiva). (El código se prueba automáticamente en el servidor cada vez que se guardan los datos.)\n* **Martin:** Ja kus kõik testi tulemused kuvatakse? (¿And where are all the test results shown?)\n* **Laura:** Tulemused kuvatakse (Pasiva) meie meeskonna ühises kanalis. (Los resultados se muestran en el canal común de nuestro equipo.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "umbisikuline tegumood",
+        "traduccion": "voz impersonal / pasiva",
+        "nota_fonetica": "[umbisikuline tegumood]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kirjutatakse",
+        "traduccion": "se escribe / es escrito",
+        "nota_fonetica": "[kirjutatakse]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tehakse",
+        "traduccion": "se hace / es hecho",
+        "nota_fonetica": "[tehakse]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "testitakse",
+        "traduccion": "se prueba / se testea",
+        "nota_fonetica": "[testitakse]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "luuakse",
+        "traduccion": "se crea / es creado",
+        "nota_fonetica": "[luuakse]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Voz pasiva (umbisikuline tegumood): -takse/-dakse",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "umbisikuline tegumood",
+            "umbisikuline tegumood",
+            "voz impersonal / pasiva"
+          ],
+          [
+            "kirjutatakse",
+            "kirjutatakse",
+            "se escribe / es escrito"
+          ],
+          [
+            "tehakse",
+            "tehakse",
+            "se hace / es hecho"
+          ],
+          [
+            "testitakse",
+            "testitakse",
+            "se prueba / se testea"
+          ],
+          [
+            "luuakse",
+            "luuakse",
+            "se crea / es creado"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "umbisikuline tegumood",
+      "traduccion": "voz impersonal / pasiva",
+      "pronunciacion_ipa": "[umbisikuline tegumood]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "umbisikuline tegumood",
+        "genitivo": "umbisikuline tegumood",
+        "partitivo": "umbisikuline tegumood"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kirjutatakse",
+      "traduccion": "se escribe / es escrito",
+      "pronunciacion_ipa": "[kirjutatakse]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kirjutatakse",
+        "genitivo": "kirjutatakse",
+        "partitivo": "kirjutatakse"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tehakse",
+      "traduccion": "se hace / es hecho",
+      "pronunciacion_ipa": "[tehakse]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tehakse",
+        "genitivo": "tehakse",
+        "partitivo": "tehakse"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "testitakse",
+      "traduccion": "se prueba / se testea",
+      "pronunciacion_ipa": "[testitakse]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "testitakse",
+        "genitivo": "testitakse",
+        "partitivo": "testitakse"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "luuakse",
+      "traduccion": "se crea / es creado",
+      "pronunciacion_ipa": "[luuakse]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "luuakse",
+        "genitivo": "luuakse",
+        "partitivo": "luuakse"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la opción que traduzca correctamente la instrucción pasiva: \"Se crean archivos\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Failid loovad.* (ellos crean)"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! 'luuakse' es la forma pasiva presente del verbo looma (crear)\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el verbo \"probar\" en presente pasivo negativo (*ei testita*) para completar: \"No se prueba la aplicación\".",
+      "pregunta": "Frase: `Rakendust ____________ täna serveris.`",
+      "respuesta_correcta": "ei testita",
+      "feedback": "Entrada esperada: `ei testita`. Feedback: *\"¡Correcto! La negación de pasiva remueve el sufijo -kse, dejando la raíz 'testita'\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el infinitivo del verbo con su correspondiente forma pasiva afirmativa en presente.",
+      "pregunta": "- `tegema` -> `tehakse` (se hace)",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas los cambios de raíz de la voz impersonal en B2\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "umbisikuline tegumood [[umbisikuline tegumood]]",
+      "kirjutatakse [[kirjutatakse]]",
+      "tehakse [[tehakse]]",
+      "testitakse [[testitakse]]",
+      "luuakse [[luuakse]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

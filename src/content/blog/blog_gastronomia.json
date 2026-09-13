@@ -1,0 +1,14 @@
+{
+  "id": "blog_gastronomia",
+  "slug": "eesti-toit",
+  "categoria": "Gastronomía",
+  "titulo_es": "Gastronomía Estonia: Sabores del Bosque y del Báltico",
+  "titulo_en": "Estonian Gastronomy: Forest and Baltic Flavors",
+  "titulo_et": "Eesti köök: metsa ja Läänemere maitsed",
+  "contenido_es": "\n# Sabores Tradicionales de Estonia\n\nLa comida estonia es sencilla, honesta y de temporada, con fuertes influencias escandinavas, alemanas y rusas. Los ingredientes principales provienen directamente de sus bosques y del mar Báltico.\n\n## Platos Estrella\nEl pan negro de centeno (*leib*) es sagrado en cada mesa estonia. Otros ingredientes clave son el arenque, las patatas, el requesón, los champiñones silvestres y los frutos del bosque (como arándanos y grosellas). En invierno, la morcilla (*verivorst*) acompañada de chucrut es el plato festivo por excelencia.\n",
+  "contenido_en": "\n# Estonian Traditional Food\n\nEstonian cuisine is deeply connected to the land, focusing on local, seasonal ingredients. It is hearty and comforting.\n\n## Rye Bread and More\nDark rye bread (*leib*) is a staple in every household. Fresh fish from the Baltic Sea, wild mushrooms, chanterelles, and berries picked from the forests define the local taste.\n",
+  "contenido_et": "\n# Eesti traditsiooniline toit\n\nEesti köök on lihtne ja seotud kohaliku toorainega. Põhilised koostisosad pärinevad metsadest ja Läänemerest.\n\n## Must leib\nMust rukkileib on püha igas peres. Värske kala, kartul, kohupiim ja metsaseened on eesti köögi aluseks.\n",
+  "imagen_destacada": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800",
+  "imagenes_internas": [],
+  "fecha_publicacion": "2026-07-01"
+}

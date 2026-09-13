@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L060",
+  "nivel": "B2",
+  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
+  "titulo": "Modo condicional: -ksin, -ksid, etc.",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Modo condicional: -ksin, -ksid, etc."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEl modo **Condicional (tingiv kõneviis)** se emplea para describir acciones hipotéticas, deseos o peticiones de cortesía en el discurso formal e informal.\n\nEn programación, equivale de manera directa a la **evaluación lógica de sentencias condicionales (`if / else`)**: definimos qué bloque de instrucciones se ejecutaría en caso de que una variable booleana o condición evaluada resultara verdadera (`if (condition == true) { execute() }`).\n\nPara construir el condicional en estonio, insertamos el infijo **`-ks-`** a la raíz de presente del verbo, seguido de las desinencias personales habituales:\n\n| Persona | Raíz + Infijo + Desinencia | Ejemplo: kirjutama | Traducción |\n|---|---|---|---|\n| Mina / Ma | Raíz + **`-ksin`** | *kirjuta* + *ksin* = *kirjutaksin* | Yo escribiría / si yo escribiera |\n| Sina / Sa | Raíz + **`-ksid`** | *kirjuta* + *ksid* = *kirjutaksid* | Tú escribirías |\n| Tema / Ta | Raíz + **`-ks`** | *kirjuta* + *ks* = *kirjutaks* | Él/Ella escribiría |\n| Meie / Me | Raíz + **`-ksime`** | *kirjuta* + *ksime* = *kirjutaksime*| Nosotros escribiríamos |\n| Teie / Te | Raíz + **`-ksite`** | *kirjuta* + *ksite* = *kirjutaksite*| Vosotros escribiríais |\n| Nemad / Nad | Raíz + **`-ksid`** | *kirjuta* + *ksid* = *kirjutaksid* | Ellos/Ellas escribirían |\n\n**La Negación en Condicional:**\nPara negar una hipótesis o posibilidad, utilizamos la partícula invariable **ei** seguida del verbo en su forma condicional de tercera persona singular (terminada en **`-ks`**). Esta estructura no cambia según la persona gramatical:\n- *Ma **ei kirjutaks**.* (Yo no escribiría).\n- *Nad **ei õpiks**.* (Ellos no estudiarían).\n\n#### Vocabulario nuevo\n- **tingiv kõneviis** (modo condicional): *tingiv kõneviis* (forma nominativa) (pronunciación: [tin-giv ke-ne-viːs])\n- **oletus** (hipótesis / suposición): *oletus, oletuse, oletust* (pronunciación: [o-le-tus])\n- **oleks** (sería / estaría / hubiera - condicional de *olema*): *oleks* (pronunciación: [o-leks])\n- **parandama** (corregir / reparar): *parandama / parandada* (presente: *parandan*) (pronunciación: [pa-ran-da-ma])\n- **aitama** (ayudar / dar soporte): *aitama / aidata* (presente: *aitan*) (pronunciación: [ai-ta-ma])\n\n#### Ejemplos\n1. **Kui mul oleks vaba aega, õpiksin ma uusi keeli.** (Si tuviera tiempo libre, estudiaría idiomas nuevos. *oleks* y *õpiksin* = Condicionales).\n2. **Kas sa parandaksid selle andmebaasi vea täna ära?** (¿Corregirías este error de la base de datos hoy? *parandaksid* = Condicional de cortesía).\n3. **Ta aitaks meid uue lahendusega, kui tal oleks aega.** (Él nos ayudaría con la nueva solución si tuviera tiempo.)\n4. **Me ei kirjutaks seda tarkvara uuesti ilma uute reegliteta.** (Nosotros no escribiríamos este software de nuevo sin reglas nuevas.)\n5. **Nad töötaksid kodus, kui internet oleks siin kiirem.** (Ellos trabajarían en casa si el Internet fuera más rápido aquí.)\n6. **Kas te tuleksite homme meie kontorisse koosolekule?** (¿Vendríais mañana a nuestra oficina a la reunión? *tuleksite* = Condicional de cortesía).\n\n#### Diálogo contextualizado\n* **Jaan:** Kui meil oleks (Condicional) parem andmeserver, kas tarkvara töötaks (Condicional) kiiremini? (Si tuviéramos un servidor de datos mejor, ¿funcionaría el software más rápido?)\n* **Mari:** Jah, süsteemi andmeedastus töötaks kiiremini ja me ei peaks (Condicional) koodi refaktoreerima. (Sí, la transmisión de datos del sistema funcionaría más rápido y no tendríamos que refactorizar el código.)\n* **Jaan:** Ma helistaksin (Condicional) administraatorile, kui mul oleks tema telefoninumber. (Llamaría al administrador si tuviera su número de teléfono.)\n* **Mari:** Ära muretse, number on siin laual paberil. (No te preocupes, el número está aquí en el papel sobre la mesa.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "tingiv kõneviis",
+        "traduccion": "modo condicional",
+        "nota_fonetica": "[tingiv kõneviis]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "oletus",
+        "traduccion": "hipótesis / suposición",
+        "nota_fonetica": "[oletus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "oleks",
+        "traduccion": "sería / estaría / hubiera - condicional de *olema*",
+        "nota_fonetica": "[oleks]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "parandama",
+        "traduccion": "corregir / reparar",
+        "nota_fonetica": "[parandama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "aitama",
+        "traduccion": "ayudar / dar soporte",
+        "nota_fonetica": "[aitama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Modo condicional: -ksin, -ksid, etc.",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "tingiv kõneviis",
+            "tingiv kõneviis",
+            "modo condicional"
+          ],
+          [
+            "oletus",
+            "oletus",
+            "hipótesis / suposición"
+          ],
+          [
+            "oleks",
+            "oleks",
+            "sería / estaría / hubiera - condicional de *olema*"
+          ],
+          [
+            "parandama",
+            "parandama / parandada",
+            "corregir / reparar"
+          ],
+          [
+            "aitama",
+            "aitama / aidata",
+            "ayudar / dar soporte"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "tingiv kõneviis",
+      "traduccion": "modo condicional",
+      "pronunciacion_ipa": "[tingiv kõneviis]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tingiv kõneviis",
+        "genitivo": "tingiv kõneviis",
+        "partitivo": "tingiv kõneviis"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "oletus",
+      "traduccion": "hipótesis / suposición",
+      "pronunciacion_ipa": "[oletus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "oletus",
+        "genitivo": "oletuse",
+        "partitivo": "oletust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "oleks",
+      "traduccion": "sería / estaría / hubiera - condicional de *olema*",
+      "pronunciacion_ipa": "[oleks]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "oleks",
+        "genitivo": "oleks",
+        "partitivo": "oleks"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "parandama",
+      "traduccion": "corregir / reparar",
+      "pronunciacion_ipa": "[parandama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "parandama / parandada",
+        "genitivo": "parandama / parandada",
+        "partitivo": "parandama / parandada"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "aitama",
+      "traduccion": "ayudar / dar soporte",
+      "pronunciacion_ipa": "[aitama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "aitama / aidata",
+        "genitivo": "aitama / aidata",
+        "partitivo": "aitama / aidata"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la traducción correcta al estonio para: \"Nosotros escribiríamos\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Me kirjutame.* (presente)"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Correcto! El infijo -ks- más la desinencia personal -me forma el condicional 'kirjutaksime'\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el condicional del verbo *olema* (*oleks*) para completar: \"Si tuviera tiempo...\".",
+      "pregunta": "Frase: `Kui mul ____________ (olema) aega, ma töötaksin.`",
+      "respuesta_correcta": "oleks",
+      "feedback": "Entrada esperada: `oleks`. Feedback: *\"¡Perfecto! 'oleks' es la forma condicional del verbo olema para cualquier persona en cláusulas condicionales\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Conecta la expresión en estonio con el tipo de ejecución lógica que representa.",
+      "pregunta": "- `Ma kirjutaksin koodi` -> `Ejecución Hipotética (Condicional / IF)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el control de flujo condicional en estonio\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "tingiv kõneviis [[tingiv kõneviis]]",
+      "oletus [[oletus]]",
+      "oleks [[oleks]]",
+      "parandama [[parandama]]",
+      "aitama [[aitama]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

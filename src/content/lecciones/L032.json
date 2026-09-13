@@ -1,0 +1,94 @@
+{
+  "id_leccion": "L032",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Evaluación del módulo de casos (EXAMEN)",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Evaluación del módulo de casos (EXAMEN)"
+  ],
+  "explicacion": {
+    "texto": "## LECCIÓN L032 – Evaluación del módulo de casos (EXAMEN)\n\n### 1. CABECERA\n- **ID de lección:** L032\n- **Título:** Evaluación del módulo de casos (EXAMEN)\n- **Módulo:** Módulo 2 – El Sistema de Casos\n- **Nivel MCER aproximado:** A2\n- **Duración estimada de examen:** 50 minutos\n\n---\n\n### 2. EXAMEN COMPLETO\n\n#### Sección 1: Comprensión Lectora\n\n*Lea atentamente el siguiente texto técnico descriptivo y responda a las preguntas correspondientes en español.*\n\n> **Minu nimi on Martin. Ma olen programmeerija ja elan Tallinnas. Minu uues kontoris on suur puidust laud. Laual on sülearvuti, must hiir ja klaviatuur. Ma kirjutan koodi uue veebilehe jaoks. Igal hommikul joon ma kuuma kohvi suhkruta. Ma teen tööd koos teiste arendajatega. Meil on suur koosolek kell kümme. Reedeks peab projekt valmis olema.**\n\n**Preguntas de comprensión:**\n1. ¿A qué se dedica Martin, dónde reside y en qué parte de la oficina se encuentra su mesa?\n2. Enumere todos los periféricos y componentes de hardware que Martin tiene sobre su mesa de trabajo.\n3. ¿Cómo toma Martin el café por las mañanas y con quién realiza sus tareas diarias?\n4. ¿Para qué día de la semana debe estar finalizado el proyecto actual?\n\n---\n\n#### Sección 2: Gramática y Vocabulario\n\n*Complete las siguientes actividades de opción múltiple o relleno en su cuaderno.*\n\n1. **¿Cuál de las siguientes formas corresponde al caso Partitivo singular de la palabra \"arvuti\" (ordenador)?**\n   - a) *arvuti*\n   - b) *arvutiga*\n   - c) *arvutit*\n   - d) *arvutis*\n\n2. **Complete el hueco con el caso locativo adecuado:**\n   *Minu dokumendid on kollases ________ (kaust - carpeta, inesivo singular: \"en la carpeta\").*\n\n3. **¿Cuál es la forma en Genitivo plural de la palabra \"maja\" (casa)?**\n   - a) *majad*\n   - b) *majade*\n   - c) *majas*\n   - d) *majades*\n\n4. **Identifique la consonante que cambia por gradación en la transición: Nom: *kott* -> Gen: *koti*.**\n   - a) `k -> g`\n   - b) `tt -> t`\n   - c) `t -> d`\n\n---\n\n#### Sección 3: Traducción\n\n1. **Traduzca las siguientes frases del estonio al español:**\n   - a) *Arendaja töötab uues kontoris ilma laadijata.*\n   - b) *Ma saadan failid teistele kolleegidele.*\n   - c) *Arvuti ekraan kukkus laualt toolile.*\n\n2. **Traduzca las siguientes frases del español al estonio:**\n   - a) \"El programador escribe la solución para el viernes.\" (viernes: *reede*, Gen: *reede*).\n   - b) \"Tengo dos ratones en la oficina.\" (ratón: *hiir*, Gen: *hiire*, Part: *hiirt*).\n   - c) \"Trabajo como especialista en Tallin.\" (especialista: *spetsialist*, Gen: *spetsialisti*).\n\n---\n\n#### Sección 4: Expresión Escrita\n\nRedacte en estonio un correo o breve descripción de **50 a 100 palabras** sobre tu estación de trabajo ideal. Debes incluir:\n- Dónde te gustaría trabajar (ciudad/oficina).\n- Qué dispositivos o pantallas necesitas tener sobre la mesa.\n- Con quién te gustaría programar y para cuándo necesitas entregar los resultados del sprint (plazo).\n\n---\n\n#### Sección 5: Soluciones Detalladas\n\n*Compare sus respuestas del cuaderno con la clave de soluciones para evaluar su puntuación (mínimo 80% para aprobar).*\n\n##### Soluciones de Comprensión Lectora:\n1. Martin es programador, reside en Tallin (Eestis/Tallinnas) y su mesa de madera grande está en su oficina nueva (*uues kontoris*).\n2. Sobre la mesa tiene un ordenador portátil (*sülearvuti*), un ratón negro (*must hiir*) y un teclado (*klaviatuur*).\n3. Toma café caliente sin azúcar (*suhkruta*) por las mañanas y trabaja junto con otros desarrolladores (*koos teiste arendajatega*).\n4. El proyecto debe estar terminado para el viernes (*reedeks*).\n\n##### Soluciones de Gramática y Vocabulario:\n1. **c) arvutit** (El partitivo singular añade la terminación `-t`).\n2. **kaustas** (Gen: *kausta* + sufijo inesivo `-s`).\n3. **b) majade** (Genitivo plural regular añadiendo `-de` a la raíz del genitivo singular *maja*).\n4. **b) tt -> t** (Debilitamiento de consonante doble por gradación directa).\n\n##### Soluciones de Traducción:\n1. \n   - a) \"El desarrollador trabaja en la oficina nueva sin cargador.\"\n   - b) \"Envío los archivos a los otros colegas.\"\n   - c) \"La pantalla del ordenador cayó de la mesa a la silla.\"\n2. \n   - a) *Arendaja kirjutab lahenduse reedeks.* (objeto total en Genitivo *lahenduse*, translativo de plazo *reedeks*).\n   - b) *Mul on kontoris kaks hiirt.* (estructura de posesión *Mul on*, partitivo singular *hiirt* tras el número dos).\n   - c) *Ma töötan Tallinnas spetsialistina.* (inesivo *Tallinnas*, esivo de rol *spetsialistina*).\n\n##### Rúbrica de Expresión Escrita (Ejemplo de texto esperado):\n> *\"Minu nimi on Carlos. Ma töötan Tallinnas suurepärase spetsialistina. Minu töölaual on kolm suurt kuvarit, sülearvuti ja juhtmeta hiir. Ma kirjutan koodi uue andmebaasi jaoks. Ma töötan koos tarkade kolleegidega. Meie projekt peab valmis olema esmaspäevaks. Mulle meeldib e-Eesti kontor.\"* (76 palabras).\n\n---\n---\n\n",
+    "ejemplos": [
+      {
+        "estonio": "nõuded",
+        "traduccion": "requisitos",
+        "nota_fonetica": "[nõuded]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Evaluación del módulo de casos (EXAMEN)",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "nõuded",
+            "nõue",
+            "requisitos"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "nõuded",
+      "traduccion": "requisitos",
+      "pronunciacion_ipa": "[nõuded]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "nõue",
+        "genitivo": "nõude",
+        "partitivo": "nõuet"
+      },
+      "frase_ejemplo": "Kas nõuded on valmis?",
+      "traduccion_ejemplo": "¿Están listos los requisitos?"
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Responde si la afirmación es correcta.",
+      "pregunta": "¿La lección L032 trata sobre Evaluación del módulo de casos (EXAMEN)?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "¡Correcto!"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "nõuded [[nõuded]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

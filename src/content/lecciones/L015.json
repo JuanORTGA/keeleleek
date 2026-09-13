@@ -1,0 +1,215 @@
+{
+  "id_leccion": "L015",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Triángulo base: NOM-GEN-PART y cómo generan toda la declinación",
+  "objetivos": [
+    "Dominar el concepto del \"Triángulo Base\" (las tres primeras formas del sustantivo) como la firma imprescindible de cada palabra."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn estonio, memorizar un sustantivo requiere obligatoriamente registrar tres formas clave. Esto es lo que llamamos el **Triángulo Base**. En los diccionarios de estonio, cualquier palabra se define por este trío de formas: **Nominativo singular, Genitivo singular y Partitivo singular**.\n\nHaciendo una analogía con la arquitectura de software, podemos considerar al Triángulo Base como la **interfaz o firma del constructor** de la clase sustantivo. Si no provees estas tres formas base, el compilador (es decir, tu cerebro al hablar) no podrá generar las propiedades y métodos correctos (los 11 casos restantes tanto en singular como en plural).\n\n```\n          [1. Nominativo] (Sujeto por defecto)\n               /\\\n              /  \\\n             /    \\\n  [2. Genitivo]--[3. Partitivo]\n (Raíz constructora)  (Objeto parcial)\n```\n\n¿Por qué es tan importante la **segunda forma (Genitivo)**? Porque funciona como la **clase base (base class)** de la que heredan los casos restantes. Para formar cualquiera de los otros 11 casos en singular, simplemente tomamos la palabra en Genitivo singular y le concatenamos el sufijo del caso deseado.\n\n*Ejemplo práctico del algoritmo de declinación:*\n1. Selecciona la palabra en su segunda forma (Genitivo): *tuba* (de la habitación)\n2. Aplica la terminación del caso que necesites:\n   - Inesivo (dentro de, sufijo `-s`): Genitivo *tuba* + **`s`** = *toas* (en la habitación).\n   - Comitativo (con, sufijo `-ga`): Genitivo *tuba* + **`ga`** = *toaga* (con la habitación).\n   - Terminativo (hasta, sufijo `-ni`): Genitivo *tuba* + **`ni`** = *toani* (hasta la habitación).\n\nDe esta manera, una vez que dominas el Genitivo singular de cualquier palabra, has desbloqueado instantáneamente la capacidad de construir 11 formas gramaticales distintas sin tener que memorizarlas una por una.\n\n#### Vocabulario nuevo\n- **kolmnurk** (triángulo): *kolmnurk, kolmnurga, kolmnurka* (pronunciación: [kolm-nurk])\n- **põhivorm** (forma básica / esencial): *põhivorm, põhivormi, põhivormi* (pronunciación: [pe-hi-vorm])\n- **tuletama** (derivar / deducir): *tuletama / tuletada* (presente: *tuletan*) (pronunciación: [tu-le-ta-ma])\n- **reegel** (regla / norma): *reegel, reegli, reeglit* (pronunciación: [reː-gel])\n- **tuba** (habitación): *tuba, toa, tuba* (pronunciación: [tu-ba])\n\n#### Ejemplos\n1. **Sõna \"tuba\" teine põhivorm on \"toa\".** (La segunda forma básica de la palabra \"tuba\" es \"toa\".)\n2. **Me tuletame omastavast teisi käändeid.** (Derivamos otros casos a partir del genitivo.)\n3. **Eesti keele õppimisel on kolmnurk vundament.** (Al aprender estonio, el triángulo es el cimiento.)\n4. **See reegel lihtsustab käänamist.** (Esta regla simplifica la declinación.)\n5. **Kirjuta üles kolm põhivormi.** (Escribe las tres formas básicas.)\n6. **Toast leiame me uue arvuti.** (En la habitación encontramos un ordenador nuevo. *toast* es el elativo de *tuba* derivado de *toa*).\n\n#### Diálogo contextualizado\n* **Mari:** Kuidas ma saan luua sõna \"kool\" (escuela) inesivi vormi? (¿Cómo puedo crear la forma inesiva de la palabra \"kool\"?)\n* **Jaan:** Esmalt leiame teise põhivormi. See on \"kooli\". (Primero encontramos la segunda forma básica. Es \"kooli\".)\n* **Mari:** Ja siis? Kas ma lihtsalt lisan \"-s\"? (¿Y luego? ¿Simplemente añado \"-s\"?)\n* **Jaan:** Täpselt nii! Tulemus on \"koolis\" (en la escuela). (¡Exactamente así! El resultado es \"koolis\".)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "kolmnurk",
+        "traduccion": "triángulo",
+        "nota_fonetica": "[kolmnurk]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "põhivorm",
+        "traduccion": "forma básica / esencial",
+        "nota_fonetica": "[põhivorm]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tuletama",
+        "traduccion": "derivar / deducir",
+        "nota_fonetica": "[tuletama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "reegel",
+        "traduccion": "regla / norma",
+        "nota_fonetica": "[reegel]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tuba",
+        "traduccion": "habitación",
+        "nota_fonetica": "[tuba]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Triángulo base: NOM-GEN-PART y cómo generan toda la declinación",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "kolmnurk",
+            "kolmnurk",
+            "triángulo"
+          ],
+          [
+            "põhivorm",
+            "põhivorm",
+            "forma básica / esencial"
+          ],
+          [
+            "tuletama",
+            "tuletama / tuletada",
+            "derivar / deducir"
+          ],
+          [
+            "reegel",
+            "reegel",
+            "regla / norma"
+          ],
+          [
+            "tuba",
+            "tuba",
+            "habitación"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "kolmnurk",
+      "traduccion": "triángulo",
+      "pronunciacion_ipa": "[kolmnurk]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kolmnurk",
+        "genitivo": "kolmnurga",
+        "partitivo": "kolmnurka"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "põhivorm",
+      "traduccion": "forma básica / esencial",
+      "pronunciacion_ipa": "[põhivorm]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "põhivorm",
+        "genitivo": "põhivormi",
+        "partitivo": "põhivormi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tuletama",
+      "traduccion": "derivar / deducir",
+      "pronunciacion_ipa": "[tuletama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "tuletama / tuletada",
+        "genitivo": "tuletama / tuletada",
+        "partitivo": "tuletama / tuletada"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "reegel",
+      "traduccion": "regla / norma",
+      "pronunciacion_ipa": "[reegel]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "reegel",
+        "genitivo": "reegli",
+        "partitivo": "reeglit"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tuba",
+      "traduccion": "habitación",
+      "pronunciacion_ipa": "[tuba]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tuba",
+        "genitivo": "toa",
+        "partitivo": "tuba"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Coloca en orden las tres formas básicas de la palabra \"habitación\" (*tuba*).",
+      "pregunta": "Formas desordenadas: `toa` / `tuba` (nominativo) / `tuba` (partitivo).",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Orden correcto: `tuba` (NOM) -> `toa` (GEN) -> `tuba` (PART). Feedback: *\"¡Perfecto! Has ordenado el triángulo base correctamente\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Deriva la palabra para expresar \"con el libro\" partiendo de su Genitivo singular `raamatu` y agregando el sufijo comitativo (`-ga`).",
+      "pregunta": "Entrada de usuario para el resultado final de la palabra.",
+      "respuesta_correcta": "raamatuga",
+      "feedback": "Entrada esperada: `raamatuga`. Feedback: *\"¡Excelente! Genitivo 'raamatu' + '-ga' = 'raamatuga' (con el libro)\"*."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "¿Cuál de las tres formas del Triángulo Base se utiliza como molde para agregar las terminaciones de los casos locativos?",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) Nominativo singular (1ª forma)"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Exacto! El Genitivo singular es la base constructora de la declinación en estonio\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "kolmnurk [[kolmnurk]]",
+      "põhivorm [[põhivorm]]",
+      "tuletama [[tuletama]]",
+      "reegel [[reegel]]",
+      "tuba [[tuba]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

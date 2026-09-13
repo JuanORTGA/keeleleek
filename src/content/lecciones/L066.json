@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L066",
+  "nivel": "B2",
+  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
+  "titulo": "Verbos impersonales: vihma sadama, etc.",
+  "objetivos": [
+    "Dominar las construcciones de clima más comunes (*vihma sadama*, *lund sadama*)."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nLos verbos impersonales en estonio describen fenómenos de la naturaleza, estados meteorológicos o sensaciones internas físicas y psicológicas en las que no existe un sujeto humano consciente que realice la acción.\n\nEn términos informáticos, equivalen a **eventos del entorno de ejecución o del sistema (System / Environment Events)**: ocurren por condiciones del hardware, del sistema operativo o de la red (ej. temperatura de la CPU elevada, corte de energía, latencia) y no como respuesta a una entrada directa del usuario de la aplicación.\n\nDividiremos los verbos impersonales en dos grupos principales de uso diario:\n\n**1. Fenómenos Meteorológicos:**\nSe estructuran típicamente utilizando el verbo **sadama** (caer / llover / nevar) precedido del sustantivo meteorológico en caso **Partitivo singular**:\n- **Vihma sajab.** (Está lloviendo. *vihma* = Partitivo de *vihm* / lluvia, *sajab* = presente de *sadama*).\n- **Lund sajab.** (Está nevando. *lund* = Partitivo de *lumi* / nieve).\n- **Rahet sajab.** (Está granizando. *rahet* = Partitivo de *rahe* / granizo).\n- En pasado: *Eile sadas vihma.* (Ayer llovió).\n\n**2. Sensaciones Físicas y de Estado (Estructuras de Posesión):**\nPara expresar frío, calor, hambre o impresiones lógicas, colocamos al sujeto (la persona) en caso **Adesivo** (`-l`) o **Alativo** (`-le`), acompañado del verbo impersonal:\n- **Mul hakkab külm.** (Tengo frío / Empiezo a sentir frío. *Mul* = sobre mí, *hakkab* = empieza, *külm* = frío).\n- **Mulle tundub, et...** (Me parece que... *Mulle* = alativo, *tundub* = parece).\n\n```\nMeteorológico: [ Partitivo Sustantivo ] + [ sajab / sadas ] ──► vihma sajab\nSensación:     [ Pronombre en Adesivo ] + [ hakkab külm ]   ──► mul hakkab külm\n```\n\n#### Vocabulario nuevo\n- **sadama** (llover / nevar / caer): *sadama / sadada* (presente: *sajab*) (pronunciación: [sa-da-ma])\n- **vihm** (lluvia): *vihm, vihma, vihma* (pronunciación: [vihm])\n- **lumi** (nieve): *lumi, lume, lund* (pronunciación: [lu-mi])\n- **külm** (frío / gélido): *külm, külma, külma* (pronunciación: [kylm])\n- **tunduma** (parecer / dar la impresión): *tunduma / tunduda* (presente: *tundub*) (pronunciación: [tun-du-ma])\n\n#### Ejemplos\n1. **Täna sajab väljas palju vihma, me töötame toas.** (Hoy llueve mucho afuera, trabajamos en la habitación.)\n2. **Talvel sajab Eestis alati lund ja temperatuur on madal.** (En invierno siempre nieva en Estonia y la temperatura es baja. *lund* = Partitivo).\n3. **Mul hakkas uues kontoris külm, sest aken oli lahti.** (Sentí frío en la oficina nueva porque la ventana estaba abierta. *hakkas* = pasado de *hakkama*).\n4. **Mulle tundub, et see andmebaasi seadistus on õige.** (Me parece que esta configuración de la base de datos es correcta.)\n5. **Eile sadas rahet ja puhus väga tugev tuul.** (Ayer granizó y sopló un viento muy fuerte. *sadas* = pasado de *sadama*).\n6. **Kas sul on kuum siin serveriruumis?** (¿Tienes calor aquí en la sala de servidores? *sul* = Adesivo de *sina*).\n\n#### Diálogo contextualizado\n* **Martin:** Vaata aknast välja, väljas sajab vihma (llueve) ja puhub tugev tuul! (¡Look out the window, it's raining outside and a strong wind is blowing!)\n* **Laura:** Jah, täna sajab palju vihma. Mul hakkas siin kontoris külm (frío). (Sí, hoy llueve mucho. Sentí frío aquí en la oficina.)\n* **Martin:** Mulle tundub (me parece), et me peaksime akna sulgema ja kütteseadme käivitama. (Me parece que deberíamos cerrar la ventana y arrancar la calefacción.)\n* **Laura:** See on väga hea mõte, sulge aken palun. (Es una idea muy buena, cierra la ventana por favor.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "sadama",
+        "traduccion": "llover / nevar / caer",
+        "nota_fonetica": "[sadama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "vihm",
+        "traduccion": "lluvia",
+        "nota_fonetica": "[vihm]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "lumi",
+        "traduccion": "nieve",
+        "nota_fonetica": "[lumi]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "külm",
+        "traduccion": "frío / gélido",
+        "nota_fonetica": "[külm]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tunduma",
+        "traduccion": "parecer / dar la impresión",
+        "nota_fonetica": "[tunduma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Verbos impersonales: vihma sadama, etc.",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "sadama",
+            "sadama / sadada",
+            "llover / nevar / caer"
+          ],
+          [
+            "vihm",
+            "vihm",
+            "lluvia"
+          ],
+          [
+            "lumi",
+            "lumi",
+            "nieve"
+          ],
+          [
+            "külm",
+            "külm",
+            "frío / gélido"
+          ],
+          [
+            "tunduma",
+            "tunduma / tunduda",
+            "parecer / dar la impresión"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "sadama",
+      "traduccion": "llover / nevar / caer",
+      "pronunciacion_ipa": "[sadama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "sadama / sadada",
+        "genitivo": "sadama / sadada",
+        "partitivo": "sadama / sadada"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "vihm",
+      "traduccion": "lluvia",
+      "pronunciacion_ipa": "[vihm]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "vihm",
+        "genitivo": "vihma",
+        "partitivo": "vihma"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "lumi",
+      "traduccion": "nieve",
+      "pronunciacion_ipa": "[lumi]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lumi",
+        "genitivo": "lume",
+        "partitivo": "lund"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "külm",
+      "traduccion": "frío / gélido",
+      "pronunciacion_ipa": "[külm]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "külm",
+        "genitivo": "külma",
+        "partitivo": "külma"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tunduma",
+      "traduccion": "parecer / dar la impresión",
+      "pronunciacion_ipa": "[tunduma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "tunduma / tunduda",
+        "genitivo": "tunduma / tunduda",
+        "partitivo": "tunduma / tunduda"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la frase correcta para describir: \"Está nevando\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Lumi sajab.* (nominativo)"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! Los fenómenos climáticos exigen el sustantivo en caso partitivo ('lund')\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el pronombre \"tú\" en caso Adesivo (*sul*) para completar: \"¿Tienes frío?\"",
+      "pregunta": "Frase: `Kas ____________ hakkab külm?`",
+      "respuesta_correcta": "sul",
+      "feedback": "Entrada esperada: `sul`. Feedback: *\"¡Correcto! Las sensaciones físicas sobre la persona se estructuran con el caso Adesivo\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une la expresión en estonio con la sensación o fenómeno meteorológico que representa.",
+      "pregunta": "- `vihma sajab` -> `Está lloviendo (Lluvia cae)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas los eventos y construcciones impersonales en estonio B2\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "sadama [[sadama]]",
+      "vihm [[vihm]]",
+      "lumi [[lumi]]",
+      "külm [[külm]]",
+      "tunduma [[tunduma]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

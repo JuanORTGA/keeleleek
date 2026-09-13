@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L035",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Los dos infinitivos -ma y -da: cuándo usar cada uno",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Los dos infinitivos -ma y -da: cuándo usar cada uno"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn español o en inglés, los verbos tienen una única forma de infinitivo (como *hablar* o *to speak*). En estonio, sin embargo, nos encontramos con **dos infinitivos**: el **infinitivo en -ma** (*ma-infinitiiv*) y el **infinitivo en -da** (*da-infinitiiv*).\n\nHaciendo una analogía con el desarrollo de software, podemos pensar en esta diferencia como un **control de firmas o contratos de interfaz (Type Constraint o Callback Signature)**: ciertos verbos actúan como \"funciones receptoras\" que exigen de forma obligatoria que el verbo secundario implemente la interfaz `-ma`, mientras que otros exigen la interfaz `-da`.\n\n**1. Cuándo usar el Infinitivo en -ma (ma-tegevus):**\n- Es la forma principal en la que aparecen los verbos en los diccionarios.\n- Se utiliza siempre después de **verbos de movimiento** (ir, venir, viajar, etc.):\n  - *minema* (ir), *tulema* (venir), *sõitma* (viajar).\n- Se utiliza después de verbos que expresan **obligación, preparación o inicio de acción**:\n  - *pidama* (deber/tener que), *hakkama* (empezar a), *valmistuma* (prepararse para).\n  - *Ma pean õppima.* (Tengo que estudiar).\n\n**2. Cuándo usar el Infinitivo en -da (da-tegevus):**\n- Se utiliza siempre después de verbos que expresan **deseo, habilidad mental, posibilidad o gustos**:\n  - *tahtma* (querer), *oskama* (saber hacer), *võima* (poder), *meeldima* (gustar), *suutma* (ser capaz de).\n  - *Ma tahan õppida.* (Quiero estudiar. Nota: el infinitivo -da de *õppima* es *õppida*).\n\n```\n   ┌──► Verbos de Movimiento/Obligación (minema, pidama) ──► Rigen -MA (töötama)\nVerbo\n   └──► Verbos de Deseo/Habilidad (tahtma, oskama)       ──► Rigen -DA (töötada)\n```\n\nDominar qué verbo principal rige cada infinitivo evitará que escribas oraciones con errores de tipado gramatical que rompan la comunicación.\n\n#### Vocabulario nuevo\n- **ma-infinitiiv** (infinitivo en -ma): *ma-infinitiiv* (forma nominativa) (pronunciación: [ma-in-fi-ni-tiːv])\n- **da-infinitiiv** (infinitivo en -da): *da-infinitiiv* (forma nominativa) (pronunciación: [da-in-fi-ni-tiːv])\n- **pidama** (deber / tener que): *pidama / pidada* (presente: *pean*) (pronunciación: [pi-da-ma])\n- **tahtma** (querer): *tahtma / tahta* (presente: *tahan*) (pronunciación: [taht-ma])\n- **oskama** (saber hacer / tener habilidad): *oskama / osata* (presente: *oskan*) (pronunciación: [os-ka-ma])\n\n#### Ejemplos\n1. **Ma lähen täna kontorisse töötama.** (Voy a la oficina a trabajar. *minema* exige infinitivo -ma).\n2. **Ma tahan täna uut koodi kirjutada.** (Quiero escribir código nuevo hoy. *tahtma* exige infinitivo -da: *kirjutada*).\n3. **Arendaja peab serveri tarkvara testima.** (El desarrollador debe probar el software del servidor. *pidama* exige infinitivo -ma).\n4. **Kas sa oskad eesti keeles rääkida?** (¿Sabes hablar en estonio? *oskama* exige infinitivo -da: *rääkida*).\n5. **Mulle meeldib programmitööd teha.** (Me gusta hacer trabajo de programación. *meeldima* exige infinitivo -da: *teha*).\n6. **Arendaja hakkab uut andmebaasi looma.** (El desarrollador empieza a crear una base de datos nueva. *hakkama* exige infinitivo -ma).\n\n#### Diálogo contextualizado\n* **Jaan:** Kas sa tahad täna koosolekule tulla (da-inf)? (¿Quieres venir hoy a la reunión?)\n* **Mari:** Ei, ma pean kontoris töötama (ma-inf). Mul on palju asju teha (da-inf). (No, tengo que trabajar en la oficina. Tengo muchas cosas que hacer.)\n* **Jaan:** Kas sa oskad seda viga andmebaasis parandada (da-inf)? (¿Sabes corregir este error en la base de datos?)\n* **Mari:** Jah, ma oskan seda teha. See on üsna lihtne. (Sí, sé hacer eso. Es bastante sencillo.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "ma-infinitiiv",
+        "traduccion": "infinitivo en -ma",
+        "nota_fonetica": "[ma-infinitiiv]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "da-infinitiiv",
+        "traduccion": "infinitivo en -da",
+        "nota_fonetica": "[da-infinitiiv]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "pidama",
+        "traduccion": "deber / tener que",
+        "nota_fonetica": "[pidama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tahtma",
+        "traduccion": "querer",
+        "nota_fonetica": "[tahtma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "oskama",
+        "traduccion": "saber hacer / tener habilidad",
+        "nota_fonetica": "[oskama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Los dos infinitivos -ma y -da: cuándo usar cada uno",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "ma-infinitiiv",
+            "ma-infinitiiv",
+            "infinitivo en -ma"
+          ],
+          [
+            "da-infinitiiv",
+            "da-infinitiiv",
+            "infinitivo en -da"
+          ],
+          [
+            "pidama",
+            "pidama / pidada",
+            "deber / tener que"
+          ],
+          [
+            "tahtma",
+            "tahtma / tahta",
+            "querer"
+          ],
+          [
+            "oskama",
+            "oskama / osata",
+            "saber hacer / tener habilidad"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "ma-infinitiiv",
+      "traduccion": "infinitivo en -ma",
+      "pronunciacion_ipa": "[ma-infinitiiv]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "ma-infinitiiv",
+        "genitivo": "ma-infinitiiv",
+        "partitivo": "ma-infinitiiv"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "da-infinitiiv",
+      "traduccion": "infinitivo en -da",
+      "pronunciacion_ipa": "[da-infinitiiv]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "da-infinitiiv",
+        "genitivo": "da-infinitiiv",
+        "partitivo": "da-infinitiiv"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "pidama",
+      "traduccion": "deber / tener que",
+      "pronunciacion_ipa": "[pidama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "pidama / pidada",
+        "genitivo": "pidama / pidada",
+        "partitivo": "pidama / pidada"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tahtma",
+      "traduccion": "querer",
+      "pronunciacion_ipa": "[tahtma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "tahtma / tahta",
+        "genitivo": "tahtma / tahta",
+        "partitivo": "tahtma / tahta"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "oskama",
+      "traduccion": "saber hacer / tener habilidad",
+      "pronunciacion_ipa": "[oskama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "oskama / osata",
+        "genitivo": "oskama / osata",
+        "partitivo": "oskama / osata"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el verbo que completa correctamente la frase: \"Ma lähen kontorisse...\" (Voy a la oficina a trabajar).",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *töötada* (infinitivo -da)"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Correcto! El verbo de movimiento 'lähen' exige la firma -ma ('töötama')\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el infinitivo del verbo \"hablar\" en la forma correcta (*rääkida*) tras el verbo de deseo \"tahan\".",
+      "pregunta": "Frase: `Ma tahan eesti keeles ____________ (rääkima).`",
+      "respuesta_correcta": "rääkida",
+      "feedback": "Entrada esperada: `rääkida`. Feedback: *\"¡Perfecto! El verbo 'tahtma' (querer) exige el infinitivo en -da ('rääkida')\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el verbo rector con la forma de infinitivo correspondiente.",
+      "pregunta": "- `Ma pean` (Tengo que) -> `õppima` (-ma)",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has asimilado la lógica de firmas del infinitivo\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "ma-infinitiiv [[ma-infinitiiv]]",
+      "da-infinitiiv [[da-infinitiiv]]",
+      "pidama [[pidama]]",
+      "tahtma [[tahtma]]",
+      "oskama [[oskama]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

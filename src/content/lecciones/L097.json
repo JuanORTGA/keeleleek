@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L097",
+  "nivel": "C1",
+  "modulo": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
+  "titulo": "Conversación: presentación de un proyecto (demo day)",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Conversación: presentación de un proyecto (demo day)"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nLa presentación pública de un proyecto en un evento de demostraciones (**demo päev**) exige no solo precisión técnica en los datos expuestos, sino también un registro formal dinámico que sepa comunicar de forma persuasiva el valor del producto y el retorno de inversión tecnológica.\n\nEn términos de ingeniería de software, equivale a **desplegar y compilar la interfaz de usuario final (Frontend deployment / Presentation layer rendering)**: hacemos visible el diseño interactivo del producto y demostramos la robustez lógica de los servicios en segundo plano ante el cliente.\n\nEstructuramos la presentación del demo day en tres fases clave utilizando fórmulas estándar:\n\n1. **La Introducción del Proyecto:**\n   - *Fórmula:* **Tere tulemast meie uue tarkvara esitlusele!** (¡Bienvenidos a la presentación de nuestro nuevo software!).\n   - *Fórmula:* **Täna näitame me lahendust, mis lahendab probleemi...** (Hoy os mostraremos la solución que resuelve el problema...).\n2. **La Demostración Técnica:**\n   - *Fórmula:* **Meie rakenduse kasutajaliides on lihtne ja loogiline.** (La interfaz de usuario de nuestra aplicación es sencilla y lógica).\n   - *Fórmula:* **Süsteemi jõudlus on kasvanud kolmkümmend protsenti.** (El rendimiento del sistema ha crecido un 30%).\n3. **El Cierre y Rueda de Preguntas:**\n   - *Fórmula:* **Suur tänu kuulamast! Nüüd ma vastan teie küsimustele.** (¡Muchas gracias por escuchar! Ahora responderé a sus preguntas).\n\n#### Vocabulario nuevo\n- **esitlus** (presentación / demo): *esitlus, esitluse, esitlust* (pronunciación: [e-sit-lus])\n- **kasutajaliides** (interfaz de usuario): *kasutajaliides, kasutajaliidese, kasutajaliidest* (pronunciación: [ka-su-ta-ya-liː-des])\n- **jõudlus** (rendimiento / performance): *jõudlus, jõudluse, jõudlust* (pronunciación: [yeud-lus])\n- **esitlema** (presentar): *esitlema / esitleda* (presente: *esitlen*) (pronunciación: [e-sit-le-ma])\n- **demo päev** (demo day / día de demostraciones): *demo päev, demo päeva, demo päeva* (pronunciación: [de-mo pæev])\n\n#### Ejemplos\n1. **Täna esitleme me uue süsteemi kaasaegset kasutajaliidest.** (Hoy presentamos la moderna interfaz de usuario del sistema nuevo. *kasutajaliidest* = Partitivo).\n2. **Selle andmebaasi jõudlus on pärast indeksi loomist kasvanud.** (El rendimiento de esta base de datos ha crecido después de crear el índice. *jõudlus* = Sujeto).\n3. **Tere tulemast meie meeskonna uue pilveteenuse demo päevale!** (¡Bienvenidos al Demo Day del nuevo servicio en la nube de nuestro equipo! *päevale* = Alativo).\n4. **Me kasutasime uusi andmebaase, et optimeerida süsteemi jõudlust.** (Utilizamos bases de datos nuevas para optimizar el rendimiento del sistema. *jõudlust* = Partitivo).\n5. **See uus kasutajaliides on arendatud spetsiaalselt mobiilseadmete jaoks.** (Esta nueva interfaz de usuario ha sido desarrollada especialmente para dispositivos móviles.)\n6. **Kui teil on esitluse ajal küsimusi, vastan ma neile lõpus.** (Si tienen preguntas durante la presentación, las responderé al final. *esitluse* = Genitivo).\n\n#### Diálogo contextualizado\n* **Martin:** Tere tulemast meie uue tarkvara esitlusele (presentación)! Täna näitame me uut pilvelahendust. (Welcome to the presentation of our new software! Today we are showing the new cloud solution.)\n* **Laura:** Meie projekti peamine eesmärk oli parandada süsteemi andmete edastamise jõudlust (rendimiento). (The main goal of our project was to improve the system's data transmission performance.)\n* **Klient:** Kas rakenduse kasutajaliides (interfaz) on ka erinevates brauserites testitud? (Is the application's user interface also tested in different browsers?)\n* **Laura:** Jah, kasutajaliides (interfaz) töötab hästi ja on testitud. Ma esitlen (presento) seda teile kohe siin ekraanil. (Yes, the user interface works well and is tested. I will present it to you right now on the screen.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "esitlus",
+        "traduccion": "presentación / demo",
+        "nota_fonetica": "[esitlus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kasutajaliides",
+        "traduccion": "interfaz de usuario",
+        "nota_fonetica": "[kasutajaliides]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "jõudlus",
+        "traduccion": "rendimiento / performance",
+        "nota_fonetica": "[jõudlus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "esitlema",
+        "traduccion": "presentar",
+        "nota_fonetica": "[esitlema]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "demo päev",
+        "traduccion": "demo day / día de demostraciones",
+        "nota_fonetica": "[demo päev]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Conversación: presentación de un proyecto (demo day)",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "esitlus",
+            "esitlus",
+            "presentación / demo"
+          ],
+          [
+            "kasutajaliides",
+            "kasutajaliides",
+            "interfaz de usuario"
+          ],
+          [
+            "jõudlus",
+            "jõudlus",
+            "rendimiento / performance"
+          ],
+          [
+            "esitlema",
+            "esitlema / esitleda",
+            "presentar"
+          ],
+          [
+            "demo päev",
+            "demo päev",
+            "demo day / día de demostraciones"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "esitlus",
+      "traduccion": "presentación / demo",
+      "pronunciacion_ipa": "[esitlus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "esitlus",
+        "genitivo": "esitluse",
+        "partitivo": "esitlust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kasutajaliides",
+      "traduccion": "interfaz de usuario",
+      "pronunciacion_ipa": "[kasutajaliides]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kasutajaliides",
+        "genitivo": "kasutajaliidese",
+        "partitivo": "kasutajaliidest"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "jõudlus",
+      "traduccion": "rendimiento / performance",
+      "pronunciacion_ipa": "[jõudlus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "jõudlus",
+        "genitivo": "jõudluse",
+        "partitivo": "jõudlust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "esitlema",
+      "traduccion": "presentar",
+      "pronunciacion_ipa": "[esitlema]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "esitlema / esitleda",
+        "genitivo": "esitlema / esitleda",
+        "partitivo": "esitlema / esitleda"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "demo päev",
+      "traduccion": "demo day / día de demostraciones",
+      "pronunciacion_ipa": "[demo päev]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "demo päev",
+        "genitivo": "demo päeva",
+        "partitivo": "demo päeva"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el término correcto para \"interfaz de usuario\" en Partitivo: \"El diseñador optimiza la interfaz\".",
+      "pregunta": "Frase: `Disainer optimeerib uut ________.` Opciones: `kasutajaliides`, `kasutajaliidest`, `kasutajaliidesega`.",
+      "opciones": [
+        "kasutajaliides",
+        "kasutajaliidest",
+        "kasutajaliidesega."
+      ],
+      "respuesta_correcta": "kasutajaliidest",
+      "feedback": "Opción `kasutajaliidest` es correcta. Feedback: *\"¡Perfecto! El objeto directo de optimizar exige caso Partitivo ('kasutajaliidest')\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el término \"rendimiento\" (*jõudlus*) en Nominativo para completar: \"El rendimiento del sistema es alto\".",
+      "pregunta": "Frase: `Süsteemi ____________ on väga kõrge.`",
+      "respuesta_correcta": "jõudlus",
+      "feedback": "Entrada esperada: `jõudlus`. Feedback: *\"¡Correcto! 'jõudlus' (rendimiento/performance) funciona como el sujeto de la oración\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el término técnico en estonio con el área del producto que describe durante el Demo Day.",
+      "pregunta": "- `kasutajaliides` -> `Diseño gráfico e interacción del usuario (Frontend / UI)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el despliegue conversacional de tu proyecto ante la audiencia en C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "esitlus [[esitlus]]",
+      "kasutajaliides [[kasutajaliides]]",
+      "jõudlus [[jõudlus]]",
+      "esitlema [[esitlema]]",
+      "demo päev [[demo päev]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L083",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Declinación de pronombres reflexivos e indefinidos avanzados",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Declinación de pronombres reflexivos e indefinidos avanzados"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nLos pronombres reflexivos e indefinidos avanzados permiten dirigir el foco sintáctico de la oración directamente al sujeto ejecutor o definir con precisión conjuntos lógicos de exclusión mutua.\n\nEn el desarrollo de software, equivalen de forma exacta a la **autoreferencia del objeto instanciado en ejecución (`self` / `this` / `instance`)**: apuntan a las propiedades del propio objeto de datos que invoca el método activo (`this.save()`, `this.errors`).\n\n**1. El Pronombre Reflexivo *ise* (sí mismo / uno mismo):**\nPara declinarlo, nos apoyamos en la raíz del Genitivo **`enda`** y el Partitivo **`ennast`** (o su forma corta *end*):\n\n| Caso | Reflexivo: ise (uno mismo) | Ejemplo de Uso | Traducción |\n|---|---|---|---|\n| Nominativo | *ise* | *Ma tegin seda ise* | Lo hice yo mismo |\n| Genitivo | *enda* | *minu enda kood* | mi propio código (posesivo reflexivo) |\n| Partitivo | *ennast* / *end* | *Ta testib ennast* | Él se prueba a sí mismo |\n| Inesivo | *endas* | *Ta leiab vea endas* | Encuentra el error en sí mismo |\n| Ilativo | *endasse* | *Me usume endasse* | Nosotros creemos en nosotros mismos |\n| Comitativo | *endaga* | *Võta arvuti endaga kaasa*| Lleva el ordenador contigo (con uno mismo)|\n\n**2. Pronombres Indefinidos Avanzados:**\n- **kumbki (ninguno de los dos / cualquiera de los dos en afirmativo):** Se declina sobre el Genitivo *kummagi* y el Partitivo *kumbagi*. En oraciones negativas es de uso obligatorio para denotar exclusión mutua estricta de dos elementos:\n  - *Kumbki server ei tööta.* (Ninguno de los dos servidores funciona).\n- **mõni (alguno / cierto):** Expresa una unidad indeterminada dentro de un grupo. Se declina en Genitivo *mõne* y Partitivo *mõnda*.\n  - *Ma vajan mõnda uut lahendust.* (Necesito alguna solución nueva. *mõnda* = Partitivo).\n\n#### Vocabulario nuevo\n- **enesekohane asesõna** (pronombre reflexivo): *enesekohane asesõna* (forma nominativa) (pronunciación: [e-nese-ko-ha-ne a-se-se-na])\n- **ise** (sí mismo / uno mismo): *ise, enda, ennast* (o *end*) (pronunciación: [i-se])\n- **endaga** (consigo mismo / con uno mismo): *endaga* (caso comitativo de enda) (pronunciación: [en-da-ga])\n- **kumbki** (ninguno de los dos): *kumbki, kummagi, kumbagi* (pronunciación: [kump-ki])\n- **mõni** (alguno / cierto): *mõni, mõne, mõnda* (pronunciación: [me-ni])\n\n#### Ejemplos\n1. **Ma parandasin andmebaasi kriitilise vea eile ise ära.** (Yo mismo corregí el error crítico de la base de datos ayer. *ise* = Nominativo de insistencia).\n2. **See on minu enda kirjutatud ja testitud kood.** (Este es mi propio código escrito y probado. *enda* = Genitivo posesivo reflexivo).\n3. **Arendaja räägib sageli iseendaga, kui ta töötab.** (El desarrollador habla a menudo consigo mismo cuando trabaja. *iseendaga* = Comitativo reflexivo reforzado).\n4. **Kumbki server ei ole praegu turvalisse võrku ühendatud.** (Ninguno de los dos servidores está conectado a la red segura actualmente. *kumbki* en negativa).\n5. **Ma vajan kindlasti mõnda uut ja kiiremat lahendust.** (Necesito sin falta alguna solución nueva y más rápida. *mõnda* = Partitivo).\n6. **Selleks, et edukalt arendada, pead sa uskuma endasse.** (Para desarrollar con éxito, tienes que creer en ti mismo. *endasse* = Ilativo reflexivo).\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa tegid selle keerulise andmebaasi seadistuse ise (tú mismo)? (Did you do this complex database configuration yourself?)\n* **Laura:** Jah, see on minu enda (mi propia) lahendus. Ma ei palunud kellegi teise abi. (Sí, es mi propia solución. No pedí ayuda de nadie más.)\n* **Martin:** Suurepärane, aga kumbki (ninguno de los dos) testserver ei käivitu praegu. (Excellent, but neither of the two test servers is starting now.)\n* **Laura:** Oota veidi, ma kontrollin vea endas (en mí misma / en la propia base de datos) üle. (Wait a bit, I will double-check the error in itself / in the database itself.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "enesekohane asesõna",
+        "traduccion": "pronombre reflexivo",
+        "nota_fonetica": "[enesekohane asesõna]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "ise",
+        "traduccion": "sí mismo / uno mismo",
+        "nota_fonetica": "[ise]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "endaga",
+        "traduccion": "consigo mismo / con uno mismo",
+        "nota_fonetica": "[endaga]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kumbki",
+        "traduccion": "ninguno de los dos",
+        "nota_fonetica": "[kumbki]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "mõni",
+        "traduccion": "alguno / cierto",
+        "nota_fonetica": "[mõni]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Declinación de pronombres reflexivos e indefinidos avanzados",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "enesekohane asesõna",
+            "enesekohane asesõna",
+            "pronombre reflexivo"
+          ],
+          [
+            "ise",
+            "ise",
+            "sí mismo / uno mismo"
+          ],
+          [
+            "endaga",
+            "endaga",
+            "consigo mismo / con uno mismo"
+          ],
+          [
+            "kumbki",
+            "kumbki",
+            "ninguno de los dos"
+          ],
+          [
+            "mõni",
+            "mõni",
+            "alguno / cierto"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "enesekohane asesõna",
+      "traduccion": "pronombre reflexivo",
+      "pronunciacion_ipa": "[enesekohane asesõna]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "enesekohane asesõna",
+        "genitivo": "enesekohane asesõna",
+        "partitivo": "enesekohane asesõna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "ise",
+      "traduccion": "sí mismo / uno mismo",
+      "pronunciacion_ipa": "[ise]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "ise",
+        "genitivo": "enda",
+        "partitivo": "ennast"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "endaga",
+      "traduccion": "consigo mismo / con uno mismo",
+      "pronunciacion_ipa": "[endaga]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "endaga",
+        "genitivo": "endaga",
+        "partitivo": "endaga"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kumbki",
+      "traduccion": "ninguno de los dos",
+      "pronunciacion_ipa": "[kumbki]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kumbki",
+        "genitivo": "kummagi",
+        "partitivo": "kumbagi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "mõni",
+      "traduccion": "alguno / cierto",
+      "pronunciacion_ipa": "[mõni]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "mõni",
+        "genitivo": "mõne",
+        "partitivo": "mõnda"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la opción que traduzca de forma correcta: \"Mi propio servidor\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *minu ise server*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! 'enda' es el genitivo del reflexivo y actúa como modificador posesivo propio\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el indefinido \"kumbki\" para expresar: \"Ninguno de los dos códigos funciona\".",
+      "pregunta": "Frase: `____________ kood ei tööta.`",
+      "respuesta_correcta": "kumbki",
+      "feedback": "Entrada esperada: `kumbki` (o `Kumbki`). Feedback: *\"¡Correcto! 'kumbki' marca la exclusión lógica estricta de dos elementos en negativas\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Asocia el pronombre reflexivo declinado con la relación de caso que establece.",
+      "pregunta": "- `enda` -> `Genitivo Posesivo (Propio / De sí mismo)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el acceso de ámbito a las propiedades del objeto reflexivo\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "enesekohane asesõna [[enesekohane asesõna]]",
+      "ise [[ise]]",
+      "endaga [[endaga]]",
+      "kumbki [[kumbki]]",
+      "mõni [[mõni]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

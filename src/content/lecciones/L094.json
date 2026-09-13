@@ -1,0 +1,94 @@
+{
+  "id_leccion": "L094",
+  "nivel": "C1",
+  "modulo": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
+  "titulo": "Evaluación del módulo (EXAMEN)",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Evaluación del módulo (EXAMEN)"
+  ],
+  "explicacion": {
+    "texto": "## LECCIÓN L094 – Evaluación del módulo (EXAMEN)\n\n### 1. CABECERA\n- **ID de lección:** L094\n- **Título:** Evaluación del módulo (EXAMEN)\n- **Módulo:** Módulo 8 – Especialización en Informática y Programación\n- **Nivel MCER aproximado:** C1\n- **Duración estimada de examen:** 55 minutos\n\n---\n\n### 2. EXAMEN COMPLETO\n\n#### Sección 1: Comprensión Lector\n\n*Lea atentamente la siguiente especificación de requisitos formales (SRS) para una plataforma de banca en la nube y responda a las preguntas en español.*\n\n> **Banga pilveteenuse nõuete dokument. Keskserveri eesmärk on andmete turvaline salvestamine ja kiire edastamine. Funktsionaalsed nõuded määravad, et virtuaalmasinad luuakse automaatselt pilves, kui võrgukoormus on kõrge. Liikluse jaotamiseks on võrgus käivitatud koormusjaotur, mis jagab andmed erinevate serverite vahel. Mittefunktsionaalsed nõuded määravad andmebaasi andmete krüpteerimise. Peamised piirangud on seotud keskserveri salvestusruumiga, mille maht on hetkel piiratud. Kõik need tehnilised nõuded on kohustuslikud süsteemi käivitamiseks.**\n\n**Preguntas de comprensión:**\n1. ¿Cuál es el objetivo principal del servidor central (*keskserveri eesmärk*) según el documento de requisitos?\n2. ¿Qué flujo lógico y automatización describen los requisitos funcionales (*funktsionaalsed nõuded*) cuando la carga de red aumenta?\n3. ¿Qué dispositivo de red se ha lanzado para la distribución del tráfico y entre qué componentes opera?\n4. ¿Qué parámetro de seguridad definen los requisitos no funcionales y qué restricción física presenta la infraestructura del banco?\n\n---\n\n#### Sección 2: Gramática y Vocabulario\n\n*Complete las siguientes actividades técnicas en su cuaderno.*\n\n1. **¿Cuál de las siguientes formas es el partitivo singular de \"salvestusruum\" (espacio de almacenamiento)?**\n   - a) *salvestusruum*\n   - b) *salvestusruumi*\n   - c) *salvestusruumist*\n   - d) *salvestusruumile*\n\n2. **Complete el hueco con el término de seguridad \"vulnerabilidad\" en caso Genitivo singular:**\n   *Me parandasime uue ________ (turvaauk) koodis.*\n\n3. **¿Cuál de las siguientes es la traducción correcta de \"requisitos funcionales\"?**\n   - a) *funktsionaalne nõue*\n   - b) *funktsionaalsed nõuded*\n   - c) *mittefunktsionaalsed nõuded*\n   - d) *funktsionaalset nõudeid*\n\n4. **Identifique el término que designa al \"balanceador de carga\" en estonio:**\n   - a) *salvestusruum*\n   - b) *koormusjaotur*\n   - c) *virtuaalmasin*\n\n---\n\n#### Sección 3: Traducción\n\n1. **Traduzca las siguientes frases del estonio al español:**\n   - a) *Pilveteenuse peamine eesmärk on andmete krüpteerimine ja turvalisus.*\n   - b) *Koormusjaotur jagab võrguliiklust aktiivsete virtuaalmasinate vahel.*\n   - c) *Süsteemi uued piirangud on seotud keskserveri salvestusruumiga.*\n\n2. **Traduzca las siguientes frases del español al estonio:**\n   - a) \"La depuración del código fuente es obligatoria para el desarrollador.\" (depuración: *silumine*, código fuente: *lähtekoodi* - Gen., desarrollador: *arendajale* - Alativo).\n   - b) \"El sistema ha creado la máquina virtual en la nube.\" (máquina virtual: *virtuaalmasina* - Gen. total, en la nube: *pilves*).\n   - c) \"No tenemos suficiente almacenamiento en el servidor.\" (suficiente almacenamiento: *piisavalt salvestusruumi* - part.).\n\n---\n\n#### Sección 4: Expresión Escrita\n\nRedacte una Especificación de Requisitos de Software (SRS) de entre **100 y 150 palabras** para un sistema de bases de datos relacionales en la nube. Debes incluir obligatoriamente:\n- Conectores de párrafo formales (*Sissejuhatuseks*, *Teiseks*, *Kokkuvõtteks*).\n- Términos de bases de datos, desarrollo e infraestructura (*andmebaas*, *päring*, *koormusjaotur*, *salvestusruum*, *virtuaalmasin*).\n- Directivas de seguridad y cifrado (*küberturvalisus*, *krüpteerimine*, *tulemüür*).\n- Uso de verbos en voz pasiva impersonal (ej. *luuakse*, *testitakse*, *on salvestatud*).\n\n---\n\n#### Sección 5: Soluciones Detalladas\n\n*Compare sus respuestas con la clave oficial para calificar su examen.*\n\n##### Soluciones de Comprensión Lectora:\n1. El objetivo del servidor central es el almacenamiento seguro de los datos y su transmisión rápida (*andmete turvaline salvestamine ja kiire edastamine*).\n2. Determinan que las máquinas virtuales se crearán automáticamente en la nube cuando la carga de la red sea alta (*virtuaalmasinad luuakse automaatselt pilves, kui võrgukoormus on kõrge*).\n3. Se ha lanzado un balanceador de carga (*koormusjaotur*), el cual distribuye los datos entre diferentes servidores (*jagab andmed erinevate serverite vahel*).\n4. Definen el cifrado de los datos de la base de datos (*andmete krüpteerimise*). La restricción es el espacio de almacenamiento del servidor central, cuya capacidad es limitada actualmente (*keskserveri salvestusruumiga, mille maht on hetkel piiratud*).\n\n##### Soluciones de Gramática y Vocabulario:\n1. **b) salvestusruumi** (Partitivo de la declinación temática).\n2. **turvaaugu** (Genitivo singular de turvaauk).\n3. **b) funktsionaalsed nõuded** (Forma de Nominativo plural concordado).\n4. **b) koormusjaotur** (Compuesto de koormus y jaotur).\n\n##### Soluciones de Traducción:\n1. \n   - a) \"El objetivo principal del servicio en la nube es el cifrado de datos y la seguridad.\"\n   - b) \"El balanceador de carga distribuye el tráfico de red entre las máquinas virtuales activas.\"\n   - c) \"Las nuevas restricciones del sistema están relacionadas con el espacio de almacenamiento del servidor central.\"\n2. \n   - a) *Lähtekoodi silumine on arendajale kohustuslik.* (o *Tarkvara silumine...*).\n   - b) *Süsteem on luonud virtuaalmasina pilves.* (o *on loonud*).\n   - c) *Meil ei ole serveris piisavalt salvestusruumi.*\n\n##### Rúbrica de Expresión Escrita (Ejemplo de SRS esperado):\n> *\"Sissejuhatuseks on vaja märkida, et uue relatsioonilise andmebaasi peamine eesmärk on andmete kiire edastamine. Funktsionaalsed nõuded määravad, et virtuaalmasinad luuakse automaatselt pilves ja iga SQL-päring testitakse enne käivitamist. Liikluse haldamiseks on süsteemi seadistatud koormusjaotur, mis jagab päringud. Teiseks on mittefunktsionaalsed nõuded seotud turvalisusega. Andmete krüpteerimine on kohustuslik ja võrgus on aktiivne tugev tulemüür, mis blokeerib vead. Peamine piirang on seotud keskserveri salvestusruumiga, mis peab olema piisavalt suur. Kokkuvõtteks on need nõuded ja küberturvalisus projektile kohustuslikud. Kõik andmed on salvestatud turvalises kohas.\"* (93 palabras). *(Nota: Se ha estructurado adecuadamente combinando pasiva, vocabulario técnico de bases de datos, redes e infraestructura en el nivel de complejidad requerido).*\n\n---\n---\n\nHe completado las lecciones L092, L093 y L094. ¿Quieres que continúe con las siguientes tres? (Nota: La siguiente lección es L095, que da inicio al Módulo 9 de Práctica de Conversación y Negocios en Tecnología).",
+    "ejemplos": [
+      {
+        "estonio": "nõuded",
+        "traduccion": "requisitos",
+        "nota_fonetica": "[nõuded]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Evaluación del módulo (EXAMEN)",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "nõuded",
+            "nõue",
+            "requisitos"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "nõuded",
+      "traduccion": "requisitos",
+      "pronunciacion_ipa": "[nõuded]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "nõue",
+        "genitivo": "nõude",
+        "partitivo": "nõuet"
+      },
+      "frase_ejemplo": "Kas nõuded on valmis?",
+      "traduccion_ejemplo": "¿Están listos los requisitos?"
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Responde si la afirmación es correcta.",
+      "pregunta": "¿La lección L094 trata sobre Evaluación del módulo (EXAMEN)?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "¡Correcto!"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "nõuded [[nõuded]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

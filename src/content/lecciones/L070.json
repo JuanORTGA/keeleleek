@@ -1,0 +1,94 @@
+{
+  "id_leccion": "L070",
+  "nivel": "B2",
+  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
+  "titulo": "Evaluación del módulo (EXAMEN)",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Evaluación del módulo (EXAMEN)"
+  ],
+  "explicacion": {
+    "texto": "## LECCIÓN L070 – Evaluación del módulo (EXAMEN)\n\n### 1. CABECERA\n- **ID de lección:** L070\n- **Título:** Evaluación del módulo (EXAMEN)\n- **Módulo:** Módulo 5 – Modos, Voz Pasiva y Otros Temas\n- **Nivel MCER aproximado:** B2\n- **Duración estimada de examen:** 55 minutos\n\n---\n\n### 2. EXAMEN COMPLETO\n\n#### Sección 1: Comprensión Lector\n\n*Lea atentamente el siguiente informe de caída de sistema (System Crash Report / Post-mortem analysis) y responda a las preguntas en español.*\n\n> **Süsteemi tõrke raport. Eile õhtul kell kaheksa jooksis meie andmeserver kokku. Enne seda oli andmebaasi mahtu suurendatud, kuid süsteemi ei testitud piisavalt. Kuulduste kohaselt olevat administraator uued seadistused teinud ilma kontrollita. Kui server jooksis kokku, salvestati logifailid automaatselt pilve. Täna tehakse serveri parandustöid ja testitakse uut koodi. Kui andmed oleksid kadunud, oleks meil suur probleem, kuid õnneks on kõik andmed uuesti salvestatud.**\n\n**Preguntas de comprensión:**\n1. ¿A qué hora y en qué circunstancias de red se produjo la caída del servidor de datos ayer?\n2. ¿Qué rumor o reporte no confirmado (Citativo) gira en torno a la actuación del administrador del sistema?\n3. ¿Qué acción de seguridad automatizada (Pasiva) se ejecutó en el instante exacto en que el servidor crasheó?\n4. ¿Qué tareas de mantenimiento se están realizando hoy y qué hipótesis con condicionales plantea el autor sobre la pérdida de datos?\n\n---\n\n#### Sección 2: Gramática y Vocabulario\n\n*Complete las actividades morfológicas en su cuaderno.*\n\n1. **¿Cuál es la forma en pasado simple pasivo del verbo \"tegema\" (hacer)?**\n   - a) *tehakse*\n   - b) *tehti*\n   - c) *teinud*\n   - d) *teha*\n\n2. **Complete el hueco con el imperativo negativo plural correspondiente:**\n   *________ (sulgema - cerrar) seda akent, ruumis on väga kuum!*\n\n3. **¿Cuál de las siguientes formas es el condicional negativo afirmativo de \"yo no escribiría\"?**\n   - a) *ma ei kirjutanud*\n   - b) *ma ei kirjutaks*\n   - c) *ma pole kirjutanud*\n   - d) *ma polnud kirjutanud*\n\n4. **Identifique la forma de participio activo presente de \"töötama\" (que funciona / operativo):**\n   - a) *töötatud*\n   - b) *töötav*\n   - c) *töötama*\n\n---\n\n#### Sección 3: Traducción\n\n1. **Traduzca las siguientes frases del estonio al español:**\n   - a) *Kui server töötaks kiiremini, ei vajaks me uut andmebaasi.*\n   - b) *Eile testiti koodi ja kõik logid salvestati automaatselt.*\n   - c) *Ta väitvat, et uus tarkvara olevat valmis.*\n\n2. **Traduzca las siguientes frases del español al estonio:**\n   - a) \"Dicen que el programador trabaja bien.\" (trabajar en citativo: *töötavat*).\n   - b) \"No se borran los archivos sin contraseña.\" (borrar en pasiva: *ei kustutata*, sin contraseña: *paroolita*).\n   - c) \"Si tuviéramos un portátil, trabajaríamos en casa.\" (tener en condicional: *oleks*, trabajar en condicional pl: *töötaksime*).\n\n---\n\n#### Sección 4: Expresión Escrita\n\nRedacte en estonio un análisis post-mortem o reporte de estado de entre **50 y 100 palabras** sobre cómo se detecta, notifica y resuelve un error en tu base de datos. Debes utilizar:\n- Al menos dos verbos en voz pasiva/impersonal (ej. *testitakse*, *tehakse*).\n- Al menos una cláusula en modo condicional (*kui... oleks...*).\n- Al menos un participio activo presente en `-v` (*töötav* o *arenev*) para describir el sistema.\n- Conectores temporales de ordenación (*enne*, *pärast seda*, *siis*).\n\n---\n\n#### Sección 5: Soluciones Detalladas\n\n*Compare sus respuestas con la clave para calificar su examen.*\n\n##### Soluciones de Comprensión Lectora:\n1. El servidor de datos crasheó ayer a las ocho de la tarde (*kell kaheksa*). Las circunstancias fueron que se había aumentado la capacidad de la base de datos (*mahtu suurendatud*) pero no se había probado suficientemente (*ei testitud piisavalt*).\n2. El rumor es que el administrador supuestamente hizo las nuevas configuraciones sin realizar ninguna comprobación previa (*administraator uued seadistused teinud ilma kontrollita*).\n3. En el instante de la caída, los archivos de registro se guardaron automáticamente en la nube (*logifailid salvestati automaatselt pilve* - Pasado pasivo).\n4. Hoy se están realizando trabajos de reparación en el servidor y se está probando el código nuevo (*tehakse serveri parandustöid ja testitakse uut koodi*). La hipótesis plantea que si los datos se hubieran perdido, tendríamos un gran problema (*Kui andmed oleksid kadunud, oleks meil suur probleem*).\n\n##### Soluciones de Gramática y Vocabulario:\n1. **b) tehti** (Pasado simple pasivo irregular de tegema).\n2. **Ärge sulgege** (Partícula negativa *ärge* + imperativo plural *sulgege*).\n3. **b) ma ei kirjutaks** (Partícula *ei* + raíz condicional *kirjutaks*).\n4. **b) töötav** (Participio activo presente en `-v` de töötama).\n\n##### Soluciones de Traducción:\n1. \n   - a) \"Si el servidor funcionara más rápido, no necesitaríamos una base de datos nueva.\"\n   - b) \"Ayer se probó el código y todos los registros se guardaron automáticamente.\"\n   - c) \"Supuestamente él afirma que el nuevo software está listo.\"\n2. \n   - a) *Programmeerija töötavat hästi.* (uso del citativo *töötavat*).\n   - b) *Faile ei kustutata paroolita.* (pasiva negativa *ei kustutata*, abesivo de exclusión *paroolita*).\n   - c) *Kui meil oleks sülearvuti, töötaksime me kodus.* (condicional condicionado).\n\n##### Rúbrica de Expresión Escrita (Ejemplo de análisis esperado):\n> *\"Kui andmebaasis on viga, saadetakse teave automaatselt administraatorile. Enne seda salvestatakse logifailid pilves. Pärast seda testitakse uut koodi töötavas serveris. Kui meil oleks rohkem aega, teeksime me suurema kontrolli. Siis parandatakse vead ja uus kood viiakse toodangusse. Ühtegi faili ei kaotata ilma paroolita. See süsteem töötab kiiresti ja turvaliselt.\"* (59 palabras).\n\n---\n---\n\nHe completado las lecciones L068, L069 y L070. ¿Quieres que continúe con las siguientes tres? (Nota: La siguiente lección es L071, que da inicio al Módulo 6 sobre Palabras Avanzadas, Cultura y Habilidades Prácticas).",
+    "ejemplos": [
+      {
+        "estonio": "nõuded",
+        "traduccion": "requisitos",
+        "nota_fonetica": "[nõuded]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Evaluación del módulo (EXAMEN)",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "nõuded",
+            "nõue",
+            "requisitos"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "nõuded",
+      "traduccion": "requisitos",
+      "pronunciacion_ipa": "[nõuded]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "nõue",
+        "genitivo": "nõude",
+        "partitivo": "nõuet"
+      },
+      "frase_ejemplo": "Kas nõuded on valmis?",
+      "traduccion_ejemplo": "¿Están listos los requisitos?"
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Responde si la afirmación es correcta.",
+      "pregunta": "¿La lección L070 trata sobre Evaluación del módulo (EXAMEN)?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "¡Correcto!"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "nõuded [[nõuded]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

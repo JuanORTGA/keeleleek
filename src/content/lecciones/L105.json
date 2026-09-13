@@ -1,0 +1,187 @@
+{
+  "id_leccion": "L105",
+  "nivel": "C1",
+  "modulo": "Módulo 10 – Cultura, Modismos y Expresión Avanzada",
+  "titulo": "Práctica de redacción: memoria de incidencias (incident report)",
+  "objetivos": [
+    "Redactar un Informe de Incidencias (*Incident Report / Post-mortem analysis*) formal y detallado en estonio."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nUn Informe de Incidencias o Post-mortem (**intsidendi raport / tõrkeraport**) es un documento técnico formal que describe de manera objetiva los motivos, las consecuencias y las acciones de mitigación tomadas tras una caída de sistema.\n\nEn el desarrollo de software, este informe equivale a **analizar y documentar un volcado de memoria de errores (Stack Trace Dump / Core Dump Analysis)**: registramos la secuencia exacta de excepciones de ejecución y los cambios en las variables de entorno para prevenir futuras regresiones en la infraestructura de la aplicación.\n\nPara redactar un informe de incidentes estructurado en estonio C1, dividimos el texto en los siguientes cuatro bloques:\n\n1. **Intsidendi kokkuvõte** (Resumen del incidente): Cuándo ocurrió y qué falló de manera general (usando fechas, horas y voz pasiva simple o compuesta).\n2. **Mõju süsteemile** (Impacto en el sistema): Qué servicios cayeron (máquinas virtuales, base de datos, balanceador).\n3. **Põhjus** (Causa raíz): Por qué falló el sistema (usando el verbo *tuleneb*, *sest* y pronombres relativos).\n4. **Lahendus ja ennetamine** (Resolución y prevención): Cómo se solucionó y qué directivas se implementaron para el futuro (empleando condicionales, modismos de alivio y el adjetivo *kontrollitud*).\n\n```\n   [ KOKKUVÕTE ] ──► [ MÕJU SÜSTEEMILE ] ──► [ PÕHJUS (tuleneb) ] ──► [ ENNETAMINE (kontrollitud) ]\n   ¡El informe debe redactarse en un tono formal, objetivo y predominantemente impersonal!\n```\n\n#### Vocabulario nuevo\n- **intsidendi raport** o **tõrkeraport** (informe de incidencias): *intsidendi raport* (pronunciación: [int-si-den-ti ra-port])\n- **mõju** (impacto / influencia): *mõju, mõju, mõju* (pronunciación: [me-yu])\n- **põhjus** (causa / motivo): *põhjus, põhjuse, põhjust* (pronunciación: [peh-yus])\n- **ennetamine** (prevención / mitigación): *ennetamine, ennetamise, ennetamist* (pronunciación: [en-ne-ta-mi-ne])\n- **krahh** (caída de sistema / crash): *krahh, krahhi, krahhi* (pronunciación: [krahh])\n\n#### Ejemplos\n1. **Uue intsidendi raport kirjeldab võrgu tõrke põhjuseid.** (El informe del nuevo incidente describe las causas del fallo de la red. *põhjuseid* = Partitivo plural).\n2. **Serveri krahhi mõju meie pilveteenusele oli väga suur.** (El impacto de la caída del servidor en nuestro servicio en la nube fue muy grande.)\n3. **Süsteemi ootamatu krahh tulenes aegunud seadistustest.** (La caída inesperada del sistema provino de las configuraciones obsoletas. *krahh* = Sujeto).\n4. **Tulevaste vigade ennetamine on arendusmeeskonna peamine ülesanne.** (La prevención de futuros errores es la tarea principal del equipo de desarrollo.)\n5. **Andmebaasi krahh toimus esimesel juunil kell kaheksa õhtul.** (El crash de la base de datos ocurrió el primero de junio a las ocho de la tarde.)\n6. **Pärast koodi parandamist oli kogu tiimi kergendus tohutu.** (Después de corregir el código, el alivio de todo el equipo fue enorme. *kergendus* = Sujeto).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas sa oled juba alustanud uue intsidendi raporti (informe de incidentes) kirjutamist? (Laura, have you already started writing the new incident report?)\n* **Laura:** Jah, ma kirjeldan praegu tõrke põhjust (causa) ja mõju (impacto) meie virtuaalmasinatele. (Yes, I am currently describing the fault's cause and impact on our virtual machines.)\n* **Martin:** Kas meil on ka edasine ennetamise (prevención) plaan raportis kirjas? (Do we also have the future prevention plan recorded in the report?)\n* **Laura:** Jah, uue tulemüüri käivitamine ja andmete krüpteerimine on seal märgitud. Pärast seda langes mul kivi südamelt. (Yes, the launch of the new firewall and data encryption are noted there. After that, a stone fell from my heart.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "mõju",
+        "traduccion": "impacto / influencia",
+        "nota_fonetica": "[mõju]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "põhjus",
+        "traduccion": "causa / motivo",
+        "nota_fonetica": "[põhjus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "ennetamine",
+        "traduccion": "prevención / mitigación",
+        "nota_fonetica": "[ennetamine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "krahh",
+        "traduccion": "caída de sistema / crash",
+        "nota_fonetica": "[krahh]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Práctica de redacción: memoria de incidencias (incident report)",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "mõju",
+            "mõju",
+            "impacto / influencia"
+          ],
+          [
+            "põhjus",
+            "põhjus",
+            "causa / motivo"
+          ],
+          [
+            "ennetamine",
+            "ennetamine",
+            "prevención / mitigación"
+          ],
+          [
+            "krahh",
+            "krahh",
+            "caída de sistema / crash"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "mõju",
+      "traduccion": "impacto / influencia",
+      "pronunciacion_ipa": "[mõju]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "mõju",
+        "genitivo": "mõju",
+        "partitivo": "mõju"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "põhjus",
+      "traduccion": "causa / motivo",
+      "pronunciacion_ipa": "[põhjus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "põhjus",
+        "genitivo": "põhjuse",
+        "partitivo": "põhjust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "ennetamine",
+      "traduccion": "prevención / mitigación",
+      "pronunciacion_ipa": "[ennetamine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "ennetamine",
+        "genitivo": "ennetamise",
+        "partitivo": "ennetamist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "krahh",
+      "traduccion": "caída de sistema / crash",
+      "pronunciacion_ipa": "[krahh]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "krahh",
+        "genitivo": "krahhi",
+        "partitivo": "krahhi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el término correcto para \"impacto\" en Nominativo singular: \"El impacto fue analizado\".",
+      "pregunta": "Frase: `Tõrke ________ oli suur.` Opciones: `mõju`, `mõjut`, `mõjuga`.",
+      "opciones": [
+        "mõju",
+        "mõjut",
+        "mõjuga."
+      ],
+      "respuesta_correcta": "mõju",
+      "feedback": "Opción `mõju` es correcta. Feedback: *\"¡Excelente! 'mõju' (impacto) funciona como el sujeto de la oración\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el término \"causa/motivo\" en Partitivo singular (*põhjust*) para completar: \"Buscamos la causa\".",
+      "pregunta": "Frase: `Me uurime selle tõrke ____________.`",
+      "respuesta_correcta": "põhjust",
+      "feedback": "Entrada esperada: `põhjust`. Feedback: *\"¡Correcto! El objeto directo de investigar va en Partitivo 'põhjust'\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Asocia la sección del informe de incidencias en estonio con el área de análisis que documenta en la infraestructura.",
+      "pregunta": "- `Intsidendi raport` -> `Documento de auditoría post-incidente (Post-mortem)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el diseño y la redacción de informes post-mortem en estonio C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "mõju [[mõju]]",
+      "põhjus [[põhjus]]",
+      "ennetamine [[ennetamine]]",
+      "krahh [[krahh]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

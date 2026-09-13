@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L076",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Derivación (tuletamine): sufijos -ja, -mine, -us",
+  "objetivos": [
+    "Dominar el uso de los sufijos sustantivadores de agente (`-ja`), acción o proceso (`-mine`) y concepto/estado abstracto (`-us`)."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nLa derivación (**tuletamine**) es el proceso morfológico que permite expandir y enriquecer el vocabulario generando palabras nuevas a partir de una raíz base (un verbo o adjetivo) mediante la adición de sufijos estructurados.\n\nEn programación orientada a objetos, equivale al concepto de **herencia y decoradores de clase (Class Inheritance & Decorators)**: a partir de una clase abstracta o método base (raíz verbal), añadimos un decorador o sufijo para heredar sus propiedades y generar clases de soporte específicas (un agente que ejecuta la acción, un proceso secuencial o un estado lógico).\n\nAnalizaremos los tres sufijos derivativos más productivos y esenciales:\n\n**1. Sufijo `-ja` (El Agente / Ejecutor de la acción):**\nSe añade a la raíz del infinitivo en `-ma` y representa a la persona o dispositivo que realiza de manera activa la acción del verbo:\n- *arendama* (desarrollar) -> raíz: *arenda-* -> **arendaja** (desarrollador).\n- *kasutama* (usar) -> raíz: *kasuta-* -> **kasutaja** (usuario).\n- *programmeerima* (programar) -> raíz: *programmeeri-* -> **programmeerija** (programador).\n\n**2. Sufijo `-mine` (El Proceso / La Acción verbal):**\nSustantiva el verbo para expresar el acto o el proceso de realizar la acción (equivalente al gerundio sustantivado en español). Se añade a la raíz del infinitivo en `-ma`. Su Genitivo singular siempre termina en **`-mise`**:\n- *kirjutama* (escribir) -> **kirjutamine** (la escritura / el acto de escribir).\n- *testima* (probar) -> **testimine** (el testeo / las pruebas).\n- *salvestama* (guardar) -> **salvestamine** (el guardado).\n\n**3. Sufijo `-us` (Concepto / Estado / Cualidad):**\nSustantiva adjetivos para expresar cualidades abstractas, o verbos para representar el resultado de una acción:\n- *turvaline* (seguro) -> raíz: *turvali-* -> **turvalisus** (seguridad).\n- *lahendama* (resolver) -> raíz: *lahenda-* -> **lahendus** (solución).\n- *teenima* (servir) -> raíz: *teeni-* -> **teenus** (servicio).\n\n#### Vocabulario nuevo\n- **tuletamine** (derivación / formación de palabras): *tuletamine, tuletamise, tuletamist* (pronunciación: [tu-le-ta-mi-ne])\n- **arendaja** (desarrollador): *arendaja, arendaja, arendajat* (pronunciación: [a-ren-da-ya])\n- **testimine** (prueba / testeo): *testimine, testimise, testimist* (pronunciación: [tes-ti-mi-ne])\n- **turvalisus** (seguridad): *turvalisus, turvalisuse, turvalisust* (pronunciación: [tur-va-li-sus])\n- **lahendus** (solución): *lahendus, lahenduse, lahendust* (pronunciación: [la-hen-dus])\n\n#### Ejemplos\n1. **Arendaja peamine ülesanne on uute lahenduste (Gen. pl.) kirjutamine.** (La tarea principal del desarrollador es la escritura de soluciones nuevas. *loomine* / *kirjutamine* = derivado de kirjutama).\n2. **Tarkvara testimine võtab palju aega, aga see on kohustuslik.** (El testeo de software toma mucho tiempo, pero es obligatorio.)\n3. **Meie pilvesüsteemi turvalisus on arendusmeeskonna prioriteet.** (La seguridad de nuestro sistema en la nube es la prioridad del equipo de desarrollo.)\n4. **Kasutaja ei saanud süsteemi sisse logida ilma paroolita.** (El usuario no pudo iniciar sesión en el sistema sin contraseña. *kasutaja* = derivado de kasutama).\n5. **Programmeerimine on väga huvitav ja hästi tasustatud elukutse.** (Programar es una profesión muy interesante y bien remunerada.)\n6. **See lahendus tundub töötavat kiiresti ja ilma vigadeta.** (Esta solución parece funcionar de forma rápida y sin errores.)\n\n#### Diálogo contextualizado\n* **Martin:** Kas uue mobiilirakenduse arendamine (derivación) on juba valmis? (¿Está listo ya el desarrollo de la aplicación móvil nueva?)\n* **Laura:** Jah, arendaja (derivación) tegi oma töö valmis ja alustas testimist (derivación). (Sí, el desarrollador completó su trabajo y comenzó las pruebas.)\n* **Martin:** Kuidas on andmebaasi andmete turvalisus (derivación)? (¿Cómo está la seguridad de los datos de la base de datos?)\n* **Laura:** Me lõime turvalise lahenduse (derivación), probleeme ei ole. (Creamos una solución segura, no hay problemas.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "tuletamine",
+        "traduccion": "derivación / formación de palabras",
+        "nota_fonetica": "[tuletamine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "arendaja",
+        "traduccion": "desarrollador",
+        "nota_fonetica": "[arendaja]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "testimine",
+        "traduccion": "prueba / testeo",
+        "nota_fonetica": "[testimine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "turvalisus",
+        "traduccion": "seguridad",
+        "nota_fonetica": "[turvalisus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "lahendus",
+        "traduccion": "solución",
+        "nota_fonetica": "[lahendus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Derivación (tuletamine): sufijos -ja, -mine, -us",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "tuletamine",
+            "tuletamine",
+            "derivación / formación de palabras"
+          ],
+          [
+            "arendaja",
+            "arendaja",
+            "desarrollador"
+          ],
+          [
+            "testimine",
+            "testimine",
+            "prueba / testeo"
+          ],
+          [
+            "turvalisus",
+            "turvalisus",
+            "seguridad"
+          ],
+          [
+            "lahendus",
+            "lahendus",
+            "solución"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "tuletamine",
+      "traduccion": "derivación / formación de palabras",
+      "pronunciacion_ipa": "[tuletamine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tuletamine",
+        "genitivo": "tuletamise",
+        "partitivo": "tuletamist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "arendaja",
+      "traduccion": "desarrollador",
+      "pronunciacion_ipa": "[arendaja]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "arendaja",
+        "genitivo": "arendaja",
+        "partitivo": "arendajat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "testimine",
+      "traduccion": "prueba / testeo",
+      "pronunciacion_ipa": "[testimine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "testimine",
+        "genitivo": "testimise",
+        "partitivo": "testimist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "turvalisus",
+      "traduccion": "seguridad",
+      "pronunciacion_ipa": "[turvalisus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "turvalisus",
+        "genitivo": "turvalisuse",
+        "partitivo": "turvalisust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "lahendus",
+      "traduccion": "solución",
+      "pronunciacion_ipa": "[lahendus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lahendus",
+        "genitivo": "lahenduse",
+        "partitivo": "lahendust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el sustantivo correcto para representar a \"quien programa\" (desarrollador/programador).",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *programmeerimine* (proceso)"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! El sufijo -ja (o -ija) se añade a la raíz verbal para designar al agente que realiza la acción\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el sustantivo de proceso \"guardar\" (*salvestamine*) para completar: \"El guardado de datos es automático\".",
+      "pregunta": "Frase: `Andmete ____________ (salvestama) on automaatne.`",
+      "respuesta_correcta": "salvestamine",
+      "feedback": "Entrada esperada: `salvestamine`. Feedback: *\"¡Correcto! El sufijo -mine sustantiva el verbo para indicar el proceso de la acción\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Asocia el sufijo derivativo con la categoría conceptual que genera a partir de la raíz.",
+      "pregunta": "- `-ja` -> `Agente / Ejecutor (Persona / Dispositivo)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas las reglas de derivación y herencia de palabras en C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "tuletamine [[tuletamine]]",
+      "arendaja [[arendaja]]",
+      "testimine [[testimine]]",
+      "turvalisus [[turvalisus]]",
+      "lahendus [[lahendus]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

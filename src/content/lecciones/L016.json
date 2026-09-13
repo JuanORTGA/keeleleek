@@ -1,0 +1,215 @@
+{
+  "id_leccion": "L016",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Uso avanzado Partitivo vs Genitivo como objeto: aspecto verbal",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Uso avanzado Partitivo vs Genitivo como objeto: aspecto verbal"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn español, para expresar si una acción está terminada o en progreso, cambiamos el tiempo verbal (ej. *\"escribí\"* vs *\"estaba escribiendo\"*) o usamos artículos (ej. *\"me comí el pan\"* vs *\"comí pan\"*). En estonio, este control de flujo semántico se gestiona modificando el caso gramatical del **objeto directo (sihitis)**.\n\nEn términos de base de datos, podemos pensar en esta diferencia como el estado de una **transacción (Database Transaction)**:\n- **Objeto en Genitivo = COMMIT (Acción completada / Objeto total):** Indica que la acción se ha completado en su totalidad y tiene un resultado definido y cerrado.\n- **Objeto en Partitivo = RUNNING (Acción progresiva / Objeto parcial):** Indica que la acción está actualmente en progreso, está incompleta o es repetitiva.\n\n```\n[Acción en progreso]  ---> Objeto en PARTITIVO (raamatut)\n\"Ma loen raamatut\" (Estoy leyendo el libro)\n\n[Acción completada]   ---> Objeto en GENITIVO (raamatu) + (opcional adverbio \"läbi\")\n\"Ma lugesin raamatu läbi\" (Leí el libro entero / Terminé el libro)\n```\n\nVeamos el contraste con la palabra **leib** (pan: *leib, leiva, leiba*):\n- **Acción Parcial (Partitivo):** *Ma söön leiba.* (Estoy comiendo pan / como pan - la acción está activa y el pan no se ha acabado del todo).\n- **Acción Total (Genitivo):** *Ma sõin leiva ära.* (Me comí el pan entero - la acción terminó por completo. Nota el uso del adverbio de dirección *ära* que refuerza la idea de finalización).\n\nEsta regla es sumamente importante para el desarrollo de software y la comunicación técnica: decir que estás escribiendo una función requiere el Partitivo, mientras que decir que ya la has terminado y está lista para producción requiere el Genitivo.\n\n#### Vocabulario nuevo\n- **sihitis** (objeto directo): *sihitis, sihitise, sihitist* (pronunciación: [si-hi-tis])\n- **lõpetatud** (terminado / completado): *lõpetatud, lõpetatud, lõpetatut* (pronunciación: [le-pe-ta-tud])\n- **kestev** (progresivo / continuo): *kestev, kestva, kestvat* (pronunciación: [kes-tev])\n- **ära sööma** (comerse por completo): *ära sööma / ära süüa* (presente: *söön ära*) (pronunciación: [æ-ra seː-ma])\n- **valmis kirjutama** (terminar de escribir): *valmis kirjutama / valmis kirjutada* (presente: *kirjutan valmis*) (pronunciación: [val-mis kir-ju-ta-ma])\n\n#### Ejemplos\n1. **Ma loen raamatut.** (Estoy leyendo el libro. *Progresivo -> Partitivo*).\n2. **Ma lugesin raamatu läbi.** (Leí el libro [entero]. *Completado -> Genitivo*).\n3. **Arendaja kirjutab koodi.** (El desarrollador está escribiendo código. *Progresivo -> Partitivo*).\n4. **Arendaja kirjutas koodi valmis.** (El desarrollador terminó de escribir el código. *Completado -> Genitivo*).\n5. **Mari sööb õuna.** (Mari está comiendo una manzana. *Progresivo -> Partitivo*).\n6. **Mari sõi õuna ära.** (Mari se comió la manzana [entera]. *Completado -> Genitivo*).\n\n#### Diálogo contextualizado\n* **Jaan:** Kas sa kirjutad uut e-kirja? (¿Estás escribiendo el nuevo correo electrónico?)\n* **Mari:** Jah, ma kirjutan e-kirja (Partitivo). See võtab veidi aega. (Sí, estoy escribiendo el correo. Esto toma un poco de tiempo.)\n* **Jaan:** Saada see ära, kui lõpetad. (Envíalo cuando termines.)\n* **Mari:** Valmis! Ma kirjutasin e-kirja (Genitivo) valmis ja saatsin ära. (¡Listo! Terminé de escribir el correo y lo envié.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "sihitis",
+        "traduccion": "objeto directo",
+        "nota_fonetica": "[sihitis]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "lõpetatud",
+        "traduccion": "terminado / completado",
+        "nota_fonetica": "[lõpetatud]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kestev",
+        "traduccion": "progresivo / continuo",
+        "nota_fonetica": "[kestev]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "ära sööma",
+        "traduccion": "comerse por completo",
+        "nota_fonetica": "[ära sööma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "valmis kirjutama",
+        "traduccion": "terminar de escribir",
+        "nota_fonetica": "[valmis kirjutama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Uso avanzado Partitivo vs Genitivo como objeto: aspecto verbal",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "sihitis",
+            "sihitis",
+            "objeto directo"
+          ],
+          [
+            "lõpetatud",
+            "lõpetatud",
+            "terminado / completado"
+          ],
+          [
+            "kestev",
+            "kestev",
+            "progresivo / continuo"
+          ],
+          [
+            "ära sööma",
+            "ära sööma / ära süüa",
+            "comerse por completo"
+          ],
+          [
+            "valmis kirjutama",
+            "valmis kirjutama / valmis kirjutada",
+            "terminar de escribir"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "sihitis",
+      "traduccion": "objeto directo",
+      "pronunciacion_ipa": "[sihitis]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "sihitis",
+        "genitivo": "sihitise",
+        "partitivo": "sihitist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "lõpetatud",
+      "traduccion": "terminado / completado",
+      "pronunciacion_ipa": "[lõpetatud]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lõpetatud",
+        "genitivo": "lõpetatud",
+        "partitivo": "lõpetatut"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kestev",
+      "traduccion": "progresivo / continuo",
+      "pronunciacion_ipa": "[kestev]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kestev",
+        "genitivo": "kestva",
+        "partitivo": "kestvat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "ära sööma",
+      "traduccion": "comerse por completo",
+      "pronunciacion_ipa": "[ära sööma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "ära sööma / ära süüa",
+        "genitivo": "ära sööma / ära süüa",
+        "partitivo": "ära sööma / ära süüa"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "valmis kirjutama",
+      "traduccion": "terminar de escribir",
+      "pronunciacion_ipa": "[valmis kirjutama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "valmis kirjutama / valmis kirjutada",
+        "genitivo": "valmis kirjutama / valmis kirjutada",
+        "partitivo": "valmis kirjutama / valmis kirjutada"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "El desarrollador ya ha terminado de escribir el código de la función. Elige la oración correcta.",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Arendaja kirjutas koodi.* (Con valor en Genitivo y adverbio de término implicado: *Arendaja kirjutas funktsiooni valmis*)"
+      ],
+      "respuesta_correcta": "- a) *Arendaja kirjutas koodi.* (Con valor en Genitivo y adverbio de término implicado: *Arendaja kirjutas funktsiooni valmis*)",
+      "feedback": "La opción con sentido de completitud y Genitivo es correcta: *\"¡Correcto! Usar el genitivo y un adverbio como 'valmis' indica que la tarea ha sido completada (COMMIT)\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Completa la frase en progreso escribiendo \"pan\" en caso Partitivo (*leiba*).",
+      "pregunta": "Frase: `Laps sööb praegu ____________ (pan).`",
+      "respuesta_correcta": "leiba",
+      "feedback": "Entrada esperada: `leiba`. Feedback: *\"¡Perfecto! Como el niño está comiendo el pan en este momento, usamos el partitivo 'leiba'\"*."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "¿La oración \"Ma joon teed\" (Bebo té) representa una acción completamente terminada?",
+      "pregunta": "Declaración para análisis.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Respuesta correcta: *Falso*. Feedback: *\"¡Exacto! El objeto 'teed' está en partitivo, lo cual indica que la acción de beber té está en curso (progresiva)\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "sihitis [[sihitis]]",
+      "lõpetatud [[lõpetatud]]",
+      "kestev [[kestev]]",
+      "ära sööma [[ära sööma]]",
+      "valmis kirjutama [[valmis kirjutama]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

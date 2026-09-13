@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L054",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Pronombres indefinidos: keegi, miski, ükski",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Pronombres indefinidos: keegi, miski, ükski"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nLos pronombres indefinidos sirven para hacer referencia a personas, cosas o conceptos de una manera indeterminada, vaga o no especificada.\n\nEn términos informáticos, equivalen a **valores de comodín, opcionales o tipos genéricos (Wildcards / Generics / Optional types)**: representan una entidad abstracta (`T` o `any` o `null`) que no está instanciada y que se resolverá en tiempo de ejecución.\n\nAnalizaremos la sintaxis y uso de los tres indefinidos principales:\n\n**1. keegi (alguien / nadie en negativas):**\nSe refiere exclusivamente a personas. Su declinación es irregular en las raíces de los casos:\n- Nominativo: *keegi* (alguien)\n- Genitivo: **`kellegi`** (de alguien)\n- Partitivo: **`kedagi`** (a alguien)\n- Inesivo: *kelleski* (en alguien)\n- Comitativo: *kellegagi* (con alguien)\n  - *Kas **keegi** on kontoris?* (¿Hay alguien en la oficina?)\n  - *Ma ei näinud **kedagi**.* (No vi a nadie. *kedagi* = Partitivo de negación).\n\n**2. miski (algo / nada en negativas):**\nSe refiere a objetos, conceptos o cosas. Su declinación es:\n- Nominativo: *miski* (algo)\n- Genitivo: **`millegi`** (de algo)\n- Partitivo: **`midagi`** (algo / nada - de uso sumamente frecuente)\n- Inesivo: *milleski* (en algo)\n- Comitativo: *millegagi* (con algo)\n  - *Kas sul on **midagi** vaja?* (¿Necesitas algo? *midagi* = Partitivo).\n  - *Ma ei kuulnud **midagi**.* (No escuché nada).\n\n**3. ükski (ninguno / ni uno solo):**\nSe utiliza obligatoriamente en **oraciones negativas** para enfatizar la exclusión completa de elementos (un estado `empty` absoluto):\n- Nominativo: *ükski* (ninguno)\n- Genitivo: **`ühegi`** (de ninguno)\n- Partitivo: **`ühtegi`** (a ninguno)\n  - *Selles koodis ei ole **ühtegi** viga.* (En este código no hay ni un solo error. *ühtegi* = Partitivo).\n  - *Notar:* El verbo de la oración siempre debe estar en su forma negativa (*ei ole*, *ei tööta*).\n\n#### Vocabulario nuevo\n- **umbmäärane asesõna** (pronombre indefinido): *umbmäärane asesõna* (forma nominativa) (pronunciación: [umb-mæː-ra-ne a-se-se-na])\n- **keegi** (alguien / nadie): *keegi, kellegi, kedagi* (pronunciación: [keː-gi])\n- **miski** (algo / nada): *miski, millegi, midagi* (pronunciación: [mis-ki])\n- **ükski** (ninguno / ni uno solo): *ükski, ühegi, ühtegi* (pronunciación: [yks-ki])\n- **midagi** (algo / nada - partitivo de miski): *midagi* (pronunciación: [mi-da-gi])\n\n#### Ejemplos\n1. **Kas keegi on täna uut andmebaasi testinud?** (¿Ha probado alguien la base de datos nueva hoy?)\n2. **Ma ei näe selles failis midagi uut.** (No veo nada nuevo en este archivo. *midagi* = Partitivo).\n3. **Ükski seade ei ole praegu võrku ühendatud.** (Ningún dispositivo está conectado a la red actualmente.)\n4. **Mul ei ole täna ühtegi koosolekut.** (No tengo ninguna reunión hoy. *ühtegi* = Partitivo de *ükski*).\n5. **Kas sa räägid praegu kellegagi telefonis?** (¿Hablas con alguien por teléfono ahora? *kellegagi* = Comitativo).\n6. **Ta otsib andmebaasist millegi kohta teavet.** (Él/Ella busca información sobre algo en la base de datos. *millegi* = Genitivo).\n\n#### Diálogo contextualizado\n* **Martin:** Kas keegi (alguien) teab, miks server on maas? (¿Sabe alguien por qué el servidor está caído?)\n* **Laura:** Ei, keegi (nadie) ei tea seda. Ma küsisin kolleegilt, aga ta ei näinud midagi (nada). (No, nadie lo sabe. Le pregunté al colega, pero él no vio nada.)\n* **Martin:** Kas meil ei ole ühtegi (ninguna) varukoopiat? (¿No tenemos ninguna copia de seguridad?)\n* **Laura:** Kahjuks pole meil täna ühtegi varukoopiat salvestatud. (Lamentablemente, hoy no tenemos ninguna copia de seguridad guardada.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "umbmäärane asesõna",
+        "traduccion": "pronombre indefinido",
+        "nota_fonetica": "[umbmäärane asesõna]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "keegi",
+        "traduccion": "alguien / nadie",
+        "nota_fonetica": "[keegi]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "miski",
+        "traduccion": "algo / nada",
+        "nota_fonetica": "[miski]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "ükski",
+        "traduccion": "ninguno / ni uno solo",
+        "nota_fonetica": "[ükski]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "midagi",
+        "traduccion": "algo / nada - partitivo de miski",
+        "nota_fonetica": "[midagi]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Pronombres indefinidos: keegi, miski, ükski",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "umbmäärane asesõna",
+            "umbmäärane asesõna",
+            "pronombre indefinido"
+          ],
+          [
+            "keegi",
+            "keegi",
+            "alguien / nadie"
+          ],
+          [
+            "miski",
+            "miski",
+            "algo / nada"
+          ],
+          [
+            "ükski",
+            "ükski",
+            "ninguno / ni uno solo"
+          ],
+          [
+            "midagi",
+            "midagi",
+            "algo / nada - partitivo de miski"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "umbmäärane asesõna",
+      "traduccion": "pronombre indefinido",
+      "pronunciacion_ipa": "[umbmäärane asesõna]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "umbmäärane asesõna",
+        "genitivo": "umbmäärane asesõna",
+        "partitivo": "umbmäärane asesõna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "keegi",
+      "traduccion": "alguien / nadie",
+      "pronunciacion_ipa": "[keegi]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "keegi",
+        "genitivo": "kellegi",
+        "partitivo": "kedagi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "miski",
+      "traduccion": "algo / nada",
+      "pronunciacion_ipa": "[miski]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "miski",
+        "genitivo": "millegi",
+        "partitivo": "midagi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "ükski",
+      "traduccion": "ninguno / ni uno solo",
+      "pronunciacion_ipa": "[ükski]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "ükski",
+        "genitivo": "ühegi",
+        "partitivo": "ühtegi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "midagi",
+      "traduccion": "algo / nada - partitivo de miski",
+      "pronunciacion_ipa": "[midagi]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "midagi",
+        "genitivo": "midagi",
+        "partitivo": "midagi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Completa la pregunta: \"¿Hay alguien en la oficina?\"",
+      "pregunta": "Frase: `Kas ________ on kontoris?` Opciones: `keegi`, `miski`, `ükski`.",
+      "opciones": [
+        "keegi",
+        "miski",
+        "ükski."
+      ],
+      "respuesta_correcta": "keegi",
+      "feedback": "Opción `keegi` es correcta. Feedback: *\"¡Perfecto! 'keegi' se utiliza para referirse a personas indeterminadas (alguien)\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el indefinido \"ükski\" declinado en Partitivo (*ühtegi*) para completar: \"No he encontrado ningún error\". (Gen: *ühegi*).",
+      "pregunta": "Frase: `Ma ei leidnud ____________ viga.`",
+      "respuesta_correcta": "ühtegi",
+      "feedback": "Entrada esperada: `ühtegi`. Feedback: *\"¡Excelente! El partitivo negativo 'ühtegi' enfatiza que no encontraste ni un solo error\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el pronombre indefinido declinado con la función que representa.",
+      "pregunta": "- `midagi` -> `Objeto Indefinido Parcial (Algo / Nada)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado los tipos genéricos e indefinidos en estonio\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "umbmäärane asesõna [[umbmäärane asesõna]]",
+      "keegi [[keegi]]",
+      "miski [[miski]]",
+      "ükski [[ükski]]",
+      "midagi [[midagi]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

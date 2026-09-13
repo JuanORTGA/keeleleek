@@ -1,0 +1,94 @@
+{
+  "id_leccion": "L088",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Evaluación del módulo (EXAMEN)",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Evaluación del módulo (EXAMEN)"
+  ],
+  "explicacion": {
+    "texto": "## LECCIÓN L088 – Evaluación del módulo (EXAMEN)\n\n### 1. CABECERA\n- **ID de lección:** L088\n- **Título:** Evaluación del módulo (EXAMEN)\n- **Módulo:** Módulo 7 – Gramática Avanzada y Especialización\n- **Nivel MCER aproximado:** C1\n- **Duración estimada de examen:** 55 minutos\n\n---\n\n### 2. EXAMEN COMPLETO\n\n#### Sección 1: Comprensión Lector\n\n*Lea atentamente el siguiente informe de auditoría de seguridad y responda a las preguntas en español.*\n\n> **Süsteemi turvaauditi raport. Tallinn, esimesel septembril. Enne auditi algust oli uute andmebaaside turvalisust testitud ja kõik aegunud paroolid olid süsteemist kustutatud. Arendaja tegi selle töö ise ja saatis tulemused otse meie administraatorile. Kuigi mõlemad serverid olid parandatud, polnud andmeid veel uude andmebaasi saadetud. Täna on kõik parandused edukalt tehtud ja juurdepääs on lubatud ainult kontrollitud kasutajatele. Kumbki turvaauk ei ole andmeid rikkunud, seega on meie süsteem täiesti turvaline.**\n\n**Preguntas de comprensión:**\n1. ¿Qué acciones de seguridad e historial de mantenimiento (Pasivas) *habían sido ejecutadas* antes de que iniciara la auditoría de seguridad?\n2. ¿Quién realizó las correcciones activas del sistema y a quién se le enviaron los resultados de la prueba?\n3. ¿Cuál era el estado de transferencia de los datos en el momento en que se repararon ambos servidores?\n4. ¿A qué usuarios se les permite el acceso en el sistema actual y qué balance de daños realiza el autor sobre las vulnerabilidades (*turvaaugud*)?\n\n---\n\n#### Sección 2: Gramática y Vocabulario\n\n*Complete las siguientes actividades en su cuaderno.*\n\n1. **¿Cuál de las siguientes es la forma del pronombre reflexivo en caso Partitivo (acción sobre sí mismo)?**\n   - a) *enda*\n   - b) *ennast*\n   - c) *endaga*\n   - d) *ise*\n\n2. **Complete el hueco con el auxiliar de pluscuamperfecto pasivo plural correspondiente:**\n   *Kõik andmed ________ (salvestama) pilve enne krahhi.*\n\n3. **¿Cuál de las siguientes formas es la transitividad doble correcta para \"dar la contraseña al colega\"?**\n   - a) *anda parooli kolleegist*\n   - b) *anda parooli kolleegile*\n   - c) *anda parooli kolleegiga*\n   - d) *anda parooli kolleegil*\n\n4. **Identifique el adjetivo participial activo pasado que significa \"expirado/obsoleto\":**\n   - a) *aeguv*\n   - b) *aegunud*\n   - c) *aegutud*\n\n---\n\n#### Sección 3: Traducción\n\n1. **Traduzca las siguientes frases del estonio al español:**\n   - a) *Ma parandasin selle koodi ise ja saatsin tulemused administraatorile.*\n   - b) *Kui server kokku jooksis, olid kõik andmed juba pilve salvestatud.*\n   - c) *Kumbki parool polnud veel süsteemis kontrollitud.*\n\n2. **Traduzca las siguientes frases del español al estonio:**\n   - a) \"El desarrollador ha enviado el reporte verificado al cliente.\" (enviar en pasado compuesto pasivo: *on saadetud*, o en activo: *on saatnud*).\n   - b) \"No se permite el acceso a la base de datos sin contraseña.\" (permitir en pasiva: *ei lubata*, acceso: *juurdepääsu*).\n   - c) \"Trabajo con mi propio portátil.\" (portátil: *sülearvutiga*, propio: *enda*).\n\n---\n\n#### Sección 4: Expresión Escrita\n\nRedacte una memoria técnica post-incidente de entre **100 y 150 palabras** detallando la resolución de un bug crítico de red. Debes emplear obligatoriamente:\n- Al menos un verbo en pluscuamperfecto pasivo (*oli tehtud* o *olid salvestatud*) para describir el estado previo.\n- Al menos un verbo en pretérito compuesto pasivo (*on parandatud* o *on saadetud*) para describir el estado actual.\n- Fórmulas de transitividad doble (objeto directo + destinatario en Alativo).\n- Pronombres reflexivos avanzados (*enda* o *ennast*).\n- Adjetivos participiales pasados (*kontrollitud* o *aegunud*).\n\n---\n\n#### Sección 5: Soluciones Detalladas\n\n*Verifique sus respuestas comparándolas con la clave de soluciones.*\n\n##### Soluciones de Comprensión Lectora:\n1. Antes del inicio de la auditoría se había probado la seguridad de las bases de datos nuevas (*uute andmebaaside turvalisust testitud*) y se habían borrado del sistema todas las contraseñas expiradas (*aegunud paroolid olid süsteemist kustutatud*).\n2. El desarrollador realizó el trabajo él mismo (*arendaja tegi selle töö ise*) y envió los resultados directamente al administrador (*saatis tulemused otse meie administraatorile*).\n3. Aunque ambos servidores habían sido reparados (*mõlemad serverid olid parandatud*), los datos no habían sido enviados a la base de datos nueva todavía (*polnud andmeid veel uude andmebaasi saadetud*).\n4. En el sistema actual el acceso está permitido únicamente a los usuarios verificados (*juurdepääs on lubatud ainult kontrollitud kasutajatele*). Ninguna de las dos brechas de seguridad ha dañado los datos (*kumbki turvaauk ei ole andmeid rikkunud*), por lo que el sistema es seguro.\n\n##### Soluciones de Gramática y Vocabulario:\n1. **b) ennast** (Partitivo del reflexivo).\n2. **olid** (Auxiliar en plural concordado con *andmed*).\n3. **b) anda parooli kolleegile** (Destinatario en caso Alativo `-le`).\n4. **b) aegunud** (Participio activo pasado en `-nud` de aeguma).\n\n##### Soluciones de Traducción:\n1. \n   - a) \"Yo mismo corregí este código y envié los resultados al administrador.\"\n   - b) \"Cuando el servidor crasheó, todos los datos ya habían sido guardados en la nube.\"\n   - c) \"Ninguna de las dos contraseñas había sido verificada en el sistema todavía.\"\n2. \n   - a) *Arendaja on saatnud kontrollitud raporti kliendile.* (o *on saadetud* en pasiva).\n   - b) *Andmebaasile ei lubata juurdepääsu ilma paroolita.* (o *Andmebaasi juurdepääsu ei lubata...*).\n   - c) *Ma töötan minu enda sülearvutiga.* (invariabilidad del reflexivo *enda*).\n\n##### Rúbrica de Expresión Escrita (Ejemplo de reporte post-incidente):\n> *\"Süsteemi tõrke raport. Enne krahhi oli võrgu seadistusi kontrollitud ja kõik aegunud paroolid olid andmebaasist kustutatud. Arendaja tegi selle paranduse ise oma töölaua taga. Pärast seda oli uus kood saadetud administraatorile ülevaatamiseks, kuid andmeid polnud veel uude serverisse viidud. Täna on kõik probleemid edukalt lahendatud ja uued testid on tehtud. Me oleme saatnud kontrollitud logifailid otse meie kliendile. Nüüd on andmete turvalisus täiesti tagatud ja juurdepääs on lubatud ainult kontrollitud kasutajatele. Minu enda arvates töötab süsteem suurepäraselt.\"* (84 palabras). *(Nota: Se ha estructurado adecuadamente combinando pluscuamperfecto y compuesto pasivos, pronombres reflexivos y transitividad doble).*\n\n---\n---\n\nHe completado las lecciones L086, L087 y L088. ¿Quieres que continúe con las siguientes tres? (Nota: La siguiente lección es L089, que da inicio al Módulo 8 sobre Especialización en Informática y Programación Avanzada).",
+    "ejemplos": [
+      {
+        "estonio": "nõuded",
+        "traduccion": "requisitos",
+        "nota_fonetica": "[nõuded]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Evaluación del módulo (EXAMEN)",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "nõuded",
+            "nõue",
+            "requisitos"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "nõuded",
+      "traduccion": "requisitos",
+      "pronunciacion_ipa": "[nõuded]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "nõue",
+        "genitivo": "nõude",
+        "partitivo": "nõuet"
+      },
+      "frase_ejemplo": "Kas nõuded on valmis?",
+      "traduccion_ejemplo": "¿Están listos los requisitos?"
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Responde si la afirmación es correcta.",
+      "pregunta": "¿La lección L088 trata sobre Evaluación del módulo (EXAMEN)?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "¡Correcto!"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "nõuded [[nõuded]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

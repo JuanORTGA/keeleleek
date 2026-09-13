@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L051",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Pronombres posesivos: minu, sinu, tema (declinados)",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Pronombres posesivos: minu, sinu, tema (declinados)"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn el idioma estonio, no existen adjetivos posesivos específicos equivalentes a *\"mi\"*, *\"tu\"* o *\"su\"* en español. Para expresar pertenencia, utilizamos simplemente la forma del **Genitivo singular** de los pronombres personales.\n\nHaciendo una analogía con el desarrollo de software, la posesión en estonio funciona como un **acceso de ámbito o propiedad de objeto (Dot Notation / Property Access)**: definimos a quién pertenece un recurso del sistema colocando el poseedor (en Genitivo) justo antes de la propiedad:\n- *Jaan* (Nominativo) -> *Jaani kood* (El código de Jaan / `jaan.kood`)\n- *Mina* (Yo) -> *Minu kood* (Mi código / `myInstance.kood`)\n\nLos pronombres posesivos de Genitivo son:\n\n| Pronombre Personal | Posesivo (Genitivo) | Forma Abreviada (Coloquial) | Traducción |\n|---|---|---|---|\n| Mina (Yo) | **`minu`** | **`mu`** | mi / mío |\n| Sina (Tú) | **`sinu`** | **`su`** | tu / tuyo |\n| Tema (Él/Ella) | **`tema`** | **`ta`** | su / suyo (de él/ella) |\n| Meie (Nosotros) | **`meie`** | **`me`** | nuestro |\n| Teie (Vosotros) | **`teie`** | **`te`** | vuestro |\n| Nemad (Ellos/as) | **`nende`** | **`nende`** (Invariable) | su / suyo (de ellos/as) |\n\n**La Regla de No Concordancia de los Posesivos:**\nA diferencia de los adjetivos calificativos ordinarios, los pronombres posesivos **no cambian de caso** para concordar con el sustantivo al que acompañan. Permanecen invariables en su estado de Genitivo singular o plural. \n\nEsta característica simplifica la sintaxis, ya que no debes declinar el pronombre:\n- *minu maja* (mi casa) -> Inesivo: **minu** *majas* (en mi casa). *¡Nunca digas \"minus majas\"!*\n- *sinu seade* (tu dispositivo) -> Alativo: **sinu** *seadmele* (a tu dispositivo).\n\n#### Vocabulario nuevo\n- **omastav asesõna** (pronombre posesivo): *omastav asesõna, omastava asesõna, omastavat asesõna* (pronunciación: [o-mas-tav a-se-se-na])\n- **minu** (mi / de mí): *minu* (Genitivo de mina) (pronunciación: [mi-nu])\n- **sinu** (tu / de ti): *sinu* (Genitivo de sina) (pronunciación: [si-nu])\n- **tema** (su / de él/ella): *tema* (Genitivo de tema) (pronunciación: [te-ma])\n- **nende** (su / de ellos/as): *nende* (Genitivo de nemad) (pronunciación: [nen-de])\n\n#### Ejemplos\n1. **See on minu uus sülearvuti, mitte sinu oma.** (Este es mi ordenador portátil nuevo, no el tuyo. *minu* = mi, *sinu oma* = el tuyo).\n2. **Kus on tema telefoni laadija?** (¿Dónde está su cargador de teléfono?)\n3. **Me töötame meie kontoris uute projektidega.** (Trabajamos en nuestra oficina con proyectos nuevos. *meie* permanece en Genitivo).\n4. **Ta elab nende suures majas Tallinnas.** (Él/Ella vive en su casa grande [de ellos] en Tallin. *nende* permanece invariable).\n5. **Pane see paber minu lauale.** (Pon este papel sobre mi mesa. *minu* no concuerda con *lauale*).\n6. **Kas sa testid minu uut koodi?** (¿Estás probando mi código nuevo? *minu* no cambia ante el partitivo *koodi*).\n\n#### Diálogo contextualizado\n* **Jaan:** Kas see on sinu (mu) sülearvuti laadija? (¿Es este el cargador de tu portátil?)\n* **Mari:** Ei, see on tema (ta) laadija. Minu laadija on minu seljakotis. (No, es el cargador de él/ella. Mi cargador está en mi mochila.)\n* **Jaan:** Kas ma võin tema laadijat kasutada? (¿Puedo usar su cargador?)\n* **Mari:** Jah, ta ei kasuta seda praegu. See on laual. (Sí, él/ella no lo está usando ahora. Está en la mesa.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "omastav asesõna",
+        "traduccion": "pronombre posesivo",
+        "nota_fonetica": "[omastav asesõna]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "minu",
+        "traduccion": "mi / de mí",
+        "nota_fonetica": "[minu]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "sinu",
+        "traduccion": "tu / de ti",
+        "nota_fonetica": "[sinu]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tema",
+        "traduccion": "su / de él/ella",
+        "nota_fonetica": "[tema]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "nende",
+        "traduccion": "su / de ellos/as",
+        "nota_fonetica": "[nende]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Pronombres posesivos: minu, sinu, tema (declinados)",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "omastav asesõna",
+            "omastav asesõna",
+            "pronombre posesivo"
+          ],
+          [
+            "minu",
+            "minu",
+            "mi / de mí"
+          ],
+          [
+            "sinu",
+            "sinu",
+            "tu / de ti"
+          ],
+          [
+            "tema",
+            "tema",
+            "su / de él/ella"
+          ],
+          [
+            "nende",
+            "nende",
+            "su / de ellos/as"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "omastav asesõna",
+      "traduccion": "pronombre posesivo",
+      "pronunciacion_ipa": "[omastav asesõna]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "omastav asesõna",
+        "genitivo": "omastava asesõna",
+        "partitivo": "omastavat asesõna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "minu",
+      "traduccion": "mi / de mí",
+      "pronunciacion_ipa": "[minu]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "minu",
+        "genitivo": "minu",
+        "partitivo": "minu"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "sinu",
+      "traduccion": "tu / de ti",
+      "pronunciacion_ipa": "[sinu]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "sinu",
+        "genitivo": "sinu",
+        "partitivo": "sinu"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tema",
+      "traduccion": "su / de él/ella",
+      "pronunciacion_ipa": "[tema]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "tema",
+        "genitivo": "tema",
+        "partitivo": "tema"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "nende",
+      "traduccion": "su / de ellos/as",
+      "pronunciacion_ipa": "[nende]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "nende",
+        "genitivo": "nende",
+        "partitivo": "nende"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la frase correcta para expresar: \"En mi base de datos\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *minus andmebaasis*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! Los pronombres posesivos en estonio permanecen siempre en Genitivo ('minu') y no concuerdan\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la forma abreviada coloquial del pronombre posesivo \"tema\" (*ta*) para completar la frase: \"Su portátil está aquí\".",
+      "pregunta": "Frase: `____________ (tema) sülearvuti on siin.`",
+      "respuesta_correcta": "ta",
+      "feedback": "Entrada esperada: `ta` (o `tema`). Feedback: *\"¡Correcto! 'ta' es la forma abreviada y muy común en conversaciones cotidianas\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Conecta el pronombre personal con su respectiva forma de posesivo en Genitivo.",
+      "pregunta": "- `mina` -> `minu` (mi / mío)",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado el mapeo de los pronombres posesivos\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "omastav asesõna [[omastav asesõna]]",
+      "minu [[minu]]",
+      "sinu [[sinu]]",
+      "tema [[tema]]",
+      "nende [[nende]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

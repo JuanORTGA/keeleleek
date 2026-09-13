@@ -1,0 +1,183 @@
+{
+  "id_leccion": "L004",
+  "nivel": "A1",
+  "modulo": "La Estructura de la Oración",
+  "titulo": "Orden básico SVO",
+  "objetivos": [
+    "Estudiar los fundamentos de la clase: Orden básico SVO.",
+    "Aprender el vocabulario y términos específicos relacionados.",
+    "Completar la práctica escrita para el cuaderno y las pruebas interactivas."
+  ],
+  "explicacion": {
+    "texto": "# Clase L004: Orden Básico SVO (Sujeto - Verbo - Objeto)\n\nAprenderemos la estructura predeterminada de las oraciones afirmativas en estonio.\n\n## 1. El Orden Estándar SVO\nEn oraciones afirmativas simples y neutrales, el orden sigue la estructura clásica:\nSujeto (S) + Verbo (V) + Objeto (O).\n* *Ma (S) söön (V) õuna (O).* -> Yo como una manzana.\n* *Arendaja (S) kirjutab (V) koodi (O).* -> El desarrollador escribe código.\n\nEl objeto en estonio suele ir en caso partitivo cuando representa una acción incompleta o cantidad no determinada.\n\n---\n\n### Ejercicios para el Cuaderno\n1. Escribe 3 oraciones en tu cuaderno con la estructura SVO usando los verbos *õppima* (estudiar) y *kirjutama* (escribir).\n2. Traduce al estonio: \"El profesor lee un libro.\"\n3. Identifica el Sujeto, Verbo y Objeto en la oración: *Laura joob kohvi.*\n",
+    "ejemplos": [
+      {
+        "estonio": "Kirjuta üks lause.",
+        "traduccion": "Escribe una oración.",
+        "nota_fonetica": "[lɑuse]",
+        "contexto": "Práctica académica y profesional en Tallin",
+        "porque_cambia": "Uso del caso gramatical o conjugación de 'lause'"
+      },
+      {
+        "estonio": "Lause alus on mina.",
+        "traduccion": "El sujeto de la oración es yo.",
+        "nota_fonetica": "[%C4%81lus]",
+        "contexto": "Práctica académica y profesional en Tallin",
+        "porque_cambia": "Uso del caso gramatical o conjugación de 'alus'"
+      },
+      {
+        "estonio": "Tegusõna on lause öeldis.",
+        "traduccion": "El verbo es el predicado de la oración.",
+        "nota_fonetica": "[%C4%98eldis]",
+        "contexto": "Práctica académica y profesional en Tallin",
+        "porque_cambia": "Uso del caso gramatical o conjugación de 'öeldis'"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Muestrario de Casos: 'lause'",
+        "encabezados": [
+          "Caso",
+          "Singular",
+          "Significado"
+        ],
+        "filas": [
+          [
+            "Nominativo (Nimetav)",
+            "lause",
+            "oración"
+          ],
+          [
+            "Genitivo (Omastav)",
+            "lause",
+            "de oración"
+          ],
+          [
+            "Partitivo (Osastav)",
+            "lauset",
+            "a/con/de oración"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el lenguaje técnico e informático convive de forma cotidiana debido a la completa digitalización de la administración pública y su fuerte ecosistema de startups tecnológicas."
+  },
+  "vocabulario": [
+    {
+      "palabra": "lause",
+      "traduccion": "oración",
+      "pronunciacion_ipa": "[lɑuse]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lause",
+        "genitivo": "lause",
+        "partitivo": "lauset"
+      },
+      "frase_ejemplo": "Kirjuta üks lause.",
+      "traduccion_ejemplo": "Escribe una oración."
+    },
+    {
+      "palabra": "alus",
+      "traduccion": "sujeto",
+      "pronunciacion_ipa": "[%C4%81lus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "alus",
+        "genitivo": "aluse",
+        "partitivo": "alust"
+      },
+      "frase_ejemplo": "Lause alus on mina.",
+      "traduccion_ejemplo": "El sujeto de la oración es yo."
+    },
+    {
+      "palabra": "öeldis",
+      "traduccion": "verbo / predicado",
+      "pronunciacion_ipa": "[%C4%98eldis]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "öeldis",
+        "genitivo": "öeldise",
+        "partitivo": "öeldist"
+      },
+      "frase_ejemplo": "Tegusõna on lause öeldis.",
+      "traduccion_ejemplo": "El verbo es el predicado de la oración."
+    },
+    {
+      "palabra": "sihitis",
+      "traduccion": "objeto directo",
+      "pronunciacion_ipa": "[sihitis]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "sihitis",
+        "genitivo": "sihitise",
+        "partitivo": "sihitist"
+      },
+      "frase_ejemplo": "Sihitis on partitiivis.",
+      "traduccion_ejemplo": "El objeto directo está en partitivo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación práctica sobre Orden básico SVO",
+      "contexto": "Dos profesionales hablan en su oficina en Tallin",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas see kood töötab?",
+          "traduccion": "¡Hola! ¿Cómo funciona este código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "See töötab hästi. Kontrollime koos.",
+          "traduccion": "Funciona bien. Revisemos juntos.",
+          "tiempo": "presente"
+        }
+      ],
+      "notes_gramaticales": "El verbo 'töötama' (trabajar/funcionar) se conjuga en tercera persona singular como 'töötab'."
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige la traducción correcta para la palabra de esta lección: 'lause'",
+      "pregunta": "¿Cuál es el significado de 'lause'?",
+      "opciones": [
+        "oración",
+        "computadora",
+        "perro",
+        "libro"
+      ],
+      "respuesta_correcta": "oración",
+      "feedback": "¡Excelente! 'lause' significa 'oración'."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la palabra 'lause' en el espacio en blanco.",
+      "pregunta": "En estonio se escribe: ________ (lause).",
+      "respuesta_correcta": "lause",
+      "feedback": "¡Muy bien escrito! La palabra es 'lause'."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Responde si la afirmación es correcta.",
+      "pregunta": "¿La traducción de 'lause' es 'oración'?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "¡Correcto! 'lause' se traduce exactamente como 'oración'."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "Recuerda que en estonio la primera sílaba siempre lleva el acento tónico principal y la duración de las letras cambia el significado de la palabra.",
+    "examples_audio": [
+      "lause [[lɑuse]]",
+      "alus [[%C4%81lus]]",
+      "öeldis [[%C4%98eldis]]",
+      "sihitis [[sihitis]]"
+    ]
+  },
+  "referencias": "EIS / Keeleleek Educational Guide for IT Professionals"
+}

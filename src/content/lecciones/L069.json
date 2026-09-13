@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L069",
+  "nivel": "B2",
+  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
+  "titulo": "Práctica de voz pasiva",
+  "objetivos": [
+    "Redactar especificaciones de requerimientos de software y flujos lógicos utilizando la voz impersonal."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn la lección L063 aprendimos a declarar procesos generales en presente pasivo (*kirjutatakse*, *testitakse*). En esta lección profundizaremos en el uso avanzado de la voz pasiva en los **tiempos pasados** (pasado simple y pasado compuesto).\n\nEn el desarrollo de software, equivale a consultar los **logs históricos de transacciones del sistema (Transaction Event Logs / Execution History)**: evaluamos qué procesos se ejecutaron, en qué momento finalizó su ciclo de vida y qué resultados se guardaron, sin necesidad de asociar el evento a un usuario específico.\n\nAnalizaremos las dos estructuras principales de pasado impersonal:\n\n**1. Pasado Simple Pasivo (Impersonal):**\nSe utiliza para describir un evento puntual cerrado que ocurrió en el pasado. Se forma agregando la terminación **`-ti`** o **`-di`** (según la raíz) directamente a la raíz de infinitivo del verbo:\n- *kirjutada* -> *kirjuta-* + *ti* = **kirjutati** (se escribió / fue escrito).\n- *testida* -> *testi-* + *ti* = **testiti** (se probó / fue probado).\n- *teha* (hacer) -> **tehti** (se hizo / irregular).\n- *luua* (crear) -> **loodi** (se creó / irregular).\n  - *Eile **testiti** uut koodi.* (Ayer se probó el código nuevo).\n- **Negativo:** Se antepone **ei** y se remueve la `-i` del sufijo, terminando en **`-tu`** o **`-du`**:\n  - *Koodi **ei kirjutatud**.* (El código no se escribió).\n\n**2. Pasado Compuesto Pasivo (Impersonal):**\nSe utiliza para describir un estado final resultante en el presente. Se forma combinando el auxiliar **on** en presente con el participio pasivo pasado en **`-tud`** (o `-dud`):\n- *on kirjutatud* (ha sido escrito / se ha escrito).\n- *on tehtud* (ha sido hecho / se ha hecho).\n  - *Uus andmebaas **on** juba **salvestatud**.* (La base de datos nueva ya ha sido guardada).\n- **Negativo:** Se antepone **ei ole** (o **pole**) seguido de la forma en `-tud`:\n  - *Faili **pole saadetud**.* (El archivo no ha sido enviado).\n\n#### Vocabulario nuevo\n- **kirjutati** (se escribió - pasado pasivo): *kirjutati* (pronunciación: [kir-ju-ta-ti])\n- **tehti** (se hizo - pasado pasivo): *tehti* (pronunciación: [teh-ti])\n- **kuvati** (se mostró / renderizó): *kuvati* (pasado pasivo de *kuvama*) (pronunciación: [ku-va-ti])\n- **parandatud** (corregido - participio): *parandatud* (pronunciación: [pa-ran-da-tud])\n- **testiti** (se probó): *testiti* (pronunciación: [tes-ti-ti])\n\n#### Ejemplos\n1. **Eile testiti uut andmebaasi kontoris.** (Ayer se probó la base de datos nueva en la oficina.)\n2. **See tarkvara tehti eelmise aasta alguses.** (Este software se hizo a principios del año pasado. *tehti* = Pasado pasivo).\n3. **Andmeedastuse tulemused kuvati suurel kuvaril.** (Los resultados de la transmisión de datos se mostraron en el monitor grande.)\n4. **Kõik parandatud vead on juba kirjas logifailis.** (Todos los errores corregidos están ya anotados en el archivo de registro.)\n5. **Koodi ei kirjutatud eile uuesti, seda ainult refaktoreeriti.** (Ayer no se escribió el código de nuevo, solo se refactorizó. *refaktoreeriti* = Pasado pasivo).\n6. **Kas andmed on juba serverisse saadetud?** (¿Han sido los datos ya enviados al servidor? *saadetud* = Pasado compuesto pasivo).\n\n#### Diálogo contextualizado\n* **Martin:** Kas uued andmed salvestati (Pasado pasivo) eile serverisse? (¿Se guardaron los datos nuevos ayer en el servidor?)\n* **Laura:** Jah, andmed salvestati ja failid viidi (Pasado pasivo de *viima*) pilve. (Sí, los datos se guardaron y los archivos se llevaron a la nube.)\n* **Martin:** Kas koodi testiti (Pasado pasivo) ka pärast seda? (¿Se probó el código también después de eso?)\n* **Laura:** Jah, koodi testiti uuesti ja ühtegi viga ei leitud (Pasado pasivo negativo de *leidma*). (Sí, el código se probó de nuevo y no se encontró ningún error.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "kirjutati",
+        "traduccion": "se escribió - pasado pasivo",
+        "nota_fonetica": "[kirjutati]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tehti",
+        "traduccion": "se hizo - pasado pasivo",
+        "nota_fonetica": "[tehti]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kuvati",
+        "traduccion": "se mostró / renderizó",
+        "nota_fonetica": "[kuvati]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "parandatud",
+        "traduccion": "corregido - participio",
+        "nota_fonetica": "[parandatud]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "testiti",
+        "traduccion": "se probó",
+        "nota_fonetica": "[testiti]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Práctica de voz pasiva",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "kirjutati",
+            "kirjutati",
+            "se escribió - pasado pasivo"
+          ],
+          [
+            "tehti",
+            "tehti",
+            "se hizo - pasado pasivo"
+          ],
+          [
+            "kuvati",
+            "kuvati",
+            "se mostró / renderizó"
+          ],
+          [
+            "parandatud",
+            "parandatud",
+            "corregido - participio"
+          ],
+          [
+            "testiti",
+            "testiti",
+            "se probó"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "kirjutati",
+      "traduccion": "se escribió - pasado pasivo",
+      "pronunciacion_ipa": "[kirjutati]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kirjutati",
+        "genitivo": "kirjutati",
+        "partitivo": "kirjutati"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tehti",
+      "traduccion": "se hizo - pasado pasivo",
+      "pronunciacion_ipa": "[tehti]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tehti",
+        "genitivo": "tehti",
+        "partitivo": "tehti"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kuvati",
+      "traduccion": "se mostró / renderizó",
+      "pronunciacion_ipa": "[kuvati]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kuvati",
+        "genitivo": "kuvati",
+        "partitivo": "kuvati"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "parandatud",
+      "traduccion": "corregido - participio",
+      "pronunciacion_ipa": "[parandatud]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "parandatud",
+        "genitivo": "parandatud",
+        "partitivo": "parandatud"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "testiti",
+      "traduccion": "se probó",
+      "pronunciacion_ipa": "[testiti]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "testiti",
+        "genitivo": "testiti",
+        "partitivo": "testiti"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la traducción correcta al estonio para la frase: *\"Ayer se escribió el código\"*.",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Eile kirjutati kood.* (pasado simple pasivo)"
+      ],
+      "respuesta_correcta": "a",
+      "feedback": "Opción a es correcta. Feedback: *\"¡Excelente! El pasado simple pasivo se forma con -ti ('kirjutati')\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el participio pasivo \"parandama\" declinado en presente pasivo compuesto (*on parandatud*) para completar: \"El error ha sido corregido\".",
+      "pregunta": "Frase: `Viga ____________ juba.`",
+      "respuesta_correcta": "on parandatud",
+      "feedback": "Entrada esperada: `on parandatud`. Feedback: *\"¡Correcto! 'on parandatud' indica que el error se encuentra actualmente en estado corregido\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une la forma verbal en pasiva con la marca de tiempo histórico que describe.",
+      "pregunta": "- `tehti` -> `Pasado Simple Pasivo (Se hizo - Evento puntual cerrado)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el registro de transacciones pasadas en voz pasiva\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "kirjutati [[kirjutati]]",
+      "tehti [[tehti]]",
+      "kuvati [[kuvati]]",
+      "parandatud [[parandatud]]",
+      "testiti [[testiti]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

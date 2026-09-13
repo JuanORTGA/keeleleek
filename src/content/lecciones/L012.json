@@ -1,0 +1,242 @@
+{
+  "id_leccion": "L012",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Nominativo: sujeto, forma de diccionario",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Nominativo: sujeto, forma de diccionario"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEl caso **Nominativo (Nimetav kääne)** es el punto de partida de toda palabra en estonio. Responde a las preguntas **kes?** (¿quién? para personas/seres vivos) y **mis?** (¿qué? para objetos/conceptos).\n\nEn programación, el Nominativo equivale al **estado inicial o valor por defecto (default state/value)** de una variable de tipo String en una base de datos. No tiene mutaciones, decoradores ni sufijos adicionales en su forma singular; es la raíz pura. Por esta razón, es la forma en la que siempre encontrarás las palabras al buscarlas en el **diccionario (sõnaraamat)**.\n\n| Caso | Singular (Sin sufijo) | Plural (Sufijo -d) |\n|---|---|---|\n| **Nominativo** | *kass* (gato) | *kassid* (gatos) |\n| **Nominativo** | *arvuti* (ordenador) | *arvutid* (ordenadores) |\n\nPara construir el plural en Nominativo, seguimos una regla muy sencilla: tomamos la **segunda forma** de la palabra (el Genitivo singular, que estudiaremos en la siguiente lección) y le añadimos la letra **`-d`**. En muchas palabras sencillas, esto equivale simplemente a añadir `-d` o cambiar la vocal final, pero la estructura base siempre se apoya en el Genitivo.\n\n*Ejemplo:* \n- Nominativo Singular: *maja* (casa)\n- Genitivo Singular: *maja* (de la casa)\n- Nominativo Plural: Genitivo *maja* + **`-d`** = *majad* (casas).\n\n#### Vocabulario nuevo\n- **nimetav** (nominativo): *nimetav, nimetava, nimetavat* (pronunciación: [ni-me-tav])\n- **alus** (sujeto): *alus, aluse, alust* (pronunciación: [a-lus])\n- **sõnaraamat** (diccionario): *sõnaraamat, sõnaraamatu, sõnaraamatut* (pronunciación: [se-na-ra-mat])\n- **algvorm** (forma básica/raíz): *algvorm, algvormi, algvormi* (pronunciación: [alg-vorm])\n- **kass** (gato): *kass, kassi, kassi* (pronunciación: [kass])\n- **inimene** (persona): *inimene, inimese, inimest* (pronunciación: [i-ni-me-ne])\n\n#### Ejemplos\n1. **Kass on tooli peal.** (El gato está sobre la silla.)\n2. **Arvuti töötab kiiresti.** (El ordenador funciona rápido.)\n3. **See sõnaraamat on väga kasulik.** (Este diccionario es muy útil.)\n4. **Kes see inimene on?** (¿Quién es esa persona?)\n5. **Mis see on? See on emakaart.** (¿Qué es esto? Esto es una placa base.)\n6. **Programmeerijad kirjutavad koodi.** (Los programadores escriben código.)\n\n#### Diálogo contextualizado\n* **Mari:** Vabandust, mis sõna see sõnaraamatus on? (Perdón, ¿qué palabra es esta en el diccionario?)\n* **Jaan:** See on \"inimene\". See on algvormis ehk nimetavas käändes. (Es \"inimene\". Está en la forma básica, es decir, en caso nominativo.)\n* **Mari:** Ahah, ja kuidas on mitmus? (Ah, ¿y cómo es el plural?)\n* **Jaan:** Mitmus on \"inimesed\". Me lihtsalt lisame -d lõpu. (El plural es \"inimesed\". Simplemente añadimos la terminación -d.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "nimetav",
+        "traduccion": "nominativo",
+        "nota_fonetica": "[nimetav]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "alus",
+        "traduccion": "sujeto",
+        "nota_fonetica": "[alus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "sõnaraamat",
+        "traduccion": "diccionario",
+        "nota_fonetica": "[sõnaraamat]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "algvorm",
+        "traduccion": "forma básica/raíz",
+        "nota_fonetica": "[algvorm]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kass",
+        "traduccion": "gato",
+        "nota_fonetica": "[kass]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "inimene",
+        "traduccion": "persona",
+        "nota_fonetica": "[inimene]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Nominativo: sujeto, forma de diccionario",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "nimetav",
+            "nimetav",
+            "nominativo"
+          ],
+          [
+            "alus",
+            "alus",
+            "sujeto"
+          ],
+          [
+            "sõnaraamat",
+            "sõnaraamat",
+            "diccionario"
+          ],
+          [
+            "algvorm",
+            "algvorm",
+            "forma básica/raíz"
+          ],
+          [
+            "kass",
+            "kass",
+            "gato"
+          ],
+          [
+            "inimene",
+            "inimene",
+            "persona"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "nimetav",
+      "traduccion": "nominativo",
+      "pronunciacion_ipa": "[nimetav]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "nimetav",
+        "genitivo": "nimetava",
+        "partitivo": "nimetavat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "alus",
+      "traduccion": "sujeto",
+      "pronunciacion_ipa": "[alus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "alus",
+        "genitivo": "aluse",
+        "partitivo": "alust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "sõnaraamat",
+      "traduccion": "diccionario",
+      "pronunciacion_ipa": "[sõnaraamat]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "sõnaraamat",
+        "genitivo": "sõnaraamatu",
+        "partitivo": "sõnaraamatut"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "algvorm",
+      "traduccion": "forma básica/raíz",
+      "pronunciacion_ipa": "[algvorm]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "algvorm",
+        "genitivo": "algvormi",
+        "partitivo": "algvormi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kass",
+      "traduccion": "gato",
+      "pronunciacion_ipa": "[kass]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kass",
+        "genitivo": "kassi",
+        "partitivo": "kassi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "inimene",
+      "traduccion": "persona",
+      "pronunciacion_ipa": "[inimene]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "inimene",
+        "genitivo": "inimese",
+        "partitivo": "inimest"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Haz clic sobre la palabra que funciona como el sujeto (Nominativo) de la oración.",
+      "pregunta": "Frase interactiva: `Uus [sülearvuti] käivitub kiiresti.` (El nuevo portátil arranca rápido).",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Si pulsas *sülearvuti*: *\"¡Correcto! 'sülearvuti' es el sujeto en nominativo de la oración\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Convierte la palabra singular en plural añadiendo la terminación correspondiente del caso Nominativo Plural.",
+      "pregunta": "Palabra base (Genitivo): `muutuja` (variable). Campo de texto.",
+      "respuesta_correcta": "muutujad",
+      "feedback": "Entrada esperada: `muutujad`. Feedback: *\"¡Perfecto! El plural de muutuja es muutujad (variables)\"*."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Determina si la palabra presentada está en su forma Nominativa Singular (forma en la que se busca en el diccionario).",
+      "pregunta": "Palabra: `klaviatuurid`.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Respuesta correcta: *Falso*. Feedback: *\"¡Correcto! 'klaviatuurid' está en plural. La forma de diccionario es 'klaviatuur'\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "nimetav [[nimetav]]",
+      "alus [[alus]]",
+      "sõnaraamat [[sõnaraamat]]",
+      "algvorm [[algvorm]]",
+      "kass [[kass]]",
+      "inimene [[inimene]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

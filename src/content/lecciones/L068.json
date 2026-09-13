@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L068",
+  "nivel": "B2",
+  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
+  "titulo": "Repaso de modos verbales",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Repaso de modos verbales"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn el desarrollo de software, cuando pasamos de **invocar funciones directas en tiempo real (Indicativo/Imperativo)** a establecer **ejecuciones lógicas condicionales (Condicional)** o a diseñar **redirecciones delegadas en segundo plano (Citativo / Pasiva)**, estamos modificando el tipo de flujo lógico y el comportamiento del procesador de datos.\n\nEsta lección de repaso está diseñada para auditar y depurar la soltura en la transición entre estos cuatro modos verbales.\n\nHagamos una recopilación de sintaxis y marcas morfológicas aplicadas a una misma acción:\n\n| Modo Verbal | Marca Morfológica | Ejemplo (Escribir / 3ª Persona) | Traducción |\n|---|---|---|---|\n| **Indicativo** | Conjugación estándar | *Ta kirjutab koodi* | Él escribe código (Hecho real) |\n| **Condicional** | Infijo **`-ks-`** | *Ta kirjuta**ks** koodi* | Él escribiría código (Hipótesis / IF) |\n| **Imperativo** | Raíz / sufijo **`-ge`** | *Kirjuta koodi!* / *Kirjutage!*| ¡Escribe código! / ¡Escriba! (Comando) |\n| **Citativo** | Sufijo **`-vat`** (Invariable) | *Ta kirjuta**vat** koodi* | Dicen que él escribe (Proxy / Redirección)|\n\nRecuerda que las estructuras de negación también experimentan transformaciones críticas:\n- Condicional negativo: *ei* + tercera persona singular (*ei kirjuta**ks** - no escribiría*).\n- Imperativo negativo: *ära* (sg.) / *ärge* (pl.) + raíz verbal (*ärge kirjuta**ge** - no escribáis*).\n- Citativo negativo: Se antepone la partícula *ei* conservando el sufijo `-vat` (*ei kirjuta**vat** - dicen que no escribe*).\n\n#### Vocabulario nuevo\n- **kõneviis** (modo verbal): *kõneviis, kõneviisi, kõneviisi* (pronunciación: [ke-ne-viːs])\n- **tingimus** (condición / requisito): *tingimus, tingimuse, tingimust* (pronunciación: [tin-gi-mus])\n- **kaudne** (indirecto): *kaudne, kaudse, kaudset* (pronunciación: [kɑud-ne])\n- **kontrollima** (comprobar / verificar): *kontrollima / kontrollida* (presente: *kontrollin*) (pronunciación: [kont-rol-li-ma])\n- **lause** (oración / sentencia): *lause, lause, lauset* (pronunciación: [lɑu-se])\n\n#### Ejemplos\n1. **Selles tunnis me õpime eesti keele erinevaid kõneviise.** (En esta clase estudiamos los diferentes modos verbales del estonio.)\n2. **Konditsionaali tingimus peab alati olema tõene.** (La condición del condicional siempre debe ser verdadera. *tõene* = verdadero).\n3. **Kaudne kõneviis ehk kvotatiiv väljendab teiste sõnu.** (El modo indirecto o citativo expresa las palabras de otros.)\n4. **Palun kontrolli selle lause kõneviisi ja vead.** (Por favor, comprueba el modo verbal y los errores de esta frase.)\n5. **Kui mul oleks parem arvuti, kirjutaksin ma uue andmebaasi.** (Si tuviera un ordenador mejor, escribiría una base de datos nueva. *oleks* y *kirjutaksin* = Condicional).\n6. **Ärge käivitage seda programmi ilma testimiseta!** (¡No ejecutéis este programa sin realizar pruebas!)\n\n#### Diálogo contextualizado\n* **Martin:** Kas me kordame täna kõiki eesti keele kõneviise (Nom. pl.)? (¿Repasamos hoy todos los modos verbales del estonio?)\n* **Laura:** Jah, me teeme harjutusi, et võrrelda indikatiivi, konditsionaali ja kvotatiivi lauseehitust. (Sí, hacemos ejercicios para comparar la estructura de las frases en indicativo, condicional y citativo.)\n* **Martin:** Kvotatiiv (citativo) on minu jaoks kõige huvitavam kõneviis. (El citativo es el modo verbal más interesante para mí.)\n* **Laura:** Nõus, see on ainulaadne, sest see ei muutu pöörde järgi ja teeb lause lühemaks. (De acuerdo, es único porque no cambia según la persona y hace la frase más corta.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "kõneviis",
+        "traduccion": "modo verbal",
+        "nota_fonetica": "[kõneviis]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tingimus",
+        "traduccion": "condición / requisito",
+        "nota_fonetica": "[tingimus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kaudne",
+        "traduccion": "indirecto",
+        "nota_fonetica": "[kaudne]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kontrollima",
+        "traduccion": "comprobar / verificar",
+        "nota_fonetica": "[kontrollima]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "lause",
+        "traduccion": "oración / sentencia",
+        "nota_fonetica": "[lause]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Repaso de modos verbales",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "kõneviis",
+            "kõneviis",
+            "modo verbal"
+          ],
+          [
+            "tingimus",
+            "tingimus",
+            "condición / requisito"
+          ],
+          [
+            "kaudne",
+            "kaudne",
+            "indirecto"
+          ],
+          [
+            "kontrollima",
+            "kontrollima / kontrollida",
+            "comprobar / verificar"
+          ],
+          [
+            "lause",
+            "lause",
+            "oración / sentencia"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "kõneviis",
+      "traduccion": "modo verbal",
+      "pronunciacion_ipa": "[kõneviis]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kõneviis",
+        "genitivo": "kõneviisi",
+        "partitivo": "kõneviisi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tingimus",
+      "traduccion": "condición / requisito",
+      "pronunciacion_ipa": "[tingimus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tingimus",
+        "genitivo": "tingimuse",
+        "partitivo": "tingimust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kaudne",
+      "traduccion": "indirecto",
+      "pronunciacion_ipa": "[kaudne]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kaudne",
+        "genitivo": "kaudse",
+        "partitivo": "kaudset"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kontrollima",
+      "traduccion": "comprobar / verificar",
+      "pronunciacion_ipa": "[kontrollima]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "kontrollima / kontrollida",
+        "genitivo": "kontrollima / kontrollida",
+        "partitivo": "kontrollima / kontrollida"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "lause",
+      "traduccion": "oración / sentencia",
+      "pronunciacion_ipa": "[lause]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lause",
+        "genitivo": "lause",
+        "partitivo": "lauset"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el modo verbal correcto para la frase: \"Ärge kustutage neid andmeid!\"",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) Indicativo pasado"
+      ],
+      "respuesta_correcta": "c",
+      "feedback": "Opción c es correcta. Feedback: *\"¡Excelente! La partícula 'ärge' y el sufijo '-ge' en 'kustutage' forman el imperativo negativo plural\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el verbo \"olema\" en caso citativo (*olevat*) para completar: \"Dicen que el código está limpio\".",
+      "pregunta": "Frase: `Kood ____________ väga puhas.`",
+      "respuesta_correcta": "olevat",
+      "feedback": "Entrada esperada: `olevat`. Feedback: *\"¡Perfecto! 'olevat' representa la forma citativa invariable del verbo olema\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une la estructura verbal con la bandera de control lógico que representa.",
+      "pregunta": "- `kood töötaks` -> `Condición Lógica (IF / Condicional)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el control de flujos lógicos verbales en B2\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "kõneviis [[kõneviis]]",
+      "tingimus [[tingimus]]",
+      "kaudne [[kaudne]]",
+      "kontrollima [[kontrollima]]",
+      "lause [[lause]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

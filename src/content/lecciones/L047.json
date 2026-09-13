@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L047",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Adjetivos calificativos: concordancia y declinación",
+  "objetivos": [
+    "Dominar la declinación avanzada de adjetivos calificativos (*omadussõnad*) en singular y plural."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nLos adjetivos calificativos (**omadussõnad**) sirven para describir, calificar y restringir las propiedades de un sustantivo. \n\nEn términos de programación orientada a objetos, equivalen a los **atributos descriptivos o metadatos (properties/metadata)** que definen el estado interno de una instancia de clase.\n\nEn el nivel A2, aprendimos la regla general de concordancia (el adjetivo adopta el mismo caso y número del sustantivo al que acompaña). En este nivel B1, profundizaremos en cómo se declinan adjetivos complejos en plural y cómo operan las restricciones morfológicas en oraciones técnicas.\n\n**Excepciones de Concordancia (Repaso y Ampliación):**\nRecuerda que para los últimos 4 casos circunstanciales (Terminativo `-ni`, Esivo `-na`, Abesivo `-ta`, Comitativo `-ga`), el adjetivo **no toma el sufijo del caso**. En su lugar, el adjetivo se queda estancado en **Genitivo** (singular o plural), actuando como una propiedad estática:\n\n- Singular: *uus seade* (dispositivo nuevo) -> Comitativo: Genitivo adjetivo (*uue*) + Comitativo sustantivo (*seadmega*) = **uue seadmega** (con el dispositivo nuevo).\n- Plural: *uued seadmed* (dispositivos nuevos) -> Comitativo: Genitivo plural adjetivo (*uute*) + Comitativo plural sustantivo (*seadmetega*) = **uute seadmetega** (con los dispositivos nuevos).\n\n```\nCaso Comitativo:  [ uute ] (Genitivo Plural) + [ seadmetega ] (Comitativo Plural)\n                  ¡El adjetivo \"uute\" no lleva el sufijo -tega!\n```\n\nCuando coordinamos varios sustantivos con un único adjetivo (por ejemplo: *\"los nuevos teclado y ratón\"*), el adjetivo se declina obligatoriamente en plural si califica a la suma de ambos elementos.\n\n#### Vocabulario nuevo\n- **omadussõna** (adjetivo): *omadussõna, omadussõna, omadussõna* (pronunciación: [o-ma-dus-se-na])\n- **kvaliteet** (calidad): *kvaliteet, kvaliteedi, kvaliteeti* (pronunciación: [kva-li-teːt])\n- **turvaline** (seguro / fiable): *turvaline, turvalise, turvalist* (pronunciación: [tur-va-li-ne])\n- **kiire** (rápido): *kiire, kiire, kiiret* (pronunciación: [kiː-re])\n- **aeglane** (lento): *aeglane, aeglase, aeglast* (pronunciación: [ɑeg-la-ne])\n\n#### Ejemplos\n1. **Me kasutame igapäevatöös turvalist andmebaasi.** (Usamos una base de datos segura en nuestro trabajo diario. *turvalist* = Partitivo concordado).\n2. **See on kiire arvuti, aga see töötab aeglase kõvakettaga.** (Este es un ordenador rápido, pero trabaja con un disco duro lento. *aeglase* = Genitivo por excepción del comitativo).\n3. **Arendajad vajavad kvaliteetseid lahendusi.** (Los desarrolladores necesitan soluciones de alta calidad. *kvaliteetseid* = Partitivo plural concordado).\n4. **Ta logib sisse uues kontoris suurel toolil istudes.** (Inicia sesión sentado en una silla grande en la oficina nueva.)\n5. **Me reisisime välismaale uute passidega.** (Viajamos al extranjero con pasaportes nuevos. *uute* = Genitivo plural por excepción).\n6. **Projekt valmis tänu kiirete programmeerijate tööle.** (El proyecto se completó gracias al trabajo de programadores rápidos. *kiirete* = Genitivo plural).\n\n#### Diálogo contextualizado\n* **Jaan:** Kas sul on kontoris kiire internetiühendus? (¿Tienes una conexión a Internet rápida en la oficina?)\n* **Mari:** Jah, ma töötan kiire internetiga (Comitativo). Aga mul on üsna aeglane sülearvuti. (Sí, trabajo con un Internet rápido. Pero tengo un portátil bastante lento.)\n* **Jaan:** Uue arvutiga (Comitativo) oleks koodi kirjutamine palju lihtsam. (Con un ordenador nuevo, escribir código sería mucho más sencillo.)\n* **Mari:** Jah, ma plaanin uue ja kiirema seadme osta järgmisel kuul. (Sí, planeo comprar un dispositivo nuevo y más rápido el próximo mes.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "omadussõna",
+        "traduccion": "adjetivo",
+        "nota_fonetica": "[omadussõna]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kvaliteet",
+        "traduccion": "calidad",
+        "nota_fonetica": "[kvaliteet]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "turvaline",
+        "traduccion": "seguro / fiable",
+        "nota_fonetica": "[turvaline]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kiire",
+        "traduccion": "rápido",
+        "nota_fonetica": "[kiire]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "aeglane",
+        "traduccion": "lento",
+        "nota_fonetica": "[aeglane]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Adjetivos calificativos: concordancia y declinación",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "omadussõna",
+            "omadussõna",
+            "adjetivo"
+          ],
+          [
+            "kvaliteet",
+            "kvaliteet",
+            "calidad"
+          ],
+          [
+            "turvaline",
+            "turvaline",
+            "seguro / fiable"
+          ],
+          [
+            "kiire",
+            "kiire",
+            "rápido"
+          ],
+          [
+            "aeglane",
+            "aeglane",
+            "lento"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "omadussõna",
+      "traduccion": "adjetivo",
+      "pronunciacion_ipa": "[omadussõna]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "omadussõna",
+        "genitivo": "omadussõna",
+        "partitivo": "omadussõna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kvaliteet",
+      "traduccion": "calidad",
+      "pronunciacion_ipa": "[kvaliteet]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kvaliteet",
+        "genitivo": "kvaliteedi",
+        "partitivo": "kvaliteeti"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "turvaline",
+      "traduccion": "seguro / fiable",
+      "pronunciacion_ipa": "[turvaline]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "turvaline",
+        "genitivo": "turvalise",
+        "partitivo": "turvalist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kiire",
+      "traduccion": "rápido",
+      "pronunciacion_ipa": "[kiire]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kiire",
+        "genitivo": "kiire",
+        "partitivo": "kiiret"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "aeglane",
+      "traduccion": "lento",
+      "pronunciacion_ipa": "[aeglane]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "aeglane",
+        "genitivo": "aeglase",
+        "partitivo": "aeglast"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Completa la frase seleccionando el adjetivo correctamente declinado: \"Trabajamos en una red segura\". (red: *võrgus* - Inesivo).",
+      "pregunta": "Frase: `Me töötame ________ võrgus.` Opciones: `turvalise`, `turvalises`, `turvalisest`.",
+      "opciones": [
+        "turvalise",
+        "turvalises",
+        "turvalisest."
+      ],
+      "respuesta_correcta": "turvalises",
+      "feedback": "Opción `turvalises` es correcta. Feedback: *\"¡Correcto! El adjetivo debe concordar en caso Inesivo con 'võrgus'\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el adjetivo \"nuevo\" en la forma correcta para completar: \"Trabajamos con nuevos colegas\". (colegas: *kolleegidega*, Gen. pl: *uute*).",
+      "pregunta": "Frase: `Me töötame ____________ kolleegidega.`",
+      "respuesta_correcta": "uute",
+      "feedback": "Entrada esperada: `uute`. Feedback: *\"¡Perfecto! En el comitativo plural, el adjetivo se mantiene en Genitivo plural ('uute')\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el adjetivo calificado con el sustantivo correspondiente según su concordancia de caso.",
+      "pregunta": "- `kiirest` (elativo sg.) -> `arvutist`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas las reglas de concordancia y excepciones de los adjetivos B1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "omadussõna [[omadussõna]]",
+      "kvaliteet [[kvaliteet]]",
+      "turvaline [[turvaline]]",
+      "kiire [[kiire]]",
+      "aeglane [[aeglane]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

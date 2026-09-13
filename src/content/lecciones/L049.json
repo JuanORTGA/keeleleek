@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L049",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Superlativo: kõige + comparativo, estructura de frase",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Superlativo: kõige + comparativo, estructura de frase"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEl grado **Superlativo (ülivõrre)** se utiliza para expresar que un elemento posee una cualidad en su grado máximo o mínimo dentro de un conjunto o colección de objetos.\n\nEn programación, el superlativo equivale a buscar el **máximo o mínimo de un array (Max/Min values in an Array)**: filtramos toda la colección para retornar la instancia única cuya propiedad evaluada posea el valor más extremo.\n\nEn estonio, existen dos formas de construir el superlativo. La forma principal, más regular y de uso cotidiano es la **forma analítica**: colocamos la palabra invariable **kõige** (que significa \"de todos\" o \"del todo\") justo antes del adjetivo en grado comparativo (el que termina en `-m`):\n\n- *suurem* (más grande) -> **kõige suurem** (el más grande).\n- *kiirem* (más rápido) -> **kõige kiirem** (el más rápido).\n- *turvalisem* (más seguro) -> **kõige turvalisem** (el más seguro).\n\n**Declinación del Superlativo Analítico:**\nCuando necesitamos declinar el superlativo en algún caso gramatical (por ejemplo: *\"en la carpeta más segura\"*), la palabra **kõige permanece invariable** (estática, como una constante en tu código) y únicamente se declina el adjetivo comparativo que le sigue:\n\n- Nominativo: *kõige kiirem server* (el servidor más rápido)\n- Inesivo: *kõige kiirema-s serveris* = **kõige kiiremas serveris** (en el servidor más rápido)\n- Comitativo: *kõige kiirema serveriga* (con el servidor más rápido - excepción de adjetivo en genitivo).\n\n```\nConstante:      [ kõige ] (Invariable)\nMutación:       [ kiiremas ] (Adjetivo en Inesivo) + [ serveris ] (Sustantivo en Inesivo)\nResultado:      \"kõige kiiremas serveris\"\n```\n\n#### Vocabulario nuevo\n- **ülivõrre** (superlativo): *ülivõrre, ülivõrde, ülivõrret* (pronunciación: [y-li-ver-re])\n- **kõige** (el más / de todos - invariable): *kõige* (pronunciación: [kei-ge])\n- **halvim** (el peor - superlativo sintético/analítico habitual: kõige halvem): *halvim, halvima, halvimat* (pronunciación: [hal-vim])\n- **parim** (el mejor - superlativo de *hea*): *parim, parima, parimat* (pronunciación: [pa-rim])\n- **targem** (más inteligente): *targem, targema, targemat* (pronunciación: [tar-gem])\n\n#### Ejemplos\n1. **See on kõige kiirem server meie kontoris.** (Este es el servidor más rápido de nuestra oficina.)\n2. **Me otsime uuele projektile kõige paremat lahendust.** (Buscamos la mejor solución para el nuevo proyecto. *paremat* = Partitivo).\n3. **Jüri on kõige targem arendaja meie tiimis.** (Jüri es el desarrollador más inteligente de nuestro equipo.)\n4. **Ma salvestasin andmed kõige turvalisemasse kausta.** (Guardé los datos en la carpeta más segura. *turvalisemasse* = Ilativo).\n5. **See oli kõige halvem viga andmebaasi struktuuris.** (Este fue el peor error en la estructura de la base de datos.)\n6. **Me töötame koos kõige paremate kolleegidega.** (Trabajamos junto con los mejores colegas. *paremate* = Genitivo plural por excepción).\n\n#### Diálogo contextualizado\n* **Jaan:** Kes on teie tiimis kõige kogenum programmeerija? (¿Quién es el programador más experimentado en vuestro equipo?)\n* **Mari:** Mihkel on kõige kogenum, ta lahendab probleeme kõige kiiremini. (Mihkel es el más experimentado, él resuelve los problemas de la forma más rápida.)\n* **Jaan:** Kas me saame kasutada kõige uuemat tarkvara? (¿Podemos usar el software más nuevo?)\n* **Mari:** Jah, me oleme selle installeerinud kõige kiiremasse arvutisse. (Sí, lo hemos instalado en el ordenador más rápido.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "ülivõrre",
+        "traduccion": "superlativo",
+        "nota_fonetica": "[ülivõrre]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kõige",
+        "traduccion": "el más / de todos - invariable",
+        "nota_fonetica": "[kõige]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "halvim",
+        "traduccion": "el peor - superlativo sintético/analítico habitual: kõige halvem",
+        "nota_fonetica": "[halvim]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "parim",
+        "traduccion": "el mejor - superlativo de *hea*",
+        "nota_fonetica": "[parim]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "targem",
+        "traduccion": "más inteligente",
+        "nota_fonetica": "[targem]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Superlativo: kõige + comparativo, estructura de frase",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "ülivõrre",
+            "ülivõrre",
+            "superlativo"
+          ],
+          [
+            "kõige",
+            "kõige",
+            "el más / de todos - invariable"
+          ],
+          [
+            "halvim",
+            "halvim",
+            "el peor - superlativo sintético/analítico habitual: kõige halvem"
+          ],
+          [
+            "parim",
+            "parim",
+            "el mejor - superlativo de *hea*"
+          ],
+          [
+            "targem",
+            "targem",
+            "más inteligente"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "ülivõrre",
+      "traduccion": "superlativo",
+      "pronunciacion_ipa": "[ülivõrre]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "ülivõrre",
+        "genitivo": "ülivõrde",
+        "partitivo": "ülivõrret"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kõige",
+      "traduccion": "el más / de todos - invariable",
+      "pronunciacion_ipa": "[kõige]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kõige",
+        "genitivo": "kõige",
+        "partitivo": "kõige"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "halvim",
+      "traduccion": "el peor - superlativo sintético/analítico habitual: kõige halvem",
+      "pronunciacion_ipa": "[halvim]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "halvim",
+        "genitivo": "halvima",
+        "partitivo": "halvimat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "parim",
+      "traduccion": "el mejor - superlativo de *hea*",
+      "pronunciacion_ipa": "[parim]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "parim",
+        "genitivo": "parima",
+        "partitivo": "parimat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "targem",
+      "traduccion": "más inteligente",
+      "pronunciacion_ipa": "[targem]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "targem",
+        "genitivo": "targema",
+        "partitivo": "targemat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la traducción correcta al estonio para: \"La base de datos más segura\". (base de datos: *andmebaas*).",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *kõige turvalisem andmebaas*"
+      ],
+      "respuesta_correcta": "a",
+      "feedback": "Opción a es correcta. Feedback: *\"¡Excelente! El superlativo en nominativo combina 'kõige' con el comparativo 'turvalisem'\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el adjetivo comparativo declinado en Ilativo (*turvalisemasse*) para completar: \"Guardamos los datos en la carpeta más segura\".",
+      "pregunta": "Frase: `Me salvestame andmed kõige ____________ (turvaline) kausta.`",
+      "respuesta_correcta": "turvalisemasse",
+      "feedback": "Entrada esperada: `turvalisemasse`. Feedback: *\"¡Correcto! 'kõige' se mantiene invariable y el adjetivo adopta el caso ilativo 'turvalisemasse'\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une la expresión con el grado del adjetivo que representa.",
+      "pregunta": "- `kõige kiirem` -> `Superlativo (El más rápido)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Distingues perfectamente los tres grados de comparación del adjetivo\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "ülivõrre [[ülivõrre]]",
+      "kõige [[kõige]]",
+      "halvim [[halvim]]",
+      "parim [[parim]]",
+      "targem [[targem]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

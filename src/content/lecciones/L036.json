@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L036",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Verbos con infinitivo en -ma: rääkima, elama, õppima",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Verbos con infinitivo en -ma: rääkima, elama, õppima"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn esta lección profundizaremos en la conjugación y uso práctico de tres verbos fundamentales en estonio que pertenecen a la familia que rige el **infinitivo en -ma**: *elama* (vivir), *õppima* (estudiar/aprender) y *rääkima* (hablar).\n\nAl conjugarlos en presente afirmativo, debes prestar especial atención a la raíz de la palabra, ya que algunos verbos experimentan **gradación consonántica (astmevaheldus)**:\n\n1. **elama** (vivir): Es un verbo completamente regular. Su raíz de presente es **`ela-`**.\n   - Conjugación: *elan, elad, elab, elame, elate, elavad*.\n2. **õppima** (aprender): Experimenta gradación de consonante doble a simple (`pp -> p`). El infinitivo en -ma es fuerte (*õppima*), pero la conjugación de presente es débil, usando la raíz **`õpi-`**.\n   - Conjugación: *õpin, õpid, õpib, õpime, õpite, õpivad*.\n3. **rääkima** (hablar): Experimenta gradación oclusiva (`k -> g`). El infinitivo en -ma es fuerte (*rääkima*), pero el presente es débil, con raíz **`räägi-`**.\n   - Conjugación: *räägin, räägid, räägib, räägime, räägite, räägivad*.\n\n```\nInfinitivo (Fuerte):   [õppima]     /     [rääkima]\nPresente (Débil):      [õpin]       /     [räägin]\n                       (pp -> p)          (k -> g)\n```\n\nEstos verbos actúan como el segundo bloque en oraciones coordinadas cuando el verbo principal de la oración exige el infinitivo en `-ma` (como *hakkama* - empezar a, *pidama* - tener que, o *minema* - ir):\n- *Ma hakkan eesti keelt **õppima**.* (Empiezo a estudiar estonio).\n- *Ma pean Tallinnas **elama**.* (Tengo que vivir en Tallin).\n\n#### Vocabulario nuevo\n- **elama** (vivir): *elama / elada* (presente: *elan*) (pronunciación: [e-la-ma])\n- **õppima** (aprender / estudiar): *õppima / õppida* (presente: *õpin*) (pronunciación: [ep-pi-ma])\n- **hakkama** (comenzar a / empezar a): *hakkama / hakata* (presente: *hakan*) (pronunciación: [hak-ka-ma])\n- **minema** (ir): *minema / minna* (presente: *lähen*) (pronunciación: [mi-ne-ma])\n- **rääkima** (hablar): *rääkima / rääkida* (presente: *räägin*) (pronunciación: [ræː-ki-ma])\n\n#### Ejemplos\n1. **Ma hakkan täna eesti keelt õppima.** (Hoy empiezo a estudiar estonio.)\n2. **Minu kolleegid elavad Tallinna linnas.** (Mis colegas viven en la ciudad de Tallin.)\n3. **Me läheme kontorisse uuest projektist rääkima.** (Vamos a la oficina a hablar del nuevo proyecto.)\n4. **Kas sa hakkad uut koodi testima?** (¿Vas a empezar a testear el código?)\n5. **Arendajad peavad uusi tehnoloogiaid õppima.** (Los desarrolladores deben aprender nuevas tecnologías.)\n6. **Ta läheb välismaale elama.** (Él/Ella va a vivir al extranjero.)\n\n#### Diálogo contextualizado\n* **Jaan:** Kus sa tahad tulevikus elada? (¿Dónde quieres vivir en el futuro?)\n* **Mari:** Ma pean elama (ma-inf) Tallinnas, sest ma töötan seal firmas. (Tengo que vivir en Tallin, porque trabajo en una empresa allí.)\n* **Jaan:** Kas sa õpid juba eesti keelt? (¿Estudias ya estonio?)\n* **Mari:** Jah, ma õpin iga päev. Ma tahan eesti keeles hästi rääkida. (Sí, estudio todos los días. Quiero hablar bien en estonio.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "elama",
+        "traduccion": "vivir",
+        "nota_fonetica": "[elama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "õppima",
+        "traduccion": "aprender / estudiar",
+        "nota_fonetica": "[õppima]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "hakkama",
+        "traduccion": "comenzar a / empezar a",
+        "nota_fonetica": "[hakkama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "minema",
+        "traduccion": "ir",
+        "nota_fonetica": "[minema]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "rääkima",
+        "traduccion": "hablar",
+        "nota_fonetica": "[rääkima]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Verbos con infinitivo en -ma: rääkima, elama, õppima",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "elama",
+            "elama / elada",
+            "vivir"
+          ],
+          [
+            "õppima",
+            "õppima / õppida",
+            "aprender / estudiar"
+          ],
+          [
+            "hakkama",
+            "hakkama / hakata",
+            "comenzar a / empezar a"
+          ],
+          [
+            "minema",
+            "minema / minna",
+            "ir"
+          ],
+          [
+            "rääkima",
+            "rääkima / rääkida",
+            "hablar"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "elama",
+      "traduccion": "vivir",
+      "pronunciacion_ipa": "[elama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "elama / elada",
+        "genitivo": "elama / elada",
+        "partitivo": "elama / elada"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "õppima",
+      "traduccion": "aprender / estudiar",
+      "pronunciacion_ipa": "[õppima]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "õppima / õppida",
+        "genitivo": "õppima / õppida",
+        "partitivo": "õppima / õppida"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "hakkama",
+      "traduccion": "comenzar a / empezar a",
+      "pronunciacion_ipa": "[hakkama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "hakkama / hakata",
+        "genitivo": "hakkama / hakata",
+        "partitivo": "hakkama / hakata"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "minema",
+      "traduccion": "ir",
+      "pronunciacion_ipa": "[minema]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "minema / minna",
+        "genitivo": "minema / minna",
+        "partitivo": "minema / minna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "rääkima",
+      "traduccion": "hablar",
+      "pronunciacion_ipa": "[rääkima]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "rääkima / rääkida",
+        "genitivo": "rääkima / rääkida",
+        "partitivo": "rääkima / rääkida"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la forma verbal conjugada correcta en presente para \"Yo estudio\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Ma õppib*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Correcto! En presente, la raíz de õppima experimenta gradación a 'õpi' y la primera persona añade -n\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el infinitivo del verbo \"hablar\" (*rääkima*) para completar la oración de movimiento: \"Voy a hablar\".",
+      "pregunta": "Frase: `Ma lähen ____________ (rääkima).`",
+      "respuesta_correcta": "rääkima",
+      "feedback": "Entrada esperada: `rääkima`. Feedback: *\"¡Perfecto! 'lähen' exige la forma en infinitivo -ma\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el infinitivo con su forma conjugada en 1ª persona singular.",
+      "pregunta": "- `elama` -> `elan`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado los cambios de raíz de los verbos -ma\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "elama [[elama]]",
+      "õppima [[õppima]]",
+      "hakkama [[hakkama]]",
+      "minema [[minema]]",
+      "rääkima [[rääkima]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

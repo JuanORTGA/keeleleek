@@ -1,0 +1,241 @@
+{
+  "id_leccion": "L028",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Repaso de casos II: producción escrita y oral",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Repaso de casos II: producción escrita y oral"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nUna vez superada la fase de diseño y pruebas estáticas, el siguiente hito en el ciclo de vida del desarrollo de software es el **despliegue en producción (Deployment)**. En el aprendizaje de un idioma, el despliegue equivale a la **producción activa escrita y oral (output)** de frases propias sin depender de plantillas cerradas.\n\nPara construir descripciones de tu espacio laboral o técnico de manera autónoma, debes acostumbrar a tu cerebro a procesar la oración en bloques lógicos modulares:\n\n```\n[ PASO 1: OBJETO ]      -->  [ PASO 2: COORDENADA ]     -->  [ PASO 3: SINTAXIS ]\nIdentifica sustantivo        Elige naturaleza espacial       Aplica concordancia\narvuti / laud                laual (Adesivo - exterior)      uuel laual (Gen + Adess)\n```\n\nPor ejemplo, si deseas expresar: *\"El portátil nuevo está en la mesa grande\"*:\n1. Identifica el sujeto: *uus sülearvuti* (Nominativo).\n2. Evalúa la ubicación física del objeto sobre la mesa: es una superficie plana exterior -> Caso Adesivo (`-l`).\n3. Declina el sustantivo \"mesa\" (*laud* -> Gen: *laua*) en Adesivo: *laual*.\n4. Declina el adjetivo \"grande\" (*suur* -> Gen: *suure*) en Adesivo para concordar: *suurel*.\n5. Une los módulos: *Uus sülearvuti on suurel laual.*\n\nPracticar este proceso de compilación mental de forma repetida es lo que te dará la velocidad necesaria para mantener conversaciones fluidas en una oficina en Tallin.\n\n#### Vocabulario nuevo\n- **kirjutamine** (escritura / redacción): *kirjutamine, kirjutamise, kirjutamist* (pronunciación: [kir-ju-ta-mi-ne])\n- **rääkimine** (habla / expresión oral): *rääkimine, rääkimise, rääkimist* (pronunciación: [ræː-ki-mi-ne])\n- **kirjeldama** (describir): *kirjeldama / kirjeldada* (presente: *kirjeldan*) (pronunciación: [kir-yel-da-ma])\n- **esitlus** (presentación / demo): *esitlus, esitluse, esitlust* (pronunciación: [e-sit-lus])\n- **kontor** (oficina): *kontor, kontori, kontorit* (pronunciación: [kon-tor])\n- **lahendus** (solución): *lahendus, lahenduse, lahendust* (pronunciación: [la-hen-dus])\n\n#### Ejemplos\n1. **Kirjutamine aitab uusi sõnu meelde jätta.** (Escribir ayuda a recordar palabras nuevas.)\n2. **Rääkimine eesti keeles on minu eesmärk.** (Hablar en estonio es mi objetivo.)\n3. **Ma kirjeldan oma uut töölauda kontoris.** (Describo mi nueva mesa de trabajo en la oficina. *töölauda* = Partitivo de objeto).\n4. **Täna on meil uue toote esitlus.** (Hoy tenemos la presentación del nuevo producto.)\n5. **Me räägime uutest lahendustest koosolekul.** (Hablaremos de las nuevas soluciones en la reunión. *lahendustest* = Elativo plural).\n6. **Kirjuta vihikusse lühike koodi kirjeldus.** (Escribe en el cuaderno una descripción corta del código.)\n\n#### Diálogo contextualizado\n* **Laura:** Martin, kas sa saad oma uut kontorit kirjeldada? (Martin, ¿puedes describir tu oficina nueva?)\n* **Martin:** Jah! Ma töötan suures ruumis (Inesivo). Minu laual on kaks monitori ja arvuti. (¡Sí! Trabajo en una habitación grande. En mi mesa hay dos monitores y un ordenador.)\n* **Laura:** Kus su dokumendid ja kaustad on? (¿Dónde están tus documentos y carpetas?)\n* **Martin:** Need on nendel puidust riiulitel (Adesivo pl.). (Están en estos estantes de madera.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "kirjutamine",
+        "traduccion": "escritura / redacción",
+        "nota_fonetica": "[kirjutamine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "rääkimine",
+        "traduccion": "habla / expresión oral",
+        "nota_fonetica": "[rääkimine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kirjeldama",
+        "traduccion": "describir",
+        "nota_fonetica": "[kirjeldama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "esitlus",
+        "traduccion": "presentación / demo",
+        "nota_fonetica": "[esitlus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kontor",
+        "traduccion": "oficina",
+        "nota_fonetica": "[kontor]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "lahendus",
+        "traduccion": "solución",
+        "nota_fonetica": "[lahendus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Repaso de casos II: producción escrita y oral",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "kirjutamine",
+            "kirjutamine",
+            "escritura / redacción"
+          ],
+          [
+            "rääkimine",
+            "rääkimine",
+            "habla / expresión oral"
+          ],
+          [
+            "kirjeldama",
+            "kirjeldama / kirjeldada",
+            "describir"
+          ],
+          [
+            "esitlus",
+            "esitlus",
+            "presentación / demo"
+          ],
+          [
+            "kontor",
+            "kontor",
+            "oficina"
+          ],
+          [
+            "lahendus",
+            "lahendus",
+            "solución"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "kirjutamine",
+      "traduccion": "escritura / redacción",
+      "pronunciacion_ipa": "[kirjutamine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kirjutamine",
+        "genitivo": "kirjutamise",
+        "partitivo": "kirjutamist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "rääkimine",
+      "traduccion": "habla / expresión oral",
+      "pronunciacion_ipa": "[rääkimine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "rääkimine",
+        "genitivo": "rääkimise",
+        "partitivo": "rääkimist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kirjeldama",
+      "traduccion": "describir",
+      "pronunciacion_ipa": "[kirjeldama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "kirjeldama / kirjeldada",
+        "genitivo": "kirjeldama / kirjeldada",
+        "partitivo": "kirjeldama / kirjeldada"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "esitlus",
+      "traduccion": "presentación / demo",
+      "pronunciacion_ipa": "[esitlus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "esitlus",
+        "genitivo": "esitluse",
+        "partitivo": "esitlust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kontor",
+      "traduccion": "oficina",
+      "pronunciacion_ipa": "[kontor]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kontor",
+        "genitivo": "kontori",
+        "partitivo": "kontorit"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "lahendus",
+      "traduccion": "solución",
+      "pronunciacion_ipa": "[lahendus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lahendus",
+        "genitivo": "lahenduse",
+        "partitivo": "lahendust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Ordena los elementos para construir la frase: *\"Trabajo como diseñador en Tallin\"*.",
+      "pregunta": "Palabras: `disainerina` / `Tallinnas` / `Ma` / `töötan`.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Orden correcto: `Ma töötan Tallinnas disainerina.` (o `Ma töötan disainerina Tallinnas.`). Feedback: *\"¡Excelente! Has estructurado la frase de trabajo de forma impecable\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la palabra \"colegas\" en caso Comitativo plural (*kolleegidega*) para completar: \"Comparto la pantalla con los colegas\".",
+      "pregunta": "Frase: `Ma jagan ekraani ____________ (kolleeg).`",
+      "respuesta_correcta": "kolleegidega",
+      "feedback": "Entrada esperada: `kolleegidega`. Feedback: *\"¡Correcto! El comitativo plural -idega indica compañía o asociación plural\"*."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el caso adecuado para expresar: \"Saco los cables de la caja\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *kasti* (Ilativo)"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Correcto! El elativo -st expresa salida del interior de un contenedor\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "kirjutamine [[kirjutamine]]",
+      "rääkimine [[rääkimine]]",
+      "kirjeldama [[kirjeldama]]",
+      "esitlus [[esitlus]]",
+      "kontor [[kontor]]",
+      "lahendus [[lahendus]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L072",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Oraciones subordinadas: et, kui, sest",
+  "objetivos": [
+    "Dominar el orden de palabras estándar (Sujeto + Verbo + Objeto) en oraciones complejas."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nUna oración subordinada (**kõrvallause**) es una cláusula que depende de una oración principal (**pealause**) para completar su sentido, aportando detalles de tiempo, causa, condición o finalidad.\n\nEn el desarrollo de software, equivale a un **bloque de código anidado o subrutina (Nested Block / Sub-routine)**: una subfunción que se ejecuta dentro del contexto de un proceso padre y cuyo resultado es devuelto a la función principal para su procesamiento final.\n\nAnalizaremos los tres tipos de subordinación más importantes de nivel avanzado:\n\n**1. Subordinación de Finalidad u Objeto con *et* (que / para que):**\nIntroduce cláusulas completivas u objetivos de deseo:\n- *Ma tahan, **et** sa kirjutaksid koodi.* (Quiero que escribas el código).\n- *¡Regla de puntuación!* La cláusula introducida por *et* siempre debe estar separada por una coma de la oración principal.\n\n**2. Subordinación de Tiempo y Condición con *kui* (si / cuando):**\nIntroduce cláusulas condicionales (IF) o temporales:\n- *Ma teen selle töö valmis, **kui** mul on aega.* (Completaré este trabajo si tengo tiempo).\n- *¡Regla de puntuación!* Si la cláusula de *kui* contiene un verbo conjugado, debe llevar una coma antes. Si la oración subordinada condicional va al principio de la frase, la coma se coloca al final de dicha cláusula:\n  - *kui mul on aega, teen ma selle töö valmis.* (Si tengo tiempo, completaré este trabajo).\n\n**3. Subordinación de Causa con *sest* (porque):**\nIntroduce la justificación o causa de una acción:\n- *Server jooksis kokku, **sest** andmeid oli liiga palju.* (El servidor crasheó porque había demasiados datos).\n- *¡Regla de puntuación!* Siempre se coloca coma antes de *sest*.\n\n#### Vocabulario nuevo\n- **pealause** (oración principal): *pealause, pealause, pealauset* (pronunciación: [pea-lɑu-se])\n- **kõrvallause** (oración subordinada): *kõrvallause, kõrvallause, kõrvallauset* (pronunciación: [ker-val-lɑu-se])\n- **sest** (porque / ya que): *sest* (pronunciación: [sest])\n- **kui** (si / cuando): *kui* (pronunciación: [kui])\n- **et** (que / para que): *et* (pronunciación: [et])\n\n#### Ejemplos\n1. **Ma loodan, et uus andmebaasi seadistus töötab kiiresti.** (Espero que la nueva configuración de la base de datos funcione rápido. *et* con coma).\n2. **Kui koosolek lõppeb, lähen ma otse oma töölauale.** (Cuando termine la reunión, iré directo a mi mesa de trabajo. *Subordinada temporal primero -> lleva coma*).\n3. **Arendaja on täna väsinud, sest ta töötas öösel uue failiga.** (El desarrollador está cansado hoy porque trabajó por la noche con el archivo nuevo.)\n4. **Me testime tarkvara põhjalikult, et vigu leida.** (Probamos el software a fondo para encontrar errores. *et* de finalidad).\n5. **Kui sul on andmeserveriga probleeme, helista administraatorile.** (Si tienes problemas con el servidor de datos, llama al administrador.)\n6. **Ta teab, et andmed on uues serveris turvalises kohas.** (Él sabe que los datos están en un lugar seguro en el servidor nuevo.)\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa tead, et (et) meil on täna uue projekti esitlus? (¿Sabes que hoy tenemos la presentación del nuevo proyecto?)\n* **Laura:** Jah, ma tean, sest (porque) ma testisin koodi eile hilja. (Sí, lo sé, porque probé el código ayer tarde.)\n* **Martin:** Kuidas süsteem töötab, kui (cuando) andmebaasis on palju faile? (¿Cómo funciona el sistema cuando hay muchos archivos en la base de datos?)\n* **Laura:** Süsteem töötab hästi, kui (si) kõik seadistused on serveris korras. (El sistema funciona bien si todas las configuraciones están en orden en el servidor.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "pealause",
+        "traduccion": "oración principal",
+        "nota_fonetica": "[pealause]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kõrvallause",
+        "traduccion": "oración subordinada",
+        "nota_fonetica": "[kõrvallause]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "sest",
+        "traduccion": "porque / ya que",
+        "nota_fonetica": "[sest]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kui",
+        "traduccion": "si / cuando",
+        "nota_fonetica": "[kui]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "et",
+        "traduccion": "que / para que",
+        "nota_fonetica": "[et]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Oraciones subordinadas: et, kui, sest",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "pealause",
+            "pealause",
+            "oración principal"
+          ],
+          [
+            "kõrvallause",
+            "kõrvallause",
+            "oración subordinada"
+          ],
+          [
+            "sest",
+            "sest",
+            "porque / ya que"
+          ],
+          [
+            "kui",
+            "kui",
+            "si / cuando"
+          ],
+          [
+            "et",
+            "et",
+            "que / para que"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "pealause",
+      "traduccion": "oración principal",
+      "pronunciacion_ipa": "[pealause]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "pealause",
+        "genitivo": "pealause",
+        "partitivo": "pealauset"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kõrvallause",
+      "traduccion": "oración subordinada",
+      "pronunciacion_ipa": "[kõrvallause]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kõrvallause",
+        "genitivo": "kõrvallause",
+        "partitivo": "kõrvallauset"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "sest",
+      "traduccion": "porque / ya que",
+      "pronunciacion_ipa": "[sest]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "sest",
+        "genitivo": "sest",
+        "partitivo": "sest"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kui",
+      "traduccion": "si / cuando",
+      "pronunciacion_ipa": "[kui]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kui",
+        "genitivo": "kui",
+        "partitivo": "kui"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "et",
+      "traduccion": "que / para que",
+      "pronunciacion_ipa": "[et]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "et",
+        "genitivo": "et",
+        "partitivo": "et"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la opción que tenga el orden y puntuación correctos para: \"Cuando el servidor falla, se guardan los logs\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Kui server jookseb kokku salvestatakse logid.*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! Al iniciar con una cláusula condicional 'kui', se debe separar de la principal con una coma\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la conjunción causal \"porque\" con su respectiva coma (*, sest*) para completar la oración.",
+      "pregunta": "Frase: `Andmed kadusid ____________ server jooksis kokku.`",
+      "respuesta_correcta": ", sest",
+      "feedback": "Entrada esperada: `, sest`. Feedback: *\"¡Perfecto! ', sest' introduce la justificación causal del crash del servidor\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Empareja el tipo de cláusula subordinada con la conjunción estonia que la introduce.",
+      "pregunta": "- `kui` -> `Cláusula Temporal o Condicional (Cuando / Si)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado el control sintáctico de las oraciones subordinadas\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "pealause [[pealause]]",
+      "kõrvallause [[kõrvallause]]",
+      "sest [[sest]]",
+      "kui [[kui]]",
+      "et [[et]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

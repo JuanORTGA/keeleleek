@@ -1,0 +1,105 @@
+{
+  "id_examen": "EXAM_MOD_C1_02",
+  "nivel": "C1",
+  "modulo": "Matices y Estilo",
+  "lecciones_incluidas": [
+    "C1_103",
+    "C1_104",
+    "C1_105",
+    "C1_106",
+    "C1_107",
+    "C1_108"
+  ],
+  "preguntas": [
+    {
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es el significado de la palabra estonia 'arvuti'?",
+      "opciones": [
+        "ordenador",
+        "procesador",
+        "memoria",
+        "contraseña"
+      ],
+      "respuesta_correcta": "ordenador",
+      "feedback": "'Arvuti' proviene de 'arvutama' (calcular) y significa ordenador/computador."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "pregunta": "Completa: Mina _____ (olema) hispaanlane.",
+      "respuesta_correcta": "olen",
+      "feedback": "El verbo olema se conjuga como olen para la primera persona ma/mina."
+    },
+    {
+      "tipo": "transformacion",
+      "pregunta": "Convierte a negativo en presente: 'Ma õpin estot.'",
+      "respuesta_correcta": "Ma ei õpi estot.",
+      "feedback": "La negación se forma con la partícula auxiliar \"ei\" + el verbo principal en su raíz infinitiva corta."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "pregunta": "El caso partitivo (osastav) se utiliza al contar elementos con números (ej. 'üks raamat', 'kaks raamatut').",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "¡Correcto! Cualquier número mayor que 1 exige que el sustantivo que lo acompaña vaya en singular partitivo."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué caso se usa en 'Ma lähen magamistuppa' (Voy al dormitorio)?",
+      "opciones": [
+        "Ilativo (hacia el interior)",
+        "Inesivo (en el interior)",
+        "Elativo (desde el interior)",
+        "Adesivo"
+      ],
+      "respuesta_correcta": "Ilativo (hacia el interior)",
+      "feedback": "El caso ilativo indica dirección o movimiento hacia el interior de un espacio físico."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "pregunta": "Completa la declinación: el nominativo de habitación es 'tuba', su genitivo es '____'.",
+      "respuesta_correcta": "toa",
+      "feedback": "La gradación consonántica cambia la 'b' por pérdida, resultando en 'toa'."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se dice 'tengo un ordenador' en estonio?",
+      "options": [
+        "Mul on arvuti",
+        "Mul olen arvuti",
+        "Ma on arvuti",
+        "Minul ole arvuti"
+      ],
+      "respuesta_correcta": "Mul on arvuti",
+      "feedback": "La posesión se expresa con el pronombre en caso adesivo (Mul) + tercera persona del verbo olema (on) + el objeto en nominativo."
+    },
+    {
+      "tipo": "transformacion",
+      "pregunta": "Traduce al estonio: 'sin contraseña' (usando el caso abesivo para 'parool')",
+      "respuesta_correcta": "paroolita",
+      "feedback": "El caso abesivo se forma añadiendo la terminación -ta al genitivo del sustantivo."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué término describe un 'bucle' o 'ciclo' en lógica de programación en estonio?",
+      "opciones": [
+        "tsükkel",
+        "algoritm",
+        "muutuja",
+        "haru"
+      ],
+      "respuesta_correcta": "tsükkel",
+      "feedback": "'Tsükkel' se utiliza para bucles (for, while) en algoritmos."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "pregunta": "Completa el término: '___baas' es base de datos.",
+      "respuesta_correcta": "andme",
+      "feedback": "'Andmed' (datos) en genitivo 'andme' + 'baas' (base) = 'andmebaas'."
+    }
+  ],
+  "puntuacion_minima_aprobar": 70,
+  "tiempo_estimado": "15 minutos"
+}

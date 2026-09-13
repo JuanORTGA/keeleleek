@@ -1,0 +1,76 @@
+{
+  "file": "EXAM_MOD_1.json",
+  "id_examen": "EXAM_MOD_1",
+  "nivel": "A1",
+  "modulo": "La Estructura de la Oración",
+  "puntuacion_minima_aprobar": 80,
+  "tiempo_estimado": "10 minutos",
+  "lecciones_incluidas": [
+    "L004",
+    "L005",
+    "L006",
+    "L007",
+    "L008",
+    "L009",
+    "L010"
+  ],
+  "preguntas": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el orden correcto de palabras en una oración en estonio:",
+      "pregunta": "Cuál es el orden básico de una oración afirmativa en estonio?",
+      "opciones": [
+        "Sujeto-Verbo-Objeto (SVO)",
+        "Verbo-Sujeto-Objeto (VSO)",
+        "Objeto-Sujeto-Verbo (OSV)",
+        "No tiene orden fijo"
+      ],
+      "respuesta_correcta": "Sujeto-Verbo-Objeto (SVO)",
+      "feedback": "El orden básico en estonio es SVO, igual que en español, aunque es flexible."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Es verdadera o falsa esta afirmación sobre el verbo olema?",
+      "pregunta": "El verbo olema (ser/estar) se puede omitir en el presente en estonio coloquial.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "En estonio coloquial, on (es/está) puede omitirse en frases nominales."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige la conjugación correcta del verbo olema para primera persona:",
+      "pregunta": "Como se dice Yo soy programador en estonio?",
+      "opciones": [
+        "Ma olen programmeerija",
+        "Ma oleme programmeerija",
+        "Sina oled programmeerija",
+        "Tema on programmeerija"
+      ],
+      "respuesta_correcta": "Ma olen programmeerija",
+      "feedback": "Ma olen = Yo soy. Ma = yo, olen = 1a persona singular de olema."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Completa con el pronombre personal correcto en estonio:",
+      "pregunta": "________ oled arendaja. (Tú eres desarrollador)",
+      "respuesta_correcta": "sina",
+      "feedback": "Sina (o sa en forma corta) es el pronombre de segunda persona singular en estonio."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona como se forma una pregunta de si/no en estonio:",
+      "pregunta": "Como se transforma Sa oled arendaja en una pregunta de si/no?",
+      "opciones": [
+        "Kas sa oled arendaja?",
+        "Sa oled arendaja?",
+        "Oled sa arendaja?",
+        "Mis sa oled?"
+      ],
+      "respuesta_correcta": "Kas sa oled arendaja?",
+      "feedback": "Kas es la partícula interrogativa para preguntas de si/no."
+    }
+  ]
+}

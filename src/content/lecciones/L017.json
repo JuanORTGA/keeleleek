@@ -1,0 +1,241 @@
+{
+  "id_leccion": "L017",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Casos locativos internos: Inesivo, Elativo, Ilativo (en/de/a dentro)",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Casos locativos internos: Inesivo, Elativo, Ilativo (en/de/a dentro)"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nLos casos locativos internos del estonio se utilizan para describir el movimiento y la ubicación en relación con **espacios tridimensionales cerrados o delimitados** (como habitaciones, cajas, bolsillos, ciudades o países). \n\nEn el ámbito del desarrollo de software, la forma más intuitiva de entender estos casos es compararlos con **operaciones en un sistema de archivos (file system)** donde navegamos por carpetas anidadas:\n\n- **Inesivo (Sufijo `-s`):** Equivale al directorio actual de trabajo (**CWD**). Indica que un elemento está dentro de un contenedor de manera estática. Responde a **kus?** (¿dónde?).\n  - *maja* (de la casa - Genitivo) -> *maja* + **`s`** = *majas* (dentro de la casa).\n- **Elativo (Sufijo `-st`):** Equivale a un comando **POP** o a mover un archivo desde una carpeta interna hacia el exterior. Indica origen. Responde a **kust?** (¿de/desde dónde?).\n  - *maja* (de la casa - Genitivo) -> *maja* + **`st`** = *majast* (desde el interior de la casa).\n- **Ilativo (Sufijo `-sse` o forma corta):** Equivale a un comando **PUSH** o a guardar un archivo dentro de una carpeta. Indica destino. Responde a **kuhu?** (¿hacia dónde?).\n  - *maja* (de la casa - Genitivo) -> *maja* + **`sse`** = *majasse* (hacia el interior de la casa).\n\n```\n   [ELATIVO] <- (desde dentro) <- [  INESIVO  ] <- (hacia dentro) <- [ILATIVO]\n     -st                          [  -s  ]                          -sse\n```\n\nTodos los nombres de ciudades estonias (con muy pocas excepciones) y los nombres de países se consideran contenedores cerrados y, por lo tanto, declinan de forma estricta usando este paquete de casos internos.\n\n#### Vocabulario nuevo\n- **sisseütlev** (caso ilativo): *sisseütlev, sisseütleva, sisseütlevat* (pronunciación: [sis-se-yt-lev])\n- **seesütlev** (caso inesivo): *seesütlev, seesütleva, seesütlevat* (pronunciación: [seːs-yt-lev])\n- **seestütlev** (caso elativo): *seestütlev, seestütleva, seestütlevat* (pronunciación: [seːst-yt-lev])\n- **linn** (ciudad): *linn, linna, linna* (pronunciación: [linn])\n- **tasku** (bolsillo): *tasku, tasku, taskut* (pronunciación: [tas-ku])\n- **riik** (país / estado): *riik, riigi, riiki* (pronunciación: [riːk])\n\n#### Ejemplos\n1. **Ma elan ilusasse riiki.** (Viajo a un país hermoso. *ilusasse riiki* es ilativo).\n2. **Minu telefon on pükste taskus.** (Mi teléfono está en el bolsillo de los pantalones.)\n3. **Võta võtmed sellest taskust välja.** (Saca las llaves de ese bolsillo.)\n4. **Me sõidame Tallinna linna.** (Viajamos a la ciudad de Tallin. *Tallinna linna* es la forma corta del ilativo).\n5. **Kastis on palju juhtmeid.** (En la caja hay muchos cables. *kastis* es inesivo de *kast*).\n6. **Programmeerija tuli kontorist välja.** (El programador salió de la oficina. *kontorist* es elativo de *kontor*).\n\n#### Diálogo contextualizado\n* **Mari:** Kus sa oled? Ma ei näe sind süsteemis. (¿Dónde estás? No te veo en el sistema.)\n* **Jaan:** Ma olen uues kontoris (Inesivo). Tule ka siia kontorisse (Ilativo)! (Estoy en la oficina nueva. ¡Ven también a esta oficina!)\n* **Mari:** Mul on vaja failid serverist (Elativo) alla laadida. (Necesito descargar los archivos del servidor primero.)\n* **Jaan:** Tee seda kiiresti ja tule siis siia. (Haz eso rápido y luego ven aquí.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "sisseütlev",
+        "traduccion": "caso ilativo",
+        "nota_fonetica": "[sisseütlev]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "seesütlev",
+        "traduccion": "caso inesivo",
+        "nota_fonetica": "[seesütlev]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "seestütlev",
+        "traduccion": "caso elativo",
+        "nota_fonetica": "[seestütlev]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "linn",
+        "traduccion": "ciudad",
+        "nota_fonetica": "[linn]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tasku",
+        "traduccion": "bolsillo",
+        "nota_fonetica": "[tasku]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "riik",
+        "traduccion": "país / estado",
+        "nota_fonetica": "[riik]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Casos locativos internos: Inesivo, Elativo, Ilativo (en/de/a dentro)",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "sisseütlev",
+            "sisseütlev",
+            "caso ilativo"
+          ],
+          [
+            "seesütlev",
+            "seesütlev",
+            "caso inesivo"
+          ],
+          [
+            "seestütlev",
+            "seestütlev",
+            "caso elativo"
+          ],
+          [
+            "linn",
+            "linn",
+            "ciudad"
+          ],
+          [
+            "tasku",
+            "tasku",
+            "bolsillo"
+          ],
+          [
+            "riik",
+            "riik",
+            "país / estado"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "sisseütlev",
+      "traduccion": "caso ilativo",
+      "pronunciacion_ipa": "[sisseütlev]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "sisseütlev",
+        "genitivo": "sisseütleva",
+        "partitivo": "sisseütlevat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "seesütlev",
+      "traduccion": "caso inesivo",
+      "pronunciacion_ipa": "[seesütlev]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "seesütlev",
+        "genitivo": "seesütleva",
+        "partitivo": "seesütlevat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "seestütlev",
+      "traduccion": "caso elativo",
+      "pronunciacion_ipa": "[seestütlev]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "seestütlev",
+        "genitivo": "seestütleva",
+        "partitivo": "seestütlevat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "linn",
+      "traduccion": "ciudad",
+      "pronunciacion_ipa": "[linn]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "linn",
+        "genitivo": "linna",
+        "partitivo": "linna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tasku",
+      "traduccion": "bolsillo",
+      "pronunciacion_ipa": "[tasku]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tasku",
+        "genitivo": "tasku",
+        "partitivo": "taskut"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "riik",
+      "traduccion": "país / estado",
+      "pronunciacion_ipa": "[riik]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "riik",
+        "genitivo": "riigi",
+        "partitivo": "riiki"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Arrastra el sufijo locativo interno adecuado según el sentido del flujo de la frase.",
+      "pregunta": "Frase: `Ma salvestan andmed faili____ (hacia dentro del archivo).` Sufijos para arrastrar: `-s`, `-st`, `-sse`.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Sufijo correcto: `-sse`. Feedback: *\"¡Muy bien! Añadir -sse al Genitivo 'faili' indica dirección hacia adentro (Ilativo)\"*."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la opción que traduzca correctamente: \"Vengo de Tallin\". (Genitivo de Tallinn es *Tallinna*).",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Ma tulen Tallinna.*"
+      ],
+      "respuesta_correcta": "c",
+      "feedback": "Opción c es correcta. Feedback: *\"¡Excelente! El sufijo -st expresa origen o salida de un contenedor (Elativo)\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la palabra \"bolsillo\" en caso Inesivo (*taskus*) para completar la frase: \"La llave está en el bolsillo\".",
+      "pregunta": "Frase: `Võti on ____________ (tasku).`",
+      "respuesta_correcta": "taskus",
+      "feedback": "Entrada esperada: `taskus`. Feedback: *\"¡Correcto! El inesivo 'taskus' sitúa la llave de forma estática en el interior\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "sisseütlev [[sisseütlev]]",
+      "seesütlev [[seesütlev]]",
+      "seestütlev [[seestütlev]]",
+      "linn [[linn]]",
+      "tasku [[tasku]]",
+      "riik [[riik]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

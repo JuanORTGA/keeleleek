@@ -1,0 +1,241 @@
+{
+  "id_leccion": "L018",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Casos locativos externos: Adesivo, Ablativo, Alativo (sobre/de sobre/a sobre)",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Casos locativos externos: Adesivo, Ablativo, Alativo (sobre/de sobre/a sobre)"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nA diferencia de los casos internos, los **casos locativos externos** del estonio se emplean cuando nos referimos a **superficies abiertas, objetos sobre los que nos apoyamos** (como mesas, sillas, pantallas, pisos), **instituciones de trabajo/estudio** y de manera muy especial, **personas**.\n\nEn términos de comunicación en red o arquitectura de servidores, podemos mapear los casos externos de la siguiente manera:\n\n- **Adesivo (Sufijo `-l`):** Equivale a un método **GET** sobre un recurso expuesto o a un estado de lectura en un bus físico. Responde a **kus?** (¿dónde?).\n  - *laud* (mesa) -> Genitivo: *laua* -> *laual* (sobre la mesa).\n  - **Uso en Posesión:** El estonio carece del verbo \"tener\". En su lugar, utiliza el Adesivo sobre el pronombre de la persona: *Minul on arvuti* (literalmente: *\"Sobre mí está un ordenador\"* -> Yo tengo un ordenador).\n- **Ablativo (Sufijo `-lt`):** Equivale a recibir un paquete de datos desde un remitente o descargar de una dirección de origen. Responde a **kust?** (¿de/desde dónde?).\n  - *laual* -> *laualt* (desde/de encima de la mesa).\n  - *sõber* (amigo) -> Genitivo: *sõbra* -> *sõbralt* (de/de parte de un amigo).\n- **Alativo (Sufijo `-le`):** Equivale a un método **POST/PUT** enviando una petición a un puerto o dirección de destino. Responde a **kuhu?** (¿hacia dónde?).\n  - *laual* -> *lauale* (hacia la mesa / colocar sobre la mesa).\n  - *sõber* -> *sõbra* -> *sõbrale* (hacia/para el amigo).\n\n```\n   [ABLATIVO] <- (desde la superficie/persona) <- [  ADESIVO  ] <- (hacia la superficie/persona) <- [ALATIVO]\n     -lt                                          [  -l  ]                                           -le\n```\n\nRecuerda que todas las interacciones que involucren dar, recibir o poseer cosas con personas requieren obligatoriamente el uso de este grupo de casos externos.\n\n#### Vocabulario nuevo\n- **alaleütlev** (caso alativo): *alaleütlev, alaleütleva, alaleütlevat* (pronunciación: [a-la-le-yt-lev])\n- **alalütlev** (caso adesivo): *alalütlev, alalütleva, alalütlevat* (pronunciación: [a-lal-yt-lev])\n- **alaltütlev** (caso ablativo): *alaltütlev, alaltütleva, alaltütlevat* (pronunciación: [a-lalt-yt-lev])\n- **laud** (mesa): *laud, laua, lauda* (pronunciación: [lɑud])\n- **tool** (silla): *tool, tooli, tooli* (pronunciación: [toːl])\n- **sõber** (amigo): *sõber, sõbra, sõpra* (pronunciación: [se-ber])\n\n#### Ejemplos\n1. **Minu arvuti on suure laua peal / laual.** (Mi ordenador está sobre la mesa.)\n2. **Palun pane uus kuvar minu lauale.** (Por favor, pon el nuevo monitor sobre mi mesa.)\n3. **Võta see sülearvuti toolilt ära.** (Quita ese portátil de la silla.)\n4. **Mul (Minul) on uus telefoni laadija.** (Yo tengo un cargador de teléfono nuevo. *Mul* es el adesivo de *ma*).\n5. **Ma sain selle e-kirja oma sõbralt.** (Recibí este correo electrónico de mi amigo.)\n6. **Saada see fail otse arendajale.** (Envía este archivo directamente al desarrollador. *arendajale* es alativo de *arendaja*).\n\n#### Diálogo contextualizado\n* **Martin:** Kas sul on minu uus klaviatuur? (¿Tienes mi teclado nuevo?)\n* **Laura:** Ei, see on praegu direktori laual (Adesivo). (No, está ahora en la mesa del director.)\n* **Martin:** Kas ma võin selle laualt (Ablativo) ära võtta? (¿Puedo quitarlo de la mesa?)\n* **Laura:** Jah, võta ja vii see oma töölauale (Alativo). (Sí, tómalo y llévalo a tu mesa de trabajo.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "alaleütlev",
+        "traduccion": "caso alativo",
+        "nota_fonetica": "[alaleütlev]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "alalütlev",
+        "traduccion": "caso adesivo",
+        "nota_fonetica": "[alalütlev]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "alaltütlev",
+        "traduccion": "caso ablativo",
+        "nota_fonetica": "[alaltütlev]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "laud",
+        "traduccion": "mesa",
+        "nota_fonetica": "[laud]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tool",
+        "traduccion": "silla",
+        "nota_fonetica": "[tool]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "sõber",
+        "traduccion": "amigo",
+        "nota_fonetica": "[sõber]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Casos locativos externos: Adesivo, Ablativo, Alativo (sobre/de sobre/a sobre)",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "alaleütlev",
+            "alaleütlev",
+            "caso alativo"
+          ],
+          [
+            "alalütlev",
+            "alalütlev",
+            "caso adesivo"
+          ],
+          [
+            "alaltütlev",
+            "alaltütlev",
+            "caso ablativo"
+          ],
+          [
+            "laud",
+            "laud",
+            "mesa"
+          ],
+          [
+            "tool",
+            "tool",
+            "silla"
+          ],
+          [
+            "sõber",
+            "sõber",
+            "amigo"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "alaleütlev",
+      "traduccion": "caso alativo",
+      "pronunciacion_ipa": "[alaleütlev]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "alaleütlev",
+        "genitivo": "alaleütleva",
+        "partitivo": "alaleütlevat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "alalütlev",
+      "traduccion": "caso adesivo",
+      "pronunciacion_ipa": "[alalütlev]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "alalütlev",
+        "genitivo": "alalütleva",
+        "partitivo": "alalütlevat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "alaltütlev",
+      "traduccion": "caso ablativo",
+      "pronunciacion_ipa": "[alaltütlev]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "alaltütlev",
+        "genitivo": "alaltütleva",
+        "partitivo": "alaltütlevat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "laud",
+      "traduccion": "mesa",
+      "pronunciacion_ipa": "[laud]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "laud",
+        "genitivo": "laua",
+        "partitivo": "lauda"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tool",
+      "traduccion": "silla",
+      "pronunciacion_ipa": "[tool]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tool",
+        "genitivo": "tooli",
+        "partitivo": "tooli"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "sõber",
+      "traduccion": "amigo",
+      "pronunciacion_ipa": "[sõber]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "sõber",
+        "genitivo": "sõbra",
+        "partitivo": "sõpra"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "¿Cuál es la forma correcta de decir \"Nosotros tenemos Internet\" en estonio?",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Meie oleme internet.*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! El pronombre en adesivo 'meil' + 'on' es la estructura para denotar posesión\"*."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Coloca la pantalla \"sobre la mesa\" usando el sufijo alativo (`-le`).",
+      "pregunta": "Frase: `Pane ekraan laua____.` Sufijos: `-s`, `-l`, `-le`.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Sufijo correcto: `-le`. Feedback: *\"¡Correcto! El sufijo -le indica movimiento hacia la superficie exterior de la mesa (Alativo)\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el remitente en caso Ablativo (*sõbralt*) para completar la frase: \"El correo es de un amigo\".",
+      "pregunta": "Frase: `E-kiri on ____________ (sõber).`",
+      "respuesta_correcta": "sõbralt",
+      "feedback": "Entrada esperada: `sõbralt`. Feedback: *\"¡Perfecto! El ablativo 'sõbralt' indica procedencia desde una persona\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "alaleütlev [[alaleütlev]]",
+      "alalütlev [[alalütlev]]",
+      "alaltütlev [[alaltütlev]]",
+      "laud [[laud]]",
+      "tool [[tool]]",
+      "sõber [[sõber]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

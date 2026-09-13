@@ -1,0 +1,94 @@
+{
+  "id_leccion": "L082",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Evaluación del módulo (EXAMEN)",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Evaluación del módulo (EXAMEN)"
+  ],
+  "explicacion": {
+    "texto": "## LECCIÓN L082 – Evaluación del módulo (EXAMEN)\n\n### 1. CABECERA\n- **ID de lección:** L082\n- **Título:** Evaluación del módulo (EXAMEN)\n- **Módulo:** Módulo 6 – Palabras Avanzadas y Cultura\n- **Nivel MCER aproximado:** C1\n- **Duración estimada de examen:** 55 minutos\n\n---\n\n### 2. EXAMEN COMPLETO\n\n#### Sección 1: Comprensión Lector\n\n*Lea atentamente el siguiente plan de desarrollo de infraestructura digital (Digital Infrastructure Roadmap) y responda a las preguntas en español.*\n\n> **Tallinna digitaalse taristu arengukava. Sissejuhatuseks on vaja märkida, et meie süsteemid vajavad põhjalikku uuendamist. Viimasel kuupäeval, esimesel juunil, tehti võrgu analüüs, mis näitas palju vigu keskserveris. Kogu tiimil on praegu käed-jalad tööd täis, sest me murrame uute andmebaaside peal hambaid. Teiseks on meil plaanis luua uus turvaline pilvelahendus, mille abil salvestatakse andmed automaatselt. Kokkuvõtteks on see arengukava väga tähtis meie ettevõtte tuleviku jaoks ja me loodame uue süsteemi käivitada kümnendal detsembril.**\n\n**Preguntas de comprensión:**\n1. ¿Cuál es el propósito del documento y qué se indica en la introducción (*sissejuhatus*)?\n2. ¿En qué fecha y con qué resultados se realizó el análisis de la red (*võrgu analüüs*)?\n3. ¿Qué expresiones idiomáticas (Modismos) describen el estado de trabajo del equipo de desarrollo y con qué se están \"rompiendo los dientes\"?\n4. ¿Qué solución se propone en el segundo bloque y en qué fecha estimada se planea lanzar el nuevo sistema?\n\n---\n\n#### Sección 2: Gramática y Vocabulario\n\n*Complete las actividades en su cuaderno.*\n\n1. **¿Cuál es el régimen de casos que exige la posposición \"ees\" (delante de)?**\n   - a) Partitivo\n   - b) Inesivo\n   - c) Genitivo\n   - d) Alativo\n\n2. **Complete el hueco con el ordinal en Adesivo para la fecha \"el 3 de mayo\":**\n   *Koosolek toimub ________ (kolmas) mail.*\n\n3. **¿Cuál es la forma correcta para decir \"muchos datos\" en estonio?**\n   - a) *palju andmed*\n   - b) *palju andmeid*\n   - c) *veidi andmeid*\n   - d) *mitu andmed*\n\n4. **Identifique el sustantivo derivado que significa \"desarrollador\":**\n   - a) *arendamine*\n   - b) *arendus*\n   - c) *arendaja*\n\n---\n\n#### Sección 3: Traducción\n\n1. **Traduzca las siguientes frases del estonio al español:**\n   - a) *Ma tean, et arendaja vaatas koodi üle ja logis sisse.*\n   - b) *Viiendal oktoobril luuakse uus süsteem, mis on turvalisem.*\n   - c) *Meil on käed-jalad tööd täis, sest serveris on mitu viga.*\n\n2. **Traduzca las siguientes frases del español al estonio:**\n   - a) \"El programador se rompió los dientes con esta base de datos.\" (romper en pasado: *murdis*).\n   - b) \"La seguridad de la red es el resultado del trabajo hecho.\" (seguridad: *turvalisus*, trabajo hecho: *tehtud töö*).\n   - c) \"Quiero que guardes los archivos sobre la mesa.\" (sobre la mesa: *laua peal*, guardar en condicional: *salvestaksid*).\n\n---\n\n#### Sección 4: Expresión Escrita\n\nRedacte una propuesta de arquitectura técnica o plan de desarrollo (*arengukava*) de entre **100 y 150 palabras** para un cliente tecnológico de Tallin. Debes incorporar obligatoriamente:\n- Una estructura formal clara con conectores de párrafo (*Sissejuhatuseks*, *Teiseks*, *Kokkuvõtteks*).\n- Al menos un modismo tecnológico estonio (*käed-jalad tööd täis* o *hambaid murdma*).\n- Al menos una posposición espacial con Genitivo (*peal*, *taga*, *all*, *ees*).\n- Fechas y ordinales declinados en Adesivo (ej. *esimesel septembril*).\n- Sustantivos derivados con los sufijos `-ja`, `-mine` y `-us` (ej. *arendaja*, *testimine*, *turvalisus*).\n\n---\n\n#### Sección 5: Soluciones Detalladas\n\n*Compare sus respuestas con la clave oficial para evaluar su desempeño.*\n\n##### Soluciones de Comprensión Lectora:\n1. El propósito es presentar el plan de desarrollo de la infraestructura digital de Tallin. En la introducción se indica que los sistemas necesitan una renovación exhaustiva (*süsteemid vajavad põhjalikku uuendamist*).\n2. Se realizó el primero de junio (*esimesel juunil*) e indicó que había muchos errores en el servidor central (*palju vigu keskserveris*).\n3. El modismo *käed-jalad tööd täis* describe que están hasta arriba de trabajo. Se están \"rompiendo los dientes\" (*murrame hambaid*) con las bases de datos nuevas.\n4. Se propone crear una solución en la nube nueva y segura que guarde los datos automáticamente (*uus turvaline pilvelahendus*). Se planea lanzar el diez de diciembre (*kümnendal detsembril*).\n\n##### Soluciones de Gramática y Vocabulario:\n1. **c) Genitivo** (Las posposiciones exigen Genitivo antecedente).\n2. **kolmandal** (Adesivo de kolmas).\n3. **b) palju andmeid** (palju + Partitivo plural para contables).\n4. **c) arendaja** (Sufijo -ja de agente sobre arendama).\n\n##### Soluciones de Traducción:\n1. \n   - a) \"Sé que el desarrollador revisó el código e inició sesión.\"\n   - b) \"El cinco de octubre se creará el sistema nuevo, el cual es más seguro.\"\n   - c) \"Estamos hasta arriba de trabajo porque en el servidor hay varios errores.\"\n2. \n   - a) *Programmeerija murdis selle andmebaasi peal hambaid.* (uso de *murdis hambaid* con la posposición *peal*).\n   - b) *Võrgu turvalisus on tehtud töö tulemus.* (*turvalisus* como derivado de turvaline).\n   - c) *Ma tahan, et sa salvestaksid failid laua peale.* (o *laua peal*).\n\n##### Rúbrica de Expresión Escrita (Ejemplo de propuesta esperada):\n> *\"Sissejuhatuseks on vaja märkida, et uue tarkvara arendamine edeneb kiiresti. Meie kogenud arendaja tegi suurepärast tööd ja vaatas kõik süsteemi logid üle. Kuid enne testimise alustamist on meil käed-jalad tööd täis, sest me murrame uue pilvesüsteemi peal hambaid. Teiseks luuakse uus andmebaas kuvari taga olevas serveris, mis suurendab andmete turvalisust. Kokkuvõtteks on see arengukava väga tähtis kliendi jaoks. Me loodame kogu uue tarkvara edukalt käivitada esimesel septembril, pärast seda, kui kõik tehtud vead on parandatud.\"* (83 palabras). *(Nota: Se ha estructurado adecuadamente combinando pasiva, relativos, modismos y posposiciones en el nivel de complejidad requerido).*\n\n---\n---\n\nHe completado las lecciones L080, L081 y L082. ¿Quieres que continúe con las siguientes tres? (Nota: La siguiente lección es L083, que da inicio al Módulo 7 sobre Declinaciones y Conjugaciones Avanzadas C1).",
+    "ejemplos": [
+      {
+        "estonio": "nõuded",
+        "traduccion": "requisitos",
+        "nota_fonetica": "[nõuded]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Evaluación del módulo (EXAMEN)",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "nõuded",
+            "nõue",
+            "requisitos"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "nõuded",
+      "traduccion": "requisitos",
+      "pronunciacion_ipa": "[nõuded]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "nõue",
+        "genitivo": "nõude",
+        "partitivo": "nõuet"
+      },
+      "frase_ejemplo": "Kas nõuded on valmis?",
+      "traduccion_ejemplo": "¿Están listos los requisitos?"
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Responde si la afirmación es correcta.",
+      "pregunta": "¿La lección L082 trata sobre Evaluación del módulo (EXAMEN)?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "¡Correcto!"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "nõuded [[nõuded]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L056",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Adverbios de tiempo y frecuencia: täna, homme, alati, mõnikord",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Adverbios de tiempo y frecuencia: täna, homme, alati, mõnikord"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nLos adverbios de tiempo y frecuencia se utilizan para indicar **cuándo** ocurre una acción y **con qué frecuencia** o regularidad se repite en la línea temporal.\n\nEn términos informáticos, equivalen a **programadores de tareas, planificadores o intervalos de ejecución (Schedules / Intervals / Cron Expressions)**: definen las condiciones de tiempo de disparo o el ciclo de repetición de un hilo de procesamiento (`frequency = always`, `scheduledTime = today`).\n\n**1. Adverbios de Tiempo Comunes:**\nDefinen el momento concreto de ejecución de una acción:\n- **täna** (hoy)\n- **homme** (mañana)\n- **eile** (ayer)\n- **varakult** (temprano)\n- **hilja** (tarde)\n\n**2. Adverbios de Frecuencia Comunes:**\nDefinen la recurrencia o ciclo de repetición:\n- **alati** (siempre)\n- **tihti** o **sageli** (a menudo / frecuentemente)\n- **mõnikord** (a veces)\n- **harva** (rara vez)\n- **mitte kunagi** (nunca): *¡Regla de oro!* Exige obligatoriamente que el verbo principal de la oración esté en su forma negativa:\n  - *Ma ei tee seda **mitte kunagi**.* (Yo nunca hago esto. *Literalmente: \"Yo no hago esto nunca\"*).\n\n```\nFrecuencia Máxima: [alati] ──► [sageli] ──► [mõnikord] ──► [harva] ──► [mitte kunagi] (Frecuencia Cero)\n```\n\n#### Vocabulario nuevo\n- **sagedusmäärsõna** (adverbio de frecuencia): *sagedusmäärsõna* (forma nominativa) (pronunciación: [sa-ge-dus-mæːr-se-na])\n- **alati** (siempre): *alati* (pronunciación: [a-la-ti])\n- **mõnikord** (a veces): *mõnikord* (pronunciación: [me-ni-kord])\n- **sageli** (a menudo / frecuentemente): *sageli* (pronunciación: [sa-ge-li])\n- **mitte kunagi** (nunca): *mitte kunagi* (pronunciación: [mit-te ku-na-gi])\n\n#### Ejemplos\n1. **Ma teen alati oma koodist varukoopia uude kausta.** (Siempre hago una copia de seguridad de mi código en la carpeta nueva.)\n2. **Meil on mõnikord koosolekud varakult hommikul.** (A veces tenemos reuniones temprano por la mañana.)\n3. **See andmebaas ei jookse kokku mitte kunagi.** (Esta base de datos nunca crasheá / se cuelga. *ei jookse* + *mitte kunagi* = nunca).\n4. **Kas sa saudad need failid täna või homme?** (¿Enviarás estos archivos hoy o mañana?)\n5. **Me kirjutame sageli tarkvara teste enne koodi.** (A menudo escribimos pruebas de software antes del código.)\n6. **Programmeerijad tulevad kontorisse üsna hilja.** (Los programadores vienen a la oficina bastante tarde.)\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa töötad alati (siempre) kodus või käid sa mõnikord (a veces) ka kontoris? (¿Trabajas siempre en casa o vas a veces también a la oficina?)\n* **Laura:** Ma töötan mõnikord ka kontoris. Täna ma olen siin, aga homme olen kodus. (Trabajo a veces en la oficina también. Hoy estoy aquí, pero mañana estaré en casa.)\n* **Martin:** Kas teie uus süsteem jookseb tihti (a menudo) kokku? (¿Crashea vuestro sistema nuevo a menudo?)\n* **Laura:** Ei, seda ei juhtu mitte kunagi (nunca). Süsteem on väga turvaline. (No, eso no ocurre nunca. El sistema es muy seguro.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "sagedusmäärsõna",
+        "traduccion": "adverbio de frecuencia",
+        "nota_fonetica": "[sagedusmäärsõna]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "alati",
+        "traduccion": "siempre",
+        "nota_fonetica": "[alati]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "mõnikord",
+        "traduccion": "a veces",
+        "nota_fonetica": "[mõnikord]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "sageli",
+        "traduccion": "a menudo / frecuentemente",
+        "nota_fonetica": "[sageli]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "mitte kunagi",
+        "traduccion": "nunca",
+        "nota_fonetica": "[mitte kunagi]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Adverbios de tiempo y frecuencia: täna, homme, alati, mõnikord",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "sagedusmäärsõna",
+            "sagedusmäärsõna",
+            "adverbio de frecuencia"
+          ],
+          [
+            "alati",
+            "alati",
+            "siempre"
+          ],
+          [
+            "mõnikord",
+            "mõnikord",
+            "a veces"
+          ],
+          [
+            "sageli",
+            "sageli",
+            "a menudo / frecuentemente"
+          ],
+          [
+            "mitte kunagi",
+            "mitte kunagi",
+            "nunca"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "sagedusmäärsõna",
+      "traduccion": "adverbio de frecuencia",
+      "pronunciacion_ipa": "[sagedusmäärsõna]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "sagedusmäärsõna",
+        "genitivo": "sagedusmäärsõna",
+        "partitivo": "sagedusmäärsõna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "alati",
+      "traduccion": "siempre",
+      "pronunciacion_ipa": "[alati]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "alati",
+        "genitivo": "alati",
+        "partitivo": "alati"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "mõnikord",
+      "traduccion": "a veces",
+      "pronunciacion_ipa": "[mõnikord]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "mõnikord",
+        "genitivo": "mõnikord",
+        "partitivo": "mõnikord"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "sageli",
+      "traduccion": "a menudo / frecuentemente",
+      "pronunciacion_ipa": "[sageli]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "sageli",
+        "genitivo": "sageli",
+        "partitivo": "sageli"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "mitte kunagi",
+      "traduccion": "nunca",
+      "pronunciacion_ipa": "[mitte kunagi]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "mitte kunagi",
+        "genitivo": "mitte kunagi",
+        "partitivo": "mitte kunagi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el adverbio de tiempo adecuado para la frase: \"Enviarás los datos mañana\".",
+      "pregunta": "Frase: `Sa saadad andmed ________.` Opciones: `eile`, `homme`, `täna`.",
+      "opciones": [
+        "eile",
+        "homme",
+        "täna."
+      ],
+      "respuesta_correcta": "homme",
+      "feedback": "Opción `homme` es correcta. Feedback: *\"¡Excelente! 'homme' (mañana) proyecta la acción en presente hacia el futuro\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el adverbio de frecuencia \"nunca\" (*mitte kunagi*) para completar la negación: \"Yo nunca he visto este error\". (verbo: *pole näinud*).",
+      "pregunta": "Frase: `Ma pole seda viga ____________ näinud.`",
+      "respuesta_correcta": "mitte kunagi",
+      "feedback": "Entrada esperada: `mitte kunagi`. Feedback: *\"¡Perfecto! 'mitte kunagi' requiere el auxiliar negativo 'pole' (no haber) para ser gramaticalmente correcto\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el adverbio de frecuencia en estonio con su equivalente en español.",
+      "pregunta": "- `alati` -> `Siempre (100% de los casos)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado con éxito la matriz de frecuencia\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "sagedusmäärsõna [[sagedusmäärsõna]]",
+      "alati [[alati]]",
+      "mõnikord [[mõnikord]]",
+      "sageli [[sageli]]",
+      "mitte kunagi [[mitte kunagi]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

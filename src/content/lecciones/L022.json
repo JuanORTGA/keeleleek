@@ -1,0 +1,239 @@
+{
+  "id_leccion": "L022",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Plural en Partitivo",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Plural en Partitivo"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEl caso **Partitivo plural (Mitmuse osastav kääne)** se utiliza cuando el objeto directo de la oración representa una cantidad parcial o indeterminada de elementos plurales, o cuando la acción se realiza de manera progresiva sobre varios objetos.\n\nEn términos de programación, equivale a realizar un **filtrado o selección parcial (Filter / Query con criterios)** sobre un conjunto de elementos. No estamos interactuando con la colección completa como una constante monolítica, sino operando con registros dinámicos o parciales del array.\n\nLa formación del Partitivo plural es una de las áreas más ricas e irregulares de la morfología estonia. Dependiendo de la estructura de la palabra en singular, el plural partitivo adoptará una de las siguientes terminaciones principales:\n\n1. **Terminación en `-sid`:** Se aplica a palabras de varias sílabas o terminadas en vocales largas. Es la forma más regular y fácil de reconocer.\n   - *auto* -> *autosid* (coches).\n   - *klaviatuur* -> *klaviatuure* o *klaviatuurisid* (teclados).\n2. **Terminación en vocal corta (`-e`, `-i`, `-u`):** Ocurre por sustitución de la vocal final del Genitivo singular.\n   - *kass* (Gen: *kassi*) -> *kasse* (gatos).\n   - *laps* (niño, Gen: *lapse*) -> *lapsi* (niños).\n   - *tuba* (habitación, Gen: *toa*) -> *tubasid* o *tube* (habitaciones).\n   - *arvuti* -> *arvuteid* (ordenadores).\n\n```\nSingular Partitivo:  [raamatut] (un libro)\nPlural Partitivo:    [raamatuid] (libros)\n```\n\nAl igual que con el partitivo singular, las oraciones negativas y las expresiones con palabras de cantidad plurales (ej. *palju* - muchos) exigen el uso del Partitivo plural.\n\n#### Vocabulario nuevo\n- **laps** (niño): *laps, lapse, last* (pronunciación: [laps])\n- **keeli** (idiomas - partitivo plural de *keel*): *keel, keele, keelt* (pronunciación: [keːl])\n- **faile** (archivos - partitivo plural de *fail*): *fail, faili, faili* (pronunciación: [fɑil])\n- **programme** (programas - partitivo plural de *programm*): *programm, programmi, programmi* (pronunciación: [pro-gramm])\n- **viga** (error): *viga, vea, viga* (pronunciación: [vi-ga])\n- **lugema** (leer): *lugema / lugeda* (presente: *loen*) (pronunciación: [lu-ge-ma])\n\n#### Ejemplos\n1. **Mul on vaja uusi faile.** (Necesito archivos nuevos. *uusi faile* = Partitivo plural).\n2. **Ma loen huvitavaid raamatuid.** (Estoy leyendo libros interesantes. *raamatuid* = Partitivo plural).\n3. **Koodis on palju vigu.** (En el código hay muchos errores. *vigu* = Partitivo plural de *viga*).\n4. **Me kirjutame uusi programme.** (Escribimos nuevos programas. *programme* = Partitivo plural).\n5. **Kas sa õpid võõrkeeli?** (¿Estudias idiomas extranjeros? *keeli* = Partitivo plural).\n6. **Ma näen aias väikseid kasse.** (Veo gatos pequeños en el jardín. *kasse* = Partitivo plural).\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa testid uusi rakendusi (Partitivo Plural)? (¿Estás probando aplicaciones nuevas?)\n* **Laura:** Jah, ma otsin koodist vigu (Partitivo Plural). (Sí, estoy buscando errores en el código.)\n* **Martin:** Kas sa leidsid huvitavaid lahendusi (Partitivo Plural)? (¿Encontraste soluciones interesantes?)\n* **Laura:** Jah, ma leidsin palju häid lahendusi. (Sí, encontré muchas buenas soluciones.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "laps",
+        "traduccion": "niño",
+        "nota_fonetica": "[laps]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "keeli",
+        "traduccion": "idiomas - partitivo plural de *keel*",
+        "nota_fonetica": "[keeli]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "faile",
+        "traduccion": "archivos - partitivo plural de *fail*",
+        "nota_fonetica": "[faile]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "programme",
+        "traduccion": "programas - partitivo plural de *programm*",
+        "nota_fonetica": "[programme]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "viga",
+        "traduccion": "error",
+        "nota_fonetica": "[viga]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "lugema",
+        "traduccion": "leer",
+        "nota_fonetica": "[lugema]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Plural en Partitivo",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "laps",
+            "laps",
+            "niño"
+          ],
+          [
+            "keeli",
+            "keel",
+            "idiomas - partitivo plural de *keel*"
+          ],
+          [
+            "faile",
+            "fail",
+            "archivos - partitivo plural de *fail*"
+          ],
+          [
+            "programme",
+            "programm",
+            "programas - partitivo plural de *programm*"
+          ],
+          [
+            "viga",
+            "viga",
+            "error"
+          ],
+          [
+            "lugema",
+            "lugema / lugeda",
+            "leer"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "laps",
+      "traduccion": "niño",
+      "pronunciacion_ipa": "[laps]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "laps",
+        "genitivo": "lapse",
+        "partitivo": "last"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "keeli",
+      "traduccion": "idiomas - partitivo plural de *keel*",
+      "pronunciacion_ipa": "[keeli]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "keel",
+        "genitivo": "keele",
+        "partitivo": "keelt"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "faile",
+      "traduccion": "archivos - partitivo plural de *fail*",
+      "pronunciacion_ipa": "[faile]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "fail",
+        "genitivo": "faili",
+        "partitivo": "faili"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "programme",
+      "traduccion": "programas - partitivo plural de *programm*",
+      "pronunciacion_ipa": "[programme]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "programm",
+        "genitivo": "programmi",
+        "partitivo": "programmi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "viga",
+      "traduccion": "error",
+      "pronunciacion_ipa": "[viga]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "viga",
+        "genitivo": "vea",
+        "partitivo": "viga"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "lugema",
+      "traduccion": "leer",
+      "pronunciacion_ipa": "[lugema]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "lugema / lugeda",
+        "genitivo": "lugema / lugeda",
+        "partitivo": "lugema / lugeda"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la opción correcta para completar la frase: \"En la base de datos hay muchos errores\". (error: *viga*, part. plural: *vigu*).",
+      "pregunta": "Frase: `Andmebaasis on palju _______.` Opciones: `vead`, `vea`, `vigu`.",
+      "opciones": [
+        "vead",
+        "vea",
+        "vigu."
+      ],
+      "respuesta_correcta": "vigu",
+      "feedback": "La opción `vigu` es correcta: *\"¡Perfecto! 'palju' exige partitivo, y al ser plural, la forma es 'vigu'\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el partitivo plural de \"libro\" (*raamatuid*) para completar la oración: \"Leo libros\".",
+      "pregunta": "Frase: `Ma loen ____________ (raamat).`",
+      "respuesta_correcta": "raamatuid",
+      "feedback": "Entrada esperada: `raamatuid`. Feedback: *\"¡Excelente! El partitivo plural de raamat es raamatuid\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une la palabra en singular con su forma correspondiente en Partitivo plural.",
+      "pregunta": "- `fail` (archivo) -> `faile`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las terminaciones del partitivo plural\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "laps [[laps]]",
+      "keeli [[keeli]]",
+      "faile [[faile]]",
+      "programme [[programme]]",
+      "viga [[viga]]",
+      "lugema [[lugema]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L101",
+  "nivel": "C1",
+  "modulo": "Módulo 10 – Cultura, Modismos y Expresión Avanzada",
+  "titulo": "Expresiones de sentimientos y estados de ánimo en la oficina",
+  "objetivos": [
+    "Dominar el régimen sintáctico de las emociones en el caso Elativo (`-st`) y las estructuras de posesión con caso Adesivo."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn la cultura laboral estonia, la comunicación sobre el bienestar y las emociones suele ser reservada, pero extremadamente precisa. Conocer el régimen de casos gramaticales es fundamental para no cometer errores al explicar cómo nos sentimos ante un proyecto, una entrega o la resolución de una incidencia.\n\nEn términos de ingeniería de software, expresar tu estado de ánimo equivale a **monitorear el estado de salud y telemetría de los recursos del sistema (Telemetry Monitoring / Health Check)**: reportamos si los componentes humanos del equipo operan en rangos normales de rendimiento o si registran fatiga, sobrecarga o advertencias de bloqueo (`healthStatus = good / stressed`).\n\nAnalizaremos las dos estructuras sintácticas de emociones más importantes:\n\n**1. Preocupación o Alegría por una causa externa (Genitivo + pärast o Elativo):**\nEl verbo **muretsema** (preocuparse) rige la posposición **pärast** (por/a causa de) con caso Genitivo:\n- *Ma muretsen **selle andmebaasi vea pärast**.* (Me preocupo por este error de la base de datos).\n- El adjetivo **rahul** (satisfecho) se acompaña de la cópula *olema* (estar) y rige caso **Comitativo** (`-ga`):\n  - *Ma olen **tulemusega rahul**.* (Estoy satisfecho con el resultado).\n\n**2. Estados de Ánimo mediante Estructuras de Posesión (Adesivo):**\nPara expresar alegría, alivio o hartazgo, se emplea el pronombre en caso **Adesivo** (`-l`) más el sustantivo correspondiente:\n- **Mul on hea meel, et...** (Me alegro de que... / Literalmente: *Sobre mí hay buena mente...*).\n- **Mul on kõrini sellest veast.** (Estoy harto de este error / Literalmente: *Tengo hasta la garganta de este error*).\n- **Ma olen väsinud.** (Estoy cansado - participio adjetivado).\n\n#### Vocabulario nuevo\n- **muretsema** (preocuparse): *muretsema / muretseda* (presente: *muretsen*) (pronunciación: [mu-ret-se-ma])\n- **rõõmus** (alegre / contento): *rõõmus, rõõmsa, rõõmsat* (pronunciación: [reː-mus])\n- **väsinud** (cansado): *väsinud, väsinu, väsinut* (pronunciación: [væ-si-nud])\n- **rahul** (satisfecho / conforme - rige comitativo): *rahul* (pronunciación: [ra-hul])\n- **meeleolu** (estado de ánimo / humor): *meeleolu, meeleolu, meeleolu* (pronunciación: [meː-le-o-lu])\n\n#### Ejemplos\n1. **Meie arendaja muretseb uue andmeserveri väikse mahu pärast.** (Nuestro desarrollador se preocupa por la poca capacidad del nuevo servidor de datos. *mahu pärast* = Posposición).\n2. **Kogu arendusmeeskond on uue koodi jõudlusega väga rahul.** (Todo el equipo de desarrollo está muy satisfecho con el rendimiento del código nuevo. *jõudlusega* = Comitativo).\n3. **Mul on väga hea meel, et me saime kiiresti uue projektiga järje peale.** (Me alegro mucho de que nos hayamos puesto al día rápidamente con el proyecto nuevo.)\n4. **Tiimijuht on täna väsinud, sest tal oli enne esitlust käed-jalad tööd täis.** (El líder del equipo está cansado hoy porque estaba hasta arriba de trabajo antes de la presentación.)\n5. **Kas te olete selle uue palgapakkumisega ja tingimustega rahul?** (¿Estáis satisfechos con esta propuesta salarial nueva y las condiciones?)\n6. **Kuidas on meeskonna meeleolu enne homset uue toote demo päeva?** (¿Cómo está el estado de ánimo del equipo antes del Demo Day del nuevo producto de mañana?)\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kuidas sul täna läheb? Sa näed koosolekul üsna väsinud (cansada) välja. (Laura, how are you doing today? You look quite tired in the meeting.)\n* **Laura:** Jah, ma olen väsinud, sest ma muretsesin (me preocupé) andmebaasi turvalisuse pärast. (Yes, I am tired because I worried about the security of the database.)\n* **Martin:** Aga kas sa oled nüüd uue kontrollitud lahendusega rahul (satisfecha)? (But are you satisfied with the new verified solution now?)\n* **Laura:** Jah, ma olen tulemusega väga rahul. Mul on hea meel (me alegro), et kõik töötab. (Yes, I am very satisfied with the result. I am glad that everything works.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "muretsema",
+        "traduccion": "preocuparse",
+        "nota_fonetica": "[muretsema]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "rõõmus",
+        "traduccion": "alegre / contento",
+        "nota_fonetica": "[rõõmus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "väsinud",
+        "traduccion": "cansado",
+        "nota_fonetica": "[väsinud]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "rahul",
+        "traduccion": "satisfecho / conforme - rige comitativo",
+        "nota_fonetica": "[rahul]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "meeleolu",
+        "traduccion": "estado de ánimo / humor",
+        "nota_fonetica": "[meeleolu]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Expresiones de sentimientos y estados de ánimo en la oficina",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "muretsema",
+            "muretsema / muretseda",
+            "preocuparse"
+          ],
+          [
+            "rõõmus",
+            "rõõmus",
+            "alegre / contento"
+          ],
+          [
+            "väsinud",
+            "väsinud",
+            "cansado"
+          ],
+          [
+            "rahul",
+            "rahul",
+            "satisfecho / conforme - rige comitativo"
+          ],
+          [
+            "meeleolu",
+            "meeleolu",
+            "estado de ánimo / humor"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "muretsema",
+      "traduccion": "preocuparse",
+      "pronunciacion_ipa": "[muretsema]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "muretsema / muretseda",
+        "genitivo": "muretsema / muretseda",
+        "partitivo": "muretsema / muretseda"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "rõõmus",
+      "traduccion": "alegre / contento",
+      "pronunciacion_ipa": "[rõõmus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "rõõmus",
+        "genitivo": "rõõmsa",
+        "partitivo": "rõõmsat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "väsinud",
+      "traduccion": "cansado",
+      "pronunciacion_ipa": "[väsinud]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "väsinud",
+        "genitivo": "väsinu",
+        "partitivo": "väsinut"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "rahul",
+      "traduccion": "satisfecho / conforme - rige comitativo",
+      "pronunciacion_ipa": "[rahul]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "rahul",
+        "genitivo": "rahul",
+        "partitivo": "rahul"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "meeleolu",
+      "traduccion": "estado de ánimo / humor",
+      "pronunciacion_ipa": "[meeleolu]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "meeleolu",
+        "genitivo": "meeleolu",
+        "partitivo": "meeleolu"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el caso correcto para el objeto de satisfacción en: \"Estoy satisfecho con el código\".",
+      "pregunta": "Frase: `Olen ________ rahul.` Opciones: `koodi`, `koodiga`, `koodist`.",
+      "opciones": [
+        "koodi",
+        "koodiga",
+        "koodist."
+      ],
+      "respuesta_correcta": "koodiga",
+      "feedback": "Opción `koodiga` es correcta. Feedback: *\"¡Perfecto! 'rahul olema' exige que el objeto de satisfacción vaya en caso Comitativo (-ga)\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el verbo \"preocuparse\" en presente de primera persona singular (*muretsen*) para completar: \"Me preocupo por los logs\".",
+      "pregunta": "Frase: `Ma ____________ logifailide pärast.`",
+      "respuesta_correcta": "muretsen",
+      "feedback": "Entrada esperada: `muretsen`. Feedback: *\"¡Correcto! El verbo muretsema rige la posposición pärast con Genitivo\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Asocia el estado de ánimo en estonio con la telemetría del equipo que describe.",
+      "pregunta": "- `ma olen väsinud` -> `Componente con sobrecarga y fatiga (Cansado)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el monitoreo de estados de ánimo y feedback en estonio C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "muretsema [[muretsema]]",
+      "rõõmus [[rõõmus]]",
+      "väsinud [[väsinud]]",
+      "rahul [[rahul]]",
+      "meeleolu [[meeleolu]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

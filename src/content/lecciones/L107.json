@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L107",
+  "nivel": "C1",
+  "modulo": "Módulo 11 – Consolidación y Certificación Final C1",
+  "titulo": "Glosario de términos informáticos estonio-español",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Glosario de términos informáticos estonio-español"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nDisponer de una base de datos léxica estructurada es fundamental para resolver dudas sintácticas y de vocabulario de forma inmediata durante el desarrollo de tu trabajo.\n\nEn términos informáticos, este glosario unificado actúa como **una tabla hash o diccionario de mapeo clave-valor (HashMap / Dictionary Key-Value Mapping)**: asocia cada término técnico en español (clave) con su traducción exacta y metadatos gramaticales en estonio (valor) para una resolución de búsqueda en tiempo constante $O(1)$.\n\nA continuación, se presenta la tabla de mapeo de variables léxicas fundamentales que hemos analizado a lo largo del currículo:\n\n| Español (Clave) | Nominativo (Valor) | Genitivo (Valor) | Partitivo (Valor) |\n|---|---|---|---|\n| **Software** | *tarkvara* | *tarkvara* | *tarkvara* |\n| **Hardware** | *riistvara* | *riistvara* | *riistvara* |\n| **Código Fuente** | *lähtekood* | *lähtekoodi* | *lähtekoodi* |\n| **Depuración** | *silumine* | *silumise* | *silumist* |\n| **Variable** | *muutuja* | *muutuja* | *muutujat* |\n| **Base de Datos** | *andmebaas* | *andmebaasi* | *andmebaasi* |\n| **Consulta / Query** | *päring* | *päringu* | *päringut* |\n| **Índice** | *indeks* | *indeksi* | *indeksit* |\n| **Registro / Fila** | *kirje* | *kirje* | *kirjet* |\n| **Firewall** | *tulemüür* | *tulemüüri* | *tulemüüri* |\n| **Vulnerabilidad** | *turvaauk* | *turvaaugu* | *turvaauku* |\n| **Cifrado** | *krüpteerimine* | *krüpteerimise* | *krüpteerimist* |\n| **Balanceador** | *koormusjaotur* | *koormusjaoturi* | *koormusjaoturit* |\n| **Máquina Virtual** | *virtuaalmasin* | *virtuaalmasina* | *virtuaalmasinat* |\n\n#### Vocabulario nuevo\n- **sõnastik** (glosario / diccionario): *sõnastik, sõnastiku, sõnastikku* (pronunciación: [seː-nas-tik])\n- **vaste** (equivalente / traducción): *vaste, vaste, vastet* (pronunciación: [vas-te])\n- **termin** (término): *termin, termini, terminit* (pronunciación: [ter-min])\n- **seletus** (explicación / definición): *seletus, seletuse, seletust* (pronunciación: [se-le-tus])\n- **kirje** (entrada de diccionario / registro): *kirje, kirje, kirjet* (pronunciación: [kir-ye])\n\n#### Ejemplos\n1. **See uus IT-sõnastik on arendajatele väga kasulik ja kättesaadav tööriist.** (Este glosario de TI nuevo es una herramienta muy útil y accesible para los desarrolladores. *sõnastik* = Sujeto).\n2. **Leia igale eesti terminile sobiv ja täpne hispaaniakeelne vaste.** (Encuentra el equivalente en español adecuado y preciso para cada término en estonio. *vaste* = Partitivo).\n3. **Andmebaasi tabeli kirje sisaldab kõiki vajalikke andmeid ja logisid.** (El registro de la tabla de la base de datos contiene todos los datos y registros necesarios.)\n4. **Me peame koosolekul kontrollima iga uue termini seletust ja käänet.** (Tenemos que comprobar la definición y el caso de cada término nuevo en la reunión. *seletust* = Partitivo).\n5. **Selle sõnastiku kasutamine teeb lähtekoodi kirjutamise palju lihtsamaks.** (El uso de este glosario hace que la escritura del código fuente sea mucho más fácil.)\n6. **Kas sa tead selle keerulise turvatermini täpset seletust?** (¿Sabes la definición exacta de este término de seguridad complejo?)\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas sa oled uue IT-sõnastiku (glosario) kirjed juba andmebaasi salvestanud? (Laura, have you already saved the new IT glossary entries to the database?)\n* **Laura:** Jah, ma kontrollisin kõiki kirjeid (entradas) ja lisasin iga termini seletuse (definición). (Yes, I checked all entries and added the explanation of each term.)\n* **Martin:** Kas meil on ka kõigi uute sõnade hispaaniakeelsed vasted (equivalentes) olemas? (Do we also have the Spanish equivalents of all the new words available?)\n* **Laura:** Jah, igal terminil on täpne vaste ja käänete näited on samuti olemas. (Yes, each term has an exact equivalent and case examples are also available.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "sõnastik",
+        "traduccion": "glosario / diccionario",
+        "nota_fonetica": "[sõnastik]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "vaste",
+        "traduccion": "equivalente / traducción",
+        "nota_fonetica": "[vaste]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "termin",
+        "traduccion": "término",
+        "nota_fonetica": "[termin]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "seletus",
+        "traduccion": "explicación / definición",
+        "nota_fonetica": "[seletus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kirje",
+        "traduccion": "entrada de diccionario / registro",
+        "nota_fonetica": "[kirje]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Glosario de términos informáticos estonio-español",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "sõnastik",
+            "sõnastik",
+            "glosario / diccionario"
+          ],
+          [
+            "vaste",
+            "vaste",
+            "equivalente / traducción"
+          ],
+          [
+            "termin",
+            "termin",
+            "término"
+          ],
+          [
+            "seletus",
+            "seletus",
+            "explicación / definición"
+          ],
+          [
+            "kirje",
+            "kirje",
+            "entrada de diccionario / registro"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "sõnastik",
+      "traduccion": "glosario / diccionario",
+      "pronunciacion_ipa": "[sõnastik]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "sõnastik",
+        "genitivo": "sõnastiku",
+        "partitivo": "sõnastikku"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "vaste",
+      "traduccion": "equivalente / traducción",
+      "pronunciacion_ipa": "[vaste]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "vaste",
+        "genitivo": "vaste",
+        "partitivo": "vastet"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "termin",
+      "traduccion": "término",
+      "pronunciacion_ipa": "[termin]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "termin",
+        "genitivo": "termini",
+        "partitivo": "terminit"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "seletus",
+      "traduccion": "explicación / definición",
+      "pronunciacion_ipa": "[seletus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "seletus",
+        "genitivo": "seletuse",
+        "partitivo": "seletust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kirje",
+      "traduccion": "entrada de diccionario / registro",
+      "pronunciacion_ipa": "[kirje]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kirje",
+        "genitivo": "kirje",
+        "partitivo": "kirjet"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el equivalente correcto en estonio para \"código fuente\" en Genitivo singular.",
+      "pregunta": "Frase: `Me parandame ________ vead.` Opciones: `lähtekood`, `lähtekoodi`, `lähtekoodit`.",
+      "opciones": [
+        "lähtekood",
+        "lähtekoodi",
+        "lähtekoodit."
+      ],
+      "respuesta_correcta": "lähtekoodi",
+      "feedback": "Opción `lähtekoodi` es correcta. Feedback: *\"¡Perfecto! El genitivo modificador de lähtekood es 'lähtekoodi'\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el término \"registro / entrada\" en Partitivo plural (*kirjeid*) para completar la frase.",
+      "pregunta": "Frase: `Andmebaasi tabel sisaldab uusi ____________.`",
+      "respuesta_correcta": "kirjeid",
+      "feedback": "Entrada esperada: `kirjeid`. Feedback: *\"¡Correcto! 'kirjeid' es el partitivo plural de kirje y funciona como objeto directo\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Asocia el término en estonio del glosario con la traducción correspondiente en español.",
+      "pregunta": "- `sõnastik` -> `Glosario / Diccionario`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las claves del glosario de términos informáticos en C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "sõnastik [[sõnastik]]",
+      "vaste [[vaste]]",
+      "termin [[termin]]",
+      "seletus [[seletus]]",
+      "kirje [[kirje]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L096",
+  "nivel": "C1",
+  "modulo": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
+  "titulo": "Conversación: negociación de salario y condiciones",
+  "objetivos": [
+    "Negociar el salario (*palk*), condiciones de teletrabajo (*kodukontor*) y beneficios en estonio formal."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nLa negociación de compensaciones y condiciones laborales en el mercado tecnológico estonio se caracteriza por ser directa, fundamentada en datos objetivos de rendimiento y altamente cortés.\n\nEn términos de ingeniería de software, la negociación equivale a **acordar las condiciones de nivel de servicio (Service Level Agreement - SLA)**: establecemos el ancho de banda del desarrollador (salario, horas disponibles) y la calidad y rendimiento esperados por la empresa o cliente (código funcional, disponibilidad en sprints).\n\nAnalizaremos las fórmulas de negociación avanzadas principales:\n\n- **Minu palgasoov on [suma] eurot neto.** (Mi expectativa salarial es de [suma] euros netos).\n- **Kas teie ettevõttes on võimalik töötada kodukontorist?** (¿Es posible en su empresa trabajar desde casa?).\n- **Kas see pakkumine sisaldab ka lisatasusid või soodustusi?** (¿Esta oferta incluye también bonificaciones o beneficios adicionales?).\n- **Ma soovin läbi rääkida uue projekti tähtaegade üle.** (Deseo negociar sobre los plazos de entrega del nuevo proyecto. *tähtaegade üle* = posposición con Genitivo plural).\n\n#### Vocabulario nuevo\n- **palk** (salario / sueldo): *palk, palga, palka* (pronunciación: [palk])\n- **palgasoov** (expectativa salarial): *palgasoov, palgasoovi, palgasoovi* (pronunciación: [pal-ka-soːv])\n- **kodukontor** (teletrabajo / home office): *kodukontor, kodukontori, kodukontorit* (pronunciación: [ko-du-kon-tor])\n- **soodustus** (beneficio / bonificación): *soodustus, soodustuse, soodustust* (pronunciación: [soː-dus-tus])\n- **läbirääkimised** (negociaciones): *läbirääkimised* (Nom. pl. únicamente) (pronunciación: [læ-pi-ræː-ki-mi-set])\n\n#### Ejemplos\n1. **Minu palgasoov on kolm tuhat viissada eurot kuus neto.** (Mi expectativa salarial es de tres mil quinientos euros netos al mes. *palgasoov* = Sujeto).\n2. **Meie ettevõte pakub arendajatele täielikku kodukontori võimalust.** (Nuestra empresa ofrece a los desarrolladores la posibilidad total de teletrabajo. *kodukontori* = Genitivo modificador).\n3. **Kas teie pakutavad soodustused sisaldavad ka tervisekindlustust?** (¿Los beneficios que ofrecen incluyen también seguro de salud? *soodustused* = Sujeto pl.).\n4. **Meie läbirääkimised uue lepingu üle olid väga edukad.** (Nuestras negociaciones sobre el nuevo contrato fueron muy exitosas. *lepingu üle* = Posposición).\n5. **Ma tahan läbi rääkida paindliku tööaja ja puhkuse pikkuse üle.** (Quiero negociar sobre el horario de trabajo flexible y la duración de las vacaciones.)\n6. **Kas see tööpakkumine on teie poolt lõplik otsus?** (¿Es esta oferta de trabajo una decisión definitiva por su parte? *lõplik* = Definitiva).\n\n#### Diálogo contextualizado\n* **Intervjueerija:** Räägime nüüd lepingutingimustest. Mis on sinu oodatav palgasoov (expectativa salarial)? (Let's talk about the contract conditions now. What is your expected salary?)\n* **Kandidaat:** Minu palgasoov (expectativa) on neli tuhat eurot neto. Samuti on minu jaoks oluline töötada kodukontorist (teletrabajo). (My salary expectation is four thousand euros net. Also, working from home is important for me.)\n* **Intervjueerija:** See sobib. Me pakume paindlikku tööaega ja kolm päeva kodukontorit. Millised soodustused (beneficios) teile veel huvi pakuvad? (That works. We offer flexible working hours and three days of home office. What other benefits interest you?)\n* **Kandidaat:** Tervise ja sporditoetus oleksid väga head soodustused (beneficios) minu jaoks. (Health and sports compensation would be very good benefits for me.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "palk",
+        "traduccion": "salario / sueldo",
+        "nota_fonetica": "[palk]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "palgasoov",
+        "traduccion": "expectativa salarial",
+        "nota_fonetica": "[palgasoov]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kodukontor",
+        "traduccion": "teletrabajo / home office",
+        "nota_fonetica": "[kodukontor]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "soodustus",
+        "traduccion": "beneficio / bonificación",
+        "nota_fonetica": "[soodustus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "läbirääkimised",
+        "traduccion": "negociaciones",
+        "nota_fonetica": "[läbirääkimised]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Conversación: negociación de salario y condiciones",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "palk",
+            "palk",
+            "salario / sueldo"
+          ],
+          [
+            "palgasoov",
+            "palgasoov",
+            "expectativa salarial"
+          ],
+          [
+            "kodukontor",
+            "kodukontor",
+            "teletrabajo / home office"
+          ],
+          [
+            "soodustus",
+            "soodustus",
+            "beneficio / bonificación"
+          ],
+          [
+            "läbirääkimised",
+            "läbirääkimised",
+            "negociaciones"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "palk",
+      "traduccion": "salario / sueldo",
+      "pronunciacion_ipa": "[palk]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "palk",
+        "genitivo": "palga",
+        "partitivo": "palka"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "palgasoov",
+      "traduccion": "expectativa salarial",
+      "pronunciacion_ipa": "[palgasoov]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "palgasoov",
+        "genitivo": "palgasoovi",
+        "partitivo": "palgasoovi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kodukontor",
+      "traduccion": "teletrabajo / home office",
+      "pronunciacion_ipa": "[kodukontor]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kodukontor",
+        "genitivo": "kodukontori",
+        "partitivo": "kodukontorit"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "soodustus",
+      "traduccion": "beneficio / bonificación",
+      "pronunciacion_ipa": "[soodustus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "soodustus",
+        "genitivo": "soodustuse",
+        "partitivo": "soodustust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "läbirääkimised",
+      "traduccion": "negociaciones",
+      "pronunciacion_ipa": "[läbirääkimised]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "läbirääkimised",
+        "genitivo": "läbirääkimised",
+        "partitivo": "läbirääkimised"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el término adecuado para \"beneficios\" en Nominativo plural en la frase: \"Los beneficios son excelentes\".",
+      "pregunta": "Frase: `Meie ________ on väga head.` Opciones: `soodustus`, `soodustused`, `soodustust`.",
+      "opciones": [
+        "soodustus",
+        "soodustused",
+        "soodustust."
+      ],
+      "respuesta_correcta": "soodustused",
+      "feedback": "Opción `soodustused` es correcta. Feedback: *\"¡Perfecto! El sujeto plural exige el Nominativo plural 'soodustused'\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el término \"expectativa salarial\" (*palgasoov*) en Nominativo para completar.",
+      "pregunta": "Frase: `Minu ____________ on kolm tuhat eurot neto.`",
+      "respuesta_correcta": "palgasoov",
+      "feedback": "Entrada esperada: `palgasoov`. Feedback: *\"¡Correcto! 'palgasoov' expresa la meta económica propuesta por el candidato\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el término en estonio con la condición laboral que describe en el acuerdo de contratación.",
+      "pregunta": "- `palk` -> `Compensación monetaria básica (Salario / Sueldo)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has asimilado la terminología del acuerdo de nivel de servicio (SLA) laboral en C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "palk [[palk]]",
+      "palgasoov [[palgasoov]]",
+      "kodukontor [[kodukontor]]",
+      "soodustus [[soodustus]]",
+      "läbirääkimised [[läbirääkimised]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

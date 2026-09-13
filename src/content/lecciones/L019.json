@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L019",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Comparativa de casos locativos: ejercicios de contraste",
+  "objetivos": [
+    "Dominar la matriz lógica de tres direcciones (destino, ubicación, origen) que rige la geografía mental del estonio."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn español, la palabra **\"en\"** es extremadamente ambigua: sirve para ubicar algo dentro de un espacio tridimensional (*\"estoy en la casa\"*) o sobre una superficie plana (*\"las llaves están en la mesa\"*). En estonio, esta ambigüedad no está permitida. Debes evaluar de manera estricta la naturaleza física del espacio y seleccionar el caso correcto.\n\nPara ayudarte a estructurar este proceso en tu mente, visualiza los casos locativos como una **matriz lógica bidimensional de 3x2**:\n\n| Dirección / Espacio | Interno (Cajas, Ciudades, Países) | Externo (Superficies, Personas, Instituciones) |\n|---|---|---|\n| **¿Hacia dónde? (Kuhu?)** | Ilativo (`-sse` / corta) | Alativo (`-le`) |\n| **¿Dónde? (Kus?)** | Inesivo (`-s`) | Adesivo (`-l`) |\n| **¿De dónde? (Kust?)** | Elativo (`-st`) | Ablativo (`-lt`) |\n\nA la hora de aplicar este sistema de coordenadas, ten en cuenta las siguientes reglas especiales:\n\n1. **Ciudades y Países:** Generalmente usan los casos internos (*Tallinnas* - en Tallin, *Hispaanias* - en España). Sin embargo, si la región o ciudad se percibe históricamente como una isla o territorio abierto, usará los casos externos (*Saaremaal* - en Saaremaa).\n2. **El Trabajo y el Estudio:** Las actividades institucionales se consideran \"plataformas\" abiertas. Por eso, estar en el trabajo se dice *tööl* (Adesivo) y estar en la escuela se dice *koolis* (Inesivo).\n3. **Transportes:** Viajar dentro de un vehículo cerrado requiere casos internos (*bussis* - en el autobús), pero si es un medio de transporte abierto o plataforma, requiere externos.\n\n#### Vocabulario nuevo\n- **suund** (dirección / sentido): *suund, suuna, suunda* (pronunciación: [suːnt])\n- **ruum** (espacio / habitación): *ruum, ruumi, ruumi* (pronunciación: [ruːm])\n- **vahe** (diferencia / brecha): *vahe, vahe, vahet* (pronunciación: [va-he])\n- **jaam** (estación / terminal): *jaam, jaama, jaama* (pronunciación: [yɑːm])\n- **tööl** (en el trabajo - forma adverbial habitual): *töö, töö, tööd* (pronunciación: [teː])\n\n#### Ejemplos\n1. **Ma elan Tallinnas, aga töötan Tartus.** (Vivo en Tallin, pero trabajo en Tartu. *Casos internos*).\n2. **Me oleme bussis ja sõidame jaama.** (Estamos en el autobús y viajamos a la estación. *bussis* = interno, *jaama* = ilativo corto).\n3. **Jaan on tööl, ta ei ole praegu kodus.** (Jaan está en el trabajo, no está en casa ahora. *tööl* = externo, *kodus* = inesivo irregular).\n4. **Võta võti taskust ja pane see lauale.** (Saca la llave del bolsillo y ponla sobre la mesa. *taskust* = de dentro, *lauale* = a sobre).\n5. **Ma sain kirja välismaalt.** (Recibí una carta del extranjero. *välismaalt* = ablativo externo).\n6. **Rong saabub jaamast kell viis.** (El tren llega de la estación a las cinco. *jaamast* = elativo interno).\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa oled kontoris või tööl kodus? (¿Estás en la oficina o trabajando en casa?)\n* **Laura:** Ma olen kontoris (Inesivo). Aga ma lähen varsti koosolekule (Alativo). (Estoy en la oficina. Pero iré pronto a una reunión.)\n* **Martin:** Kas koosolek on teises majas? (¿La reunión es en el otro edificio?)\n* **Laura:** Ei, see on samas majas, kolmandal korrusel (Adesivo). (No, es en el mismo edificio, en el tercer piso.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "suund",
+        "traduccion": "dirección / sentido",
+        "nota_fonetica": "[suund]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "ruum",
+        "traduccion": "espacio / habitación",
+        "nota_fonetica": "[ruum]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "vahe",
+        "traduccion": "diferencia / brecha",
+        "nota_fonetica": "[vahe]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "jaam",
+        "traduccion": "estación / terminal",
+        "nota_fonetica": "[jaam]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tööl",
+        "traduccion": "en el trabajo - forma adverbial habitual",
+        "nota_fonetica": "[tööl]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Comparativa de casos locativos: ejercicios de contraste",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "suund",
+            "suund",
+            "dirección / sentido"
+          ],
+          [
+            "ruum",
+            "ruum",
+            "espacio / habitación"
+          ],
+          [
+            "vahe",
+            "vahe",
+            "diferencia / brecha"
+          ],
+          [
+            "jaam",
+            "jaam",
+            "estación / terminal"
+          ],
+          [
+            "tööl",
+            "töö",
+            "en el trabajo - forma adverbial habitual"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "suund",
+      "traduccion": "dirección / sentido",
+      "pronunciacion_ipa": "[suund]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "suund",
+        "genitivo": "suuna",
+        "partitivo": "suunda"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "ruum",
+      "traduccion": "espacio / habitación",
+      "pronunciacion_ipa": "[ruum]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "ruum",
+        "genitivo": "ruumi",
+        "partitivo": "ruumi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "vahe",
+      "traduccion": "diferencia / brecha",
+      "pronunciacion_ipa": "[vahe]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "vahe",
+        "genitivo": "vahe",
+        "partitivo": "vahet"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "jaam",
+      "traduccion": "estación / terminal",
+      "pronunciacion_ipa": "[jaam]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "jaam",
+        "genitivo": "jaama",
+        "partitivo": "jaama"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tööl",
+      "traduccion": "en el trabajo - forma adverbial habitual",
+      "pronunciacion_ipa": "[tööl]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "töö",
+        "genitivo": "töö",
+        "partitivo": "tööd"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Empareja la pregunta de dirección con su respuesta en caso locativo adecuado.",
+      "pregunta": "- *Kuhu? (¿Hacia dónde?)* -> `kontorisse` (Ilativo)",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al completar las parejas: *\"¡Excelente! Comprendes el vector de dirección de los casos locativos\"*."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige la oración correcta para expresar: \"Vivo en España\". (España: *Hispaania*).",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Ma elan Hispaanial.*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "La opción b es correcta. Feedback: *\"¡Perfecto! Los países se consideran contenedores cerrados y usan el caso Inesivo (-s)\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Completa la frase escribiendo \"el ordenador\" en caso Ablativo (*arvutilt*) para expresar: \"Quito el polvo de la computadora\".",
+      "pregunta": "Frase: `Ma võtan tolmu ____________ (arvuti).`",
+      "respuesta_correcta": "arvutilt",
+      "feedback": "Entrada esperada: `arvutilt`. Feedback: *\"¡Correcto! Quitar algo de la superficie exterior del ordenador requiere el ablativo -lt\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "suund [[suund]]",
+      "ruum [[ruum]]",
+      "vahe [[vahe]]",
+      "jaam [[jaam]]",
+      "tööl [[tööl]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

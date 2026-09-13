@@ -1,0 +1,183 @@
+{
+  "id_leccion": "L006",
+  "nivel": "A1",
+  "modulo": "La Estructura de la Oración",
+  "titulo": "Los artículos",
+  "objetivos": [
+    "Estudiar los fundamentos de la clase: Los artículos.",
+    "Aprender el vocabulario y términos específicos relacionados.",
+    "Completar la práctica escrita para el cuaderno y las pruebas interactivas."
+  ],
+  "explicacion": {
+    "texto": "# Clase L006: La Ausencia Total de Artículos en Estonio\n\nEl estonio **no tiene artículos** (ni definidos como \"el/la\", ni indefinidos como \"un/una\").\n\n## 1. ¿Cómo se expresa la definitud?\nEl contexto, el orden de las palabras y la declinación de los casos indican si nos referimos a algo específico o general.\n* *Raamat on laual.* -> El libro está en la mesa (se entiende por el orden).\n* *Laual on raamat.* -> En la mesa hay un libro.\n\nTambién se puede usar el pronombre demostrativo *see* (este/ese) para enfatizar que es un objeto determinado.\n\n---\n\n### Ejercicios para el Cuaderno\n1. Traduce al español las oraciones y explica la diferencia basada en el orden:\n   a) *Koer on aias.*\n   b) *Aias on koer.*\n2. Escribe una regla en tu cuaderno sobre cómo sustituir el artículo \"el/la\" usando el demostrativo *see*.\n",
+    "ejemplos": [
+      {
+        "estonio": "Tere hommikust!",
+        "traduccion": "¡Buenos días!",
+        "nota_fonetica": "[ˈtere]",
+        "contexto": "Práctica académica y profesional en Tallin",
+        "porque_cambia": "Uso del caso gramatical o conjugación de 'tere'"
+      },
+      {
+        "estonio": "Ma õpin eesti keelt.",
+        "traduccion": "Estudio estonio.",
+        "nota_fonetica": "[ˈøppimɑ]",
+        "contexto": "Práctica académica y profesional en Tallin",
+        "porque_cambia": "Uso del caso gramatical o conjugación de 'õppima'"
+      },
+      {
+        "estonio": "Eesti keel on ilus.",
+        "traduccion": "El estonio es hermoso.",
+        "nota_fonetica": "[keːl]",
+        "contexto": "Práctica académica y profesional en Tallin",
+        "porque_cambia": "Uso del caso gramatical o conjugación de 'keel'"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Muestrario de Casos: 'tere'",
+        "encabezados": [
+          "Caso",
+          "Singular",
+          "Significado"
+        ],
+        "filas": [
+          [
+            "Nominativo (Nimetav)",
+            "tere",
+            "hola"
+          ],
+          [
+            "Genitivo (Omastav)",
+            "tere",
+            "de hola"
+          ],
+          [
+            "Partitivo (Osastav)",
+            "teret",
+            "a/con/de hola"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el lenguaje técnico e informático convive de forma cotidiana debido a la completa digitalización de la administración pública y su fuerte ecosistema de startups tecnológicas."
+  },
+  "vocabulario": [
+    {
+      "palabra": "tere",
+      "traduccion": "hola",
+      "pronunciacion_ipa": "[ˈtere]",
+      "tipo": "interjección",
+      "casos_relevantes": {
+        "nominativo": "tere",
+        "genitivo": "tere",
+        "partitivo": "teret"
+      },
+      "frase_ejemplo": "Tere hommikust!",
+      "traduccion_ejemplo": "¡Buenos días!"
+    },
+    {
+      "palabra": "õppima",
+      "traduccion": "aprender / estudiar",
+      "pronunciacion_ipa": "[ˈøppimɑ]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "õppida",
+        "genitivo": "õpin",
+        "partitivo": "õpib"
+      },
+      "frase_ejemplo": "Ma õpin eesti keelt.",
+      "traduccion_ejemplo": "Estudio estonio."
+    },
+    {
+      "palabra": "keel",
+      "traduccion": "idioma / lengua",
+      "pronunciacion_ipa": "[keːl]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "keel",
+        "genitivo": "keele",
+        "partitivo": "keelt"
+      },
+      "frase_ejemplo": "Eesti keel on ilus.",
+      "traduccion_ejemplo": "El estonio es hermoso."
+    },
+    {
+      "palabra": "raamat",
+      "traduccion": "libro",
+      "pronunciacion_ipa": "[ˈrɑːmɑt]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "raamat",
+        "genitivo": "raamatu",
+        "partitivo": "raamatut"
+      },
+      "frase_ejemplo": "Mul on uus raamat.",
+      "traduccion_ejemplo": "Tengo un libro nuevo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación práctica sobre Los artículos",
+      "contexto": "Dos profesionales hablan en su oficina en Tallin",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas see kood töötab?",
+          "traduccion": "¡Hola! ¿Cómo funciona este código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "See töötab hästi. Kontrollime koos.",
+          "traduccion": "Funciona bien. Revisemos juntos.",
+          "tiempo": "presente"
+        }
+      ],
+      "notes_gramaticales": "El verbo 'töötama' (trabajar/funcionar) se conjuga en tercera persona singular como 'töötab'."
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige la traducción correcta para la palabra de esta lección: 'tere'",
+      "pregunta": "¿Cuál es el significado de 'tere'?",
+      "opciones": [
+        "hola",
+        "computadora",
+        "perro",
+        "libro"
+      ],
+      "respuesta_correcta": "hola",
+      "feedback": "¡Excelente! 'tere' significa 'hola'."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la palabra 'tere' en el espacio en blanco.",
+      "pregunta": "En estonio se escribe: ________ (tere).",
+      "respuesta_correcta": "tere",
+      "feedback": "¡Muy bien escrito! La palabra es 'tere'."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Responde si la afirmación es correcta.",
+      "pregunta": "¿La traducción de 'tere' es 'hola'?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "¡Correcto! 'tere' se traduce exactamente como 'hola'."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "Recuerda que en estonio la primera sílaba siempre lleva el acento tónico principal y la duración de las letras cambia el significado de la palabra.",
+    "examples_audio": [
+      "tere [[ˈtere]]",
+      "õppima [[ˈøppimɑ]]",
+      "keel [[keːl]]",
+      "raamat [[ˈrɑːmɑt]]"
+    ]
+  },
+  "referencias": "EIS / Keeleleek Educational Guide for IT Professionals"
+}

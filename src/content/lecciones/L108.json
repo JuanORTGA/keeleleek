@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L108",
+  "nivel": "C1",
+  "modulo": "Módulo 11 – Consolidación y Certificación Final C1",
+  "titulo": "Consejos y preparación para el examen oficial de nivel C1",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Consejos y preparación para el examen oficial de nivel C1"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEl examen oficial de nivel C1 de estonio (administrado por el organismo público **Haridus- ja Noorteamet - HARNO**) certifica la competencia lingüística avanzada de un hablante no nativo. Para aprobarlo, es tan importante el dominio fluido del idioma como el conocimiento exhaustivo de la estructura y mecánicas de la prueba.\n\nEn desarrollo de software, prepararse para el examen oficial equivale a **ejecutar un conjunto de pruebas de estrés y validación previas al despliegue final (Pre-release Validation / Stress Testing)**: ponemos al límite las capacidades del sistema en condiciones simuladas para garantizar que cumpla con todos los estándares y requerimientos oficiales de aceptación antes de la auditoría final de certificación.\n\nEl examen oficial de nivel C1 se divide en las siguientes cuatro partes obligatorias:\n\n**1. Kirjalik osa (Parte Escrita):**\n- Redacción de dos textos de estilo formal y descriptivo:\n  - **Texto 1 (~150-200 palabras):** Análisis y resumen de datos basados en gráficos o tablas estadísticas (ideal para aplicar comparativos, superlativos y expresiones de cantidad).\n  - **Texto 2 (~200-250 palabras):** Carta formal, propuesta de desarrollo (*arengukava*) o reclamación oficial (ideal para aplicar correspondencia comercial y modismos).\n\n**2. Lugemine (Comprensión Lectora):**\n- Textos extensos de opinión, periodísticos o técnicos, seguidos de preguntas de opción múltiple y ejercicios de rellenar huecos.\n\n**3. Kuulamine (Comprensión Oral):**\n- Escucha de noticias, entrevistas y debates públicos en estonio estándar, respondiendo a cuestionarios de verdadero/falso o de opción múltiple.\n\n**4. Suuline osa (Parte Oral):**\n- Realizada en parejas de candidatos frente a los examinadores:\n  - **Monólogo argumentativo:** Exponer una opinión estructurada sobre un tema social o tecnológico.\n  - **Diálogo y negociación:** Debatir un problema con el otro candidato hasta llegar a un acuerdo consensuado (aplicando expresiones de duda, condicionales y modismos).\n\n*Consejo clave de evaluación C1:* Los examinadores estonios valoran enormemente la riqueza de vocabulario (*sõnavara rikkus*), la precisión en los 14 casos gramaticales y el uso correcto de las comas en oraciones subordinadas.\n\n#### Vocabulario nuevo\n- **riiklik eksam** (examen estatal / oficial): *riiklik eksam* (forma nominativa) (pronunciación: [riːk-lik ek-sam])\n- **ettevalmistus** (preparación): *ettevalmistus, ettevalmistuse, ettevalmistust* (pronunciación: [et-te-val-mis-tus])\n- **suuline osa** (parte oral): *suuline osa* (pronunciación: [suː-li-ne o-sa])\n- **kirjalik osa** (parte escrita): *kirjalik osa* (pronunciación: [kir-ya-lik o-sa])\n- **hindamine** (evaluación / calificación): *hindamine, hindamise, hindamist* (pronunciación: [hin-da-mi-ne])\n\n#### Ejemplos\n1. **C1 taseme riiklik eksam toimub Tallinnas neli korda aastas.** (El examen estatal oficial de nivel C1 se celebra en Tallin cuatro veces al año.)\n2. **Hea ettevalmistus tagab selle ametliku eksami eduka sooritamise.** (Una buena preparación garantiza la superación exitosa de este examen oficial.)\n3. **Eksami suuline osa koosneb kahest suurest ülesandest koos teise kandidaadiga.** (La parte oral del examen consta de dos tareas grandes junto con el otro candidato.)\n4. **Kirjalik osa nõuab pikemate ja keerulisemate tekstide kirjutamist.** (La parte escrita requiere la redacción de textos más largos y complejos.)\n5. **Eksami lõplik hindamine põhineb HARNO ametlikul hindamisskaalal.** (La evaluación final del examen se basa en la escala de calificación oficial de HARNO. *hindamine* = Sujeto).\n6. **Kas sa oled oma eksami ettevalmistuse tulemustega rahul?** (¿Estás satisfecho con los resultados de la preparación de tu examen? *ettevalmistuse* = Genitivo).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kuidas edeneb sinu ettevalmistus (preparación) eesti keele C1 riiklikuks eksamiks? (Laura, how is your preparation for the Estonian C1 state exam progressing?)\n* **Laura:** Väga hästi. Ma harjutan kirjalikku osa (parte escrita) ja kirjutan andmete analüüsi kokkuvõtteid. (Very well. I am practicing the written part and writing data analysis summaries.)\n* **Martin:** Kas eksami suuline osa (parte oral) tekitab sulle muret? (Does the oral part of the exam cause you worry?)\n* **Laura:** Ei, me teeme Martiniga dialoogi harjutusi, et suuline osa oleks võimalikult edukas ja kivi langeks südamelt. (No, we are doing dialogue practice with Martin so that the oral part is as successful as possible and a stone falls from my heart [to feel relieved].)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "riiklik eksam",
+        "traduccion": "examen estatal / oficial",
+        "nota_fonetica": "[riiklik eksam]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "ettevalmistus",
+        "traduccion": "preparación",
+        "nota_fonetica": "[ettevalmistus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "suuline osa",
+        "traduccion": "parte oral",
+        "nota_fonetica": "[suuline osa]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kirjalik osa",
+        "traduccion": "parte escrita",
+        "nota_fonetica": "[kirjalik osa]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "hindamine",
+        "traduccion": "evaluación / calificación",
+        "nota_fonetica": "[hindamine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Consejos y preparación para el examen oficial de nivel C1",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "riiklik eksam",
+            "riiklik eksam",
+            "examen estatal / oficial"
+          ],
+          [
+            "ettevalmistus",
+            "ettevalmistus",
+            "preparación"
+          ],
+          [
+            "suuline osa",
+            "suuline osa",
+            "parte oral"
+          ],
+          [
+            "kirjalik osa",
+            "kirjalik osa",
+            "parte escrita"
+          ],
+          [
+            "hindamine",
+            "hindamine",
+            "evaluación / calificación"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "riiklik eksam",
+      "traduccion": "examen estatal / oficial",
+      "pronunciacion_ipa": "[riiklik eksam]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "riiklik eksam",
+        "genitivo": "riiklik eksam",
+        "partitivo": "riiklik eksam"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "ettevalmistus",
+      "traduccion": "preparación",
+      "pronunciacion_ipa": "[ettevalmistus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "ettevalmistus",
+        "genitivo": "ettevalmistuse",
+        "partitivo": "ettevalmistust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "suuline osa",
+      "traduccion": "parte oral",
+      "pronunciacion_ipa": "[suuline osa]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "suuline osa",
+        "genitivo": "suuline osa",
+        "partitivo": "suuline osa"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kirjalik osa",
+      "traduccion": "parte escrita",
+      "pronunciacion_ipa": "[kirjalik osa]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kirjalik osa",
+        "genitivo": "kirjalik osa",
+        "partitivo": "kirjalik osa"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "hindamine",
+      "traduccion": "evaluación / calificación",
+      "pronunciacion_ipa": "[hindamine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "hindamine",
+        "genitivo": "hindamise",
+        "partitivo": "hindamist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el verbo más formal para expresar \"aprobar/pasar el examen\".",
+      "pregunta": "Frase: `Ma tahan eksami ________.` Opciones: `teha`, `sooritada`, `saada`.",
+      "opciones": [
+        "teha",
+        "sooritada",
+        "saada."
+      ],
+      "respuesta_correcta": "sooritada",
+      "feedback": "Opción `sooritada` es correcta. Feedback: *\"¡Excelente! El verbo sooritama (infinitivo -da: sooritada) es la forma formal adecuada para certificar la superación de pruebas\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el término \"preparación\" (*ettevalmistus*) en Nominativo para completar la frase.",
+      "pregunta": "Frase: `Eksami ____________ on väga tähtis protsess.`",
+      "respuesta_correcta": "ettevalmistus",
+      "feedback": "Entrada esperada: `ettevalmistus`. Feedback: *\"¡Correcto! 'ettevalmistus' funciona como el sujeto de la oración\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Asocia la sección del examen oficial con las habilidades que audita en el candidato.",
+      "pregunta": "- `Kirjalik osa` -> `Redacción de reportes formales y cartas de solicitud`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas los requerimientos y la estructura del examen oficial de nivel C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "riiklik eksam [[riiklik eksam]]",
+      "ettevalmistus [[ettevalmistus]]",
+      "suuline osa [[suuline osa]]",
+      "kirjalik osa [[kirjalik osa]]",
+      "hindamine [[hindamine]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L091",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Vocabulario técnico: redes y ciberseguridad",
+  "objetivos": [
+    "Dominar el vocabulario técnico de redes, cortafuegos (*tulemüür*), cifrado, vulnerabilidades y ciberseguridad en estonio."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEl entorno de red moderno exige un conocimiento riguroso de la seguridad. En Estonia, referente global en digitalización estatal y ciberdefensa corporativa, existe un léxico técnico de seguridad de la información sumamente consolidado, el cual es implementado en las normativas del sector público y privado (*küberturvalisus*).\n\nEn la arquitectura de sistemas, este vocabulario de ciberseguridad actúa como **las directivas de políticas de control de acceso y encriptación de datos (Access Control Policies & Encryption Layers)**: definen las defensas perimetrales y los algoritmos criptográficos que blindan el backend de nuestra aplicación.\n\nAnalizaremos la morfología y el régimen de casos de los cinco términos de seguridad más importantes:\n\n1. **võrk** (red): *võrk, võrgu, võrku* (declinación temática en `-u`, gradación consonántica por pérdida de *g*).\n   - *Me testime **võrku**.* (Probamos la red - Partitivo).\n2. **tulemüür** (firewall / cortafuegos): *tulemüür, tulemüüri, tulemüüri* (compuesto de *tuli* / fuego y *müür* / muro).\n   - *Seadistan **tulemüüri**.* (Configuro el firewall - Genitivo total).\n3. **krüpteerimine** (cifrado / encriptación): *krüpteerimine, krüpteerimise, krüpteerimist* (sufijo `-mine`).\n   - *Andmete **krüpteerimine** on oluline.* (El cifrado de datos es importante - Nominativo).\n4. **turvaauk** (vulnerabilidad / brecha): *turvaauk, turvaaugu, turvaauku* (compuesto de *turve/turva* y *auk* / agujero).\n   - *Leidsin uue **turvaaugu**.* (Encontré una vulnerabilidad nueva - Genitivo total).\n5. **pääsuõigus** (derechos / permiso de acceso): *pääsuõigus, pääsuõiguse, pääsuõigust* (compuesto de *pääs* / entrada y *õigus* / derecho).\n   - *Kasutajal on **pääsuõigus**.* (El usuario tiene permiso de acceso - Nominativo).\n\n```\n   Cardinals:   [ tulemüür ] (Nominativo)  ──►  [ tulemüüri ] (Genitivo)\n   Uso en TI:   \"Tulemüüri seadistus blokeerib vigu\" (La configuración del firewall bloquea errores)\n```\n\n#### Vocabulario nuevo\n- **tulemüür** (firewall / cortafuegos): *tulemüür, tulemüüri, tulemüüri* (pronunciación: [tu-le-myːr])\n- **krüpteerimine** (cifrado / encriptación): *krüpteerimine, krüpteerimise, krüpteerimist* (pronunciación: [kryp-teː-ri-mi-ne])\n- **turvaauk** (vulnerabilidad): *turvaauk, turvaaugu, turvaauku* (pronunciación: [tur-va-ɑuk])\n- **pääsuõigus** (permiso / derecho de acceso): *pääsuõigus, pääsuõiguse, pääsuõigust* (pronunciación: [pæː-su-eigus])\n- **küberturvalisus** (ciberseguridad): *küberturvalisus, küberturvalisuse, küberturvalisust* (pronunciación: [ky-per-tur-va-li-sus])\n\n#### Ejemplos\n1. **Uus tulemüür blokeerib kõik kahtlased päringud meie võrgus.** (El firewall nuevo bloquea todas las consultas sospechosas en nuestra red. *tulemüür* = Sujeto).\n2. **Andmete krüpteerimine on kohustuslik meie andmebaasi turvalisuse jaoks.** (El cifrado de datos es obligatorio para la seguridad de nuestra base de datos. *krüpteerimine* = Sujeto).\n3. **Turvaauditi käigus leiti süsteemist üks uus kriitiline turvaauk.** (Durante la auditoría de seguridad se encontró una nueva vulnerabilidad crítica en el sistema. *turvaauk* = Sujeto pasivo).\n4. **Kasutajale antakse pääsuõigus alles pärast kaheetapilist sisselogimist.** (Al usuario se le otorga el permiso de acceso solo después del inicio de sesión en dos pasos. *pääsuõigus* = Sujeto).\n5. **Küberturvalisus on meie Tallinna ja Tartu kontorite peamine teema.** (La ciberseguridad es el tema principal de nuestras oficinas de Tallin y Tartu.)\n6. **Me peame kiiresti krüpteerima kõik paroolid ja pääsuõigused.** (Tenemos que cifrar rápidamente todas las contraseñas y permisos de acceso.)\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas me oleme uue tulemüüri (firewall) võrgus juba käivitanud? (Laura, have we already launched the new firewall on the network?)\n* **Laura:** Jah, tulemüür töötab ja andmete krüpteerimine (cifrado) on samuti seadistatud. (Yes, the firewall is working and data encryption is also configured.)\n* **Martin:** Kas meie süsteemist leiti mõni uus turvaauk (vulnerabilidad) testi ajal? (Was any new vulnerability found in our system during the test?)\n* **Laura:** Ei, me kontrollisime kõiki pääsuõigusi (permiso de acceso) ja ühtegi turvaauku ei leitud. (No, we checked all access rights and no vulnerability was found.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "tulemüür",
+        "traduccion": "firewall / cortafuegos",
+        "nota_fonetica": "[tulemüür]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "krüpteerimine",
+        "traduccion": "cifrado / encriptación",
+        "nota_fonetica": "[krüpteerimine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "turvaauk",
+        "traduccion": "vulnerabilidad",
+        "nota_fonetica": "[turvaauk]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "pääsuõigus",
+        "traduccion": "permiso / derecho de acceso",
+        "nota_fonetica": "[pääsuõigus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "küberturvalisus",
+        "traduccion": "ciberseguridad",
+        "nota_fonetica": "[küberturvalisus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Vocabulario técnico: redes y ciberseguridad",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "tulemüür",
+            "tulemüür",
+            "firewall / cortafuegos"
+          ],
+          [
+            "krüpteerimine",
+            "krüpteerimine",
+            "cifrado / encriptación"
+          ],
+          [
+            "turvaauk",
+            "turvaauk",
+            "vulnerabilidad"
+          ],
+          [
+            "pääsuõigus",
+            "pääsuõigus",
+            "permiso / derecho de acceso"
+          ],
+          [
+            "küberturvalisus",
+            "küberturvalisus",
+            "ciberseguridad"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "tulemüür",
+      "traduccion": "firewall / cortafuegos",
+      "pronunciacion_ipa": "[tulemüür]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tulemüür",
+        "genitivo": "tulemüüri",
+        "partitivo": "tulemüüri"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "krüpteerimine",
+      "traduccion": "cifrado / encriptación",
+      "pronunciacion_ipa": "[krüpteerimine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "krüpteerimine",
+        "genitivo": "krüpteerimise",
+        "partitivo": "krüpteerimist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "turvaauk",
+      "traduccion": "vulnerabilidad",
+      "pronunciacion_ipa": "[turvaauk]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "turvaauk",
+        "genitivo": "turvaaugu",
+        "partitivo": "turvaauku"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "pääsuõigus",
+      "traduccion": "permiso / derecho de acceso",
+      "pronunciacion_ipa": "[pääsuõigus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "pääsuõigus",
+        "genitivo": "pääsuõiguse",
+        "partitivo": "pääsuõigust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "küberturvalisus",
+      "traduccion": "ciberseguridad",
+      "pronunciacion_ipa": "[küberturvalisus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "küberturvalisus",
+        "genitivo": "küberturvalisuse",
+        "partitivo": "küberturvalisust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el término correcto para \"firewall\" en Genitivo total: \"Configuramos el firewall\".",
+      "pregunta": "Frase: `Seadistame uue ________.` Opciones: `tulemüür`, `tulemüüri`, `tulemüürit`.",
+      "opciones": [
+        "tulemüür",
+        "tulemüüri",
+        "tulemüürit."
+      ],
+      "respuesta_correcta": "tulemüüri",
+      "feedback": "Opción `tulemüüri` es correcta. Feedback: *\"¡Perfecto! El objeto directo total del verbo seadistama exige caso Genitivo ('tulemüüri')\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el término \"cifrado\" en Genitivo (*krüpteerimise*) para completar: \"La clave de cifrado\".",
+      "pregunta": "Frase: `Andmete ____________ võti on salvestatud.`",
+      "respuesta_correcta": "krüpteerimise",
+      "feedback": "Entrada esperada: `krüpteerimise`. Feedback: *\"¡Correcto! El genitivo de krüpteerimine es krüpteerimise y actúa como modificador\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el término técnico en estonio con la directiva de seguridad que describe en la red.",
+      "pregunta": "- `tulemüür` -> `Filtro de tráfico y paquetes de red (Firewall)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las directivas y términos de ciberseguridad en estonio C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "tulemüür [[tulemüür]]",
+      "krüpteerimine [[krüpteerimine]]",
+      "turvaauk [[turvaauk]]",
+      "pääsuõigus [[pääsuõigus]]",
+      "küberturvalisus [[küberturvalisus]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

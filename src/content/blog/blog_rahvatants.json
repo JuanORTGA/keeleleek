@@ -1,0 +1,17 @@
+{
+  "id": "blog_rahvatants",
+  "slug": "rahvatantsu-ruhm",
+  "categoria": "Cultura y Tradiciones",
+  "titulo_es": "La Danza Folclórica Estonia: Ritmo y Comunidad",
+  "titulo_en": "Estonian Folk Dance: Rhythm and Community",
+  "titulo_et": "Eesti rahvatants: rütm ja kogukond",
+  "contenido_es": "\n# La Danza Folclórica Estonia (Rahvatants)\n\nLa danza folclórica estonia no es solo una tradición del pasado, sino un elemento vital de la cultura contemporánea. Cada cinco años, miles de bailarines se reúnen en Tallin para el famoso Festival de Canto y Danza (*Laulupidu ja Tantsupidu*), vistiendo hermosos trajes tradicionales tejidos a mano.\n\n## Historia y Conexión Social\nLas danzas tradicionales suelen realizarse en grupos (*rahvatantsu rühm*). Representan el trabajo del campo, los ciclos de la naturaleza y las relaciones comunitarias. El festival promueve un sentido profundo de identidad nacional. Los trajes típicos contienen patrones geométricos específicos que revelan de qué parroquia o región proviene la persona, sirviendo casi como un \"código QR\" de su linaje familiar.\n",
+  "contenido_en": "\n# Estonian Folk Dance (Rahvatants)\n\nEstonian folk dance is a living tradition that connects generations. Every five years, the massive Dance Celebration (*Tantsupidu*) takes place in Tallinn, bringing together thousands of dancers wearing highly colorful national costumes.\n\n## Geometry and Identity\nThe dances are performed in geometric patterns, visible from above in the stadium. Each pattern tells a story of unity, history, and natural elements. The costumes are handmade, and their specific stripes and patterns indicate the dancer's exact home region.\n",
+  "contenido_et": "\n# Eesti rahvatants\n\nEesti rahvatants on elav traditsioon, mis ühendab põlvkondi. Iga viie aasta tagant toimub Tallinna lauluväljakul ja staadionil suur tantsupidu, kuhu koguneb tuhandeid tantsijaid üle kogu maa.\n\n## Mustrid ja identiteet\nTantsud moodustavad staadionil suuri geomeetrilisi mustreid. Igal mustril on oma tähendus ja lugu. Rahvarõivad on käsitsi valmistatud ja nende triibud näitavad täpselt tantsija kodukihelkonda.\n",
+  "imagen_destacada": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800",
+  "imagenes_internas": [
+    "https://images.unsplash.com/photo-1561501900-3701fa6a0f64?w=600",
+    "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=600"
+  ],
+  "fecha_publicacion": "2026-07-01"
+}

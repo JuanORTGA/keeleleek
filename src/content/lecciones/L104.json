@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L104",
+  "nivel": "C1",
+  "modulo": "Módulo 10 – Cultura, Modismos y Expresión Avanzada",
+  "titulo": "Repaso de modismos y cultura",
+  "objetivos": [
+    "Redactar comunicaciones e informes formales integrando con soltura sentimientos de alivio, esfuerzo y satisfacción."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn la ingeniería de fiabilidad del sitio (SRE), antes de declarar cerrado un incidente mayor de red, realizamos una **auditoría post-incidente y análisis de salud del entorno (Post-incident review & Health Audit)** para certificar que todos los servidores, redes y componentes del equipo se encuentren operando en perfecto equilibrio.\n\nEsta lección de repaso funciona como esa auditoría final de tu capacidad de comunicación figurada, correspondencia formal y asertividad en el nivel C1.\n\nHagamos una recopilación de los regímenes de casos de las expresiones idiomáticas y preposicionales clave:\n\n1. **hambaid murdma (romperse los dientes / costar mucho):** Rige la posposición **peal** con caso **Genitivo** (el problema sobre el que nos esforzamos):\n   - *Ma murran selle vea **peal** hambaid.* (Me rompo los dientes con este error).\n2. **silma peal hoidma (vigilar / monitorear):** El objeto monitoreado va obligatoriamente en caso **Adesivo** (`-l`):\n   - *Hoia serveri **koormusel** silma peal.* (Vigila la carga del servidor).\n3. **seoses (en relación con):** Rige caso **Comitativo** (`-ga`):\n   - *Kirjutan teile **seoses** uue **lepinguga**.* (Le escribo en relación con el nuevo contrato).\n4. **kivi südamelt (piedra del corazón / alivio):** El sujeto que siente alivio va en caso **Adesivo** (`-l`) y el verbo en pasado (*langes*):\n   - *Kõigil **langes** kivi südamelt.* (Todos sintieron un gran alivio).\n\n```\n   Monitoreo: [ Objeto en Adesivo -l ] + [ silma peal hoidma ] ──► serveril silma peal hoidma\n   Relación:  [ seoses ]              + [ Comitativo -ga ]   ──► seoses uue lepinguga\n```\n\n#### Vocabulario nuevo\n- **kultuur** (cultura): *kultuur, kultuuri, kultuuri* (pronunciación: [kul-tuːr])\n- **idioomid** (modismos / idioms): *idioom* (Nom. pl: *idioomid*) (pronunciación: [i-di-oː-mit])\n- **rahulolu** (satisfacción / complacencia): *rahulolu, rahulolu, rahulolu* (pronunciación: [ra-hul-o-lu])\n- **kergendus** (alivio / desahogo): *kergendus, kergenduse, kergendust* (pronunciación: [ker-ken-dus])\n- **viisakas** (educado / cortés): *viisakas, viisaka, viisakat* (pronunciación: [viː-sa-kas])\n\n#### Ejemplos\n1. **Eesti ärikultuur on väga otsene, praktiline ja alati viisakas.** (La cultura de negocios estonia es muy directa, práctica y siempre educada. *viisakas* = Adjetivo).\n2. **Tehnoloogia arengu valdkonnas kasutatakse palju huvitavaid idioome.** (En el campo del desarrollo tecnológico se utilizan muchos idioms interesantes. *idioome* = Partitivo plural).\n3. **Meie meeskonna rahulolu on uue projekti eduks väga tähtis.** (La satisfacción de nuestro equipo es muy importante para el éxito del proyecto nuevo.)\n4. **Pärast kriitilise vea lahendamist tundis arendaja suurt kergendust.** (Después de resolver el error crítico, el desarrollador sintió un gran alivio. *kergendust* = Partitivo).\n5. **Palun kirjuta uuele investorile ja kliendile viisakas vastus.** (Por favor, escribe una respuesta educada al nuevo inversor y al cliente.)\n6. **See eesti kõnekäänd väljendab suurepäraselt tiimi rasket tööd.** (Este modismo estonio expresa perfectamente el trabajo difícil del equipo.)\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa tundsid kergendust (alivio), kui uus andmebaas pilves valmis sai? (Did you feel a relief when the new database was ready in the cloud?)\n* **Laura:** Jah, mul langes suur kivi südamelt (gran alivio). Meie tiimi rahulolu (satisfacción) on nüüd tõesti kõrge. (Yes, a big stone fell from my heart. Our team's satisfaction is really high now.)\n* **Martin:** Kas me saatsime viisaka (educada) vastuse kõigile meie uutele investoritele? (Did we send a polite reply to all of our new investors?)\n* **Laura:** Jah, ma lõpetasin ametliku kirja viisakalt ja saatsin selle esimesel võimalusel ära. (Yes, I finished the official letter politely and sent it out at the first opportunity.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "kultuur",
+        "traduccion": "cultura",
+        "nota_fonetica": "[kultuur]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "idioomid",
+        "traduccion": "modismos / idioms",
+        "nota_fonetica": "[idioomid]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "rahulolu",
+        "traduccion": "satisfacción / complacencia",
+        "nota_fonetica": "[rahulolu]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kergendus",
+        "traduccion": "alivio / desahogo",
+        "nota_fonetica": "[kergendus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "viisakas",
+        "traduccion": "educado / cortés",
+        "nota_fonetica": "[viisakas]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Repaso de modismos y cultura",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "kultuur",
+            "kultuur",
+            "cultura"
+          ],
+          [
+            "idioomid",
+            "idioom",
+            "modismos / idioms"
+          ],
+          [
+            "rahulolu",
+            "rahulolu",
+            "satisfacción / complacencia"
+          ],
+          [
+            "kergendus",
+            "kergendus",
+            "alivio / desahogo"
+          ],
+          [
+            "viisakas",
+            "viisakas",
+            "educado / cortés"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "kultuur",
+      "traduccion": "cultura",
+      "pronunciacion_ipa": "[kultuur]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kultuur",
+        "genitivo": "kultuuri",
+        "partitivo": "kultuuri"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "idioomid",
+      "traduccion": "modismos / idioms",
+      "pronunciacion_ipa": "[idioomid]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "idioom",
+        "genitivo": "idioom",
+        "partitivo": "idioom"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "rahulolu",
+      "traduccion": "satisfacción / complacencia",
+      "pronunciacion_ipa": "[rahulolu]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "rahulolu",
+        "genitivo": "rahulolu",
+        "partitivo": "rahulolu"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kergendus",
+      "traduccion": "alivio / desahogo",
+      "pronunciacion_ipa": "[kergendus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kergendus",
+        "genitivo": "kergenduse",
+        "partitivo": "kergendust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "viisakas",
+      "traduccion": "educado / cortés",
+      "pronunciacion_ipa": "[viisakas]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "viisakas",
+        "genitivo": "viisaka",
+        "partitivo": "viisakat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el caso correcto para el objeto vigilado: \"Vigila el balanceador de carga\". (balanceador: *koormusjaotur*).",
+      "pregunta": "Frase: `Hoia uuel ________ silma peal.` Opciones: `koormusjaoturi`, `koormusjaoturil`, `koormusjaoturit`.",
+      "opciones": [
+        "koormusjaoturi",
+        "koormusjaoturil",
+        "koormusjaoturit."
+      ],
+      "respuesta_correcta": "koormusjaoturil",
+      "feedback": "Opción `koormusjaoturil` es correcta. Feedback: *\"¡Perfecto! La expresión de monitoreo 'silma peal hoidma' exige el caso Adesivo (-l) en el objeto\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el conector \"en relación con\" (*seoses*) para completar la frase de correspondencia.",
+      "pregunta": "Frase: `Kirjutan teile ____________ uue lepinguga.`",
+      "respuesta_correcta": "seoses",
+      "feedback": "Entrada esperada: `seoses`. Feedback: *\"¡Correcto! 'seoses' es el conector formal de transición que rige el caso Comitativo\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el término de negocios o modismo con su función semántica en la dinámica de la oficina.",
+      "pregunta": "- `viisakas` -> `Comportamiento educado y respetuoso (Polite)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado con éxito la auditoría de comunicación y modismos en C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "kultuur [[kultuur]]",
+      "idioomid [[idioomid]]",
+      "rahulolu [[rahulolu]]",
+      "kergendus [[kergendus]]",
+      "viisakas [[viisakas]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

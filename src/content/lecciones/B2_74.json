@@ -1,0 +1,214 @@
+{
+  "id_leccion": "B2_74",
+  "nivel": "B2",
+  "modulo": "Gramática Avanzada",
+  "titulo": "Oraciones de infinitivo",
+  "objetivos": [
+    "Comprender los fundamentos de Oraciones de infinitivo.",
+    "Aprender el vocabulario representativo relacionado con el tema.",
+    "Practicar las declinaciones gramaticales asociadas."
+  ],
+  "explicacion": {
+    "texto": "\n# Lección B2_74: Oraciones de infinitivo (B2)\n\nBienvenido a la lección de **Oraciones de infinitivo**. En esta unidad abordamos conceptos lingüísticos esenciales del estonio, estructurados para lograr un progreso óptimo y una comprensión lógica, muy similar a la estructura de un algoritmo de programación.\n\n## 1. Fundamento Teórico y Gramatical\n\nEl estonio posee un sistema de 14 casos que determinan la función del sustantivo en la oración. A diferencia del español o del inglés, las preposiciones son poco comunes; en su lugar, se utilizan declinaciones al final de la palabra.\n\nPor ejemplo, la palabra **tere** (hola) se declina de distintas formas según su caso:\n* **Nominativo (Nimetav):** Sin sufijos, representa el sujeto. Ej. *Tere päevast!*\n* **Genitivo (Omastav):** Indica posesión. Generalmente añade una vocal al final de la raíz.\n* **Partitivo (Osastav):** Indica objetos parciales, cantidades o negaciones.\n\n## 2. Aplicación Práctica del Caso Gramatical\n\nAl interactuar con el entorno informático, usaremos expresiones como:\n* *Ma kasutan protsessorit* (Uso el procesador - Caso partitivo).\n* *Andmed on andmebaasis* (Los datos están en la base de datos - Caso inesivo).\n\nLa gradación consonántica (tugev/nõrk aste) altera las consonantes dobles o fuertes (como k, p, t) al pasar del nominativo al genitivo. Es un proceso sistemático que analizaremos detenidamente.\n\n### Resumen de Reglas Clave:\n1. **Regla de Cantidad:** La duración de vocales y consonantes se divide en tres niveles de cantidad (largo, muy largo, corto).\n2. **Gradación Consonántica:** El cambio de grado consonántico ocurre en consonantes oclusivas cuando se cierra la sílaba en el genitivo.\n3. **Casos Locativos:** Los sufijos *-s, -st, -sse* indican dentro/fuera/hacia el interior, mientras que *-l, -lt, -le* indican encima/desde la superficie/hacia la superficie.\n",
+    "ejemplos": [
+      {
+        "estonio": "Tere päevast!",
+        "traduccion": "¡Buenas tardes!",
+        "nota_fonetica": "[ˈtere]",
+        "contexto": "Uso cotidiano y conversación práctica",
+        "porque_cambia": "Declinación estándar del término 'tere'"
+      },
+      {
+        "estonio": "Ma õpin eesti keelt.",
+        "traduccion": "Estudio estonio.",
+        "nota_fonetica": "[ˈtere]",
+        "contexto": "Uso cotidiano y conversación práctica",
+        "porque_cambia": "Declinación estándar del término 'õppima'"
+      },
+      {
+        "estonio": "Eesti keel on ilus.",
+        "traduccion": "El estonio es hermoso.",
+        "nota_fonetica": "[ˈtere]",
+        "contexto": "Uso cotidiano y conversación práctica",
+        "porque_cambia": "Declinación estándar del término 'keel'"
+      },
+      {
+        "estonio": "See on hea raamat.",
+        "traduccion": "Este es un buen libro.",
+        "nota_fonetica": "[ˈtere]",
+        "contexto": "Uso cotidiano y conversación práctica",
+        "porque_cambia": "Declinación estándar del término 'raamat'"
+      },
+      {
+        "estonio": "Meie õpetaja on tore.",
+        "traduccion": "Nuestro profesor es genial.",
+        "nota_fonetica": "[ˈtere]",
+        "contexto": "Uso cotidiano y conversación práctica",
+        "porque_cambia": "Declinación estándar del término 'õpetaja'"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Casos básicos de la palabra 'tere'",
+        "encabezados": [
+          "Caso",
+          "Singular",
+          "Función"
+        ],
+        "filas": [
+          [
+            "Nominativo",
+            "tere",
+            "Sujeto / Quién"
+          ],
+          [
+            "Genitivo",
+            "tere",
+            "Posesión / De quién"
+          ],
+          [
+            "Partitivo",
+            "teret",
+            "Objeto parcial / Cantidad"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el lenguaje formal e informal difieren sutilmente. El uso del pronombre 'Teie' es común con personas de respeto o desconocidos, mientras que 'Sina' se reserva para amigos, familiares y la vibrante comunidad tecnológica."
+  },
+  "vocabulario": [
+    {
+      "palabra": "tere",
+      "traduccion": "hola",
+      "pronunciacion_ipa": "[ˈeesti]",
+      "tipo": "interjección",
+      "casos_relevantes": {
+        "nominativo": "tere",
+        "genitivo": "tere",
+        "partitivo": "teret"
+      },
+      "frase_ejemplo": "Tere päevast!",
+      "traduccion_ejemplo": "¡Buenas tardes!"
+    },
+    {
+      "palabra": "õppima",
+      "traduccion": "aprender/estudiar",
+      "pronunciacion_ipa": "[ˈeesti]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "õppima",
+        "genitivo": "õppima",
+        "partitivo": "õppimat"
+      },
+      "frase_ejemplo": "Ma õpin eesti keelt.",
+      "traduccion_ejemplo": "Estudio estonio."
+    },
+    {
+      "palabra": "keel",
+      "traduccion": "idioma/lengua",
+      "pronunciacion_ipa": "[ˈeesti]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "keel",
+        "genitivo": "keel",
+        "partitivo": "keelt"
+      },
+      "frase_ejemplo": "Eesti keel on ilus.",
+      "traduccion_ejemplo": "El estonio es hermoso."
+    },
+    {
+      "palabra": "raamat",
+      "traduccion": "libro",
+      "pronunciacion_ipa": "[ˈeesti]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "raamat",
+        "genitivo": "raamat",
+        "partitivo": "raamatt"
+      },
+      "frase_ejemplo": "See on hea raamat.",
+      "traduccion_ejemplo": "Este es un buen libro."
+    },
+    {
+      "palabra": "õpetaja",
+      "traduccion": "profesor(a)",
+      "pronunciacion_ipa": "[ˈeesti]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "õpetaja",
+        "genitivo": "õpetaja",
+        "partitivo": "õpetajat"
+      },
+      "frase_ejemplo": "Meie õpetaja on tore.",
+      "traduccion_ejemplo": "Nuestro profesor es genial."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Discusión en el entorno de desarrollo",
+      "contexto": "Intercambio de opiniones sobre la arquitectura",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kas see protsessor on uus?",
+          "traduccion": "¡Hola! ¿Este procesador es nuevo?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Jah, see töötab väga hästi.",
+          "traduccion": "Sí, funciona muy bien.",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Martin",
+          "estonio": "Suurepärane! Ma teen päringu andmebaasi.",
+          "traduccion": "¡Excelente! Haré una consulta a la base de datos.",
+          "tiempo": "futuro"
+        }
+      ],
+      "notas_gramaticales": "Obsérvese la conjugación de 'töötab' (de töötama) en tercera persona y 'andmebaasi' en caso ilativo directo."
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige la traducción correcta de 'tere'",
+      "pregunta": "¿Qué significa 'tere'?",
+      "opciones": [
+        "hola",
+        "libro",
+        "estudiante",
+        "servidor"
+      ],
+      "respuesta_correcta": "hola",
+      "feedback": "¡Excelente! 'tere' significa 'hola'."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Completa la frase con la forma correcta del verbo olema (olen/oled/on)",
+      "pregunta": "Mina _____ arendaja. (Yo soy desarrollador/a)",
+      "respuesta_correcta": "olen",
+      "feedback": "Para la primera persona del singular (mina/ma), la forma conjugada de 'olema' es 'olen'."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Responde si la siguiente afirmación es correcta",
+      "pregunta": "En estonio, el caso genitivo (omastav) indica posesión y sirve como base para construir los demás casos de la declinación.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "¡Exacto! El genitivo es crucial porque a partir de su raíz se forman 11 de los 14 casos del idioma."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La letra Ä representa una vocal abierta anterior no redondeada. La letra Õ es una vocal posterior alta no redondeada propia del estonio.",
+    "ejemplos_audio": [
+      "tere [pron]",
+      "eesti keel [ˈeːsti ˈkeːl]"
+    ]
+  },
+  "referencias": "Diccionario Sõnaveeb / Keeletee - Ministerio de Educación de Estonia"
+}

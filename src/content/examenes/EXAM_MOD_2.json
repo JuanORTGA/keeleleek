@@ -1,0 +1,85 @@
+{
+  "file": "EXAM_MOD_2.json",
+  "id_examen": "EXAM_MOD_2",
+  "nivel": "A2",
+  "modulo": "El Sistema de Casos",
+  "puntuacion_minima_aprobar": 80,
+  "tiempo_estimado": "15 minutos",
+  "lecciones_incluidas": [
+    "L011",
+    "L012",
+    "L013",
+    "L014",
+    "L015",
+    "L016",
+    "L017",
+    "L018",
+    "L019",
+    "L020",
+    "L021",
+    "L022",
+    "L023",
+    "L024",
+    "L025",
+    "L026",
+    "L027",
+    "L028",
+    "L029",
+    "L030",
+    "L031",
+    "L032"
+  ],
+  "preguntas": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el caso correcto para el objeto de la frase:",
+      "pregunta": "Cual de las siguientes formas es el Partitivo singular de arvuti (ordenador)?",
+      "opciones": [
+        "arvuti",
+        "arvutiga",
+        "arvutit",
+        "arvutis"
+      ],
+      "respuesta_correcta": "arvutit",
+      "feedback": "El Partitivo singular de arvuti es arvutit. Añade el sufijo -t al genitivo."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el caso Nominativo para completar la frase:",
+      "pregunta": "Mis on ________ (arvuti - ordenador, Nominativo)? Que es el ordenador?",
+      "respuesta_correcta": "arvuti",
+      "feedback": "El Nominativo es la forma base del diccionario, sin sufijo."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Es correcta esta afirmación sobre la gradación consonántica?",
+      "pregunta": "En la gradación consonántica, kott (bolsa) pasa a koti en Genitivo por el debilitamiento tt → t.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "La gradación directa debilita la consonante doble: kott (Nom.) → koti (Gen.)."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige el caso locativo correcto para indicar posición DENTRO de un lugar:",
+      "pregunta": "Trabajo en la oficina. Que caso usa kontor (oficina)?",
+      "opciones": [
+        "Inesivo: kontoris",
+        "Elativo: kontorist",
+        "Ilativo: kontorisse",
+        "Genitivo: kontori"
+      ],
+      "respuesta_correcta": "Inesivo: kontoris",
+      "feedback": "El Inesivo (-s) indica posición dentro de un lugar: kontoris = en la oficina."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la forma correcta del caso Genitivo plural:",
+      "pregunta": "Cual es el Genitivo plural de maja (casa)? Ej: ________ uksed = las puertas de las casas",
+      "respuesta_correcta": "majade",
+      "feedback": "El Genitivo plural de maja es majade (Gen. sg: maja → Gen. pl: majade)."
+    }
+  ]
+}

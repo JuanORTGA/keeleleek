@@ -1,0 +1,213 @@
+{
+  "id_leccion": "L092",
+  "nivel": "C1",
+  "modulo": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
+  "titulo": "Vocabulario técnico: infraestructura y servidores",
+  "objetivos": [
+    "Dominar el vocabulario técnico de servidores, balanceo de carga, hosting en la nube, almacenamiento y virtualización en estonio."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nLa infraestructura de sistemas y los entornos de hosting son las bases sobre las que se apoya el backend de cualquier aplicación. En Estonia, cuna de múltiples empresas de software valoradas en más de mil millones de dólares y pionera en digitalización administrativa, los conceptos de infraestructura física y en la nube están perfectamente estandarizados y estructurados en la comunicación corporativa de TI.\n\nEn términos informáticos, este vocabulario técnico avanzado actúa como **la declaración de parámetros del entorno de hosting y despliegue (Deployment target / Cloud resource config)**: describe las instancias físicas, contenedores y recursos de almacenamiento donde se ejecutará nuestra aplicación.\n\nAnalizaremos la morfología y el régimen de casos de los cinco términos de infraestructura esenciales:\n\n1. **server** (servidor): *server, serveri, serverit*.\n   - *Me käivitame **serveri**.* (Arrancamos el servidor - Genitivo total).\n2. **pilv** (nube): *pilv, pilve, pilve* (declinación temática en `-e`).\n   - *Andmed on **pilves**.* (Los datos están en la nube - Inesivo).\n3. **koormusjaotur** (balanceador de carga): *koormusjaotur, koormusjaoturi, koormusjaoturit*.\n   - *Uus **koormusjaotur** töötab.* (El balanceador nuevo funciona - Nominativo).\n4. **salvestusruum** (espacio de almacenamiento): *salvestusruum, salvestusruumi, salvestusruumi* (compuesto de *salvestus* y *ruum*).\n   - *Vajame rohkem **salvestusruumi**.* (Necesitamos más espacio de almacenamiento - Partitivo).\n5. **virtuaalmasin** (máquina virtual): *virtuaalmasin, virtuaalmasina, virtuaalmasinat*.\n   - *Me loome uue **virtuaalmasina**.* (Creamos una máquina virtual nueva - Genitivo total).\n\n```\n   Cardinals:   [ koormusjaotur ] (Nominativo)  ──►  [ koormusjaoturi ] (Genitivo)\n   Uso en TI:   \"Koormusjaoturi seadistus jagab liiklust\" (La configuración del balanceador divide el tráfico)\n```\n\n#### Vocabulario nuevo\n- **koormusjaotur** (balanceador de carga): *koormusjaotur, koormusjaoturi, koormusjaoturit* (pronunciación: [koːr-mus-ya-o-tur])\n- **salvestusruum** (espacio de almacenamiento / almacenamiento en disco): *salvestusruum, salvestusruumi, salvestusruumi* (pronunciación: [sal-ves-tus-ruːm])\n- **pilveteenus** (servicio en la nube): *pilveteenus, pilveteenuse, pilveteenust* (pronunciación: [pil-ve-teː-nus])\n- **virtuaalmasin** (máquina virtual): *virtuaalmasin, virtuaalmasina, virtuaalmasinat* (pronunciación: [vir-tu-ɑːl-ma-sin])\n- **server** (servidor): *server, serveri, serverit* (pronunciación: [ser-ver])\n\n#### Ejemplos\n1. **Koormusjaotur jagab võrguliiklust erinevate aktiivsete serverite vahel.** (El balanceador de carga distribuye el tráfico de red entre los diferentes servidores activos. *koormusjaotur* = Sujeto).\n2. **Meil on kiiresti vaja suurendada pilve salvestusruumi mahtu.** (Necesitamos aumentar rápidamente la capacidad del espacio de almacenamiento en la nube. *salvestusruumi* = Genitivo modificador).\n3. **Kas te kasutate virtuaalmasinat selle uue testi käivitamiseks?** (¿Utilizáis una máquina virtual para arrancar esta prueba nueva? *virtuaalmasinat* = Partitivo).\n4. **Pilveteenus pakub arendusmeeskonnale väga suurt andmete turvalisust.** (El servicio en la nube ofrece gran seguridad de datos al equipo de desarrollo. *pilveteenus* = Sujeto).\n5. **Meie keskserveri koormus on täna pärastlõunal väga kõrge.** (La carga de nuestro servidor central es muy alta hoy por la tarde. *serveri* = Genitivo).\n6. **Uued virtuaalmasinad luuakse automaatselt pilves pärast koodi salvestamist.** (Las máquinas virtuales nuevas se crean automáticamente en la nube después de guardar el código.)\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas me oleme uue koormusjaoturi (balanceador) meie võrgus juba käivitanud? (Laura, have we already launched the new load balancer on our network?)\n* **Laura:** Jah, koormusjaotur (balanceador) töötab ja jagab liiklust. Samuti on meil piisavalt salvestusruumi (almacenamiento) pilves. (Yes, the load balancer is working and dividing the traffic. Likewise, we have enough storage space in the cloud.)\n* **Martin:** Kas virtuaalmasin (máquina virtual) on ka pilves edukalt käivitatud? (Is the virtual machine also successfully launched in the cloud?)\n* **Laura:** Jah, virtuaalmasin töötab ja serveri (del servidor) logid on täiesti korras. (Yes, the virtual machine is working and the server logs are completely in order.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "koormusjaotur",
+        "traduccion": "balanceador de carga",
+        "nota_fonetica": "[koormusjaotur]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "salvestusruum",
+        "traduccion": "espacio de almacenamiento / almacenamiento en disco",
+        "nota_fonetica": "[salvestusruum]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "pilveteenus",
+        "traduccion": "servicio en la nube",
+        "nota_fonetica": "[pilveteenus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "virtuaalmasin",
+        "traduccion": "máquina virtual",
+        "nota_fonetica": "[virtuaalmasin]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "server",
+        "traduccion": "servidor",
+        "nota_fonetica": "[server]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Vocabulario técnico: infraestructura y servidores",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "koormusjaotur",
+            "koormusjaotur",
+            "balanceador de carga"
+          ],
+          [
+            "salvestusruum",
+            "salvestusruum",
+            "espacio de almacenamiento / almacenamiento en disco"
+          ],
+          [
+            "pilveteenus",
+            "pilveteenus",
+            "servicio en la nube"
+          ],
+          [
+            "virtuaalmasin",
+            "virtuaalmasin",
+            "máquina virtual"
+          ],
+          [
+            "server",
+            "server",
+            "servidor"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "koormusjaotur",
+      "traduccion": "balanceador de carga",
+      "pronunciacion_ipa": "[koormusjaotur]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "koormusjaotur",
+        "genitivo": "koormusjaoturi",
+        "partitivo": "koormusjaoturit"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "salvestusruum",
+      "traduccion": "espacio de almacenamiento / almacenamiento en disco",
+      "pronunciacion_ipa": "[salvestusruum]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "salvestusruum",
+        "genitivo": "salvestusruumi",
+        "partitivo": "salvestusruumi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "pilveteenus",
+      "traduccion": "servicio en la nube",
+      "pronunciacion_ipa": "[pilveteenus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "pilveteenus",
+        "genitivo": "pilveteenuse",
+        "partitivo": "pilveteenust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "virtuaalmasin",
+      "traduccion": "máquina virtual",
+      "pronunciacion_ipa": "[virtuaalmasin]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "virtuaalmasin",
+        "genitivo": "virtuaalmasina",
+        "partitivo": "virtuaalmasinat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "server",
+      "traduccion": "servidor",
+      "pronunciacion_ipa": "[server]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "server",
+        "genitivo": "serveri",
+        "partitivo": "serverit"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el término correcto para \"espacio de almacenamiento\" en Partitivo: \"El servidor necesita más espacio\".",
+      "pregunta": "Frase: `Server vajab rohkem ________.` Opciones: `salvestusruum`, `salvestusruumi`, `salvestusruumist`.",
+      "opciones": [
+        "salvestusruum",
+        "salvestusruumi",
+        "salvestusruumist."
+      ],
+      "respuesta_correcta": "salvestusruumi",
+      "feedback": "Opción `salvestusruumi` es correcta. Feedback: *\"¡Excelente! El cuantificador 'rohkem' exige el sustantivo en caso Partitivo ('salvestusruumi')\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el término \"máquina virtual\" en Nominativo (*virtuaalmasin*) para completar.",
+      "pregunta": "Frase: `Uus ____________ on pilves edukalt loodud.`",
+      "respuesta_correcta": "virtuaalmasin",
+      "feedback": "Entrada esperada: `virtuaalmasin`. Feedback: *\"¡Correcto! 'virtuaalmasin' (máquina virtual) funciona como el sujeto nominativo de la oración\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el término técnico en estonio con el recurso de infraestructura que describe.",
+      "pregunta": "- `koormusjaotur` -> `Distribuidor de red para evitar sobrecargas (Load Balancer)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas los recursos de hosting e infraestructura en estonio C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "koormusjaotur [[koormusjaotur]]",
+      "salvestusruum [[salvestusruum]]",
+      "pilveteenus [[pilveteenus]]",
+      "virtuaalmasin [[virtuaalmasin]]",
+      "server [[server]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L075",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Prefijos verbales: ära, välja, sisse, etc.",
+  "objetivos": [
+    "Dominar el uso de partículas clave (*ära*, *välja*, *sisse*, *üle*) para matizar el aspecto y significado del verbo."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEl idioma estonio carece de prefijos verbales integrados que se escriban pegados al verbo (a diferencia de lenguas como el alemán o el ruso). En su lugar, emplea **partículas verbales direccionales (ühendverbi osad)** que se escriben por separado pero modifican radicalmente el significado o el aspecto de la acción.\n\nEn el desarrollo de software, actúan exactamente como **decoradores de funciones o middlewares (Method Decorators / Middlewares)**: la función principal (`read()`) se combina con un parámetro o decorador de flujo (`read_out()`) que altera o amplía su comportamiento y el resultado devuelto.\n\nAnalizaremos las partículas de uso diario más importantes en el ámbito tecnológico:\n\n1. **ära (finalización total / eliminación):** Expresa que una acción se ha completado en su totalidad (aspecto perfectivo) o que un elemento se ha borrado/removido.\n   - *kirjutama* (escribir) -> *ära kirjutama* (terminar de escribir por completo).\n   - *kustutama* (borrar) -> *ära kustutama* (eliminar de forma definitiva / borrar del todo).\n2. **välja (hacia afuera / desarrollo):** Expresa extracción de datos o diseño final.\n   - *tooma* (traer) -> *välja tooma* (extraer / destacar / traer afuera).\n   - *töötama* (trabajar) -> *välja töötama* (desarrollar / elaborar un sistema).\n3. **sisse (hacia adentro / ingreso):** Expresa inserción o registro de credenciales.\n   - *logima* (loguear) -> *sisse logima* (iniciar sesión / log in).\n   - *laadima* (cargar) -> *sisse laadima* (cargar hacia el interior / importar).\n4. **üle (sobre / de nuevo):** Expresa auditoría, revisión o repetición.\n   - *vaatama* (mirar) -> *üle vaatama* (revisar / comprobar).\n\n*Regla de Colocación:* En oraciones afirmativas simples en presente o pasado, la partícula suele ir **al final de la oración** o directamente después del verbo. En imperativo, se coloca indistintamente antes o después: **Logi sisse!** (¡Inicia sesión!).\n\n#### Vocabulario nuevo\n- **ühendverb** (verbo con partícula / compuesto): *ühendverb, ühendverbi, ühendverbi* (pronunciación: [y-hent-verp])\n- **sisse logima** (iniciar sesión): *sisse logima / sisse logida* (presente: *login sisse*) (pronunciación: [sis-se lo-gi-ma])\n- **välja tooma** (extraer / destacar): *välja tooma / välja tuua* (presente: *toon välja*) (pronunciación: [væl-ya toː-ma])\n- **üle vaatama** (revisar / examinar): *üle vaatama / üle vaadata* (presente: *vaatan üle*) (pronunciación: [y-le vɑː-ta-ma])\n- **ära kustutama** (borrar del todo / eliminar): *ära kustutama / ära kustutada* (presente: *kustutan ära*) (pronunciación: [æ-ra kus-tu-ta-ma])\n\n#### Ejemplos\n1. **Palun logi meie uude arenduskeskkonda sisse.** (Por favor, inicia sesión en nuestro nuevo entorno de desarrollo. *sisse* al final).\n2. **Me peame selle koodi read enne test esitlust üle vaatama.** (Debemos revisar las líneas de este código antes de la presentación de prueba.)\n3. **Arendaja kustutas kõik uued failid andmebaasist ära.** (El desarrollador borró todos los archivos nuevos de la base de datos por completo. *ära* indica acción concluida).\n4. **Too kõik andmed vanast serverist välja.** (Extrae todos los datos del servidor viejo.)\n5. **Ma laadisin kõik uued pildid ja logid süsteemi sisse.** (Cargué todas las fotos y registros nuevos en el sistema.)\n6. **Kas sa vaatasid uue projekti andmed juba üle?** (¿Ya revisaste los datos del proyecto nuevo?)\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa oled juba koodi valmis kirjutanud ja salvestanud? (¿Has terminado de escribir y guardar el código ya?)\n* **Jüri:** Jah, ma kirjutasin selle valmis ja vaatasin (revisé) kõik funktsioonid üle. (Sí, lo terminé de escribir y revisé todas las funciones.)\n* **Martin:** Väga hea! Logi nüüd süsteemi sisse (inicia sesión) ja laadi failid üles. (¡Muy bien! Inicia sesión ahora en el sistema y sube los archivos.)\n* **Jüri:** Selge, ma login sisse ja teen seda kohe. (Entendido, inicio sesión y lo haré de inmediato.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "ühendverb",
+        "traduccion": "verbo con partícula / compuesto",
+        "nota_fonetica": "[ühendverb]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "sisse logima",
+        "traduccion": "iniciar sesión",
+        "nota_fonetica": "[sisse logima]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "välja tooma",
+        "traduccion": "extraer / destacar",
+        "nota_fonetica": "[välja tooma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "üle vaatama",
+        "traduccion": "revisar / examinar",
+        "nota_fonetica": "[üle vaatama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "ära kustutama",
+        "traduccion": "borrar del todo / eliminar",
+        "nota_fonetica": "[ära kustutama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Prefijos verbales: ära, välja, sisse, etc.",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "ühendverb",
+            "ühendverb",
+            "verbo con partícula / compuesto"
+          ],
+          [
+            "sisse logima",
+            "sisse logima / sisse logida",
+            "iniciar sesión"
+          ],
+          [
+            "välja tooma",
+            "välja tooma / välja tuua",
+            "extraer / destacar"
+          ],
+          [
+            "üle vaatama",
+            "üle vaatama / üle vaadata",
+            "revisar / examinar"
+          ],
+          [
+            "ära kustutama",
+            "ära kustutama / ära kustutada",
+            "borrar del todo / eliminar"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "ühendverb",
+      "traduccion": "verbo con partícula / compuesto",
+      "pronunciacion_ipa": "[ühendverb]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "ühendverb",
+        "genitivo": "ühendverbi",
+        "partitivo": "ühendverbi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "sisse logima",
+      "traduccion": "iniciar sesión",
+      "pronunciacion_ipa": "[sisse logima]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "sisse logima / sisse logida",
+        "genitivo": "sisse logima / sisse logida",
+        "partitivo": "sisse logima / sisse logida"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "välja tooma",
+      "traduccion": "extraer / destacar",
+      "pronunciacion_ipa": "[välja tooma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "välja tooma / välja tuua",
+        "genitivo": "välja tooma / välja tuua",
+        "partitivo": "välja tooma / välja tuua"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "üle vaatama",
+      "traduccion": "revisar / examinar",
+      "pronunciacion_ipa": "[üle vaatama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "üle vaatama / üle vaadata",
+        "genitivo": "üle vaatama / üle vaadata",
+        "partitivo": "üle vaatama / üle vaadata"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "ära kustutama",
+      "traduccion": "borrar del todo / eliminar",
+      "pronunciacion_ipa": "[ära kustutama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "ära kustutama / ära kustutada",
+        "genitivo": "ära kustutama / ära kustutada",
+        "partitivo": "ära kustutama / ära kustutada"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el verbo compuesto correcto para decir: \"Inicio sesión\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Ma login sisse.*"
+      ],
+      "respuesta_correcta": "a",
+      "feedback": "Opción a es correcta. Feedback: *\"¡Excelente! El verbo es sisse logima, y al conjugarse en presente se divide: 'login sisse'\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la partícula del verbo \"revisar\" (*üle*) para completar: \"Tengo que revisar el código\". (verbo: *vaatama*).",
+      "pregunta": "Frase: `Ma pean koodi ____________ vaatama.`",
+      "respuesta_correcta": "üle",
+      "feedback": "Entrada esperada: `üle`. Feedback: *\"¡Correcto! 'üle vaatama' es la combinación para indicar inspección o revisión\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el verbo compuesto en estonio con el tipo de acción lógica que describe.",
+      "pregunta": "- `sisse logima` -> `Acción de acceso (Login)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado con éxito la matriz de ühendverbid en C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "ühendverb [[ühendverb]]",
+      "sisse logima [[sisse logima]]",
+      "välja tooma [[välja tooma]]",
+      "üle vaatama [[üle vaatama]]",
+      "ära kustutama [[ära kustutama]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

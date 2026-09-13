@@ -1,0 +1,70 @@
+{
+  "file": "EXAM_MOD_0.json",
+  "id_examen": "EXAM_MOD_0",
+  "nivel": "INTRO",
+  "modulo": "Fundamentos Esenciales",
+  "puntuacion_minima_aprobar": 80,
+  "tiempo_estimado": "10 minutos",
+  "lecciones_incluidas": [
+    "L001",
+    "L002",
+    "L003"
+  ],
+  "preguntas": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la vocal especial propia del alfabeto estonio:",
+      "pregunta": "Cuál de estas letras es exclusiva del alfabeto estonio y no existe en español?",
+      "opciones": [
+        "Õ",
+        "X",
+        "Q",
+        "W"
+      ],
+      "respuesta_correcta": "Õ",
+      "feedback": "La Õ es una vocal media central no redondeada, característica del estonio."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Indica si la afirmación sobre el estonio es verdadera o falsa:",
+      "pregunta": "El estonio carece de género gramatical y de artículos definidos o indefinidos.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Correcto. El estonio no tiene géneros ni artículos."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige la transcripción fonética correcta de la palabra:",
+      "pregunta": "Como se pronuncia la palabra tere (hola) en estonio?",
+      "opciones": [
+        "[tɛrɛ]",
+        "[teɾe]",
+        "[tiːrɛ]",
+        "[teɹe]"
+      ],
+      "respuesta_correcta": "[tɛrɛ]",
+      "feedback": "En estonio la E siempre suena como vocal media anterior [ɛ], similar a la E española."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Indica si la afirmación sobre el acento es verdadera o falsa:",
+      "pregunta": "En estonio, el acento cae siempre en la primera sílaba de la palabra.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "El estonio tiene acento fijo en la primera sílaba, como el finlandés."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la palabra que falta en estonio:",
+      "pregunta": "La forma de saludar más común en estonio es: ________ (hola/buen día)",
+      "respuesta_correcta": "tere",
+      "feedback": "Tere es el saludo estándar en estonio, equivalente a hola."
+    }
+  ]
+}

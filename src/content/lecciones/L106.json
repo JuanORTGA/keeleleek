@@ -1,0 +1,94 @@
+{
+  "id_leccion": "L106",
+  "nivel": "C1",
+  "modulo": "Módulo 10 – Cultura, Modismos y Expresión Avanzada",
+  "titulo": "Evaluación del módulo (EXAMEN)",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Evaluación del módulo (EXAMEN)"
+  ],
+  "explicacion": {
+    "texto": "## LECCIÓN L106 – Evaluación del módulo (EXAMEN)\n\n### 1. CABECERA\n- **ID de lección:** L106\n- **Título:** Evaluación del módulo (EXAMEN)\n- **Módulo:** Módulo 10 – Cultura, Modismos y Expresión Avanzada\n- **Nivel MCER aproximado:** C1\n- **Duración estimada de examen:** 55 minutos\n\n---\n\n### 2. EXAMEN COMPLETO\n\n#### Sección 1: Comprensión Lector\n\n*Lea atentamente el siguiente informe de incidencias post-mortem (Incident Report) tras una vulnerabilidad de red y responda a las preguntas en español.*\n\n> **Intsidendi raport. Esimesel juulil toimus meie andmesüsteemis ootamatu krahh. Tõrke peamine põhjus tulenes vanast tulemüürist, mis ei blokeerinud kahtlast päringut. Krahhi mõju serveritele oli suur ja mõlemad virtuaalmasinad olid maas. Arendusmeeskond andis hagu, et süsteem kiiresti parandada. Pärast uue koodi käivitamist langes kõigil kivi südamelt, sest andmeid ei kaotatud. Edasine ennetamine sisaldab andmete krüpteerimist ja me peame uuel tulemüüril kogu aeg silma peal hoidma.**\n\n**Preguntas de comprensión:**\n1. ¿Cuándo ocurrió la caída inesperada (*krahh*) del sistema y cuál fue su causa principal (*põhjus*)?\n2. ¿Qué impacto (*mõju*) tuvo el incidente en los recursos de infraestructura del banco?\n3. ¿Qué modismo estonio describe el esfuerzo del equipo de desarrollo y qué sintieron al confirmar que no se perdieron datos?\n4. ¿Qué medidas de prevención (*ennetamine*) y monitoreo se han adoptado para asegurar el sistema en el futuro?\n\n---\n\n#### Sección 2: Gramática y Vocabulario\n\n*Complete las siguientes actividades técnicas en su cuaderno.*\n\n1. **¿Cuál de las siguientes es la forma del modismo de alivio en pasado?**\n   - a) *kivi südamesse*\n   - b) *kivi südamelt langema*\n   - c) *hagu andma*\n   - d) *silma peal hoidma*\n\n2. **Complete el hueco con el término de correspondencia \"estimado/respetable\" en Nominativo singular:**\n   *________ (lugupeetud) direktor,*\n\n3. **¿Cuál de las siguientes formas es el comitativo de \"nuevo contrato\" requerido por seoses?**\n   - a) *seoses uuest lepingust*\n   - b) *seoses uue lepinguga*\n   - c) *seoses uuel lepingul*\n   - d) *seoses uude lepingusse*\n\n4. **Identifique el término que designa a la \"prevención/mitigación\" en estonio:**\n   - a) *ennetamine*\n   - b) *põhjus*\n   - c) *mõju*\n\n---\n\n#### Sección 3: Traducción\n\n1. **Traduzca las siguientes frases del estonio al español:**\n   - a) *Kirjutan teile seoses uue andmebaasi eduka testiga.*\n   - b) *Mul langes kivi südamelt, kui kontrollitud andmed olid pilves.*\n   - c) *Palun hoia nendel aktiivsetel serveritel silma peal.*\n\n2. **Traduzca las siguientes frases del español al estonio:**\n   - a) \"El empleador y el empleado están satisfechos con el nuevo contrato.\" (satisfechos con: *rahul* + comitativo).\n   - b) \"La caída inesperada del servidor provino de una vulnerabilidad.\" (caída inesperada: *ootamatu krahh*, provino de: *tulenes*, vulnerabilidad: *turvaaugust* - elat.).\n   - c) \"Le estaría agradecido por una respuesta rápida.\" (le estaría agradecido por: *oleksin tänulik* + Gen. + *eest*).\n\n---\n\n#### Sección 4: Expresión Escrita\n\nRedacte un correo electrónico formal de respuesta a un cliente informando sobre la resolución de una incidencia técnica grave (entre **100 y 150 palabras**). Debes emplear obligatoriamente:\n- Fórmulas de correspondencia comercial avanzadas de apertura, transición y cierre (*Lugupeetud*, *seoses*, *Lugupidamisega*).\n- Modismos estonios de alivio y esfuerzo (*kivi südamelt langema*, *hagu andma* o *silma peal hoidma*).\n- Léxico de SRE y ciberseguridad (*intsidendi raport*, *krahh*, *põhjus*, *ennetamine*, *tulemüür*).\n- Expresiones de sentimientos en la oficina (*rahul*, *hea meel*).\n\n---\n\n#### Sección 5: Soluciones Detalladas\n\n*Compare sus respuestas con la clave oficial para calificar su examen.*\n\n##### Soluciones de Comprensión Lectora:\n1. Ocurrió el primero de julio (*esimesel juunil*). La causa principal provino de un firewall viejo que no bloqueó una consulta sospechosa (*vanast tulemüürist, mis ei blokeerinud kahtlast päringut*).\n2. El impacto fue grande y ambas máquinas virtuales estuvieron caídas (*mõju serveritele oli suur ja mõlemad virtuaalmasinad olid maas*).\n3. El modismo es *hagu andma* (meter caña / esforzarse al máximo). Al confirmar que no se perdieron datos, todos sintieron un gran alivio (*langes kivi südamelt*).\n4. Se ha adoptado el cifrado de datos (*andmete krüpteerimist*) y se debe vigilar de cerca el nuevo firewall todo el tiempo (*uuel tulemüüril kogu aeg silma peal hoidma*).\n\n##### Soluciones de Gramática y Vocabulario:\n1. **b) kivi südamelt langema** (Modismo de alivio).\n2. **Lugupeetud** (Fórmula de cortesía de apertura).\n3. **b) seoses uue lepinguga** (*seoses* exige caso Comitativo `-ga`).\n4. **a) ennetamine** (Sustantivo derivado en -mine de ennetama).\n\n##### Soluciones de Traducción:\n1. \n   - a) \"Le escribo en relación con la prueba exitosa de la base de datos nueva.\"\n   - b) \"Sentí un gran alivio cuando los datos verificados estuvieron en la nube.\"\n   - c) \"Por favor, vigila de cerca estos servidores activos.\"\n2. \n   - a) *Tööandja ja töövõtja on uue lepinguga rahul.* (concordancia en comitativo).\n   - b) *Serveri ootamatu krahh tulenes turvaaugust.* (uso del elativo *turvaaugust*).\n   - c) *Oleksin tänulik kiire vastuse eest.* (uso de la posposición *eest* con Genitivo).\n\n##### Rúbrica de Expresión Escrita (Ejemplo de correo esperado):\n> *\"Lugupeetud härra Tamm. Kirjutan teile seoses meie andmesüsteemi intsidendi raportiga. Eile õhtul toimus keskserveris ootamatu krahh, mille peamine põhjus oli vanas võrgus. Meie meeskond andis kohe hagu, et viga parandada. Täna on kõik probleemid lahendatud ja uus tulemüür on käivitatud. Mul on väga hea meel teile teatada, et andmeid ei kaotatud ja kood on edukalt testitud. Pärast seda edukat käivitamist langes meil kõigil kivi südamelt. Edasine ennetamine sisaldab andmete täielikku krüpteerimist ja me hoiame süsteemi jõudlusel pidevalt silma peal. Loodan, et olete selle lahendusega rahul. Oleksin tänulik teie tagasiside eest. Lugupidamisega, Martin Kallas, Tallinna IT-meeskonna juht.\"* (114 palabras). *(Nota: Se ha estructurado adecuadamente combinando las secciones del correo, modismos, pasiva y léxico de SRE en el nivel de complejidad requerido).*\n\n---\n---\n\nHe completado las lecciones L104, L105 y L106. ¿Quieres que continúe con las siguientes tres? (Nota: La siguiente lección es L107, que da inicio al Módulo final de Consolidación, Terminología y Preparación para Certificación C1).",
+    "ejemplos": [
+      {
+        "estonio": "nõuded",
+        "traduccion": "requisitos",
+        "nota_fonetica": "[nõuded]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Evaluación del módulo (EXAMEN)",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "nõuded",
+            "nõue",
+            "requisitos"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "nõuded",
+      "traduccion": "requisitos",
+      "pronunciacion_ipa": "[nõuded]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "nõue",
+        "genitivo": "nõude",
+        "partitivo": "nõuet"
+      },
+      "frase_ejemplo": "Kas nõuded on valmis?",
+      "traduccion_ejemplo": "¿Están listos los requisitos?"
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Responde si la afirmación es correcta.",
+      "pregunta": "¿La lección L106 trata sobre Evaluación del módulo (EXAMEN)?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "¡Correcto!"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "nõuded [[nõuded]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

@@ -1,0 +1,187 @@
+{
+  "id_leccion": "L099",
+  "nivel": "C1",
+  "modulo": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
+  "titulo": "Práctica de elevator pitch en estonio",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Práctica de elevator pitch en estonio"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nUn **Elevator Pitch (liftikõne)** es una presentación ultracondensada y de alto impacto diseñada para persuadir a un cliente o inversor potencial en el tiempo estimado que dura un viaje en ascensor (aproximadamente 60 segundos / 100 palabras).\n\nEn desarrollo de software, equivale a **compilar un microservicio altamente optimizado (Microservice / Low-latency API Endpoint)**: debe recibir una petición compleja (atención del inversor), procesar la lógica de negocio de forma inmediata y devolver una respuesta de alto valor en un tiempo de respuesta de milisegundos sin desperdiciar ciclos del procesador.\n\nPara estructurar tu liftikõne de nivel C1, debes seguir estrictamente este flujo lógico de tres sentencias:\n\n1. **Probleem (El Problema de mercado):**\n   - *Fórmula:* **Paljud ettevõtted kaotavad aega ja raha, sest andmed...** (Muchas empresas pierden tiempo y dinero porque los datos...).\n2. **Lahendus (La Solución de software):**\n   - *Fórmula:* **Meie idufirma arendab uut pilvelahendust, mis...** (Nuestra startup desarrolla una nueva solución en la nube que...).\n3. **Traktsioon ja kasum (Tracción y beneficio económico):**\n   - *Fórmula:* **Selle tulemusena kasvab süsteemi jõudlus ja kasum...** (Como resultado, el rendimiento del sistema y el beneficio crecen...).\n\n```\n   [ PROBLEEM ] ──► ( kaotavad aega ) ──► [ LAHENDUS (pilvelahendus) ] ──► [ KASUM & LISAVÄÄRTUS ]\n   ¡Un liftikõne exitoso debe enganchar al inversor en menos de 60 segundos!\n```\n\n#### Vocabulario nuevo\n- **liftikõne** o **lühitutvustus** (elevator pitch): *liftikõne, liftikõne, liftikõnet* (pronunciación: [lif-ti-ke-ne])\n- **idufirma** (startup): *idufirma, idufirma, idufirmat* (pronunciación: [i-tu-fir-ma])\n- **investor** (inversor): *investor, investori, investorit* (pronunciación: [in-ves-tor])\n- **lisaväärtus** (valor añadido): *lisaväärtus, lisaväärtuse, lisaväärtust* (pronunciación: [li-sa-væːr-tus])\n- **kasum** (beneficio / ganancia económica): *kasum, kasumi, kasumit* (pronunciación: [ka-sum])\n\n#### Ejemplos\n1. **Liftikõne peamine eesmärk on meie uue tarkvara lisaväärtuse näitamine.** (El objetivo principal del elevator pitch es mostrar el valor añadido de nuestro nuevo software.)\n2. **Meie uus idufirma arendab kaasaegset andmete krüpteerimise tarkvara.** (Nuestra nueva startup desarrolla un software moderno de cifrado de datos. *idufirma* = Sujeto).\n3. **Tehnoloogia valdkonna investorid soovivad näha süsteemi kiiret jõudlust.** (Los inversores del sector tecnológico desean ver el rápido rendimiento del sistema. *investorid* = Sujeto pl.).\n4. **See unikaalne lahendus loob suurtele ettevõtetele tohutut lisaväärtust.** (Esta solución única genera un enorme valor añadido para las grandes empresas. *lisaväärtust* = Partitivo).\n5. **Kas sa suudad oma arengukava ja idufirmat ühe minutiga tutvustada?** (¿Eres capaz de presentar tu plan de desarrollo y tu startup en un minuto?)\n6. **Me teeme uue projekti esitlusi erinevatele investoritele Tallinnas.** (Hacemos presentaciones del nuevo proyecto a diferentes inversores en Tallin. *investoritele* = Alativo plural).\n\n#### Diálogo contextualizado\n* **Martin:** Jüri, kas sinu uus liftikõne (elevator pitch) Tallinna idufirma (startup) jaoks on valmis? (Jüri, is your new elevator pitch for the Tallin startup ready?)\n* **Jüri:** Jah, ma harjutasin seda eile mitu korda. See kestab täpselt üks minut ja kirjeldab meie unikaalset lisaväärtust (valor añadido). (Yes, I practiced it yesterday several times. It lasts exactly one minute and describes our unique added value.)\n* **Martin:** Väga hea! Investorid (los inversores) soovivad näha ka meie süsteemi jõudlust ja oodatavat kasumit (beneficio). (Very good! The investors also want to see our system's performance and expected profit.)\n* **Jüri:** Jah, ma esitlen kõiki andmeid ja finantsgraafikuid väga lühidalt ja selgelt. (Yes, I will present all data and financial charts very briefly and clearly.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "idufirma",
+        "traduccion": "startup",
+        "nota_fonetica": "[idufirma]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "investor",
+        "traduccion": "inversor",
+        "nota_fonetica": "[investor]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "lisaväärtus",
+        "traduccion": "valor añadido",
+        "nota_fonetica": "[lisaväärtus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kasum",
+        "traduccion": "beneficio / ganancia económica",
+        "nota_fonetica": "[kasum]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Práctica de elevator pitch en estonio",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "idufirma",
+            "idufirma",
+            "startup"
+          ],
+          [
+            "investor",
+            "investor",
+            "inversor"
+          ],
+          [
+            "lisaväärtus",
+            "lisaväärtus",
+            "valor añadido"
+          ],
+          [
+            "kasum",
+            "kasum",
+            "beneficio / ganancia económica"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "idufirma",
+      "traduccion": "startup",
+      "pronunciacion_ipa": "[idufirma]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "idufirma",
+        "genitivo": "idufirma",
+        "partitivo": "idufirmat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "investor",
+      "traduccion": "inversor",
+      "pronunciacion_ipa": "[investor]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "investor",
+        "genitivo": "investori",
+        "partitivo": "investorit"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "lisaväärtus",
+      "traduccion": "valor añadido",
+      "pronunciacion_ipa": "[lisaväärtus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lisaväärtus",
+        "genitivo": "lisaväärtuse",
+        "partitivo": "lisaväärtust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kasum",
+      "traduccion": "beneficio / ganancia económica",
+      "pronunciacion_ipa": "[kasum]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kasum",
+        "genitivo": "kasumi",
+        "partitivo": "kasumit"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el término correcto para \"startup\" en Genitivo singular modificador: \"El equipo de la startup\".",
+      "pregunta": "Frase: `Meie ________ meeskond asub Tallinnas.` Opciones: `idufirma`, `idufirmat`, `idufirmaga`.",
+      "opciones": [
+        "idufirma",
+        "idufirmat",
+        "idufirmaga."
+      ],
+      "respuesta_correcta": "idufirma",
+      "feedback": "Opción `idufirma` es correcta. Feedback: *\"¡Excelente! El genitivo modificador de pertenencia es 'idufirma'\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el término \"valor añadido\" en Partitivo (*lisaväärtust*) para completar la frase.",
+      "pregunta": "Frase: `Tarkvara loob ettevõtetele suurt ____________.`",
+      "respuesta_correcta": "lisaväärtust",
+      "feedback": "Entrada esperada: `lisaväärtust`. Feedback: *\"¡Correcto! El objeto directo de looma (crear) se coloca en Partitivo 'lisaväärtust'\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el término técnico en estonio con la sección del Elevator Pitch que describe ante la mesa de inversión.",
+      "pregunta": "- `idufirma` -> `Compañía tecnológica emergente de base digital (Startup)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado el diseño y los parámetros del Elevator Pitch en C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "idufirma [[idufirma]]",
+      "investor [[investor]]",
+      "lisaväärtus [[lisaväärtus]]",
+      "kasum [[kasum]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

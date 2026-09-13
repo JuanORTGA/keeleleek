@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L059",
+  "nivel": "B2",
+  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
+  "titulo": "Modo imperativo: formación y usos",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Modo imperativo: formación y usos"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEl modo **Imperativo (käskiv kõneviis)** se utiliza para expresar órdenes directas, peticiones formales, consejos u hojas de ruta e instrucciones de software destinadas a un operario o usuario.\n\nEn términos de código, equivale a **invocar funciones imperativas o comandos directos del sistema (Executive Commands)**: le indicamos al procesador exactamente qué método ejecutar en el hilo de ejecución activo (`run()`, `save()`, `exit()`).\n\nEl imperativo se divide según el interlocutor de la siguiente manera:\n\n**1. Segunda Persona Singular (Tú):**\n- **Forma afirmativa:** Es sumamente sencilla. Se utiliza directamente la **raíz de presente** del verbo (la primera persona del singular sin la `-n` final). No lleva sufijo.\n  - *kirjutama* (escribir) -> raíz: *kirjuta-* -> **Kirjuta!** (¡Escribe!).\n  - *salvestama* (guardar) -> raíz: *salvesta-* -> **Salvesta!** (¡Guarda!).\n- **Forma negativa:** Se antepone la partícula invariable **ära** a la raíz de presente:\n  - **Ära kirjuta!** (¡No escribas!).\n  - **Ära salvesta!** (¡No guardes!).\n\n**2. Segunda Persona Plural / Cortesía (Vosotros / Usted):**\n- **Forma afirmativa:** Se forma añadiendo el sufijo **`-ge`** o **`-ke`** (según la consonante de la raíz) directamente a la raíz de infinitivo o raíz del verbo sin la terminación del infinitivo en `-da`:\n  - *kirjutada* -> **Kirjutage!** (¡Escribid! / ¡Escriba!).\n  - *teha* -> **Tehke!** (¡Haced! / ¡Haga! - la *h* de teha se conserva).\n  - *tulla* -> **Tulge!** (¡Venid! / ¡Venga!).\n- **Forma negativa:** Se antepone la partícula invariable **ärge** al verbo en imperativo plural:\n  - **Ärge kirjutage!** (¡No escribáis! / ¡No escriba!).\n  - **Ärge tehke!** (¡No hagáis! / ¡No haga!).\n\n```\nImperativo Singular (Tú):      Salvesta! (Guarda)     /   Ära salvesta! (No guardes)\nImperativo Plural (Ustedes):   Salvestage! (Guarden)  /   Ärge salvestage! (No guarden)\n```\n\n#### Vocabulario nuevo\n- **käskiv kõneviis** (modo imperativo): *käskiv kõneviis* (forma nominativa) (pronunciación: [cæs-kiv ke-ne-viːs])\n- **käsk** (orden / instrucción): *käsk, käsu, käsku* (pronunciación: [cæsk])\n- **salvestama** (guardar / archivar): *salvestama / salvestada* (presente: *salvestan*) (pronunciación: [sal-ves-ta-ma])\n- **käivitama** (ejecutar / arrancar / lanzar): *käivitama / käivitada* (presente: *käivitan*) (pronunciación: [cæi-vi-ta-ma])\n- **sulgema** (cerrar): *sulgema / sulgeda* (presente: *sulgen*) (pronunciación: [sul-ge-ma])\n\n#### Ejemplos\n1. **Salvesta see fail uude kausta kohe pärast muudatusi!** (¡Guarda este archivo en la carpeta nueva inmediatamente después de los cambios!)\n2. **Käivitage süsteemi test uuesti ja vaadake logisid.** (Ejecutad / ejecute la prueba del sistema de nuevo y mirad los registros. *vaadake* = imperativo pl. de *vaatama*).\n3. **Ära kustuta neid andmeid andmebaasist!** (¡No borres estos datos de la base de datos!)\n4. **Ärge sulgege seda veebilehte, andmed laadivad veel.** (¡No cerréis esta página web, los datos aún están cargando!)\n5. **Tule siia minu töölaua juurde ja kontrolli seda viga.** (Ven aquí al lado de mi mesa de trabajo y comprueba este error.)\n6. **Tehkem see projekt valmis enne reede koosolekut!** (¡Hagamos este proyecto [terminémoslo] antes de la reunión del viernes! *Tehkem* = Primera persona plural exhortativa).\n\n#### Diálogo contextualizado\n* **Jaan:** Jüri, käivita (Imperativo sg.) see uus testserver ja kontrolli logisid! (Jüri, ¡ejecuta este servidor de pruebas nuevo y comprueba los registros!)\n* **Jüri:** Kas ma salvestan vanad failid teise serverisse? (¿Guardo los archivos viejos en el otro servidor?)\n* **Jaan:** Jah, kindlasti salvesta. Aga ära kustuta (Imperativo sg. neg.) mitte midagi andmebaasist! (Sí, guarda sin falta. ¡Pero no borres absolutamente nada de la base de datos!)\n* **Jüri:** Selge, ma teen seda kohe. (Entendido, lo haré de inmediato.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "käskiv kõneviis",
+        "traduccion": "modo imperativo",
+        "nota_fonetica": "[käskiv kõneviis]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "käsk",
+        "traduccion": "orden / instrucción",
+        "nota_fonetica": "[käsk]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "salvestama",
+        "traduccion": "guardar / archivar",
+        "nota_fonetica": "[salvestama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "käivitama",
+        "traduccion": "ejecutar / arrancar / lanzar",
+        "nota_fonetica": "[käivitama]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "sulgema",
+        "traduccion": "cerrar",
+        "nota_fonetica": "[sulgema]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Modo imperativo: formación y usos",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "käskiv kõneviis",
+            "käskiv kõneviis",
+            "modo imperativo"
+          ],
+          [
+            "käsk",
+            "käsk",
+            "orden / instrucción"
+          ],
+          [
+            "salvestama",
+            "salvestama / salvestada",
+            "guardar / archivar"
+          ],
+          [
+            "käivitama",
+            "käivitama / käivitada",
+            "ejecutar / arrancar / lanzar"
+          ],
+          [
+            "sulgema",
+            "sulgema / sulgeda",
+            "cerrar"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "käskiv kõneviis",
+      "traduccion": "modo imperativo",
+      "pronunciacion_ipa": "[käskiv kõneviis]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "käskiv kõneviis",
+        "genitivo": "käskiv kõneviis",
+        "partitivo": "käskiv kõneviis"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "käsk",
+      "traduccion": "orden / instrucción",
+      "pronunciacion_ipa": "[käsk]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "käsk",
+        "genitivo": "käsu",
+        "partitivo": "käsku"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "salvestama",
+      "traduccion": "guardar / archivar",
+      "pronunciacion_ipa": "[salvestama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "salvestama / salvestada",
+        "genitivo": "salvestama / salvestada",
+        "partitivo": "salvestama / salvestada"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "käivitama",
+      "traduccion": "ejecutar / arrancar / lanzar",
+      "pronunciacion_ipa": "[käivitama]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "käivitama / käivitada",
+        "genitivo": "käivitama / käivitada",
+        "partitivo": "käivitama / käivitada"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "sulgema",
+      "traduccion": "cerrar",
+      "pronunciacion_ipa": "[sulgema]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "sulgema / sulgeda",
+        "genitivo": "sulgema / sulgeda",
+        "partitivo": "sulgema / sulgeda"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la instrucción correcta que le darías a un colega: \"¡Prueba el software!\"",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Testi tarkvara!* (raíz de presente de testima)"
+      ],
+      "respuesta_correcta": "a",
+      "feedback": "Opción a es correcta. Feedback: *\"¡Excelente! 'Testi' es la raíz de presente pura de testima y sirve para el imperativo singular\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la partícula de imperativo negativo plural (*Ärge*) para completar: \"No cierren el servidor\".",
+      "pregunta": "Frase: `____________ sulgege serverit!`",
+      "respuesta_correcta": "Ärge",
+      "feedback": "Entrada esperada: `Ärge` (o `ärge`). Feedback: *\"¡Perfecto! 'Ärge' acompaña a las formas en -ge/-ke para estructurar la prohibición en plural\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el infinitivo con el comando imperativo afirmativo en plural.",
+      "pregunta": "- `tegema` -> `Tehke!` (¡Hagan!)",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las firmas imperativas en plural\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "käskiv kõneviis [[käskiv kõneviis]]",
+      "käsk [[käsk]]",
+      "salvestama [[salvestama]]",
+      "käivitama [[käivitama]]",
+      "sulgema [[sulgema]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

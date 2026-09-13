@@ -1,0 +1,237 @@
+{
+  "id_leccion": "L021",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Plural en Nominativo y Genitivo",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Plural en Nominativo y Genitivo"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nHasta ahora hemos declinado palabras exclusivamente en su forma singular. Para trabajar con colecciones de objetos en estonio, debemos aprender a declarar y manipular el **plural (mitmus)**. \n\nEn programación, esto equivale a transformar un **objeto simple en un Array o Lista de objetos** (`User` -> `User[]` o `List<User>`).\n\nEl plural de los dos primeros casos gramaticales se rige por las siguientes reglas:\n\n1. **Plural en Nominativo (Sujetos Plurales):**\n   Para formar el sujeto en plural, tomamos el **Genitivo singular** de la palabra (segunda forma) y le añadimos la terminación **`-d`**.\n   - *auto* (Gen. singular) -> *auto* + **`d`** = *autod* (los coches).\n   - *kass* (gato) -> Gen. singular: *kassi* -> *kassi* + **`d`** = *kassid* (los gatos).\n\n2. **Plural en Genitivo (Posesión Plural / Base de Plurales):**\n   El Genitivo plural indica pertenencia de múltiples poseedores y responde a *kelle? / mille?* (de quiénes / de qué cosas). Además, es la **\"clase base\"** para construir los casos locativos en plural. La terminación más común para formarlo es **`-de`** o **`-te`** que se añade a la raíz:\n   - Palabras terminadas en vocal simple: Gen. singular + **`-de`**.\n     - *maja* (casa) -> Gen. singular: *maja* -> Gen. plural: *maja* + **`de`** = *majade* (de las casas).\n   - Palabras con raíces complejas o consonánticas: añaden **`-te`** o sufren cambios vocálicos.\n     - *inimene* (persona) -> Gen. plural: *inimeste* (de las personas).\n\n```\nSingular:  [maja] (Nom)  ->  [maja] (Gen)\nPlural:    [majad] (Nom) ->  [majade] (Gen)\n```\n\nTen muy en cuenta que la alternancia de consonantes fuertes y débiles (gradación) se aplica al pasar a estas raíces de plural, por lo que siempre debes verificar las formas base de la palabra.\n\n#### Vocabulario nuevo\n- **mitmus** (plural): *mitmus, mitmuse, mitmust* (pronunciación: [mit-mus])\n- **ainsus** (singular): *ainsus, ainsuse, ainsust* (pronunciación: [ains-us])\n- **auto** (coche): *auto, auto, autot* (pronunciación: [ɑu-to])\n- **lahendus** (solución): *lahendus, lahenduse, lahendust* (pronunciación: [la-hen-dus])\n- **võti** (llave): *võti, võtme, võtit* (pronunciación: [vet-ti])\n- **fail** (archivo): *fail, faili, faili* (pronunciación: [fɑil])\n\n#### Ejemplos\n1. **Need failid (Nom. pl.) on rikutud.** (Estos archivos están corruptos.)\n2. **Meil on vaja andmebaaside (Gen. pl.) paroole.** (Necesitamos las contraseñas de las bases de datos.)\n3. **Uued lahendused (Nom. pl.) on väga head.** (Las nuevas soluciones son muy buenas.)\n4. **Võtmed on laua peal.** (Las llaves están sobre la mesa.)\n5. **Arendajate (Gen. pl.) sülearvutid on kohal.** (Los portátiles de los desarrolladores están aquí.)\n6. **Selle tarkvara vigade (Gen. pl.) nimekiri on pikk.** (La lista de errores de este software es larga.)\n\n#### Diálogo contextualizado\n* **Jaan:** Kas sa tead nende arvutite (Gen. pl.) paroole? (¿Sabes las contraseñas de estos ordenadores?)\n* **Mari:** Jah, paroolid (Nom. pl.) on kirjas selles tabelis. (Sí, las contraseñas están escritas en esta tabla.)\n* **Jaan:** Kas kõik arvutid on võrgus? (¿Están todos los ordenadores en la red?)\n* **Mari:** Jah, arvutid on ühendatud ja failid laadivad. (Sí, los ordenadores están conectados y los archivos están cargando.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "mitmus",
+        "traduccion": "plural",
+        "nota_fonetica": "[mitmus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "ainsus",
+        "traduccion": "singular",
+        "nota_fonetica": "[ainsus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "auto",
+        "traduccion": "coche",
+        "nota_fonetica": "[auto]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "lahendus",
+        "traduccion": "solución",
+        "nota_fonetica": "[lahendus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "võti",
+        "traduccion": "llave",
+        "nota_fonetica": "[võti]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "fail",
+        "traduccion": "archivo",
+        "nota_fonetica": "[fail]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Plural en Nominativo y Genitivo",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "mitmus",
+            "mitmus",
+            "plural"
+          ],
+          [
+            "ainsus",
+            "ainsus",
+            "singular"
+          ],
+          [
+            "auto",
+            "auto",
+            "coche"
+          ],
+          [
+            "lahendus",
+            "lahendus",
+            "solución"
+          ],
+          [
+            "võti",
+            "võti",
+            "llave"
+          ],
+          [
+            "fail",
+            "fail",
+            "archivo"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "mitmus",
+      "traduccion": "plural",
+      "pronunciacion_ipa": "[mitmus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "mitmus",
+        "genitivo": "mitmuse",
+        "partitivo": "mitmust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "ainsus",
+      "traduccion": "singular",
+      "pronunciacion_ipa": "[ainsus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "ainsus",
+        "genitivo": "ainsuse",
+        "partitivo": "ainsust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "auto",
+      "traduccion": "coche",
+      "pronunciacion_ipa": "[auto]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "auto",
+        "genitivo": "auto",
+        "partitivo": "autot"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "lahendus",
+      "traduccion": "solución",
+      "pronunciacion_ipa": "[lahendus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lahendus",
+        "genitivo": "lahenduse",
+        "partitivo": "lahendust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "võti",
+      "traduccion": "llave",
+      "pronunciacion_ipa": "[võti]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "võti",
+        "genitivo": "võtme",
+        "partitivo": "võtit"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "fail",
+      "traduccion": "archivo",
+      "pronunciacion_ipa": "[fail]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "fail",
+        "genitivo": "faili",
+        "partitivo": "faili"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Convierte el sustantivo singular \"archivo\" (*fail*) al Nominativo plural (*failid*) para que funcione como sujeto.",
+      "pregunta": "Frase: `Uued ____________ (fail) on salvestatud.`",
+      "respuesta_correcta": "failid",
+      "feedback": "Entrada esperada: `failid`. Feedback: *\"¡Correcto! Genitivo 'faili' + '-d' = 'failid' (archivos)\"*."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la traducción correcta para: \"Las contraseñas de las aplicaciones\". (aplicación: *rakendus*, Gen. plural: *rakenduste*).",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Rakenduse paroolid.*"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! 'Rakenduste' es el Genitivo plural de aplicación, y se coloca antes del objeto\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Empareja la forma singular en Genitivo con su respectivo Nominativo plural.",
+      "pregunta": "- Gen. Singular `seadme` (del dispositivo) -> Nom. Plural `seadmed`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al completar las uniones: *\"¡Muy bien! Dominas la relación entre la raíz singular y el sujeto plural\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "mitmus [[mitmus]]",
+      "ainsus [[ainsus]]",
+      "auto [[auto]]",
+      "lahendus [[lahendus]]",
+      "võti [[võti]]",
+      "fail [[fail]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

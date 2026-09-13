@@ -1,0 +1,75 @@
+{
+  "file": "EXAM_MOD_6.json",
+  "id_examen": "EXAM_MOD_6",
+  "nivel": "C1",
+  "modulo": "Gramática Avanzada y Vocabulario",
+  "puntuacion_minima_aprobar": 80,
+  "tiempo_estimado": "15 minutos",
+  "lecciones_incluidas": [
+    "L071",
+    "L072",
+    "L073",
+    "L074",
+    "L075",
+    "L076",
+    "L077",
+    "L078",
+    "L079",
+    "L080",
+    "L081",
+    "L082"
+  ],
+  "preguntas": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la conjunción adversativa correcta:",
+      "pregunta": "Trabajo mucho, PERO no estoy cansado. Que conjunción adversativa se usa en estonio?",
+      "opciones": [
+        "aga",
+        "ja",
+        "sest",
+        "et"
+      ],
+      "respuesta_correcta": "aga",
+      "feedback": "Aga es la conjunción adversativa (pero). Ja = y, sest = porque, et = que."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el sufijo para crear sustantivos verbales:",
+      "pregunta": "El sustantivo de arendama (desarrollar) se forma con: arendam + ________",
+      "respuesta_correcta": "mine",
+      "feedback": "El sufijo -mine crea sustantivos verbales: arendamine = el acto de desarrollar."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige la posposición correcta con Genitivo:",
+      "pregunta": "Detras del servidor. Como se dice con la posposicion correcta?",
+      "opciones": [
+        "serveri taga",
+        "serveris",
+        "serverile",
+        "serverist"
+      ],
+      "respuesta_correcta": "serveri taga",
+      "feedback": "Taga (detrás de) es una posposición que requiere el Genitivo: serveri + taga."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Es correcta esta afirmación sobre las oraciones relativas en estonio?",
+      "pregunta": "En estonio, las oraciones relativas usan kes para personas y mis para cosas.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Correcto. Ej: programmeerija, kes tootab = el programador que trabaja."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el prefijo verbal que indica acción completada hacia afuera:",
+      "pregunta": "El prefijo ________ + lülitama = apagar completamente (välja lülitama)",
+      "respuesta_correcta": "välja",
+      "feedback": "Välja (hacia fuera) cambia el significado del verbo: välja lülitama = apagar."
+    }
+  ]
+}

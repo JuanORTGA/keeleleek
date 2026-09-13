@@ -1,0 +1,244 @@
+{
+  "id_leccion": "L013",
+  "nivel": "B1",
+  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
+  "titulo": "Genitivo: posesión, complemento del nombre",
+  "objetivos": [
+    "Dominar el orden de las palabras en las construcciones posesivas del estonio."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEl caso **Genitivo (Omastav kääne)** responde a las preguntas **kelle?** (¿de quién?) y **mille?** (¿de qué?). Es uno de los pilares más importantes de la gramática estonia.\n\nSi hacemos una analogía con la programación orientada a objetos, el Genitivo funciona exactamente como la **notación de puntos (dot notation)** para acceder a las propiedades de un objeto. \nEn español decimos: *\"El código de Laura\"*.\nEn estonio, el poseedor se coloca **en genitivo y siempre va antes** del objeto poseído (objeto.propiedad):\n* **Laura (poseedor en Genitivo) + kood (objeto)** -> *Laura kood*.\n\n```\nEspañol:      La pantalla   del ordenador\n                 |             |\nEstonio:       Arvuti       ekraan (Genitivo + Nominativo)\n```\n\nLa característica principal del Genitivo singular en estonio es que **siempre termina en vocal** (a, e, i, o, u, õ, ä, ö, ü). No existe una regla única para predecir cuál será la vocal final de una palabra en Genitivo, por lo que es obligatorio aprenderse esta forma de memoria junto con el Nominativo.\n\n*Ejemplos de variación de vocal:*\n- Nominativo: *raamat* (libro) -> Genitivo: *raamatu* (del libro)\n- Nominativo: *kood* (código) -> Genitivo: *koodi* (del código)\n- Nominativo: *keel* (idioma) -> Genitivo: *keele* (del idioma)\n\nAdemás de indicar posesión, el Genitivo singular es la **\"clase base\" (base class)** de la declinación: para formar los casos locativos (como decir \"en la casa\" o \"al ordenador\"), tomamos la forma en Genitivo y le pegamos el sufijo del caso.\n\n#### Vocabulario nuevo\n- **omastav** (genitivo): *omastav, omastava, omastavat* (pronunciación: [o-mas-tav])\n- **omanik** (dueño / propietario): *omanik, omaniku, omanikku* (pronunciación: [o-ma-nik])\n- **kood** (código): *kood, koodi, koodi* (pronunciación: [koːd])\n- **raamat** (libro): *raamat, raamatu, raamatut* (pronunciación: [raː-mat])\n- **telefon** (teléfono): *telefon, telefoni, telefoni* (pronunciación: [te-le-fon])\n- **nimi** (nombre): *nimi, nime, nime* (pronunciación: [ni-mi])\n\n#### Ejemplos\n1. **See on minu sülearvuti.** (Este es mi ordenador portátil. *minu* es el genitivo de *mina*).\n2. **Andmebaasi parool on konfidentsiaalne.** (La contraseña de la base de datos es confidencial.)\n3. **Telefoni ekraan on katki.** (La pantalla del teléfono está rota.)\n4. **See on minu õpetaja raamat.** (Este es el libro de mi profesor.)\n5. **Kassil on omaniku nimi kaelas.** (El gato tiene el nombre del dueño en el cuello.)\n6. **Programmeerija koodi struktuur on puhas.** (La estructura del código del programador es limpia.)\n\n#### Diálogo contextualizado\n* **Martin:** Kas see on sinu auto võti? (¿Es esta la llave de tu coche?)\n* **Laura:** Ei, see on minu venna auto võti. (No, es la llave del coche de mi hermano.)\n* **Martin:** Kus su venna auto on? (¿Dónde está el coche de tu hermano?)\n* **Laura:** Auto on maja ees. (El coche está frente a la casa.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "omastav",
+        "traduccion": "genitivo",
+        "nota_fonetica": "[omastav]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "omanik",
+        "traduccion": "dueño / propietario",
+        "nota_fonetica": "[omanik]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kood",
+        "traduccion": "código",
+        "nota_fonetica": "[kood]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "raamat",
+        "traduccion": "libro",
+        "nota_fonetica": "[raamat]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "telefon",
+        "traduccion": "teléfono",
+        "nota_fonetica": "[telefon]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "nimi",
+        "traduccion": "nombre",
+        "nota_fonetica": "[nimi]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Genitivo: posesión, complemento del nombre",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "omastav",
+            "omastav",
+            "genitivo"
+          ],
+          [
+            "omanik",
+            "omanik",
+            "dueño / propietario"
+          ],
+          [
+            "kood",
+            "kood",
+            "código"
+          ],
+          [
+            "raamat",
+            "raamat",
+            "libro"
+          ],
+          [
+            "telefon",
+            "telefon",
+            "teléfono"
+          ],
+          [
+            "nimi",
+            "nimi",
+            "nombre"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "omastav",
+      "traduccion": "genitivo",
+      "pronunciacion_ipa": "[omastav]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "omastav",
+        "genitivo": "omastava",
+        "partitivo": "omastavat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "omanik",
+      "traduccion": "dueño / propietario",
+      "pronunciacion_ipa": "[omanik]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "omanik",
+        "genitivo": "omaniku",
+        "partitivo": "omanikku"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kood",
+      "traduccion": "código",
+      "pronunciacion_ipa": "[kood]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kood",
+        "genitivo": "koodi",
+        "partitivo": "koodi"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "raamat",
+      "traduccion": "libro",
+      "pronunciacion_ipa": "[raamat]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "raamat",
+        "genitivo": "raamatu",
+        "partitivo": "raamatut"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "telefon",
+      "traduccion": "teléfono",
+      "pronunciacion_ipa": "[telefon]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "telefon",
+        "genitivo": "telefoni",
+        "partitivo": "telefoni"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "nimi",
+      "traduccion": "nombre",
+      "pronunciacion_ipa": "[nimi]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "nimi",
+        "genitivo": "nime",
+        "partitivo": "nime"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Ordena las palabras en estonio para traducir correctamente la frase: *\"La contraseña del usuario\"*.",
+      "pregunta": "Palabras desordenadas: `parool` / `kasutaja` (Genitivo de *kasutaja* es *kasutaja*).",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Orden correcto: `kasutaja parool`. Feedback: *\"¡Correcto! En estonio el poseedor 'kasutaja' va primero\"*."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la forma correcta en Genitivo singular de la palabra *raamat* (libro).",
+      "pregunta": "Opciones: `raamatae`, `raamatu`, `raamatio`, `raamatis`.",
+      "opciones": [
+        "raamatae",
+        "raamatu",
+        "raamatio",
+        "raamatis."
+      ],
+      "respuesta_correcta": "raamatae",
+      "feedback": "Opción correcta: `raamatu`. Feedback: *\"¡Correcto! El genitivo de raamat es raamatu (del libro)\"*."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Empareja la frase en español con su traducción equivalente en estonio.",
+      "pregunta": "- *El teléfono de Martin* -> `Martini telefon`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar todos correctamente: *\"¡Excelente! Dominas la relación de propiedad en genitivo\"*."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "omastav [[omastav]]",
+      "omanik [[omanik]]",
+      "kood [[kood]]",
+      "raamat [[raamat]]",
+      "telefon [[telefon]]",
+      "nimi [[nimi]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

@@ -1,0 +1,214 @@
+{
+  "id_leccion": "L093",
+  "nivel": "C1",
+  "modulo": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
+  "titulo": "Práctica de redacción: especificación de requisitos (SRS)",
+  "objetivos": [
+    "Redactar una Especificación de Requisitos de Software (*Software Requirements Specification - SRS*) formal en estonio.",
+    "Redactar con un estilo corporativo profesional empleando conectores, voz pasiva y cláusulas de relativo de forma fluida."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nRedactar una Especificación de Requisitos de Software (SRS) en estonio exige un estilo formal, estructurado y predominantemente impersonal/pasivo. \n\nEn la ingeniería de software, este proceso de redacción equivale a **escribir archivos de configuración de infraestructura o definir esquemas de interfaces (Infrastructure as Code - IaC / Interface Declaration)**: definimos los contratos, límites, restricciones y directivas técnicas que debe respetar el código ejecutable de la aplicación.\n\nPara estructurar un documento de requisitos en estonio, dividimos el archivo en los siguientes cuatro módulos estándar:\n\n1. **Eesmärk** (Objetivo / Ámbito): Define la meta del software y qué problema resuelve.\n2. **Funktsionaalsed nõuded** (Requisitos funcionales): Acciones y flujos lógicos concretos que realiza el sistema (empleando voz pasiva: *andmed salvestatakse*, *kood testitakse*).\n3. **Mittefunktsionaalsed nõuded** (Requisitos no funcionales): Atributos de calidad de servicio, rendimiento, encriptación y ciberseguridad.\n4. **Piirangud** (Restricciones): Límites tecnológicos del hardware o de la red.\n\n```\n   [ EESMÄRK ] ──► [ FUNKTSIONAALSED NÕUDED ] ──► [ MITTEFUNKTSIONAALSED NÕUDED ] ──► [ PIIRANGUD ]\n   ¡Cada requisito debe estar redactado en un estilo formal e impersonal de nivel C1!\n```\n\n#### Vocabulario nuevo\n- **nõuded** (requisitos / requerimientos): *nõue* (Nom. pl: *nõuded*, Gen. pl: *nõuete*, Part. pl: *nõudeid*) (pronunciación: [nei-det])\n- **funktsionaalne** (funcional): *funktsionaalne, funktsionaalse, funktsionaalset* (pronunciación: [funk-tsi-o-nɑːl-ne])\n- **mittefunktsionaalne** (no funcional): *mittefunktsionaalne, mittefunktsionaalse, mittefunktsionaalset* (pronunciación: [mit-te-funk-tsi-o-nɑːl-ne])\n- **piirang** (restricción / límite): *piirang, piirangu, piirangut* (pronunciación: [piː-rank])\n- **eesmärk** (objetivo / meta): *eesmärk, eesmärgi, eesmärki* (pronunciación: [eːs-mærk])\n\n#### Ejemplos\n1. **Selle tarkvara peamine eesmärk on andmete kiire ja turvaline edastamine.** (El objetivo principal de este software es la transmisión rápida y segura de datos. *eesmärk* = Sujeto).\n2. **Funktsionaalsed nõuded kirjeldavad üksikasjalikult süsteemi käitumist.** (Los requisitos funcionales describen detalladamente el comportamiento del sistema. *nõuded* = Sujeto pl.).\n3. **Mittefunktsionaalsed nõuded määravad kindlaks andmebaasi turvalisuse taseme.** (Los requisitos no funcionales determinan el nivel de seguridad de la base de datos.)\n4. **Me peame täielikult järgima kõiki tarkvara arenduse piiranguid.** (Tenemos que seguir por completo todas las restricciones del desarrollo de software. *piiranguid* = Partitivo plural).\n5. **Uued tehnilised nõuded on juba salvestatud ühises projektifailis.** (Los requisitos técnicos nuevos ya están guardados en el archivo del proyecto común.)\n6. **Kuidas sa kavatsed neid nõudeid meie uuele kliendile esitleda?** (¿Cómo tienes pensado presentar estos requisitos a nuestro nuevo cliente? *nõudeid* = Partitivo plural).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas uue pilveprojekti funktsionaalsed nõuded (requisitos funcionales) on valmis? (Laura, are the functional requirements for the new cloud project ready?)\n* **Laura:** Jah, ma kirjutasin nõuded (requisitos) ja lisasin ka uue süsteemi peamise eesmärgi (objetivo). (Yes, I wrote the requirements and also added the main objective of the new system.)\n* **Martin:** Kas meil on ka mittefunktsionaalsed nõuded (requisitos no funcionales) kirjas? (Do we also have the non-functional requirements recorded?)\n* **Laura:** Jah, andmete krüpteerimine ja võrgu piirangud (restricciones) on seal dokumenteeritud. (Yes, data encryption and network limitations are documented there.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "nõuded",
+        "traduccion": "requisitos / requerimientos",
+        "nota_fonetica": "[nõuded]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "funktsionaalne",
+        "traduccion": "funcional",
+        "nota_fonetica": "[funktsionaalne]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "mittefunktsionaalne",
+        "traduccion": "no funcional",
+        "nota_fonetica": "[mittefunktsionaalne]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "piirang",
+        "traduccion": "restricción / límite",
+        "nota_fonetica": "[piirang]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "eesmärk",
+        "traduccion": "objetivo / meta",
+        "nota_fonetica": "[eesmärk]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Práctica de redacción: especificación de requisitos (SRS)",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "nõuded",
+            "nõue",
+            "requisitos / requerimientos"
+          ],
+          [
+            "funktsionaalne",
+            "funktsionaalne",
+            "funcional"
+          ],
+          [
+            "mittefunktsionaalne",
+            "mittefunktsionaalne",
+            "no funcional"
+          ],
+          [
+            "piirang",
+            "piirang",
+            "restricción / límite"
+          ],
+          [
+            "eesmärk",
+            "eesmärk",
+            "objetivo / meta"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "nõuded",
+      "traduccion": "requisitos / requerimientos",
+      "pronunciacion_ipa": "[nõuded]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "nõue",
+        "genitivo": "nõue",
+        "partitivo": "nõue"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "funktsionaalne",
+      "traduccion": "funcional",
+      "pronunciacion_ipa": "[funktsionaalne]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "funktsionaalne",
+        "genitivo": "funktsionaalse",
+        "partitivo": "funktsionaalset"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "mittefunktsionaalne",
+      "traduccion": "no funcional",
+      "pronunciacion_ipa": "[mittefunktsionaalne]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "mittefunktsionaalne",
+        "genitivo": "mittefunktsionaalse",
+        "partitivo": "mittefunktsionaalset"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "piirang",
+      "traduccion": "restricción / límite",
+      "pronunciacion_ipa": "[piirang]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "piirang",
+        "genitivo": "piirangu",
+        "partitivo": "piirangut"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "eesmärk",
+      "traduccion": "objetivo / meta",
+      "pronunciacion_ipa": "[eesmärk]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "eesmärk",
+        "genitivo": "eesmärgi",
+        "partitivo": "eesmärki"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el término correcto para \"requisitos funcionales\" en Nominativo plural.",
+      "pregunta": "Frase: `____________ nõuded on valmis.` Opciones: `Funktsionaalne`, `Funktsionaalsed`, `Funktsionaalset`.",
+      "opciones": [
+        "Funktsionaalne",
+        "Funktsionaalsed",
+        "Funktsionaalset."
+      ],
+      "respuesta_correcta": "Funktsionaalsed",
+      "feedback": "Opción `Funktsionaalsed` es correcta. Feedback: *\"¡Excelente! El adjetivo plural 'Funktsionaalsed' concuerda correctamente con 'nõuded'\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el término \"objetivo / meta\" en Nominativo (*eesmärk*) para completar la frase.",
+      "pregunta": "Frase: `Tarkvara peamine ____________ on andmete turvalisus.`",
+      "respuesta_correcta": "eesmärk",
+      "feedback": "Entrada esperada: `eesmärk`. Feedback: *\"¡Correcto! 'eesmärk' (objetivo) funciona como el sujeto de la oración\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Conecta el bloque de la especificación técnica con su objetivo de análisis en el diseño del software.",
+      "pregunta": "- `Eesmärk` -> `Definir el propósito global del desarrollo`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas la estructura y semántica de los documentos de requisitos en estonio C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "nõuded [[nõuded]]",
+      "funktsionaalne [[funktsionaalne]]",
+      "mittefunktsionaalne [[mittefunktsionaalne]]",
+      "piirang [[piirang]]",
+      "eesmärk [[eesmärk]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

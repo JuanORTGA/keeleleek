@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L080",
+  "nivel": "C1",
+  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
+  "titulo": "Repaso de palabras avanzadas",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Repaso de palabras avanzadas"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEn la ingeniería de sistemas, antes de realizar el despliegue de una versión de producción estable (Stable Release), ejecutamos un **análisis estático y pruebas de integración globales (Static Analysis & Integration Testing)** para certificar que todas las variables, APIs y dependencias de tipos de datos funcionen en perfecta consistencia y sin conflictos de compatibilidad.\n\nEsta lección de repaso funciona como ese analizador y depurador final del bloque léxico de nivel avanzado.\n\nHagamos una auditoría rápida de las reglas sintácticas clave que debes verificar en tu código:\n\n1. **Régimen de Posposiciones:**\n   Las posposiciones espaciales (*taga*, *ees*, *all*, *peal*) exigen siempre que el sustantivo precedente vaya en caso **Genitivo** (ej. *laua taga*, *arvuti peal*).\n2. **Régimen de Cantidades:**\n   - La palabra **mitu** (varios) exige obligatoriamente **Partitivo singular** (ej. *mitu serverit*).\n   - Las palabras **palju** (mucho) y **hulk** (gran cantidad) se acompañan de **Partitivo singular** para no contables y **Partitivo plural** para contables (ej. *palju andmeid*).\n3. **Puntuación de Conjunciones y Relativos:**\n   - Las conjunciones subordinantes **, et** (que) y **, sest** (porque) llevan **siempre** coma antes.\n   - Las cláusulas de relativo con **kes** y **mis** deben aislarse estrictamente mediante comas.\n4. **Colocación de Partículas Verbales:**\n   En oraciones afirmativas en presente o pasado, la partícula direccional (*sisse*, *välja*, *ära*, *üle*) se desplaza al **final de la oración** (ej. *Ma logisin süsteemi sisse*).\n\n#### Vocabulario nuevo\n- **kordamine** (repaso / repetición): *kordamine, kordamise, kordamist* (pronunciación: [kor-da-mi-ne])\n- **sidesõnad** (conjunciones): *sidesõna* (Nom. pl: *sidesõnad*) (pronunciación: [side-se-nat])\n- **kaassõnad** (posposiciones / preposiciones): *kaassõna* (Nom. pl: *kaassõnad*) (pronunciación: [kɑːs-se-nat])\n- **ühendverbid** (verbos compuestos): *ühendverb* (Nom. pl: *ühendverbid*) (pronunciación: [y-hent-ver-pit])\n- **tuletised** (derivados): *tuletis* (Nom. pl: *tuletised*) (pronunciación: [tu-le-ti-set])\n\n#### Ejemplos\n1. **Täna me alustame selle mooduli sõnavara süsteemset kordamist.** (Hoy empezamos el repaso sistemático del vocabulario de este módulo.)\n2. **Palun kontrolli selle lause sidesõnu ja komasid uuesti.** (Por favor, comprueba las conjunciones y las comas de esta frase de nuevo.)\n3. **Selles keerulises tekstis on palju uusi kaassõnu.** (En este texto complejo hay muchas posposiciones nuevas. *kaassõnu* = Partitivo plural).\n4. **Ühendverbid muudavad täielikult tavaliste verbide tähendust.** (Los verbos compuestos cambian por completo el significado de los verbos normales.)\n5. **Me analüüsime koosolekul erinevaid keelelisi tuletisi.** (Analizamos en la reunión los diferentes derivados lingüísticos.)\n6. **Kas sa oled valmis selle mooduli suureks eksamiks?** (¿Estás listo para el gran examen de este módulo? *suureks* = Esivo de cambio).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas me teeme täna uue mooduli kordamist (repaso)? (Laura, ¿hacemos hoy el repaso del nuevo módulo?)\n* **Laura:** Jah, me kontrollime kõiki sidesõnu, kaassõnu ja uusi idioome harjutuste abil. (Sí, comprobamos todas las conjunciones, posposiciones e idioms nuevos con la ayuda de ejercicios.)\n* **Martin:** Minu jaoks on ühendverbid ja nende asukoht lauses kõige raskem osa. (Para mí los verbos compuestos y su ubicación en la frase son la parte más difícil.)\n* **Laura:** Harjutame neid koos logifailide abil, see teeb reeglid selgeks. (Practiquémoslos juntos con la ayuda de archivos de registro, eso aclarará las reglas.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "kordamine",
+        "traduccion": "repaso / repetición",
+        "nota_fonetica": "[kordamine]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "sidesõnad",
+        "traduccion": "conjunciones",
+        "nota_fonetica": "[sidesõnad]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "kaassõnad",
+        "traduccion": "posposiciones / preposiciones",
+        "nota_fonetica": "[kaassõnad]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "ühendverbid",
+        "traduccion": "verbos compuestos",
+        "nota_fonetica": "[ühendverbid]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tuletised",
+        "traduccion": "derivados",
+        "nota_fonetica": "[tuletised]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Repaso de palabras avanzadas",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "kordamine",
+            "kordamine",
+            "repaso / repetición"
+          ],
+          [
+            "sidesõnad",
+            "sidesõna",
+            "conjunciones"
+          ],
+          [
+            "kaassõnad",
+            "kaassõna",
+            "posposiciones / preposiciones"
+          ],
+          [
+            "ühendverbid",
+            "ühendverb",
+            "verbos compuestos"
+          ],
+          [
+            "tuletised",
+            "tuletis",
+            "derivados"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "kordamine",
+      "traduccion": "repaso / repetición",
+      "pronunciacion_ipa": "[kordamine]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kordamine",
+        "genitivo": "kordamise",
+        "partitivo": "kordamist"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "sidesõnad",
+      "traduccion": "conjunciones",
+      "pronunciacion_ipa": "[sidesõnad]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "sidesõna",
+        "genitivo": "sidesõna",
+        "partitivo": "sidesõna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "kaassõnad",
+      "traduccion": "posposiciones / preposiciones",
+      "pronunciacion_ipa": "[kaassõnad]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "kaassõna",
+        "genitivo": "kaassõna",
+        "partitivo": "kaassõna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "ühendverbid",
+      "traduccion": "verbos compuestos",
+      "pronunciacion_ipa": "[ühendverbid]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "ühendverb",
+        "genitivo": "ühendverb",
+        "partitivo": "ühendverb"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tuletised",
+      "traduccion": "derivados",
+      "pronunciacion_ipa": "[tuletised]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tuletis",
+        "genitivo": "tuletis",
+        "partitivo": "tuletis"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona la opción que contenga el régimen de casos e interconexión correcta para: \"Detrás de estos servidores\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *nende serverite taga* (Genitivo pl. + posposición)"
+      ],
+      "respuesta_correcta": "a",
+      "feedback": "Opción a es correcta. Feedback: *\"¡Excelente linter! La posposición 'taga' exige obligatoriamente Genitivo plural ('nende serverite')\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el posesivo \"tuyo\" (*sinu*) para completar la frase: \"Detrás de tu monitor\". (monitor: *kuvari* - Gen.).",
+      "pregunta": "Frase: `Sinu kuvari ____________ (taga).` Let's write the target: `____________ kuvari taga.`",
+      "respuesta_correcta": "Sinu",
+      "feedback": "Entrada esperada: `Sinu` (o `sinu`). Feedback: *\"¡Correcto! Los pronombres posesivos se colocan fijos en Genitivo ('sinu') ante las posposiciones\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une la estructura en estonio con la regla sintáctica que audita.",
+      "pregunta": "- `mitu veateadet` -> `Régimen de mitu (Partitivo Singular)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado con éxito la auditoría estática de firmas C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "kordamine [[kordamine]]",
+      "sidesõnad [[sidesõnad]]",
+      "kaassõnad [[kaassõnad]]",
+      "ühendverbid [[ühendverbid]]",
+      "tuletised [[tuletised]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

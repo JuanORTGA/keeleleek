@@ -1,0 +1,211 @@
+{
+  "id_leccion": "L064",
+  "nivel": "B2",
+  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
+  "titulo": "Participio activo presente: -v (huvitav)",
+  "objetivos": [
+    "Dominar los conceptos avanzados de la lección: Participio activo presente: -v (huvitav)"
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nEl participio activo presente (**v-kesksõna**) describe un estado, cualidad o atributo dinámico que realiza de manera activa la acción del verbo. Equivale en español a los adjetivos terminados en *-nte* (como *interesante*, *procedente*) o a las perífrasis con *\"que...\"* (*\"que trabaja\"*, *\"que funciona\"*).\n\nEn programación, se asemeja a una **escucha de eventos activa o un hilo en ejecución (Event Listener / Active Thread)**: describe un componente del sistema que está actualmente activo, operando y escuchando peticiones en tiempo real.\n\nPara formar el participio activo presente, localizamos la raíz de presente del verbo (la primera persona singular sin la `-n` final) y le añadimos el sufijo **`-v`**:\n\n- *huvitama* (interesar) -> raíz: *huvita-* -> **huvitav** (interesante / que interesa).\n- *töötama* (trabajar / funcionar) -> raíz: *tööta-* -> **tötav**? No, **töötav** (que funciona / operativo / activo).\n- *tulema* (venir) -> raíz: *tule-* -> **tulev** (que viene / futuro / venidero).\n\n**Declinación del Participio Activo Presente:**\nAl funcionar sintácticamente como adjetivos calificativos, los participios en `-v` **concuerdan plenamente** en caso y número con el sustantivo al que califican:\n\n- Nominativo: *töötav server* (servidor operativo).\n- Inesivo: *töötava-s serveris* = **töötavas serveris** (en el servidor operativo).\n- Comitativo: *töötava serveriga* (con el servidor operativo - *¡Excepción de adjetivo en Genitivo!*).\n\n```\nDeclinación:   [ töötav ] (Nominativo)  ──►  [ töötavas ] (Inesivo)\nEjemplo:       \"Ma töötan töötavas kontoris\" (Trabajo en una oficina activa/operativa)\n```\n\n#### Vocabulario nuevo\n- **v-kesksõna** (participio activo presente): *v-kesksõna* (forma nominativa) (pronunciación: [veː-kesk-se-na])\n- **huvitav** (interesante / que interesa): *huvitav, huvitava, huvitavat* (pronunciación: [hu-vi-tav])\n- **töötav** (operativo / que trabaja): *töötav, töötava, töötavat* (pronunciación: [teː-tav])\n- **tulev** (venidero / próximo / que viene): *tulev, tuleva, tulevat* (pronunciación: [tu-lev])\n- **arenev** (en desarrollo / evolutivo): *arenev, areneva, arenevat* (pronunciación: [a-re-nev])\n\n#### Ejemplos\n1. **Me vajame uuele projektile töötavat lahendust.** (Necesitamos una solución operativa para el nuevo proyecto. *töötavat* = Partitivo).\n2. **See on väga huvitav programmeerimiskeel.** (Este es un lenguaje de programación muy interesante.)\n3. **Tuleval nädalal alustame me uue tarkvara testidega.** (La próxima semana comenzaremos con las pruebas del software nuevo. *tuleval* = Adesivo de *tulev*).\n4. **Meie tiim töötab kiiresti arenevas ettevõttes.** (Nuestro equipo trabaja en una empresa en rápido desarrollo. *arenevas* = Inesivo).\n5. **Kas sa näed ekraanil vilkuvat hoiatustuld?** (¿Ves una luz de advertencia parpadeante en la pantalla? *vilkuvat* = Partitivo de *vilkuv*).\n6. **Ta kirjeldas meile hästi töötavat andmeedastuse süsteemi.** (Él nos describió un sistema de transmisión de datos que funciona bien. *töötavat* = Partitivo).\n\n#### Diálogo contextualizado\n* **Martin:** Kas meil on juba töötav (operativo) kood valmis? (¿Tenemos ya listo el código operativo?)\n* **Laura:** Jah, meil on töötav funktsioon olemas. See on väga huvitav (interesante) lahendus. (Sí, tenemos la función operativa disponible. Es una solución muy interesante.)\n* **Martin:** Suurepärane! Tuleval (que viene) esmaspäeval esitleme seda meie kliendile. (¡Excelente! El próximo lunes se la presentaremos a nuestro cliente.)\n* **Laura:** Loodame, et see meeldib talle ja töötab ilma vigadeta. (Esperamos que le guste y funcione sin errores.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "v-kesksõna",
+        "traduccion": "participio activo presente",
+        "nota_fonetica": "[v-kesksõna]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "huvitav",
+        "traduccion": "interesante / que interesa",
+        "nota_fonetica": "[huvitav]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "töötav",
+        "traduccion": "operativo / que trabaja",
+        "nota_fonetica": "[töötav]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tulev",
+        "traduccion": "venidero / próximo / que viene",
+        "nota_fonetica": "[tulev]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "arenev",
+        "traduccion": "en desarrollo / evolutivo",
+        "nota_fonetica": "[arenev]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Participio activo presente: -v (huvitav)",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "v-kesksõna",
+            "v-kesksõna",
+            "participio activo presente"
+          ],
+          [
+            "huvitav",
+            "huvitav",
+            "interesante / que interesa"
+          ],
+          [
+            "töötav",
+            "töötav",
+            "operativo / que trabaja"
+          ],
+          [
+            "tulev",
+            "tulev",
+            "venidero / próximo / que viene"
+          ],
+          [
+            "arenev",
+            "arenev",
+            "en desarrollo / evolutivo"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "v-kesksõna",
+      "traduccion": "participio activo presente",
+      "pronunciacion_ipa": "[v-kesksõna]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "v-kesksõna",
+        "genitivo": "v-kesksõna",
+        "partitivo": "v-kesksõna"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "huvitav",
+      "traduccion": "interesante / que interesa",
+      "pronunciacion_ipa": "[huvitav]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "huvitav",
+        "genitivo": "huvitava",
+        "partitivo": "huvitavat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "töötav",
+      "traduccion": "operativo / que trabaja",
+      "pronunciacion_ipa": "[töötav]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "töötav",
+        "genitivo": "töötava",
+        "partitivo": "töötavat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tulev",
+      "traduccion": "venidero / próximo / que viene",
+      "pronunciacion_ipa": "[tulev]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tulev",
+        "genitivo": "tuleva",
+        "partitivo": "tulevat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "arenev",
+      "traduccion": "en desarrollo / evolutivo",
+      "pronunciacion_ipa": "[arenev]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "arenev",
+        "genitivo": "areneva",
+        "partitivo": "arenevat"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el participio activo presente correcto para: \"El código que funciona\".",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *kood töötab* (hecho en presente)"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! El sufijo -v añadido a la raíz 'tööta-' crea el participio activo 'töötav' (que funciona)\"*."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe el participio \"tulema\" declinado en Adesivo (*tuleval*) para expresar \"la próxima semana\".",
+      "pregunta": "Frase: `____________ nädalal algab esitlus.`",
+      "respuesta_correcta": "tuleval",
+      "feedback": "Entrada esperada: `tuleval`. Feedback: *\"¡Correcto! 'tuleval nädalal' (literalmente: en la semana que viene) es la fórmula estándar en estonio\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une el participio declinado con el caso gramatical concordado en singular.",
+      "pregunta": "- `töötavas` -> `Inesivo (Ubicación estática)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas la declinación adjetival del participio activo presente\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "v-kesksõna [[v-kesksõna]]",
+      "huvitav [[huvitav]]",
+      "töötav [[töötav]]",
+      "tulev [[tulev]]",
+      "arenev [[arenev]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}

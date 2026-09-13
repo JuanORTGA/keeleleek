@@ -1,0 +1,183 @@
+{
+  "id_leccion": "L002",
+  "nivel": "INTRO",
+  "modulo": "Fundamentos Esenciales",
+  "titulo": "Más pronunciación y el acento",
+  "objetivos": [
+    "Estudiar los fundamentos de la clase: Más pronunciación y el acento.",
+    "Aprender el vocabulario y términos específicos relacionados.",
+    "Completar la práctica escrita para el cuaderno y las pruebas interactivas."
+  ],
+  "explicacion": {
+    "texto": "# Clase L002: Más Pronunciación, Palatalización y Acento Tónico\n\nEn esta lección profundizaremos en las particularidades fonéticas del estonio que suelen ser difíciles para hispanohablantes.\n\n## 1. El Acento Tónico\nEn estonio, la regla del acento es extremadamente regular: **la primera sílaba de la palabra siempre lleva el acento principal (tónica).**\n* *Tallinn* [Tál-linn]\n* *arvuti* [Ár-vu-ti]\n* *tarkvaraprogramm* [Tárk-va-ra-pro-gramm]\n\n## 2. La Palatalización (Palatalisatsioon)\nConsiste en suavizar las consonantes d, t, l, n, s al pronunciarlas pegando el dorso de la lengua al paladar duro.\n* *palk* (tronco - no palatalizado) vs *palk* (salario - palatalizado).\n\n---\n\n### Ejercicios para el Cuaderno\n1. Transcribe estas palabras y marque en mayúsculas la sílaba tónica: *raamat, õpetaja, sülearvuti*.\n2. Escribe una nota explicando con tus palabras qué es la palatalización en estonio.\n3. Pronuncia y copia en tu cuaderno las palabras: *kann* (juguete) y *kann* (jarra).\n",
+    "ejemplos": [
+      {
+        "estonio": "Atsent ja rõhk on esimesel silbil.",
+        "traduccion": "El acento está en la primera sílaba.",
+        "nota_fonetica": "[rɤhk]",
+        "contexto": "Práctica académica y profesional en Tallin",
+        "porque_cambia": "Uso del caso gramatical o conjugación de 'rõhk'"
+      },
+      {
+        "estonio": "Sõnas on kaks silpi.",
+        "traduccion": "Hay dos sílabas en la palabra.",
+        "nota_fonetica": "[silp]",
+        "contexto": "Práctica académica y profesional en Tallin",
+        "porque_cambia": "Uso del caso gramatical o conjugación de 'silp'"
+      },
+      {
+        "estonio": "Eesti keeles on palatalisatsioon ehk pehmendus.",
+        "traduccion": "El estonio tiene palatalización o suavizado.",
+        "nota_fonetica": "[pehmedus]",
+        "contexto": "Práctica académica y profesional en Tallin",
+        "porque_cambia": "Uso del caso gramatical o conjugación de 'pehmendus'"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Muestrario de Casos: 'rõhk'",
+        "encabezados": [
+          "Caso",
+          "Singular",
+          "Significado"
+        ],
+        "filas": [
+          [
+            "Nominativo (Nimetav)",
+            "rõhk",
+            "acento / presión"
+          ],
+          [
+            "Genitivo (Omastav)",
+            "rõhu",
+            "de acento / presión"
+          ],
+          [
+            "Partitivo (Osastav)",
+            "rõhku",
+            "a/con/de acento / presión"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el lenguaje técnico e informático convive de forma cotidiana debido a la completa digitalización de la administración pública y su fuerte ecosistema de startups tecnológicas."
+  },
+  "vocabulario": [
+    {
+      "palabra": "rõhk",
+      "traduccion": "acento / presión",
+      "pronunciacion_ipa": "[rɤhk]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "rõhk",
+        "genitivo": "rõhu",
+        "partitivo": "rõhku"
+      },
+      "frase_ejemplo": "Atsent ja rõhk on esimesel silbil.",
+      "traduccion_ejemplo": "El acento está en la primera sílaba."
+    },
+    {
+      "palabra": "silp",
+      "traduccion": "sílaba",
+      "pronunciacion_ipa": "[silp]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "silp",
+        "genitivo": "silbi",
+        "partitivo": "silpi"
+      },
+      "frase_ejemplo": "Sõnas on kaks silpi.",
+      "traduccion_ejemplo": "Hay dos sílabas en la palabra."
+    },
+    {
+      "palabra": "pehmendus",
+      "traduccion": "palatalización / suavizado",
+      "pronunciacion_ipa": "[pehmedus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "pehmendus",
+        "genitivo": "pehmenduse",
+        "partitivo": "pehmendust"
+      },
+      "frase_ejemplo": "Eesti keeles on palatalisatsioon ehk pehmendus.",
+      "traduccion_ejemplo": "El estonio tiene palatalización o suavizado."
+    },
+    {
+      "palabra": "hääldama",
+      "traduccion": "pronunciar",
+      "pronunciacion_ipa": "[hæːldɑmɑ]",
+      "tipo": "verbo",
+      "casos_relevantes": {
+        "nominativo": "hääldada",
+        "genitivo": "hääldan",
+        "partitivo": "hääldab"
+      },
+      "frase_ejemplo": "Kuidas sa seda hääldad?",
+      "traduccion_ejemplo": "¿Cómo pronuncias eso?"
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación práctica sobre Más pronunciación y el acento",
+      "contexto": "Dos profesionales hablan en su oficina en Tallin",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas see kood töötab?",
+          "traduccion": "¡Hola! ¿Cómo funciona este código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "See töötab hästi. Kontrollime koos.",
+          "traduccion": "Funciona bien. Revisemos juntos.",
+          "tiempo": "presente"
+        }
+      ],
+      "notes_gramaticales": "El verbo 'töötama' (trabajar/funcionar) se conjuga en tercera persona singular como 'töötab'."
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Elige la traducción correcta para la palabra de esta lección: 'rõhk'",
+      "pregunta": "¿Cuál es el significado de 'rõhk'?",
+      "opciones": [
+        "acento / presión",
+        "computadora",
+        "perro",
+        "libro"
+      ],
+      "respuesta_correcta": "acento / presión",
+      "feedback": "¡Excelente! 'rõhk' significa 'acento / presión'."
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la palabra 'rõhk' en el espacio en blanco.",
+      "pregunta": "En estonio se escribe: ________ (rõhk).",
+      "respuesta_correcta": "rõhk",
+      "feedback": "¡Muy bien escrito! La palabra es 'rõhk'."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Responde si la afirmación es correcta.",
+      "pregunta": "¿La traducción de 'rõhk' es 'acento / presión'?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "feedback": "¡Correcto! 'rõhk' se traduce exactamente como 'acento / presión'."
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "Recuerda que en estonio la primera sílaba siempre lleva el acento tónico principal y la duración de las letras cambia el significado de la palabra.",
+    "examples_audio": [
+      "rõhk [[rɤhk]]",
+      "silp [[silp]]",
+      "pehmendus [[pehmedus]]",
+      "hääldama [[hæːldɑmɑ]]"
+    ]
+  },
+  "referencias": "EIS / Keeleleek Educational Guide for IT Professionals"
+}

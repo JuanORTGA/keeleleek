@@ -1,0 +1,212 @@
+{
+  "id_leccion": "L102",
+  "nivel": "C1",
+  "modulo": "Módulo 10 – Cultura, Modismos y Expresión Avanzada",
+  "titulo": "Fórmulas de cortesía avanzadas en la correspondencia por correo",
+  "objetivos": [
+    "Redactar correos electrónicos profesionales y comerciales en estonio formal utilizando fórmulas de cortesía avanzadas.",
+    "Dominar los saludos de apertura, las fórmulas de transición, las peticiones indirectas y los cierres epistolares estándar."
+  ],
+  "explicacion": {
+    "texto": "#### Explicación teórica\nLa correspondencia comercial en Estonia destaca por ser sobria, directa al grano y sumamente educada. Conocer y aplicar las expresiones epistolares estándar es de vital importancia para proyectar profesionalismo y ganarse la confianza en tus interacciones con socios y clientes locales.\n\nEn el desarrollo de software, la correspondencia por correo equivale a **enviar llamadas a funciones de red remotas con firmas seguras (Secure RPC / Parameterized API Request)**: cada sección del mensaje (cabecera, cuerpo, pie) debe respetar estrictamente el formato estructurado para que el servidor del destinatario valide y acepte la petición.\n\nAnalizaremos la estructura y fórmulas de un correo profesional en estonio:\n\n**1. Saludos de Apertura (Cabecera):**\n- **Lugupeetud [Nombre / Cargo],** (Estimado/a... / Respetable... - fórmula formal estándar de negocios).\n- **Tere, [Nombre],** (Hola, [Nombre] - formal habitual en entornos de TI y startups).\n\n**2. Cuerpo, Transición y Petición:**\n- **Kirjutan teile seoses...** (Le escribo en relación con... / seoses exige **Comitativo** `-ga`).\n- **Oleksin väga tänulik, kui saaksite...** (Le estaría muy agradecido si pudiera... / Petición cortese en Condicional).\n- **Palun saatke meile vajalikud failid esimesel võimalusel.** (Por favor, envíenos los archivos necesarios a la mayor brevedad).\n\n**3. Cierre del Correo:**\n- **Lugupidamisega,** (Atentamente, / Con respeto, - fórmula formal por excelencia).\n- **Parimate soovidega,** (Con los mejores deseos, / Saludos cordiales, - menos formal pero muy educada).\n\n```\n   [ LUGUPEETUD ... ] ──► [ Kirjutan teile seoses... ] ──► [ LUGUPIDAMISEGA ]\n      (Cabecera)                 (Cuerpo y Petición)              (Cierre de sesión)\n```\n\n#### Vocabulario nuevo\n- **lugupeetud** (estimado / respetable): *lugupeetud* (pronunciación: [lu-gu-peː-tud])\n- **lugupidamisega** (atentamente / con respeto): *lugupidamisega* (pronunciación: [lu-gu-pi-da-mi-se-ga])\n- **seoses** (en relación con / con motivo de - con comitativo): *seoses* (pronunciación: [se-o-ses])\n- **vastus** (respuesta): *vastus, vastuse, vastust* (pronunciación: [vas-tus])\n- **tänulik** (agradecido): *tänulik, tänuliku, tänulikku* (pronunciación: [tæ-nu-lik])\n\n#### Ejemplos\n1. **Lugupeetud andmebaasi administraator ja arendusmeeskond.** (Estimado administrador de la base de datos y equipo de desarrollo.)\n2. **Kirjutan teile seoses uue pilvesüsteemi eduka käivitamisega.** (Le escribo en relación con la puesta en marcha exitosa del nuevo sistema en la nube. *käivitamisega* = Comitativo).\n3. **Oleksin väga tänulik teie kiire vastuse ja abi eest.** (Le estaría muy agradecido por su rápida respuesta y ayuda. *eest* = Posposición con Genitivo).\n4. **Lugupidamisega, Tallinna küberturvalisuse spetsialist.** (Atentamente, el especialista en ciberseguridad de Tallin.)\n5. **Palun saatke meile uued logifailid esimesel võimalusel.** (Por favor, envíenos los nuevos archivos de registro a la mayor brevedad. *võimalusel* = Adesivo).\n6. **Me oleme väga tänulikud selle meeldiva koostöö eest.** (Estamos muy agradecidos por esta agradable cooperación.)\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas sa kirjutasid juba uue e-kirja meie kliendile? (Laura, did you already write the new email to our client?)\n* **Laura:** Jah, ma alustasin tervitusega \"Lugupeetud (Estimado) härra Tamm\" ja kirjutasin seoses (en relación con) serveri uuendusega. (Yes, I started with the greeting 'Dear Mr. Tamm' and wrote in connection with the server update.)\n* **Martin:** Kuidas sa selle ametliku kirja lõpetasid? (How did you finish this official email?)\n* **Laura:** Kirjutasin lõppu \"Lugupidamisega (Atentamente), Laura Kallas\" ja saatsin failid manusesse. (I wrote 'Sincerely, Laura Kallas' at the end and sent the files as an attachment.)\n\n---",
+    "ejemplos": [
+      {
+        "estonio": "lugupeetud",
+        "traduccion": "estimado / respetable",
+        "nota_fonetica": "[lugupeetud]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "lugupidamisega",
+        "traduccion": "atentamente / con respeto",
+        "nota_fonetica": "[lugupidamisega]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "seoses",
+        "traduccion": "en relación con / con motivo de - con comitativo",
+        "nota_fonetica": "[seoses]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "vastus",
+        "traduccion": "respuesta",
+        "nota_fonetica": "[vastus]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      },
+      {
+        "estonio": "tänulik",
+        "traduccion": "agradecido",
+        "nota_fonetica": "[tänulik]",
+        "contexto": "Entorno profesional y técnico en Estonia",
+        "porque_cambia": "Declinación según el caso"
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de: Fórmulas de cortesía avanzadas en la correspondencia por correo",
+        "encabezados": [
+          "Concepto",
+          "Estonio",
+          "Español"
+        ],
+        "filas": [
+          [
+            "lugupeetud",
+            "lugupeetud",
+            "estimado / respetable"
+          ],
+          [
+            "lugupidamisega",
+            "lugupidamisega",
+            "atentamente / con respeto"
+          ],
+          [
+            "seoses",
+            "seoses",
+            "en relación con / con motivo de - con comitativo"
+          ],
+          [
+            "vastus",
+            "vastus",
+            "respuesta"
+          ],
+          [
+            "tänulik",
+            "tänulik",
+            "agradecido"
+          ]
+        ]
+      }
+    ],
+    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+  },
+  "vocabulario": [
+    {
+      "palabra": "lugupeetud",
+      "traduccion": "estimado / respetable",
+      "pronunciacion_ipa": "[lugupeetud]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lugupeetud",
+        "genitivo": "lugupeetud",
+        "partitivo": "lugupeetud"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "lugupidamisega",
+      "traduccion": "atentamente / con respeto",
+      "pronunciacion_ipa": "[lugupidamisega]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "lugupidamisega",
+        "genitivo": "lugupidamisega",
+        "partitivo": "lugupidamisega"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "seoses",
+      "traduccion": "en relación con / con motivo de - con comitativo",
+      "pronunciacion_ipa": "[seoses]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "seoses",
+        "genitivo": "seoses",
+        "partitivo": "seoses"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "vastus",
+      "traduccion": "respuesta",
+      "pronunciacion_ipa": "[vastus]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "vastus",
+        "genitivo": "vastuse",
+        "partitivo": "vastust"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    },
+    {
+      "palabra": "tänulik",
+      "traduccion": "agradecido",
+      "pronunciacion_ipa": "[tänulik]",
+      "tipo": "sustantivo",
+      "casos_relevantes": {
+        "nominativo": "tänulik",
+        "genitivo": "tänuliku",
+        "partitivo": "tänulikku"
+      },
+      "frase_ejemplo": "See on näidislause.",
+      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Conversación en la oficina",
+      "contexto": "Hablando sobre el desarrollo de software",
+      "lineas": [
+        {
+          "personaje": "Martin",
+          "estonio": "Tere! Kuidas kood edeneb?",
+          "traduccion": "¡Hola! ¿Cómo va el código?",
+          "tiempo": "presente"
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Kõik töötab suurepäraselt.",
+          "traduccion": "Todo funciona excelentemente.",
+          "tiempo": "presente"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "opcion_multiple",
+      "instruccion": "Selecciona el saludo más formal y adecuado para escribirle a un director de seguridad en Tallin.",
+      "pregunta": "Opciones:",
+      "opciones": [
+        "- a) *Tere mees!* (muy informal)"
+      ],
+      "respuesta_correcta": "b",
+      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! 'Lugupeetud' es la fórmula por excelencia para el saludo formal de negocios\"*.-"
+    },
+    {
+      "tipo": "rellenar_hueco",
+      "instruccion": "Escribe la fórmula de cierre \"atentamente / con respeto\" (*Lugupidamisega*) para terminar el correo.",
+      "pregunta": "Frase: `____________, arendusmeeskond.`",
+      "respuesta_correcta": "Lugupidamisega",
+      "feedback": "Entrada esperada: `Lugupidamisega` (o `lugupidamisega`). Feedback: *\"¡Correcto! 'Lugupidamisega' cierra formalmente las comunicaciones epistolares\"*.-"
+    },
+    {
+      "tipo": "verdadero_falso",
+      "instruccion": "Une la fórmula en estonio con la sección y función del correo comercial que representa.",
+      "pregunta": "- `Lugupeetud` -> `Apertura formal de comunicación (Header / Greeting)`",
+      "respuesta_correcta": "Verdadero",
+      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las cabeceras y firmas de la correspondencia técnica en estonio C1\"*.-"
+    }
+  ],
+  "pronunciacion_especial": {
+    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
+    "ejemplos_audio": [
+      "lugupeetud [[lugupeetud]]",
+      "lugupidamisega [[lugupidamisega]]",
+      "seoses [[seoses]]",
+      "vastus [[vastus]]",
+      "tänulik [[tänulik]]"
+    ]
+  },
+  "referencias": "Keeleleek Technical Study Guide"
+}
