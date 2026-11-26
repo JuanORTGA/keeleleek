@@ -1,213 +1,296 @@
 {
   "id_leccion": "L092",
-  "nivel": "C1",
-  "modulo": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
-  "titulo": "Vocabulario técnico: infraestructura y servidores",
+  "nivel": "B1",
+  "modulo": "B1: Rumbo a la Certificación Oficial HARNO",
+  "titulo": "El Antídoto: Errores Típicos de los Hispanohablantes",
   "objetivos": [
-    "Dominar el vocabulario técnico de servidores, balanceo de carga, hosting en la nube, almacenamiento y virtualización en estonio."
+    "Identificar y erradicar la interferencia sintáctica del español al estonio antes del examen oficial.",
+    "Evitar el error de inventar el pronombre 'se' reflexivo para la voz pasiva (usar correctamente la forma impersonal en -takse).",
+    "Corregir la confusión de sensaciones físicas: nunca decir 'ma olen külm' (soy frío), sino 'mul on külm' (tengo frío).",
+    "Evitar la confusión entre 'kui' (si/cuando) y 'kuna' (ya que/puesto que).",
+    "Dominar los falsos amigos frecuentes y aprender el uso correcto de preposiciones vs. posposiciones."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De la Cultura y Mentalidad (L091) a la Corrección Quirúrgica de Errores",
+    "resumen": "En L091 exploramos la identidad estonia, los silencios nórdicos y las costumbres sociales.",
+    "conexion": "Cuando los hispanohablantes aprendemos estonio, nuestro cerebro intenta traducir patrones del español: buscamos preposiciones donde hay posposiciones, intentamos usar 'se' para la pasiva, o confundimos 'ma olen külm' con tener frío. En esta lección revisaremos los 'falsos amigos' y las trampas sintácticas más peligrosas en el examen de HARNO para que las evites con total soltura."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nLa infraestructura de sistemas y los entornos de hosting son las bases sobre las que se apoya el backend de cualquier aplicación. En Estonia, cuna de múltiples empresas de software valoradas en más de mil millones de dólares y pionera en digitalización administrativa, los conceptos de infraestructura física y en la nube están perfectamente estandarizados y estructurados en la comunicación corporativa de TI.\n\nEn términos informáticos, este vocabulario técnico avanzado actúa como **la declaración de parámetros del entorno de hosting y despliegue (Deployment target / Cloud resource config)**: describe las instancias físicas, contenedores y recursos de almacenamiento donde se ejecutará nuestra aplicación.\n\nAnalizaremos la morfología y el régimen de casos de los cinco términos de infraestructura esenciales:\n\n1. **server** (servidor): *server, serveri, serverit*.\n   - *Me käivitame **serveri**.* (Arrancamos el servidor - Genitivo total).\n2. **pilv** (nube): *pilv, pilve, pilve* (declinación temática en `-e`).\n   - *Andmed on **pilves**.* (Los datos están en la nube - Inesivo).\n3. **koormusjaotur** (balanceador de carga): *koormusjaotur, koormusjaoturi, koormusjaoturit*.\n   - *Uus **koormusjaotur** töötab.* (El balanceador nuevo funciona - Nominativo).\n4. **salvestusruum** (espacio de almacenamiento): *salvestusruum, salvestusruumi, salvestusruumi* (compuesto de *salvestus* y *ruum*).\n   - *Vajame rohkem **salvestusruumi**.* (Necesitamos más espacio de almacenamiento - Partitivo).\n5. **virtuaalmasin** (máquina virtual): *virtuaalmasin, virtuaalmasina, virtuaalmasinat*.\n   - *Me loome uue **virtuaalmasina**.* (Creamos una máquina virtual nueva - Genitivo total).\n\n```\n   Cardinals:   [ koormusjaotur ] (Nominativo)  ──►  [ koormusjaoturi ] (Genitivo)\n   Uso en TI:   \"Koormusjaoturi seadistus jagab liiklust\" (La configuración del balanceador divide el tráfico)\n```\n\n#### Vocabulario nuevo\n- **koormusjaotur** (balanceador de carga): *koormusjaotur, koormusjaoturi, koormusjaoturit* (pronunciación: [koːr-mus-ya-o-tur])\n- **salvestusruum** (espacio de almacenamiento / almacenamiento en disco): *salvestusruum, salvestusruumi, salvestusruumi* (pronunciación: [sal-ves-tus-ruːm])\n- **pilveteenus** (servicio en la nube): *pilveteenus, pilveteenuse, pilveteenust* (pronunciación: [pil-ve-teː-nus])\n- **virtuaalmasin** (máquina virtual): *virtuaalmasin, virtuaalmasina, virtuaalmasinat* (pronunciación: [vir-tu-ɑːl-ma-sin])\n- **server** (servidor): *server, serveri, serverit* (pronunciación: [ser-ver])\n\n#### Ejemplos\n1. **Koormusjaotur jagab võrguliiklust erinevate aktiivsete serverite vahel.** (El balanceador de carga distribuye el tráfico de red entre los diferentes servidores activos. *koormusjaotur* = Sujeto).\n2. **Meil on kiiresti vaja suurendada pilve salvestusruumi mahtu.** (Necesitamos aumentar rápidamente la capacidad del espacio de almacenamiento en la nube. *salvestusruumi* = Genitivo modificador).\n3. **Kas te kasutate virtuaalmasinat selle uue testi käivitamiseks?** (¿Utilizáis una máquina virtual para arrancar esta prueba nueva? *virtuaalmasinat* = Partitivo).\n4. **Pilveteenus pakub arendusmeeskonnale väga suurt andmete turvalisust.** (El servicio en la nube ofrece gran seguridad de datos al equipo de desarrollo. *pilveteenus* = Sujeto).\n5. **Meie keskserveri koormus on täna pärastlõunal väga kõrge.** (La carga de nuestro servidor central es muy alta hoy por la tarde. *serveri* = Genitivo).\n6. **Uued virtuaalmasinad luuakse automaatselt pilves pärast koodi salvestamist.** (Las máquinas virtuales nuevas se crean automáticamente en la nube después de guardar el código.)\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas me oleme uue koormusjaoturi (balanceador) meie võrgus juba käivitanud? (Laura, have we already launched the new load balancer on our network?)\n* **Laura:** Jah, koormusjaotur (balanceador) töötab ja jagab liiklust. Samuti on meil piisavalt salvestusruumi (almacenamiento) pilves. (Yes, the load balancer is working and dividing the traffic. Likewise, we have enough storage space in the cloud.)\n* **Martin:** Kas virtuaalmasin (máquina virtual) on ka pilves edukalt käivitatud? (Is the virtual machine also successfully launched in the cloud?)\n* **Laura:** Jah, virtuaalmasin töötab ja serveri (del servidor) logid on täiesti korras. (Yes, the virtual machine is working and the server logs are completely in order.)\n\n---",
+    "texto": "### La Vacuna Lingüística: Los 5 Errores Fatales del Hispanohablante\n\nNuestra lengua materna (el español) tiene una fuerza expresiva maravillosa, pero a veces nos tiende trampas involuntarias al hablar estonio. Los examinadores de HARNO identifican de inmediato si un candidato traduce palabra por palabra desde el español o si piensa con lógica finougria.\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     TABLA DE VACUNAS CONTRA ERRORES                      │\n├──────────────────────────┬──────────────────────────┬────────────────────┤\n│  Error Típico Español    │  Forma Correcta Estonia  │  Motivo Gramatical │\n├──────────────────────────┼──────────────────────────┼────────────────────┤\n│  *Ma olen külm.*         │  Mul on külm.            │  El frío es un     │\n│  (Literal: yo soy frío)  │  (Tengo frío)            │  estado en Adesivo │\n├──────────────────────────┼──────────────────────────┼────────────────────┤\n│  *Siin ise räägib...*    │  Siin räägitakse eesti   │  ¡'Se' no existe!  │\n│  (Intentar traducir 'se')│  keelt. (Se habla estonio│  Se usa la pasiva  │\n├──────────────────────────┼──────────────────────────┼────────────────────┤\n│  *All laua*              │  laua all                │  Las posposiciones │\n│  (Poner antes la pospos.)│  (debajo de la mesa)     │  van DETRÁS en Gen.│\n├──────────────────────────┼──────────────────────────┼────────────────────┤\n│  *Kuna ma olin noor...*  │  Kui ma olin noor...     │  'Kui' es cuando;  │\n│  (Confundir kui y kuna)  │  (Cuando era joven...)   │  'Kuna' es ya que  │\n├──────────────────────────┼──────────────────────────┼────────────────────┤\n│  *Ma tean et sa tuled.*  │  Ma tean, et sa tuled.   │  ¡La COMA antes de │\n│  (Olvidar la coma)       │  (Sé que vienes)         │  'et' es ley!      │\n└──────────────────────────┴──────────────────────────┴────────────────────┘\n```\n\n### 1. El Error de 'Tener' vs. 'Ser'\n- En español: *Tengo hambre, tengo sed, tengo sueño, tengo prisa*.\n- En estonio, todo esto va con **Mul on...** y sustantivo/adjetivo:\n  - *Mul on nälg* (tengo hambre).\n  - *Mul on janu* (tengo sed).\n  - *Mul on uni* (tengo sueño).\n  - *Mul on kiire* (tengo prisa).\n- **¡Peligro!** Decir *Ma olen külm* significa literalmente 'mi cadáver está helado' o 'soy una persona fría y sin sentimientos'.\n\n### 2. El Fantasma del Pronombre 'SE'\nEn español decimos: *'Se vende casa'*, *'Se habla estonio'*, *'Se dice que...'*.\nMuchos hispanohablantes intentan usar *'ise'* o inventar construcciones raras. En estonio, **no existe ninguna palabra para 'se'**: toda la carga la asumen los sufijos pasivos **`-takse / -dakse`**:\n- *Müüakse maja.* (Se vende casa).\n- *Räägitakse, et...* (Se dice que...).\n\n### 3. KUI vs. KUNA: El Error del 80% de Estudiantes\n- **KUI** tiene solo dos significados: **CUANDO** (tiempo) o **SI** (condición):\n  - *Kui ilm on ilus...* (Si el clima es bueno... / Cuando el clima es bueno...).\n- **KUNA** tiene un solo significado: **PUESTO QUE / YA QUE / DADO QUE** (causa previa):\n  - *Kuna mul polnud raha, jäin koju.* (Puesto que no tenía dinero, me quedé en casa).",
     "ejemplos": [
       {
-        "estonio": "koormusjaotur",
-        "traduccion": "balanceador de carga",
-        "nota_fonetica": "[koormusjaotur]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Mul on väga külm, panen paksu kampsuni selga.",
+        "traduccion": "Tengo mucho frío, me pongo un suéter grueso.",
+        "nota_fonetica": "[mul on vae-ga kuelm pa-nem pak-su kamp-su-ni sel-ga]",
+        "contexto": "Sensación física en invierno - uso correcto de Adesivo 'Mul on külm'",
+        "porque_cambia": "Uso de 'Mul on külm' frente al error español '*Ma olen külm*'."
       },
       {
-        "estonio": "salvestusruum",
-        "traduccion": "espacio de almacenamiento / almacenamiento en disco",
-        "nota_fonetica": "[salvestusruum]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Selles infokeskuses räägitakse kolme erinevat keelt.",
+        "traduccion": "En este centro de información se hablan tres idiomas diferentes.",
+        "nota_fonetica": "[sel-les in-fo-kes-ku-ses raea-gi-tak-se kol-me e-ri-ne-vat keelt]",
+        "contexto": "Descripción de un servicio público - pasiva impersonal correcta",
+        "porque_cambia": "Pasiva 'räägitakse' frente al error de intentar traducir el 'se' español."
       },
       {
-        "estonio": "pilveteenus",
-        "traduccion": "servicio en la nube",
-        "nota_fonetica": "[pilveteenus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kass magab rahulikult suure laua all.",
+        "traduccion": "El gato duerme tranquilamente debajo de la gran mesa.",
+        "nota_fonetica": "[kass ma-gab ra-hu-li-kult suu-re lau-a all]",
+        "contexto": "Ubicación espacial correcta con posposición",
+        "porque_cambia": "Orden estonio 'laua all' frente al orden español '*all laua*'."
       },
       {
-        "estonio": "virtuaalmasin",
-        "traduccion": "máquina virtual",
-        "nota_fonetica": "[virtuaalmasin]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kuna buss hilines, jäin ma tähtsale koosolekule hiljaks.",
+        "traduccion": "Puesto que el autobús se retrasó, llegué tarde a la reunión importante.",
+        "nota_fonetica": "[ku-na buss hi-li-nes yaein ma taeht-sa-le koos-o-le-ku-le hil-yaks]",
+        "contexto": "Justificando un retraso mediante causa previa con 'kuna'",
+        "porque_cambia": "Uso preciso de 'kuna' (ya que/puesto que) frente a la confusión con 'kui'."
       },
       {
-        "estonio": "server",
-        "traduccion": "servidor",
-        "nota_fonetica": "[server]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ma tean kindlalt, et homne eksam algab kell üheksa.",
+        "traduccion": "Sé con certeza que el examen de mañana empieza a las nueve.",
+        "nota_fonetica": "[ma tean kind-lalt et hom-ne ek-sam al-gab kell ue-heksa]",
+        "contexto": "Confirmación de horario con puntuación perfecta",
+        "porque_cambia": "Coma obligatoria colocada antes de 'et'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Vocabulario técnico: infraestructura y servidores",
+        "titulo": "Guía Rápida de Corrección de Errores Hispano-Estonios",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Interferencia Española",
+          "Lo que a veces decimos",
+          "Lo que DEBES decir en Estonio",
+          "Razón Lingüística"
         ],
         "filas": [
           [
-            "koormusjaotur",
-            "koormusjaotur",
-            "balanceador de carga"
+            "Yo tengo frío",
+            "*Ma olen külm*",
+            "Mul on külm",
+            "Sensaciones corporales en Adesivo (-l)"
           ],
           [
-            "salvestusruum",
-            "salvestusruum",
-            "espacio de almacenamiento / almacenamiento en disco"
+            "Se habla estonio",
+            "*Siin räägib / ise räägib*",
+            "Siin räägitakse",
+            "Pasiva impersonal en -takse"
           ],
           [
-            "pilveteenus",
-            "pilveteenus",
-            "servicio en la nube"
+            "Debajo de la mesa",
+            "*All laua*",
+            "Laua all",
+            "Genitivo + Posposición trasera"
           ],
           [
-            "virtuaalmasin",
-            "virtuaalmasin",
-            "máquina virtual"
+            "Ya que no tengo tiempo",
+            "*Kui mul pole aega*",
+            "Kuna mul pole aega",
+            "Kuna expresa causa, Kui condición"
           ],
           [
-            "server",
-            "server",
-            "servidor"
+            "Sé que vendrás",
+            "*Ma tean et sa tuled*",
+            "Ma tean, et sa tuled",
+            "Coma obligatoria antes de et"
+          ],
+          [
+            "La persona que vi",
+            "*Inimene mis ma nägin*",
+            "Inimene, keda ma nägin",
+            "Personas = KES (keda), cosas = MIS"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "koormusjaotur",
-      "traduccion": "balanceador de carga",
-      "pronunciacion_ipa": "[koormusjaotur]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "koormusjaotur",
-        "genitivo": "koormusjaoturi",
-        "partitivo": "koormusjaoturit"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "viga",
+      "traduccion": "error / fallo",
+      "ejemplo": "Vigadest õpitakse.",
+      "audio": "viga"
     },
     {
-      "palabra": "salvestusruum",
-      "traduccion": "espacio de almacenamiento / almacenamiento en disco",
-      "pronunciacion_ipa": "[salvestusruum]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "salvestusruum",
-        "genitivo": "salvestusruumi",
-        "partitivo": "salvestusruumi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "parandus",
+      "traduccion": "corrección / enmienda",
+      "ejemplo": "Tegin tekstis vajalikud parandused.",
+      "audio": "parandus"
     },
     {
-      "palabra": "pilveteenus",
-      "traduccion": "servicio en la nube",
-      "pronunciacion_ipa": "[pilveteenus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "pilveteenus",
-        "genitivo": "pilveteenuse",
-        "partitivo": "pilveteenust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "mul on külm",
+      "traduccion": "tengo frío",
+      "ejemplo": "Pane mantel selga, mul on külm.",
+      "audio": "mul_on_kulm"
     },
     {
-      "palabra": "virtuaalmasin",
-      "traduccion": "máquina virtual",
-      "pronunciacion_ipa": "[virtuaalmasin]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "virtuaalmasin",
-        "genitivo": "virtuaalmasina",
-        "partitivo": "virtuaalmasinat"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "räägitakse",
+      "traduccion": "se habla",
+      "ejemplo": "Eestis räägitakse eesti keelt.",
+      "audio": "raagitakse"
     },
     {
-      "palabra": "server",
-      "traduccion": "servidor",
-      "pronunciacion_ipa": "[server]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "server",
-        "genitivo": "serveri",
-        "partitivo": "serverit"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kuna",
+      "traduccion": "puesto que / ya que",
+      "ejemplo": "Kuna vihma sajab, jääme tuppa.",
+      "audio": "kuna"
+    },
+    {
+      "palabra": "kui",
+      "traduccion": "cuando / si",
+      "ejemplo": "Kui sa tuled, helista.",
+      "audio": "kui"
+    },
+    {
+      "palabra": "õige",
+      "traduccion": "correcto / verdadero",
+      "ejemplo": "See on täiesti õige vastus.",
+      "audio": "oige"
+    },
+    {
+      "palabra": "vale",
+      "traduccion": "falso / incorrecto / mentira",
+      "ejemplo": "See lause oli kahjuks vale.",
+      "audio": "vale"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Corrigiendo la Redacción de Práctica",
+      "contexto": "El profesor de estonio revisa con el estudiante un texto antes de enviar la solicitud a HARNO.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Õpetaja",
+          "texto": "Carlos, sinu tekst on väga hea, aga siin on kaks tüüpilist hispaaniakeelset viga.",
+          "traduccion": "Carlos, tu texto es muy bueno, pero aquí hay dos errores típicos del español."
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Carlos",
+          "texto": "Oi, millised need on? Tahan need kohe parandada!",
+          "traduccion": "¡Uy, cuáles son? ¡Quiero corregirlos de inmediato!"
+        },
+        {
+          "personaje": "Õpetaja",
+          "texto": "Vaata siia: sa kirjutasid 'kuna ma olin laps'. Kuna tähendab 'puesto que'. Siia sobib 'kui ma olin laps'. Ja ära unusta koma enne sõna 'et'!",
+          "traduccion": "Mira aquí: escribiste 'kuna ma olin laps'. Kuna significa 'puesto que'. Aquí corresponde 'kui ma olin laps' (cuando era niño). ¡Y no olvides la coma antes de la palabra 'et'!"
+        },
+        {
+          "personaje": "Carlos",
+          "texto": "Suur aitäh! Nüüd on reegel selge: 'kui' on aeg ja 'et' nõuab alati koma.",
+          "traduccion": "¡Muchas gracias! Ahora la regla está clara: 'kui' es tiempo y 'et' exige siempre coma."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Antídoto contra Errores de Interferencia",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios para blindar tu redacción y habla contra errores de traducción literal.",
+    "secciones": [
+      {
+        "seccion": "1. Detección y Corrección de Errores Comunes",
+        "tipo": "analisis",
+        "instruccion": "En cada oración hay un error típico de interferencia. Cópiala en tu cuaderno corregida de forma impecable.",
+        "items": [
+          "1. '*Ma olen väga külm ja mul pole jakki.*' -> Correcto: ________________________",
+          "2. '*Siin majas ise räägib vene keelt.*' -> Correcto: _________________________",
+          "3. '*Kass jooksis all voodi.*' -> Correcto: ___________________________________",
+          "4. '*Ma tean et homme on reede.*' -> Correcto: ________________________________"
+        ]
+      },
+      {
+        "seccion": "2. Discriminación de KUI vs. KUNA",
+        "tipo": "transformacion",
+        "instruccion": "Completa con 'Kui' (tiempo/condición) o 'Kuna' (causa previa/puesto que).",
+        "items": [
+          "1. (___) ma olin noor, elasin ma maal. -> ____________________________________",
+          "2. (___) pood oli kinni, ei saanud me piima osta. -> __________________________",
+          "3. Me läheme ujuma, (___) ilm on soe. -> ______________________________________",
+          "4. (___) mul oli kiire, võtsin ma takso. -> ___________________________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción sin Trampas al Estonio",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando las reglas aprendidas sin caer en las trampas del español.",
+        "items": [
+          "1. Tengo hambre, pero en este momento no tengo prisa.",
+          "2. En la biblioteca se habla siempre en voz muy baja.",
+          "3. Las llaves del coche están sobre la mesa del recibidor.",
+          "4. La persona a la que llamé ayer no respondió al teléfono."
+        ]
+      },
+      {
+        "seccion": "4. Mis 3 Reglas de Oro Personales",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno tus 3 mandamientos para no fallar en el examen oficial de HARNO.",
+        "items": [
+          "Regla 1 (Mul on...): Külma ja nälja puhul ütlen ma alati 'Mul on ...'",
+          "Regla 2 (Koma): Enne sidesõnu 'et' ja 'sest' panen ma alati ...",
+          "Regla 3 (Pasiva): 'Se habla' asemel kasutan ma alati sõna '...'"
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Sensaciones: Mul on külm/soe/nälg/uni/kiire. Pasiva sin 'se': räägitakse, tehakse. Posposiciones traseras: laua all, ukse ees. Causa = kuna; Tiempo/Condición = kui. Coma obligatoria ante 'et' y 'sest'.",
+      "errores_comunes": "Traducir literalmente 'cuando era niño' como *'kuna ma olin laps'*. Recuerda: KUNA es sólo 'puesto que / ya que'. Para tiempo es siempre KUI: 'Kui ma olin laps'.",
+      "consejo_estudio": "Antes de entregar la prueba escrita de HARNO, haz una lectura final 'modo detective': revisa sólo las comas de los 'et' y los 'sest', y verifica que ninguna posposición esté antes de su sustantivo."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Estrategias Nórdicas: Técnicas de Memoria y Aprendizaje (L093)",
+    "descripcion": "Conoces los errores comunes y tienes las herramientas para evitarlos con éxito.",
+    "puente": "En L093 aprenderás las mejores técnicas de retención mnemotécnica, hábitos de estudio inmersivo y métodos nórdicos para no olvidar nunca las declinaciones ni el vocabulario antes de los simulacros de examen."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el término correcto para \"espacio de almacenamiento\" en Partitivo: \"El servidor necesita más espacio\".",
-      "pregunta": "Frase: `Server vajab rohkem ________.` Opciones: `salvestusruum`, `salvestusruumi`, `salvestusruumist`.",
+      "pregunta": "¿Cómo se dice correctamente 'tengo frío' en estonio para evitar el error de traducción literal?",
       "opciones": [
-        "salvestusruum",
-        "salvestusruumi",
-        "salvestusruumist."
+        "Mul on külm.",
+        "Ma olen külm.",
+        "Ma teen külma.",
+        "Minul olen külm."
       ],
-      "respuesta_correcta": "salvestusruumi",
-      "feedback": "Opción `salvestusruumi` es correcta. Feedback: *\"¡Excelente! El cuantificador 'rohkem' exige el sustantivo en caso Partitivo ('salvestusruumi')\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "'Mul on külm' (Adesivo de pronombre) es la forma correcta. 'Ma olen külm' significaría 'soy una persona fría'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el término \"máquina virtual\" en Nominativo (*virtuaalmasin*) para completar.",
-      "pregunta": "Frase: `Uus ____________ on pilves edukalt loodud.`",
-      "respuesta_correcta": "virtuaalmasin",
-      "feedback": "Entrada esperada: `virtuaalmasin`. Feedback: *\"¡Correcto! 'virtuaalmasin' (máquina virtual) funciona como el sujeto nominativo de la oración\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la palabra que expresa 'puesto que / ya que' para iniciar la causa: '_____ (Puesto que) buss hilines, võtsime takso'.",
+      "opciones": [
+        "Kuna",
+        "Kui",
+        "Kuni",
+        "Kuigi"
+      ],
+      "respuesta_correcta": "Kuna",
+      "explicacion": "'Kuna' es la conjunción que introduce una causa explicativa previa ('puesto que / ya que')."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la colocación correcta de la posposición 'debajo de la cama' en estonio?",
+      "opciones": [
+        "voodi all (sustantivo en Genitivo + posposición)",
+        "all voodi",
+        "all voodis",
+        "voodis all"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "En estonio las posposiciones van siempre después del sustantivo en caso Genitivo: 'voodi all'."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el término técnico en estonio con el recurso de infraestructura que describe.",
-      "pregunta": "- `koormusjaotur` -> `Distribuidor de red para evitar sobrecargas (Load Balancer)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas los recursos de hosting e infraestructura en estonio C1\"*.-"
+      "pregunta": "¿Para formar la voz pasiva en estonio como 'se vende' se añade un pronombre reflexivo como 'ise' al verbo activo?",
+      "opciones": [
+        "Falso",
+        "Verdadero"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Falso. El estonio no utiliza un pronombre equivalente al 'se'; utiliza la forma verbal de pasiva impersonal: 'müüakse'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "koormusjaotur [[koormusjaotur]]",
-      "salvestusruum [[salvestusruum]]",
-      "pilveteenus [[pilveteenus]]",
-      "virtuaalmasin [[virtuaalmasin]]",
-      "server [[server]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

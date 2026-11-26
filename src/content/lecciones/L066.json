@@ -1,211 +1,308 @@
 {
   "id_leccion": "L066",
-  "nivel": "B2",
-  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
-  "titulo": "Verbos impersonales: vihma sadama, etc.",
+  "nivel": "B1",
+  "modulo": "B1: Modos Verbales y Pasiva",
+  "titulo": "La Naturaleza Habla: Verbos Impersonales (Sajab vihma)",
   "objetivos": [
-    "Dominar las construcciones de clima más comunes (*vihma sadama*, *lund sadama*)."
+    "Comprender la sintaxis de las oraciones sin sujeto (Isikutud laused): fenómenos meteorológicos y estados fisiológicos.",
+    "Dominar el verbo comodín del clima 'sadama' (llover/caer) con sus distintos partitivos: sajab vihma (llueve), sajab lund (nieva), sajab lörtsi (cae aguanieve).",
+    "Aprender el vocabulario del clima nórdico: tuiskab (ventisca), müristab (truena), lööb välku (relampaguea), tuul puhub (sopla el viento).",
+    "Expresar sensaciones corporales y estados con el caso Adesivo (-l): Mul on külm (tengo frío), Tal on soe (él/ella tiene calor), Mul on uni (tengo sueño).",
+    "Formular preguntas meteorológicas naturales: 'Mis ilm täna on?' (¿Qué tiempo hace hoy?)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De las Obras Humanas Concluidas (L065) al Poder de la Naturaleza",
+    "resumen": "En L065 aprendimos a describir objetos terminados con el participio en -tud/-dud ('tehtud', 'lõpetatud').",
+    "conexion": "¿Quién hace llover? ¿Quién hace nevar? ¿O por qué decimos 'tengo frío' en vez de conjugar 'yo frío'? En estonio, al igual que en la naturaleza nórdica, los fenómenos meteorológicos y las sensaciones físicas se rigen por construcciones impersonales en 3ª persona singular sin sujeto explícito o con pronombres en caso Adesivo: 'Sajab vihma', 'Mul on külm'."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nLos verbos impersonales en estonio describen fenómenos de la naturaleza, estados meteorológicos o sensaciones internas físicas y psicológicas en las que no existe un sujeto humano consciente que realice la acción.\n\nEn términos informáticos, equivalen a **eventos del entorno de ejecución o del sistema (System / Environment Events)**: ocurren por condiciones del hardware, del sistema operativo o de la red (ej. temperatura de la CPU elevada, corte de energía, latencia) y no como respuesta a una entrada directa del usuario de la aplicación.\n\nDividiremos los verbos impersonales en dos grupos principales de uso diario:\n\n**1. Fenómenos Meteorológicos:**\nSe estructuran típicamente utilizando el verbo **sadama** (caer / llover / nevar) precedido del sustantivo meteorológico en caso **Partitivo singular**:\n- **Vihma sajab.** (Está lloviendo. *vihma* = Partitivo de *vihm* / lluvia, *sajab* = presente de *sadama*).\n- **Lund sajab.** (Está nevando. *lund* = Partitivo de *lumi* / nieve).\n- **Rahet sajab.** (Está granizando. *rahet* = Partitivo de *rahe* / granizo).\n- En pasado: *Eile sadas vihma.* (Ayer llovió).\n\n**2. Sensaciones Físicas y de Estado (Estructuras de Posesión):**\nPara expresar frío, calor, hambre o impresiones lógicas, colocamos al sujeto (la persona) en caso **Adesivo** (`-l`) o **Alativo** (`-le`), acompañado del verbo impersonal:\n- **Mul hakkab külm.** (Tengo frío / Empiezo a sentir frío. *Mul* = sobre mí, *hakkab* = empieza, *külm* = frío).\n- **Mulle tundub, et...** (Me parece que... *Mulle* = alativo, *tundub* = parece).\n\n```\nMeteorológico: [ Partitivo Sustantivo ] + [ sajab / sadas ] ──► vihma sajab\nSensación:     [ Pronombre en Adesivo ] + [ hakkab külm ]   ──► mul hakkab külm\n```\n\n#### Vocabulario nuevo\n- **sadama** (llover / nevar / caer): *sadama / sadada* (presente: *sajab*) (pronunciación: [sa-da-ma])\n- **vihm** (lluvia): *vihm, vihma, vihma* (pronunciación: [vihm])\n- **lumi** (nieve): *lumi, lume, lund* (pronunciación: [lu-mi])\n- **külm** (frío / gélido): *külm, külma, külma* (pronunciación: [kylm])\n- **tunduma** (parecer / dar la impresión): *tunduma / tunduda* (presente: *tundub*) (pronunciación: [tun-du-ma])\n\n#### Ejemplos\n1. **Täna sajab väljas palju vihma, me töötame toas.** (Hoy llueve mucho afuera, trabajamos en la habitación.)\n2. **Talvel sajab Eestis alati lund ja temperatuur on madal.** (En invierno siempre nieva en Estonia y la temperatura es baja. *lund* = Partitivo).\n3. **Mul hakkas uues kontoris külm, sest aken oli lahti.** (Sentí frío en la oficina nueva porque la ventana estaba abierta. *hakkas* = pasado de *hakkama*).\n4. **Mulle tundub, et see andmebaasi seadistus on õige.** (Me parece que esta configuración de la base de datos es correcta.)\n5. **Eile sadas rahet ja puhus väga tugev tuul.** (Ayer granizó y sopló un viento muy fuerte. *sadas* = pasado de *sadama*).\n6. **Kas sul on kuum siin serveriruumis?** (¿Tienes calor aquí en la sala de servidores? *sul* = Adesivo de *sina*).\n\n#### Diálogo contextualizado\n* **Martin:** Vaata aknast välja, väljas sajab vihma (llueve) ja puhub tugev tuul! (¡Look out the window, it's raining outside and a strong wind is blowing!)\n* **Laura:** Jah, täna sajab palju vihma. Mul hakkas siin kontoris külm (frío). (Sí, hoy llueve mucho. Sentí frío aquí en la oficina.)\n* **Martin:** Mulle tundub (me parece), et me peaksime akna sulgema ja kütteseadme käivitama. (Me parece que deberíamos cerrar la ventana y arrancar la calefacción.)\n* **Laura:** See on väga hea mõte, sulge aken palun. (Es una idea muy buena, cierra la ventana por favor.)\n\n---",
+    "texto": "### Los Fenómenos Meteorológicos en Estonio\n\nEn los países bálticos el clima es un tema de conversación constante y respetuoso. En estonio, las oraciones meteorológicas no tienen sujeto (no hay 'él' ni 'ella'). El verbo se conjuga siempre en **3ª persona del singular**.\n\nEl verbo rey del clima estonio es **sadama** (llover / precipitar / caer del cielo). A diferencia del español, donde tenemos verbos distintos (*llover, nevar, granizar*), el estonio usa el verbo **sadama** seguido del sustantivo que cae en **caso Partitivo**:\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     EL CLIMA NÓRDICO CON 'SADAMA'                        │\n├──────────────────────────┬──────────────────────────────┬────────────────┤\n│  Estonio                 │  Literalmente                │  Español       │\n├──────────────────────────┼──────────────────────────────┼────────────────┤\n│  Sajab vihma.            │  Cae lluvia (partitivo)      │  Llueve.       │\n│  Sajab lund.             │  Cae nieve (partitivo)       │  Nieva.        │\n│  Sajab lörtsi.           │  Cae aguanieve (partitivo)   │  Cae aguanieve.│\n│  Sajab rahet.            │  Cae granizo (partitivo)     │  Graniza.      │\n│  Ei saja vihma.          │  No cae lluvia               │  No llueve.    │\n└──────────────────────────┴──────────────────────────────┴────────────────┘\n```\n\n### Otros Fenómenos de la Naturaleza\n- **Tuiskab.** (Hay ventisca de nieve arrastrada por el viento).\n- **Müristab.** (Truena / Hay tormenta eléctrica).\n- **Lööb välku.** (Relampaguea - literalmente: *golpea el rayo*).\n- **Päike paistab.** (El sol brilla - aquí *päike* es sujeto nominativo).\n- **Tuul puhub.** (El viento sopla).\n- **Läheb pimedaks.** (Oscurece / Se hace de noche).\n- **Läheb valgeks.** (Amanece / Se hace de día).\n\n### Sensaciones Físicas y Emocionales: [Persona-L] + on + [Sustantivo / Adjetivo]\nEn español decimos *'yo tengo frío'*, *'tengo calor'*, *'tengo hambre'*. En estonio, el frío o el sueño no se 'tienen' como una posesión activa, sino que 'están sobre la persona' en caso Adesivo (**`-l`**):\n\n- **Mul on külm.** (Tengo frío - literalmente: *Sobre mí está frío*).\n- **Mul on soe / palav.** (Tengo calor / agradable temperatura).\n- **Mul on nälg.** (Tengo hambre - *nälg* = el hambre).\n- **Mul on janu.** (Tengo sed - *janu* = la sed).\n- **Mul on uni.** (Tengo sueño - *uni* = el sueño).\n- **Mul on igav.** (Estoy aburrido / Me aburro).\n- **Mul on kiire.** (Tengo prisa / Estoy apurado).\n\n### La Pregunta Meteorológica Clave\n- **Mis ilm täna on?** (¿Qué tiempo hace hoy?)\n  - *Täna on ilus ja soe ilm.* (Hoy hace un tiempo bonito y cálido).\n  - *Väljas on väga külm ja sajab lund.* (Afuera hace mucho frío y nieva).",
     "ejemplos": [
       {
-        "estonio": "sadama",
-        "traduccion": "llover / nevar / caer",
-        "nota_fonetica": "[sadama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Võta vihmavari kaasa, väljas sajab juba vihma!",
+        "traduccion": "¡Llévate el paraguas, afuera ya está lloviendo!",
+        "nota_fonetica": "[veot-ta vih-ma-va-ri kaa-sa vael-yas sa-yab yu-ba vih-ma]",
+        "contexto": "Consejo familiar al salir de casa",
+        "porque_cambia": "Verbo impersonal 'sajab' + partitivo 'vihma'."
       },
       {
-        "estonio": "vihm",
-        "traduccion": "lluvia",
-        "nota_fonetica": "[vihm]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Talvel tuiskab Eestis tihti ja teed on lund täis.",
+        "traduccion": "En invierno hay ventisca a menudo en Estonia y las carreteras se llenan de nieve.",
+        "nota_fonetica": "[tal-vel tuis-kab ees-tis tih-ti ya teed on lund tae-is]",
+        "contexto": "Descripción de las condiciones de tráfico invernal",
+        "porque_cambia": "Verbo de ventisca 'tuiskab' en 3ª persona singular impersonal."
       },
       {
-        "estonio": "lumi",
-        "traduccion": "nieve",
-        "nota_fonetica": "[lumi]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas sul on külm? Ma võin kaminasse tule teha.",
+        "traduccion": "¿Tienes frío? Puedo encender fuego en la chimenea.",
+        "nota_fonetica": "[kas sul on kuelm ma veoyin ka-mi-nas-se tu-le te-ha]",
+        "contexto": "Hospitalidad en una cabaña de madera en otoño",
+        "porque_cambia": "Sensación física en caso Adesivo: 'sul on külm'."
       },
       {
-        "estonio": "külm",
-        "traduccion": "frío / gélido",
-        "nota_fonetica": "[külm]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Sügisel läheb Eestis juba kell neli pärastlõunal pimedaks.",
+        "traduccion": "En otoño en Estonia oscurece ya a las cuatro de la tarde.",
+        "nota_fonetica": "[sue-gi-sel lae-heb ees-tis yu-ba kell ne-li pae-rast-leoeu-nal pi-me-daks]",
+        "contexto": "Explicación a un recién llegado sobre la luz nórdica",
+        "porque_cambia": "Verbo de transición 'läheb pimedaks' (caso Traslativo)."
       },
       {
-        "estonio": "tunduma",
-        "traduccion": "parecer / dar la impresión",
-        "nota_fonetica": "[tunduma]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Mul on kohutavalt kiire, räägime sellest hiljem telefonitsi!",
+        "traduccion": "¡Tengo muchísima prisa, hablemos de esto más tarde por teléfono!",
+        "nota_fonetica": "[mul on ko-hu-ta-valt kii-re raea-gi-me sel-lest hil-yem te-le-fo-nit-si]",
+        "contexto": "Despedida rápida en la calle al cruzarse con un conocido",
+        "porque_cambia": "Expresión de prisa con Adesivo: 'Mul on kiire'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Verbos impersonales: vihma sadama, etc.",
+        "titulo": "Sensaciones Físicas con Caso Adesivo (Mul on...)",
         "encabezados": [
-          "Concepto",
           "Estonio",
-          "Español"
+          "Traducción al Español",
+          "Forma Negativa",
+          "Traducción Negativa"
         ],
         "filas": [
           [
-            "sadama",
-            "sadama / sadada",
-            "llover / nevar / caer"
+            "Mul on külm.",
+            "Tengo frío.",
+            "Mul ei ole külm.",
+            "No tengo frío."
           ],
           [
-            "vihm",
-            "vihm",
-            "lluvia"
+            "Sul on soe.",
+            "Tienes calor.",
+            "Sul ei ole soe.",
+            "No tienes calor."
           ],
           [
-            "lumi",
-            "lumi",
-            "nieve"
+            "Tal on nälg.",
+            "Él/Ella tiene hambre.",
+            "Tal ei ole nälga.",
+            "No tiene hambre."
           ],
           [
-            "külm",
-            "külm",
-            "frío / gélido"
+            "Meil on janu.",
+            "Tenemos sed.",
+            "Meil ei ole janu.",
+            "No tenemos sed."
           ],
           [
-            "tunduma",
-            "tunduma / tunduda",
-            "parecer / dar la impresión"
+            "Teil on uni.",
+            "Tenéis sueño.",
+            "Teil ei ole und.",
+            "No tenéis sueño."
+          ],
+          [
+            "Mul on kiire.",
+            "Tengo prisa.",
+            "Mul ei ole kiiret.",
+            "No tengo prisa."
+          ],
+          [
+            "Tal on valus.",
+            "Le duele.",
+            "Tal ei ole valus.",
+            "No le duele."
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
       "palabra": "sadama",
-      "traduccion": "llover / nevar / caer",
-      "pronunciacion_ipa": "[sadama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "sadama / sadada",
-        "genitivo": "sadama / sadada",
-        "partitivo": "sadama / sadada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "llover / nevar / precipitar",
+      "ejemplo": "Täna sajab terve päeva.",
+      "audio": "sadama"
     },
     {
       "palabra": "vihm",
       "traduccion": "lluvia",
-      "pronunciacion_ipa": "[vihm]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "vihm",
-        "genitivo": "vihma",
-        "partitivo": "vihma"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "ejemplo": "Sajab sooja suvevihma.",
+      "audio": "vihm"
     },
     {
       "palabra": "lumi",
       "traduccion": "nieve",
-      "pronunciacion_ipa": "[lumi]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "lumi",
-        "genitivo": "lume",
-        "partitivo": "lund"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "ejemplo": "Lumi katab puid ja maju.",
+      "audio": "lumi"
+    },
+    {
+      "palabra": "tuiskama",
+      "traduccion": "haber ventisca de nieve",
+      "ejemplo": "Väljas tuiskab kõvasti.",
+      "audio": "tuiskama"
+    },
+    {
+      "palabra": "müristama",
+      "traduccion": "tronar",
+      "ejemplo": "Kuskil kaugel müristab.",
+      "audio": "muristama"
     },
     {
       "palabra": "külm",
-      "traduccion": "frío / gélido",
-      "pronunciacion_ipa": "[külm]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "külm",
-        "genitivo": "külma",
-        "partitivo": "külma"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "frío",
+      "ejemplo": "Talvel on Eestis külm.",
+      "audio": "kulm"
     },
     {
-      "palabra": "tunduma",
-      "traduccion": "parecer / dar la impresión",
-      "pronunciacion_ipa": "[tunduma]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "tunduma / tunduda",
-        "genitivo": "tunduma / tunduda",
-        "partitivo": "tunduma / tunduda"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "soe",
+      "traduccion": "cálido / tibio",
+      "ejemplo": "Tuba on mõnusalt soe.",
+      "audio": "soe"
+    },
+    {
+      "palabra": "kiire",
+      "traduccion": "prisa / urgente",
+      "ejemplo": "Mul on täna väga kiire.",
+      "audio": "kiire"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "¿Qué Tiempo Hace Afuera?",
+      "contexto": "Dos amigos miran por la ventana antes de decidir si salir a dar un paseo.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Kadi",
+          "texto": "Rasmus, vaata aknast välja! Mis ilm täna on?",
+          "traduccion": "Rasmus, ¡mira por la ventana! ¿Qué tiempo hace hoy?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Rasmus",
+          "texto": "Taevas on hall ja sajab lörtsi. Tuul puhub ka üsna tugevalt.",
+          "traduccion": "El cielo está gris y cae aguanieve. El viento sopla también bastante fuerte."
+        },
+        {
+          "personaje": "Kadi",
+          "texto": "Brr, siis on väljas kindlasti väga külm!",
+          "traduccion": "¡Brr, entonces afuera hace sin duda mucho frío!"
+        },
+        {
+          "personaje": "Rasmus",
+          "texto": "Jah, mul hakkas juba vaadates külm. Jääme parem tuppa ja joome kuuma teed.",
+          "traduccion": "Sí, a mí ya me dio frío de solo mirar. Mejor quedémonos dentro y bebamos té caliente."
+        },
+        {
+          "personaje": "Kadi",
+          "texto": "Väga hea mõte! Mul ongi juba kõht tühi ja tahaksin pirukaid küpsetada.",
+          "traduccion": "¡Muy buena idea! Justamente ya tengo hambre y quisiera hornear unas empanadillas."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Verbos Impersonales y Clima Nórdico",
+    "instrucciones": "Resuelve en tu cuaderno estos 4 ejercicios manuscritos para internalizar la expresión del clima y las sensaciones corporales.",
+    "secciones": [
+      {
+        "seccion": "1. Identificación de Estructuras Impersonales",
+        "tipo": "analisis",
+        "instruccion": "Copia las oraciones y anota si describen 'Fenómeno Meteorológico' o 'Sensación Corporal / Estado Personal'.",
+        "items": [
+          "1. 'Väljas sajab laia lund.' -> Categoría: ___________________________________",
+          "2. 'Kas teil on juba nälg?' -> Categoría: ___________________________________",
+          "3. 'Öösel lõi välku ja müristas.' -> Categoría: ______________________________",
+          "4. 'Mul on täna väga kiire tööl.' -> Categoría: _____________________________"
+        ]
+      },
+      {
+        "seccion": "2. Transformación Español a Estonio Impersonal",
+        "tipo": "transformacion",
+        "instruccion": "Traduce al estonio reemplazando el verbo 'tener' por la construcción impersonal de caso Adesivo 'Mul on...'.",
+        "items": [
+          "1. (Yo) tengo frío. -> Estonio: _______________________________________________",
+          "2. ¿Tienes tú sueño? -> Estonio: Kas _________________________________________?",
+          "3. Ella tiene sed. -> Estonio: _______________________________________________",
+          "4. No tenemos prisa. -> Estonio: Meil ________________________________________."
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Pronósticos del Tiempo",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce las siguientes frases meteorológicas al estonio usando 'sadama' y el caso Partitivo correcto.",
+        "items": [
+          "1. Hoy no llueve, pero sopla un viento frío.",
+          "2. En Tartu nieva mucho en enero y febrero.",
+          "3. En primavera amanece temprano en Estonia.",
+          "4. Cierra la ventana, afuera está tronando."
+        ]
+      },
+      {
+        "seccion": "4. El Tiempo de Mi Día Favorito",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones describiendo el clima ideal para ti y cómo te sientes en un día así usando 'Päike paistab', 'Sajab...', 'Mul on soe/mõnus'.",
+        "items": [
+          "Línea 1 (clima que te gusta): Minu lemmikilm on, kui ...",
+          "Línea 2 (cielo / sol / viento): Taevas on ... ja päike ...",
+          "Línea 3 (precipitación o su ausencia): Väljas ei saja ...",
+          "Línea 4 (tu sensación): Mul on siis alati ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Clima: sajab vihma (llueve), sajab lund (nieva), sajab lörtsi (aguanieve), tuiskab (ventisca). Sensaciones: [Pronombre con -l] + on + adjetivo/sustantivo (Mul on külm = tengo frío, Mul on nälg = tengo hambre, Mul on kiire = tengo prisa).",
+      "errores_comunes": "Decir *'Ma olen külm'* (eso significaría 'soy una persona fría de carácter' o 'mi cuerpo está helado/cadáver'). Para decir 'siento frío' siempre se dice 'Mul on külm'.",
+      "consejo_estudio": "Aprende la palabra estonia 'lörts' [leorts]: es esa mezcla típica del invierno báltico de nieve a medio derretir con lluvia. Describirla te hará sonar como un auténtico residente estonio."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: El Secreto del 'EI' y la Negación Invariable (L067)",
+    "descripcion": "Conoces cómo describir el clima nórdico y los estados físicos impersonales ('sajab vihma', 'mul on külm').",
+    "puente": "En L067 cerraremos con broche de oro el Módulo 9 desentrañando la lógica interna y matemática de la partícula de negación estonia 'EI' a través de todos los tiempos y modos verbales."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la frase correcta para describir: \"Está nevando\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Cómo se dice correctamente 'Nieva' en estonio?",
       "opciones": [
-        "- a) *Lumi sajab.* (nominativo)"
+        "Sajab lund.",
+        "Lumi teeb.",
+        "On lumine.",
+        "Sajab vihma."
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! Los fenómenos climáticos exigen el sustantivo en caso partitivo ('lund')\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "'Sajab lund' (verbo sadama + partitivo de lumi: 'lund') es la forma canónica para 'nieva'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el pronombre \"tú\" en caso Adesivo (*sul*) para completar: \"¿Tienes frío?\"",
-      "pregunta": "Frase: `Kas ____________ hakkab külm?`",
-      "respuesta_correcta": "sul",
-      "feedback": "Entrada esperada: `sul`. Feedback: *\"¡Correcto! Las sensaciones físicas sobre la persona se estructuran con el caso Adesivo\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la forma correcta para decir 'Tengo frío': '_____ on väga külm'.",
+      "opciones": [
+        "Mul",
+        "Ma",
+        "Mina",
+        "Minu"
+      ],
+      "respuesta_correcta": "Mul",
+      "explicacion": "Las sensaciones físicas se expresan con el caso Adesivo (-l): 'Mul on külm' (Tengo frío)."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué fenómeno meteorológico describe el verbo estonio 'tuiskab'?",
+      "opciones": [
+        "Ventisca de nieve con fuerte viento",
+        "Calor sofocante",
+        "Terremoto",
+        "Arcoíris"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "'Tuiskab' describe la clásica ventisca invernal báltica donde el viento levanta y arrastra la nieve."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une la expresión en estonio con la sensación o fenómeno meteorológico que representa.",
-      "pregunta": "- `vihma sajab` -> `Está lloviendo (Lluvia cae)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas los eventos y construcciones impersonales en estonio B2\"*.-"
+      "pregunta": "¿Para decir 'tengo prisa' se usa la expresión con Adesivo 'Mul on kiire'?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. 'Mul on kiire' es la fórmula universal y cotidiana para expresar 'tengo prisa'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "sadama [[sadama]]",
-      "vihm [[vihm]]",
-      "lumi [[lumi]]",
-      "külm [[külm]]",
-      "tunduma [[tunduma]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

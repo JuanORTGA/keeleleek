@@ -1,211 +1,309 @@
 {
   "id_leccion": "L076",
-  "nivel": "C1",
-  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
-  "titulo": "Derivación (tuletamine): sufijos -ja, -mine, -us",
+  "nivel": "B1",
+  "modulo": "B1: Fábrica de Palabras y Números",
+  "titulo": "Crea Tus Propias Palabras: Sufijos de Derivación (-ja, -us, -lik)",
   "objetivos": [
-    "Dominar el uso de los sufijos sustantivadores de agente (`-ja`), acción o proceso (`-mine`) y concepto/estado abstracto (`-us`)."
+    "Comprender el funcionamiento de la derivación léxica (tuletamine): transformar raíces verbales y adjetivales en nuevo vocabulario.",
+    "Dominar el sufijo de agente '-ja': crear profesiones y ejecutores de acción a partir del infinitivo en '-ma' (õpetama -> õpetaja, müüma -> müüja).",
+    "Dominar el sufijo de proceso y acción verbal '-mine' (Genitivo '-mise'): kirjutama -> kirjutamine, õppima -> õppimine.",
+    "Dominar el sufijo de cualidad abstracta '-us': tark -> tarkus, ilus -> iludus, julge -> julgus.",
+    "Aprender el sufijo adjetivador de cualidad y parecido '-lik': sõber -> sõbralik, laps -> lapselik, eesti -> eestilik."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De las Estructuras y Partículas (L075) a la Fábrica de Palabras",
+    "resumen": "En el Módulo 10 aprendimos a tejer oraciones complejas con conjunciones (ja, sest, et, kui), pronombres de relativo (kes, mis), posposiciones con Genitivo y partículas verbales (ühendverbid en L075).",
+    "conexion": "¿Cómo hacen los estonios para crear miles de palabras nuevas a partir de una sola raíz? En lugar de memorizar diccionarios enteros de memoria, el estonio opera como una fábrica de palabras: con un puñado de sufijos derivativos puedes transformar cualquier verbo o adjetivo en profesiones con '-ja' (õpetama -> õpetaja), procesos con '-mine' (õppimine), cualidades abstractas con '-us' (tark -> tarkus) y adjetivos de carácter con '-lik' (sõber -> sõbralik)."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nLa derivación (**tuletamine**) es el proceso morfológico que permite expandir y enriquecer el vocabulario generando palabras nuevas a partir de una raíz base (un verbo o adjetivo) mediante la adición de sufijos estructurados.\n\nEn programación orientada a objetos, equivale al concepto de **herencia y decoradores de clase (Class Inheritance & Decorators)**: a partir de una clase abstracta o método base (raíz verbal), añadimos un decorador o sufijo para heredar sus propiedades y generar clases de soporte específicas (un agente que ejecuta la acción, un proceso secuencial o un estado lógico).\n\nAnalizaremos los tres sufijos derivativos más productivos y esenciales:\n\n**1. Sufijo `-ja` (El Agente / Ejecutor de la acción):**\nSe añade a la raíz del infinitivo en `-ma` y representa a la persona o dispositivo que realiza de manera activa la acción del verbo:\n- *arendama* (desarrollar) -> raíz: *arenda-* -> **arendaja** (desarrollador).\n- *kasutama* (usar) -> raíz: *kasuta-* -> **kasutaja** (usuario).\n- *programmeerima* (programar) -> raíz: *programmeeri-* -> **programmeerija** (programador).\n\n**2. Sufijo `-mine` (El Proceso / La Acción verbal):**\nSustantiva el verbo para expresar el acto o el proceso de realizar la acción (equivalente al gerundio sustantivado en español). Se añade a la raíz del infinitivo en `-ma`. Su Genitivo singular siempre termina en **`-mise`**:\n- *kirjutama* (escribir) -> **kirjutamine** (la escritura / el acto de escribir).\n- *testima* (probar) -> **testimine** (el testeo / las pruebas).\n- *salvestama* (guardar) -> **salvestamine** (el guardado).\n\n**3. Sufijo `-us` (Concepto / Estado / Cualidad):**\nSustantiva adjetivos para expresar cualidades abstractas, o verbos para representar el resultado de una acción:\n- *turvaline* (seguro) -> raíz: *turvali-* -> **turvalisus** (seguridad).\n- *lahendama* (resolver) -> raíz: *lahenda-* -> **lahendus** (solución).\n- *teenima* (servir) -> raíz: *teeni-* -> **teenus** (servicio).\n\n#### Vocabulario nuevo\n- **tuletamine** (derivación / formación de palabras): *tuletamine, tuletamise, tuletamist* (pronunciación: [tu-le-ta-mi-ne])\n- **arendaja** (desarrollador): *arendaja, arendaja, arendajat* (pronunciación: [a-ren-da-ya])\n- **testimine** (prueba / testeo): *testimine, testimise, testimist* (pronunciación: [tes-ti-mi-ne])\n- **turvalisus** (seguridad): *turvalisus, turvalisuse, turvalisust* (pronunciación: [tur-va-li-sus])\n- **lahendus** (solución): *lahendus, lahenduse, lahendust* (pronunciación: [la-hen-dus])\n\n#### Ejemplos\n1. **Arendaja peamine ülesanne on uute lahenduste (Gen. pl.) kirjutamine.** (La tarea principal del desarrollador es la escritura de soluciones nuevas. *loomine* / *kirjutamine* = derivado de kirjutama).\n2. **Tarkvara testimine võtab palju aega, aga see on kohustuslik.** (El testeo de software toma mucho tiempo, pero es obligatorio.)\n3. **Meie pilvesüsteemi turvalisus on arendusmeeskonna prioriteet.** (La seguridad de nuestro sistema en la nube es la prioridad del equipo de desarrollo.)\n4. **Kasutaja ei saanud süsteemi sisse logida ilma paroolita.** (El usuario no pudo iniciar sesión en el sistema sin contraseña. *kasutaja* = derivado de kasutama).\n5. **Programmeerimine on väga huvitav ja hästi tasustatud elukutse.** (Programar es una profesión muy interesante y bien remunerada.)\n6. **See lahendus tundub töötavat kiiresti ja ilma vigadeta.** (Esta solución parece funcionar de forma rápida y sin errores.)\n\n#### Diálogo contextualizado\n* **Martin:** Kas uue mobiilirakenduse arendamine (derivación) on juba valmis? (¿Está listo ya el desarrollo de la aplicación móvil nueva?)\n* **Laura:** Jah, arendaja (derivación) tegi oma töö valmis ja alustas testimist (derivación). (Sí, el desarrollador completó su trabajo y comenzó las pruebas.)\n* **Martin:** Kuidas on andmebaasi andmete turvalisus (derivación)? (¿Cómo está la seguridad de los datos de la base de datos?)\n* **Laura:** Me lõime turvalise lahenduse (derivación), probleeme ei ole. (Creamos una solución segura, no hay problemas.)\n\n---",
+    "texto": "### La Fábrica de Palabras: Derivación Morfológica (Tuletamine)\n\nEl estonio es una de las lenguas más productivas del continente europeo gracias a su sistema de **derivación léxica (tuletamine)**. A partir de una raíz verbal o adjetival básica, podemos ensamblar sufijos regulares para generar profesiones, conceptos abstractos, procesos de acción y adjetivos descriptivos sin necesidad de recurrir a préstamos extranjeros.\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     LOS CUATRO SUFIJOS DE ORO DE B1                      │\n├─────────────┬─────────────────────┬──────────────────────┬───────────────┤\n│  Sufijo     │  Función            │  Raíz Base           │  Resultado    │\n├─────────────┼─────────────────────┼──────────────────────┼───────────────┤\n│  -ja        │  Persona / Agente   │  õpeta- (enseñar)    │  õpetaja      │\n│             │  que hace la acción │  juhi- (dirigir)     │  juhataja     │\n├─────────────┼─────────────────────┼──────────────────────┼───────────────┤\n│  -mine      │  Acción sustantivada│  luge- (leer)        │  lugemine     │\n│  (Gen -mise)│  o proceso en curso │  ujuma (nadar)       │  ujumine      │\n├─────────────┼─────────────────────┼──────────────────────┼───────────────┤\n│  -us        │  Cualidad abstracta │  tark (sabio)        │  tarkus       │\n│             │  o estado resultante│  soe (cálido)        │  soojus       │\n├─────────────┼─────────────────────┼──────────────────────┼───────────────┤\n│  -lik       │  Cualidad, carácter │  sõber (amigo)       │  sõbralik     │\n│             │  o parecido adjetiv.│  kodu (hogar)        │  kodulik      │\n└─────────────┴─────────────────────┴──────────────────────┴───────────────┘\n```\n\n### 1. El Sufijo de Agente y Profesión: -JA\nSe añade directamente a la raíz del infinitivo en **`-ma`**:\n- *õpetama* (enseñar) -> **õpetaja** (profesor/a)\n- *müüma* (vender) -> **müüja** (vendedor/a)\n- *juhtima* (dirigir) -> **juht / juhataja** (director/a)\n- *kirjutama* (escribir) -> **kirjutaja** (escribano / redactor)\n- *arendama* (desarrollar) -> **arendaja** (desarrollador de software)\n- *kasutama* (usar) -> **kasutaja** (usuario)\n\n### 2. El Proceso o Acción Verbal: -MINE (Genitivo: -MISE)\nConvierte el verbo en un sustantivo neutro de acción (el acto de hacer algo). Equivale al infinitivo sustantivado o gerundio del español:\n- *õppima* -> **õppimine** (el aprendizaje / el acto de estudiar)\n- *kirjutama* -> **kirjutamine** (la escritura)\n- *töötama* -> **töötamine** (el acto de trabajar)\n- *ujuma* -> **ujumine** (la natación)\n- *¡Importante en Genitivo!* *õppimise aeg* (el tiempo de aprendizaje), *ujumise bassein* (la piscina de natación).\n\n### 3. Cualidades Abstractas: -US\nTransforma adjetivos o verbos en conceptos y virtudes:\n- *tark* (inteligente / sabio) -> **tarkus** (sabiduría / inteligencia)\n- *ilus* (bello / bonito) -> **iludus** (belleza)\n- *julge* (valiente) -> **julgus** (valentía / coraje)\n- *kallis* (caro / querido) -> **kallidus** (carestía / alto precio)\n- *lahendama* (resolver) -> **lahendus** (solución)\n\n### 4. Adjetivos de Parecido y Carácter: -LIK\nIndica tener el carácter, aire o cualidad de algo:\n- *sõber* (amigo) -> **sõbralik** (amistoso / afable)\n- *laps* (niño) -> **lapselik** (infantil)\n- *inimene* (persona / humano) -> **inimlik** (humano / comprensivo)\n- *eesti* (estonio) -> **eestilik** (típicamente estonio)\n- *amet* (oficio / puesto) -> **ametlik** (oficial / formal)",
     "ejemplos": [
       {
-        "estonio": "tuletamine",
-        "traduccion": "derivación / formación de palabras",
-        "nota_fonetica": "[tuletamine]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Meie uus õpetaja on väga sõbralik ja kannatlik inimene.",
+        "traduccion": "Nuestro nuevo profesor es una persona muy amistosa y paciente.",
+        "nota_fonetica": "[mei-e uus eop-pe-ta-ya on vae-ga seoeb-ra-lik ya kan-nat-lik i-ni-me-ne]",
+        "contexto": "Elogiando las virtudes de un docente en la escuela",
+        "porque_cambia": "Uso de dos sufijos: '-ja' en õpetaja y '-lik' en sõbralik (sõber + lik)."
       },
       {
-        "estonio": "arendaja",
-        "traduccion": "desarrollador",
-        "nota_fonetica": "[arendaja]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Eesti keele õppimine nõuab järjepidevust ja igapäevast harjutamist.",
+        "traduccion": "El aprendizaje del idioma estonio exige constancia y práctica diaria.",
+        "nota_fonetica": "[ees-ti kee-le eop-pi-mi-ne neou-ab yaer-ye-pi-de-vust ya i-ga-pae-vast har-yu-ta-mist]",
+        "contexto": "Consejo metodológico de un asesor lingüístico",
+        "porque_cambia": "Sustantivos de proceso en '-mine': õppimine y harjutamine (en partitivo: harjutamist)."
       },
       {
-        "estonio": "testimine",
-        "traduccion": "prueba / testeo",
-        "nota_fonetica": "[testimine]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Vanalinna kitsastel tänavatel jalutamine tekitab koduliku tunde.",
+        "traduccion": "Pasear por las estrechas calles del casco antiguo genera una sensación hogareña.",
+        "nota_fonetica": "[va-na-lin-na kit-sas-tel tae-na-va-tel ya-lu-ta-mi-ne te-ki-tab ko-du-li-ku tun-de]",
+        "contexto": "Paseo nostálgico y acogedor por Tallinn",
+        "porque_cambia": "Proceso 'jalutamine' + adjetivo derivado 'kodulik' (kodu + lik)."
       },
       {
-        "estonio": "turvalisus",
-        "traduccion": "seguridad",
-        "nota_fonetica": "[turvalisus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tarkus ei tule üleöö, vaid aastatepikkuse elukogemuse kaudu.",
+        "traduccion": "La sabiduría no llega de la noche a la mañana, sino a través de la experiencia de vida de muchos años.",
+        "nota_fonetica": "[tar-kus ey tu-le ue-le-eoeo vaid aas-ta-te-pik-ku-se e-lu-ko-ge-mu-se kau-du]",
+        "contexto": "Reflexión filosófica sobre la madurez",
+        "porque_cambia": "Sustantivo abstracto 'tarkus' (tark + us)."
       },
       {
-        "estonio": "lahendus",
-        "traduccion": "solución",
-        "nota_fonetica": "[lahendus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "See tarkvarafirma otsib kogenud arendajat ja testijat.",
+        "traduccion": "Esta empresa de software busca un desarrollador y un tester experimentados.",
+        "nota_fonetica": "[see tark-va-ra-fir-ma ot-sib ko-ge-nud a-ren-da-yat ya tes-ti-yat]",
+        "contexto": "Oferta de empleo en el sector tecnológico estonio",
+        "porque_cambia": "Sufijo de agente en Partitivo: 'arendajat' y 'testijat'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Derivación (tuletamine): sufijos -ja, -mine, -us",
+        "titulo": "Matriz de Derivación: De una Raíz a Múltiples Palabras",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Palabra Base",
+          "Sufijo",
+          "Palabra Derivada",
+          "Significado en Español"
         ],
         "filas": [
           [
-            "tuletamine",
-            "tuletamine",
-            "derivación / formación de palabras"
+            "õpetama (enseñar)",
+            "-ja",
+            "õpetaja",
+            "profesor / maestro"
           ],
           [
-            "arendaja",
+            "õpetama (enseñar)",
+            "-mine",
+            "õpetamine",
+            "la enseñanza / el acto de enseñar"
+          ],
+          [
+            "tark (sabio)",
+            "-us",
+            "tarkus",
+            "sabiduría"
+          ],
+          [
+            "sõber (amigo)",
+            "-lik",
+            "sõbralik",
+            "amistoso / afable"
+          ],
+          [
+            "arendama (desarrollar)",
+            "-ja",
             "arendaja",
             "desarrollador"
           ],
           [
-            "testimine",
-            "testimine",
-            "prueba / testeo"
+            "arendama (desarrollar)",
+            "-us",
+            "arendus",
+            "desarrollo / proyecto"
           ],
           [
-            "turvalisus",
-            "turvalisus",
-            "seguridad"
+            "kodu (hogar)",
+            "-lik",
+            "kodulik",
+            "acogedor / hogareño"
           ],
           [
-            "lahendus",
-            "lahendus",
-            "solución"
+            "kasutama (usar)",
+            "-ja",
+            "kasutaja",
+            "usuario"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
       "palabra": "tuletamine",
-      "traduccion": "derivación / formación de palabras",
-      "pronunciacion_ipa": "[tuletamine]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tuletamine",
-        "genitivo": "tuletamise",
-        "partitivo": "tuletamist"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "derivación léxica",
+      "ejemplo": "Tuletamine loob uusi sõnu.",
+      "audio": "tuletamine"
+    },
+    {
+      "palabra": "õpetaja",
+      "traduccion": "profesor / maestro",
+      "ejemplo": "Meie õpetaja räägib rahulikult.",
+      "audio": "opetaja"
+    },
+    {
+      "palabra": "õppimine",
+      "traduccion": "aprendizaje / estudio",
+      "ejemplo": "Keele õppimine on põnev.",
+      "audio": "oppimine"
+    },
+    {
+      "palabra": "tarkus",
+      "traduccion": "sabiduría",
+      "ejemplo": "Tarkus on parem kui rikkus.",
+      "audio": "tarkus"
+    },
+    {
+      "palabra": "sõbralik",
+      "traduccion": "amistoso / cordial",
+      "ejemplo": "Ta on väga sõbralik kolleeg.",
+      "audio": "sobralik"
     },
     {
       "palabra": "arendaja",
-      "traduccion": "desarrollador",
-      "pronunciacion_ipa": "[arendaja]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "arendaja",
-        "genitivo": "arendaja",
-        "partitivo": "arendajat"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "desarrollador (software)",
+      "ejemplo": "Ta töötab tarkvaraarendajana.",
+      "audio": "arendaja"
     },
     {
-      "palabra": "testimine",
-      "traduccion": "prueba / testeo",
-      "pronunciacion_ipa": "[testimine]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "testimine",
-        "genitivo": "testimise",
-        "partitivo": "testimist"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "turvalisus",
-      "traduccion": "seguridad",
-      "pronunciacion_ipa": "[turvalisus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "turvalisus",
-        "genitivo": "turvalisuse",
-        "partitivo": "turvalisust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kasutaja",
+      "traduccion": "usuario",
+      "ejemplo": "Kasutaja sisestas uue parooli.",
+      "audio": "kasutaja"
     },
     {
       "palabra": "lahendus",
       "traduccion": "solución",
-      "pronunciacion_ipa": "[lahendus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "lahendus",
-        "genitivo": "lahenduse",
-        "partitivo": "lahendust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "ejemplo": "Leidsime probleemile hea lahenduse.",
+      "audio": "lahendus"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Una Nueva Oportunidad en la Empresa de Software",
+      "contexto": "Dos colegas comentan la llegada de un nuevo compañero y la apertura de vacantes.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Kristjan",
+          "texto": "Kas sa tutvusid juba meie uue arendajaga?",
+          "traduccion": "¿Ya conociste a nuestro nuevo desarrollador?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Kadi",
+          "texto": "Jah, ta tundub väga asjalik ja sõbralik inimene. Tema eriala on andmebaaside optimeerimine.",
+          "traduccion": "Sí, parece una persona muy competente y amistosa. Su especialidad es la optimización de bases de datos."
+        },
+        {
+          "personaje": "Kristjan",
+          "texto": "Kuulsin, et tema varasem töökogemus aitas leida kiire lahenduse vanale turvaprobleemile.",
+          "traduccion": "Escuché que su experiencia laboral previa ayudó a encontrar una solución rápida a un viejo problema de seguridad."
+        },
+        {
+          "personaje": "Kadi",
+          "texto": "Täpselt nii! Hea spetsialisti leidmine on iga firma jaoks tõeline kergendus.",
+          "traduccion": "¡Exactamente así! Encontrar a un buen especialista es un verdadero alivio para cualquier empresa."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Sufijos de Derivación (-ja, -mine, -us, -lik)",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios para activar la fábrica de palabras estonia.",
+    "secciones": [
+      {
+        "seccion": "1. Creación de Agentes y Profesiones (-JA)",
+        "tipo": "analisis",
+        "instruccion": "A partir de cada verbo en infinitivo, forma la palabra correspondiente al agente que realiza la acción y escribe su traducción.",
+        "items": [
+          "1. 'õpetama' (enseñar) -> Agente: _______________ (Traducción: _______________)",
+          "2. 'juhtima' (dirigir) -> Agente: _______________ (Traducción: _______________)",
+          "3. 'müüma' (vender) -> Agente: _______________ (Traducción: _______________)",
+          "4. 'kasutama' (usar) -> Agente: _______________ (Traducción: _______________)"
+        ]
+      },
+      {
+        "seccion": "2. Transformación de Verbos en Procesos (-MINE)",
+        "tipo": "transformacion",
+        "instruccion": "Convierte cada verbo en su sustantivo de acción en nominativo (-mine) y en genitivo (-mise).",
+        "items": [
+          "1. 'õppima' -> Nominativo: _______________ / Genitivo: _______________",
+          "2. 'kirjutama' -> Nominativo: _______________ / Genitivo: _______________",
+          "3. 'töötama' -> Nominativo: _______________ / Genitivo: _______________",
+          "4. 'ujuma' -> Nominativo: _______________ / Genitivo: _______________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Cualidades y Adjetivos (-US y -LIK)",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando los sufijos '-us' (cualidad) o '-lik' (carácter).",
+        "items": [
+          "1. Nuestro profesor es una persona muy sabia y amistosa.",
+          "2. Encontrar una solución rápida es la tarea del desarrollador.",
+          "3. El aprendizaje de idiomas requiere paciencia y constancia.",
+          "4. Esta cafetería tiene un ambiente muy hogareño y acogedor."
+        ]
+      },
+      {
+        "seccion": "4. Mi Profesión y Mis Cualidades Deseadas",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones sobre tu profesión o afición y las cualidades que valoras usando palabras derivadas con '-ja', '-mine', '-us' y '-lik'.",
+        "items": [
+          "Línea 1 (-ja): Minu amet / unistus on olla hea ...",
+          "Línea 2 (-mine): Mulle meeldib vabal ajal ...",
+          "Línea 3 (-us): Ma väärtustan inimestes ausust ja ...",
+          "Línea 4 (-lik): Minu arvates on oluline olla alati ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "-ja = persona que hace la acción (õpetaja, müüja, arendaja). -mine = proceso de la acción (õppimine, kirjutamine). -us = cualidad abstracta o solución (tarkus, iludus, lahendus). -lik = adjetivo de carácter (sõbralik, kodulik).",
+      "errores_comunes": "Confundir el genitivo de -mine: el genitivo termina en '-mise' (ej. 'õppimise plaan' = plan de estudio, no *'õppimine plaan'*).",
+      "consejo_estudio": "Cuando encuentres una palabra nueva larga que termine en -mine o -ja, tápale el sufijo con el dedo: descubrirás el verbo básico que ya conocías."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Lego Lingüístico y Palabras Compuestas (Liitsõnad) (L077)",
+    "descripcion": "Dominas la creación de palabras mediante sufijos derivados (-ja, -mine, -us, -lik).",
+    "puente": "En L077 descubriremos la otra mitad de la fábrica léxica estonia: las palabras compuestas (liitsõnad), donde dos o más palabras independientes se encastran como piezas de Lego para formar nuevos conceptos ('arvutiprogramm', 'tööpäev', 'vanalinn')."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el sustantivo correcto para representar a \"quien programa\" (desarrollador/programador).",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Qué sufijo estonio se utiliza para formar la persona que realiza la acción de un verbo (ej. 'arendama' -> desarrollador)?",
       "opciones": [
-        "- a) *programmeerimine* (proceso)"
+        "-ja (arendaja)",
+        "-mine (arendamine)",
+        "-lik (arenduslik)",
+        "-us (arendus)"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! El sufijo -ja (o -ija) se añade a la raíz verbal para designar al agente que realiza la acción\"*.-"
+      "respuesta_correcta": 0,
+      "explicacion": "El sufijo '-ja' es el sufijo de agente por excelencia en estonio: arendama -> arendaja, õpetama -> õpetaja."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el sustantivo de proceso \"guardar\" (*salvestamine*) para completar: \"El guardado de datos es automático\".",
-      "pregunta": "Frase: `Andmete ____________ (salvestama) on automaatne.`",
-      "respuesta_correcta": "salvestamine",
-      "feedback": "Entrada esperada: `salvestamine`. Feedback: *\"¡Correcto! El sufijo -mine sustantiva el verbo para indicar el proceso de la acción\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige el adjetivo derivado de 'sõber' (amigo) para describir a alguien 'amistoso': 'Ta on väga _____ (amistoso) inimene'.",
+      "opciones": [
+        "sõbralik",
+        "sõbrus",
+        "sõbralikult",
+        "sõbranna"
+      ],
+      "respuesta_correcta": "sõbralik",
+      "explicacion": "'Sõbralik' (sõber + -lik) es el adjetivo que significa 'amistoso / cordial'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la forma del caso Genitivo del sustantivo de acción 'õppimine' (el aprendizaje)?",
+      "opciones": [
+        "õppimise",
+        "õppimist",
+        "õppimisega",
+        "õppimisele"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Todos los sustantivos terminados en '-mine' forman su caso Genitivo regular en '-mise': õppimine -> õppimise."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Asocia el sufijo derivativo con la categoría conceptual que genera a partir de la raíz.",
-      "pregunta": "- `-ja` -> `Agente / Ejecutor (Persona / Dispositivo)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas las reglas de derivación y herencia de palabras en C1\"*.-"
+      "pregunta": "¿A partir del adjetivo 'tark' (sabio/inteligente) se deriva el sustantivo abstracto 'tarkus' (sabiduría) mediante el sufijo '-us'?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. El sufijo '-us' crea sustantivos abstractos de cualidad: tark -> tarkus, ilus -> iludus."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "tuletamine [[tuletamine]]",
-      "arendaja [[arendaja]]",
-      "testimine [[testimine]]",
-      "turvalisus [[turvalisus]]",
-      "lahendus [[lahendus]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

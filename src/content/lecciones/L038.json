@@ -1,237 +1,246 @@
 {
   "id_leccion": "L038",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Pretérito imperfecto (lihtminevik): formación con -si-",
+  "nivel": "A2",
+  "modulo": "A2: El Mundo del Pasado",
+  "titulo": "Lo que Pasó, Pasó: Pretérito Simple en Acción (Lihtminevik)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Pretérito imperfecto (lihtminevik): formación con -si-"
+    "Comprender el concepto y uso del pretérito simple en estonio (lihtminevik) para narrar hechos del pasado cerrados.",
+    "Aprender a insertar el infijo de pasado -si- junto a las desinencias personales: -sin, -sid, -s, -sime, -site, -sid.",
+    "Dominar la regla de negación en pasado: 'ei' + participio en -nud (que jamás cambia según la persona).",
+    "Utilizar los marcadores temporales esenciales del pasado: eile (ayer), üleeile (anteayer), eelmisel nädalal (la semana pasada) y eelmisel aastal (el año pasado)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (Módulo 5)",
+    "resumen": "En el Módulo 5 aprendimos a conjugar los verbos en tiempo presente (-n, -d, -b, -me, -te, -vad), a gestionar el objeto directo (Genitivo vs. Partitivo) y a dominar los dos infinitivos (-MA vs. -DA). Hasta ahora, vivíamos en el 'aquí y ahora'.",
+    "conexion": "Hoy cruzamos el umbral hacia el Nivel A2 y abrimos las puertas del tiempo pasado: el lihtminevik. Podrás contar qué hiciste ayer, dónde estuviste el fin de semana y narrar anécdotas con naturalidad."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEl pretérito imperfecto o pasado simple del estonio (**lihtminevik**) se utiliza para describir acciones puntuales, hábitos o estados que ocurrieron en el pasado dentro de un período temporal ya cerrado.\n\nEn términos de sistemas de control de versiones como Git, podemos pensar en el pasado simple como **revisar un commit histórico específico (Checking out a Git Commit)**: nos movemos a un punto concreto de la línea de tiempo donde un evento se ejecutó de principio a fin de manera aislada.\n\nPara conjugar un verbo en pasado simple, localizamos su raíz de presente (la primera persona singular sin la `-n` final, por ejemplo, de *töötama* es `tööta-`) y le insertamos el infijo de pasado **`-si-`**, seguido de las desinencias personales habituales:\n\n| Persona | Raíz + Infijo + Desinencia | Ejemplo: töötama (trabajar) | Traducción |\n|---|---|---|---|\n| 1a Sing (Ma) | Raíz + **`-sin`** | *tööta-* + *sin* = *töötasin* | Yo trabajé |\n| 2a Sing (Sa) | Raíz + **`-sid`** | *tööta-* + *sid* = *töötasid* | Tú trabajaste |\n| 3a Sing (Ta) | Raíz + **`-s`** | *tööta-* + *s* = *tötas* | Él/Ella trabajó |\n| 1a Plur (Me) | Raíz + **`-sime`** | *tööta-* + *sime* = *töötasime* | Nosotros trabajamos |\n| 2a Plur (Te) | Raíz + **`-site`** | *tööta-* + *site* = *töötasite* | Vosotros trabajasteis |\n| 3a Plur (Nad) | Raíz + **`-sid`** | *tööta-* + *sid* = *töötasid* | Ellos/Ellas trabajaron |\n\n*¡Importante!* Observa que la segunda persona del singular (*töötasid*) y la tercera persona del plural (*töötasid*) comparten exactamente la misma forma verbal. El contexto o el pronombre explícito indicará a quién nos referimos en la oración.\n\n**La Negación en Pasado Simple:**\nPara construir la forma negativa, empleamos la partícula invariable **ei** seguida del participio pasado del verbo (que termina en **`-nud`** o en **`-tud`**). Esta estructura no cambia según la persona gramatical:\n- *Ma **ei töötanud**.* (Yo no trabajé).\n- *Nad **ei õppinud**.* (Ellos no estudiaron).\n\n#### Vocabulario nuevo\n- **lihtminevik** (pasado simple/imperfecto): *lihtminevik, lihtmineviku, lihtminevikku* (pronunciación: [liht-mi-ne-vik])\n- **minevik** (tiempo pasado): *minevik, mineviku, minevikku* (pronunciación: [mine-vik])\n- **eile** (ayer - adverbio): *eile* (pronunciación: [ei-le])\n- **töötasin** (trabajé - pasado de *töötama*): *töötama / töötada* (pronunciación: [teː-ta-sin])\n- **õppisin** (estudié - pasado de *õppima*): *õppima / õppida* (pronunciación: [ep-pi-sin])\n- **kirjutasin** (escribí - pasado de *kirjutama*): *kirjutama / kirjutada* (pronunciación: [kir-ju-ta-sin])\n\n#### Ejemplos\n1. **Ma kirjutasin eile uue koodi valmis.** (Ayer escribí un código nuevo. *kirjutasin* = Pasado simple).\n2. **Kas sa õppisid eile eesti keele käändeid?** (¿Estudiaste ayer los casos del estonio?)\n3. **Minu kolleeg töötas nädalavahetusel kodus.** (Mi colega trabajó en casa el fin de semana.)\n4. **Me ei teinud seda projekti eelmisel nädalal.** (No hicimos este proyecto la semana pasada. *teinud* = Participio de *tegema*).\n5. **Nad elasid kolm aastat kaunis Tallinnas.** (Ellos vivieron tres años en la hermosa Tallin.)\n6. **Kas te saite andmed serverist kätte?** (¿Recibisteis los datos del servidor? *saite* = Pasado simple de *saama*).\n\n#### Diálogo contextualizado\n* **Jaan:** Kas sa kirjutasid eile uue funktsiooni valmis? (¿Terminaste de escribir la nueva función ayer?)\n* **Mari:** Jah, ma kirjutasin selle valmis ja testisin kohe uues serveris. (Sí, la terminé de escribir y la probé de inmediato en el servidor nuevo.)\n* **Jaan:** Kas kood töötas hästi ja ilma vigadeta? (¿Funcionó el código bien y sin errores?)\n* **Mari:** Jah, süsteem ei jooksnud kokku, kõik oli korras. (Sí, el sistema no se colgó, todo estuvo en orden.)\n\n---",
+    "texto": "### La Máquina del Tiempo: El Pretérito Simple (Lihtminevik)\n\nEl pretérito simple (**lihtminevik**) se utiliza para relatar sucesos puntuales, hábitos o acciones concluidas en un momento concreto del pasado. Equivale en español tanto a nuestro pretérito perfecto simple (*trabajé, hablé*) como al imperfecto descriptivo (*trabajaba, hablaba*).\n\nPara formar el pasado afirmativo de la gran mayoría de verbos, tomamos la raíz de presente (la forma del 'yo' sin la `-n` final) y le añadimos el **infijo de tiempo pasado `-si-`** seguido de las terminaciones personales que ya conoces:\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         CONJUGACIÓN DEL PASADO SIMPLE (LIHTMINEVIK)         │\n├─────────────────────┬──────────────┬────────────────────────┤\n│  Persona            │ Terminación  │ Ejemplo: töötama (trabajar)   │\n├─────────────────────┼──────────────┼────────────────────────┤\n│  Mina / Ma (Yo)     │    -sin      │ Ma tööta-sin (trabajé) │\n│  Sina / Sa (Tú)     │    -sid      │ Sa tööta-sid           │\n│  Tema / Ta (Él/Ella)│    -s        │ Ta tööta-s             │\n│  Meie / Me (Nosotros)│   -sime     │ Me tööta-sime          │\n│  Teie / Te (Vosotros)│   -site     │ Te tööta-site          │\n│  Nemad / Nad (Ellos)│    -sid      │ Nad tööta-sid          │\n└─────────────────────┴──────────────┴────────────────────────┘\n```\n\n> [!NOTE]\n> ¡Observa una coincidencia muy útil! La segunda persona singular (*Sa töötasid*) y la tercera persona plural (*Nad töötasid*) terminan exactamente igual en **`-sid`**. El contexto o el pronombre indica siempre de quién se habla.\n\n### La Negación en Pasado: Entrada Triunfal del Sufijo -NUD\n¿Recuerdas que en presente negábamos con `ei` + raíz (*ei tööta*)? En pasado la fórmula cambia, pero sigue siendo maravillosamente invariable para todas las personas:\n\n$$\\text{Negación en Pasado} = \\mathbf{ei} + \\mathbf{\\text{participio en -nud}}$$\n\n- *Ma töötasin* (Yo trabajé) -> **Ma ei töötanud** (Yo no trabajé)\n- *Sa töötasid* (Tú trabajaste) -> **Sa ei töötanud** (Tú no trabajaste)\n- *Ta töötas* (Él trabajó) -> **Ta ei töötanud** (Él no trabajó)\n- *Me töötasime* (Nosotros trabajamos) -> **Me ei töötanud** (Nosotros no trabajamos)\n- *Te töötasite* (Vosotros trabajasteis) -> **Te ei töötanud** (Vosotros no trabajasteis)\n- *Nad töötasid* (Ellos trabajaron) -> **Nad ei töötanud** (Ellos no trabajaron)\n\n### Marcadores Temporales del Pasado\nPara ubicar tus historias con precisión en la línea de tiempo, usa estos adverbios al comienzo de la frase:\n- **eile** = ayer (*Eile töötasin ma kodus* - Ayer trabajé en casa).\n- **üleeile** = anteayer.\n- **eelmisel nädalal** = la semana pasada (adverbio en caso adesivo exterior `-l`).\n- **eelmisel kuul** = el mes pasado.\n- **eelmisel aastal** = el año pasado.",
     "ejemplos": [
       {
-        "estonio": "lihtminevik",
-        "traduccion": "pasado simple/imperfecto",
-        "nota_fonetica": "[lihtminevik]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Eile töötasin ma terve päeva kontoris.",
+        "traduccion": "Ayer trabajé todo el día en la oficina.",
+        "nota_fonetica": "[ey-le teoe-ta-sin ma ter-ve pae-va kon-to-ris]",
+        "contexto": "Comentando la jornada de trabajo anterior",
+        "porque_cambia": "Marcador temporal 'eile' + primera persona de pasado (-sin) + locativo (-s)."
       },
       {
-        "estonio": "minevik",
-        "traduccion": "tiempo pasado",
-        "nota_fonetica": "[minevik]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas sa rääkisid eile uue ülemusega?",
+        "traduccion": "¿Hablaste ayer con el nuevo jefe?",
+        "nota_fonetica": "[kas sa raea-ki-sid ey-le uue ue-le-mu-se-ga]",
+        "contexto": "Pregunta entre compañeros de trabajo",
+        "porque_cambia": "Segunda persona de pasado (-sid) + comitativo (-ga)."
       },
       {
-        "estonio": "eile",
-        "traduccion": "ayer - adverbio",
-        "nota_fonetica": "[eile]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Laura elas viis aastat Tartus, aga nüüd elab Tallinnas.",
+        "traduccion": "Laura vivió cinco años en Tartu, pero ahora vive en Tallinn.",
+        "nota_fonetica": "[lau-ra e-las viis aas-tat tar-tus a-ga nueued e-lab tal-lin-nas]",
+        "contexto": "Historia biográfica de una amiga",
+        "porque_cambia": "Tercera persona singular de pasado (-s: elas) contrastada con presente (-b: elab)."
       },
       {
-        "estonio": "töötasin",
-        "traduccion": "trabajé - pasado de *töötama*",
-        "nota_fonetica": "[töötasin]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Me ei õppinud eile õhtul, me puhkasime.",
+        "traduccion": "Nosotros no estudiamos ayer por la noche, nosotros descansamos.",
+        "nota_fonetica": "[me ey oep-pi-nud ey-le eoh-tul me puh-ka-si-me]",
+        "contexto": "Charla entre universitarios",
+        "porque_cambia": "Negación en pasado 'ei õppinud' (-nud invariable) y afirmativo en primera plural (-sime)."
       },
       {
-        "estonio": "õppisin",
-        "traduccion": "estudié - pasado de *õppima*",
-        "nota_fonetica": "[õppisin]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
-      },
-      {
-        "estonio": "kirjutasin",
-        "traduccion": "escribí - pasado de *kirjutama*",
-        "nota_fonetica": "[kirjutasin]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Nemad ei kirjutanud sellele kirjale vastust.",
+        "traduccion": "Ellos no escribieron respuesta a esa carta.",
+        "nota_fonetica": "[ne-mad ey kir-ju-ta-nud sel-le-le kir-ya-le vas-tust]",
+        "contexto": "Seguimiento de correspondencia pendiente",
+        "porque_cambia": "Negación universal en pasado con participio 'kirjutanud'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Pretérito imperfecto (lihtminevik): formación con -si-",
-        "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
-        ],
+        "titulo": "Tabla Maestra de Conjugación en Lihtminevik",
+        "encabezados": ["Persona", "Terminación", "töötama (trabajar)", "elama (vivir)", "rääkima (hablar)", "Negación Universal"],
         "filas": [
-          [
-            "lihtminevik",
-            "lihtminevik",
-            "pasado simple/imperfecto"
-          ],
-          [
-            "minevik",
-            "minevik",
-            "tiempo pasado"
-          ],
-          [
-            "eile",
-            "eile",
-            "ayer - adverbio"
-          ],
-          [
-            "töötasin",
-            "töötama / töötada",
-            "trabajé - pasado de *töötama*"
-          ],
-          [
-            "õppisin",
-            "õppima / õppida",
-            "estudié - pasado de *õppima*"
-          ],
-          [
-            "kirjutasin",
-            "kirjutama / kirjutada",
-            "escribí - pasado de *kirjutama*"
-          ]
+          ["mina / ma (yo)", "-sin", "töötasin", "elasin", "rääkisin", "ma ei töötanud / elanud / rääkinud"],
+          ["sina / sa (tú)", "-sid", "töötasid", "elasid", "rääkisid", "sa ei töötanud / elanud / rääkinud"],
+          ["tema / ta (él/ella)", "-s", "töötas", "elas", "rääkis", "ta ei töötanud / elanud / rääkinud"],
+          ["meie / me (nosotros)", "-sime", "töötasime", "elasime", "rääkisime", "me ei töötanud / elanud / rääkinud"],
+          ["teie / te (vosotros/Usted)", "-site", "töötasite", "elasite", "rääkisite", "te ei töötanud / elanud / rääkinud"],
+          ["nemad / nad (ellos/ellas)", "-sid", "töötasid", "elasid", "rääkisid", "nad ei töötanud / elanud / rääkinud"]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "lihtminevik",
-      "traduccion": "pasado simple/imperfecto",
-      "pronunciacion_ipa": "[lihtminevik]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "lihtminevik",
-        "genitivo": "lihtmineviku",
-        "partitivo": "lihtminevikku"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "minevik",
-      "traduccion": "tiempo pasado",
-      "pronunciacion_ipa": "[minevik]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "minevik",
-        "genitivo": "mineviku",
-        "partitivo": "minevikku"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
       "palabra": "eile",
-      "traduccion": "ayer - adverbio",
-      "pronunciacion_ipa": "[eile]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "eile",
-        "genitivo": "eile",
-        "partitivo": "eile"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "ayer",
+      "ejemplo": "Eile sadas terve päeva vihma.",
+      "audio": "eile"
     },
     {
-      "palabra": "töötasin",
-      "traduccion": "trabajé - pasado de *töötama*",
-      "pronunciacion_ipa": "[töötasin]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "töötama / töötada",
-        "genitivo": "töötama / töötada",
-        "partitivo": "töötama / töötada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "üleeile",
+      "traduccion": "anteayer",
+      "ejemplo": "Üleeile olin ma Tartus.",
+      "audio": "üleeile"
     },
     {
-      "palabra": "õppisin",
-      "traduccion": "estudié - pasado de *õppima*",
-      "pronunciacion_ipa": "[õppisin]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "õppima / õppida",
-        "genitivo": "õppima / õppida",
-        "partitivo": "õppima / õppida"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "eelmisel nädalal",
+      "traduccion": "la semana pasada",
+      "ejemplo": "Eelmisel nädalal oli meil puhkus.",
+      "audio": "eelmisel nädalal"
     },
     {
-      "palabra": "kirjutasin",
-      "traduccion": "escribí - pasado de *kirjutama*",
-      "pronunciacion_ipa": "[kirjutasin]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kirjutama / kirjutada",
-        "genitivo": "kirjutama / kirjutada",
-        "partitivo": "kirjutama / kirjutada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "eelmisel aastal",
+      "traduccion": "el año pasado",
+      "ejemplo": "Eelmisel aastal kolisin Eestisse.",
+      "audio": "eelmisel aastal"
+    },
+    {
+      "palabra": "lihtminevik",
+      "traduccion": "pasado simple (tiempo verbal)",
+      "ejemplo": "Lihtminevikus on lõpud -sin, -sid, -s.",
+      "audio": "lihtminevik"
+    },
+    {
+      "palabra": "puhkama",
+      "traduccion": "descansar / vacacionar (pasado: puhkasin)",
+      "ejemplo": "Nädalavahetusel ma lihtsalt puhkasin.",
+      "audio": "puhkama"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Kuidas nädalavahetus möödus? (¿Cómo pasó el fin de semana?)",
+      "contexto": "Kati y Andres conversan en la máquina de café el lunes por la mañana.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Kati",
+          "texto": "Tere, Andres! Kuidas sul nädalavahetus möödus? Kas sa puhkasid?",
+          "traduccion": "¡Hola, Andres! ¿Cómo te fue el fin de semana? ¿Descansaste? (-sid)",
+          "audio": "Tere, Andres! Kuidas sul nädalavahetus möödus? Kas sa puhkasid?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Andres",
+          "texto": "Tere, Kati! Laupäeval ma töötasin veidi aias, aga pühapäeval jalutasin perega rannas.",
+          "traduccion": "¡Hola, Kati! El sábado trabajé (-sin) un poco en el jardín, pero el domingo caminé (-sin) con mi familia en la playa.",
+          "audio": "Tere, Kati! Laupäeval ma töötasin veidi aias, aga pühapäeval jalutasin perega rannas."
+        },
+        {
+          "hablante": "Kati",
+          "texto": "Tore! Kas sa vaatasid eile õhtul seda põnevat korvpallimängu?",
+          "traduccion": "¡Qué bien! ¿Miraste ayer por la noche ese emocionante partido de baloncesto?",
+          "audio": "Tore! Kas sa vaatasid eile õhtul seda põnevat korvpallimängu?"
+        },
+        {
+          "hablante": "Andres",
+          "texto": "Ei, ma ei vaadanud telerit. Ma lugesin hoopis raamatut ja läksin vara magama.",
+          "traduccion": "No, no miré la tele (ei vaadanud: -nud). Más bien leí un libro y me fui a dormir temprano.",
+          "audio": "Ei, ma ei vaadanud telerit. Ma lugesin hoopis raamatut ja läksin vara magama."
+        },
+        {
+          "hablante": "Kati",
+          "texto": "Mina ka ei vaadanud, me olime sõpradel külas.",
+          "traduccion": "Yo tampoco miré, estuvimos de visita en casa de unos amigos.",
+          "audio": "Mina ka ei vaadanud, me olime sõpradel külas."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Diario de Campo del Pasado",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Traza una línea temporal que vaya desde 'eile' (ayer) hasta 'eelmisel aastal' (el año pasado) y completa las actividades a mano.",
+    "secciones": [
+      {
+        "seccion": "1. Cuadrícula de Conjugación en Pasado Simple",
+        "tipo": "analisis",
+        "instruccion": "Conjuga por escrito en tu cuaderno los verbos 'õppima' (raíz: õppi-) y 'vaatama' (raíz: vaata-) en las seis personas de lihtminevik.",
+        "items": [
+          "a) õppima (estudiar): ma _______, sa _______, ta _______, me _______, te _______, nad _______",
+          "b) vaatama (mirar): ma _______, sa _______, ta _______, me _______, te _______, nad _______",
+          "c) Anota qué dos personas gramaticales tienen la misma terminación en pasado simple: _______ y _______",
+          "d) ¿Cuál es la terminación exclusiva de la tercera persona del singular (ta)? -> _______"
+        ]
+      },
+      {
+        "seccion": "2. Transformación de Presente a Pasado y Negación",
+        "tipo": "transformacion",
+        "instruccion": "Convierte la oración dada en presente a pasado simple afirmativo y luego a pasado simple negativo.",
+        "items": [
+          "1. Ma töötan täna kodus -> Pasado afirmativo: Eile ma ___________________ | Pasado negativo: Eile ma ___________________",
+          "2. Ta räägib eesti keeles -> Pasado afirmativo: Ta ___________________ | Pasado negativo: Ta ___________________",
+          "3. Me elame Tartus -> Pasado afirmativo: Eelmisel aastal me ___________________ | Pasado negativo: Me ___________________",
+          "4. Nad puhkavad Pärnus -> Pasado afirmativo: Suvel nad ___________________ | Pasado negativo: Nad ___________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Anécdotas",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio combinando los marcadores temporales del pasado y el caso locativo adecuado.",
+        "items": [
+          "1. Ayer trabajé ocho horas en la oficina.",
+          "2. La semana pasada ellos no estudiaron estonio.",
+          "3. ¿Hablaste tú ayer con el profesor en la escuela?",
+          "4. El año pasado nosotros vivimos en un apartamento nuevo."
+        ]
+      },
+      {
+        "seccion": "4. Mi Crónica de Ayer",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno un relato personal de 4 oraciones sobre lo que hiciste y no hiciste el día de ayer.",
+        "items": [
+          "Línea 1: Eile hommikul ma ... (qué desayunaste o hiciste temprano en pasado).",
+          "Línea 2: Päeval ma töötasin / õppisin ... (dónde y con quién).",
+          "Línea 3: Õhtul ma ei ... (algo que ayer en la noche NO hiciste, con 'ei' + -nud).",
+          "Línea 4: Vaid ma hoopis ... (qué hiciste en su lugar para descansar)."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Lihtminevik afirmativo: raíz + -sin, -sid, -s, -sime, -site, -sid. Lihtminevik negativo: 'ei' + participio pasado en -nud para todas las personas sin excepción.",
+      "errores_comunes": "Intentar conjugar el verbo en la negación diciendo 'ma ei töötasin' (¡ERROR!). En la negación de pasado simple, el verbo siempre lleva -nud: 'ma ei töötanud'.",
+      "consejo_estudio": "Compara: en presente la negación lleva la raíz desnuda ('ma ei tööta'), mientras que en pasado lleva la mochila del tiempo '-nud' ('ma ei töötanud')."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Experiencias de Vida con -NUD (L039)",
+    "descripcion": "Acabas de conocer el participio en -nud para decir lo que NO hiciste en pasado simple.",
+    "puente": "En la lección L039 descubrirás que ese mismo participio en -nud es la estrella del Täisminevik (Pretérito Perfecto Compuesto): aprenderás a decir 'he vivido en Estonia', 'he probado esta comida' o '¿has estado en Saaremaa?' usando 'olema' + -nud."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la opción que traduzca correctamente la acción pasada: \"Nosotros trabajamos ayer\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Cómo se conjuga el verbo 'töötama' para la primera persona del singular (ma) en pasado simple (lihtminevik)?",
+      "opciones": ["töötasin", "töötasid", "töötas", "töötasime"],
+      "respuesta_correcta": 0,
+      "explicacion": "La primera persona del singular en pasado simple toma la terminación '-sin': 'ma töötasin' (yo trabajé)."
+    },
+    {
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Completa con la forma negativa correcta para 'Ayer no trabajé': 'Eile ma ei _____ (töötama)'.",
+      "opciones": ["töötanud", "töötasin", "tööta", "töötasid"],
+      "respuesta_correcta": "töötanud",
+      "explicacion": "La negación en tiempo pasado se construye con 'ei' + el participio en '-nud': 'ei töötanud'."
+    },
+    {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué dos personas gramaticales comparten exactamente la misma forma en pasado simple (ej. 'rääkisid')?",
       "opciones": [
-        "- a) *Me töötame eile.*"
+        "Sina (tú) y Nemad (ellos)",
+        "Mina (yo) y Tema (él/ella)",
+        "Meie (nosotros) y Teie (vosotros)",
+        "Mina (yo) y Nemad (ellos)"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Correcto! El infijo -si- más la terminación -me forma el pasado para nosotros ('töötasime')\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "En estonio, la segunda persona del singular ('sa rääkisid') y la tercera del plural ('nad rääkisid') terminan ambas en '-sid'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el verbo \"estudiar\" en su forma negativa de pasado (*ei õppinud*) para completar: \"Yo no estudié ayer\".",
-      "pregunta": "Frase: `Ma ____________ eile eesti keelt.`",
-      "respuesta_correcta": "ei õppinud",
-      "feedback": "Entrada esperada: `ei õppinud`. Feedback: *\"¡Excelente! La negación de pasado requiere 'ei' + el participio en -nud ('õppinud')\"*."
-    },
-    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el pronombre personal con la forma correspondiente del verbo *rääkima* (hablar) en pasado simple.",
-      "pregunta": "- `ma` -> `rääkisin` (yo hablé)",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado la conjugación regular del pasado simple\"*.-"
+      "pregunta": "¿Es correcto decir 'Eelmisel aastal me elasime Tartus' para decir 'El año pasado vivimos en Tartu'?",
+      "opciones": ["Verdadero", "Falso"],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. 'Eelmisel aastal' sitúa el tiempo en pasado y 'elasime' es la primera persona plural de pasado (-sime)."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "lihtminevik [[lihtminevik]]",
-      "minevik [[minevik]]",
-      "eile [[eile]]",
-      "töötasin [[töötasin]]",
-      "õppisin [[õppisin]]",
-      "kirjutasin [[kirjutasin]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

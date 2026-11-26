@@ -1,61 +1,67 @@
-import { useEffect } from 'react';
-import { useLessonStore } from '../stores/useLessonStore';
-import { useProgressStore } from '../stores/useProgressStore';
+import { useMemo } from 'react';
+import {
+  useModulesQuery,
+  useLessonQuery,
+  useSavedVocabularyQuery,
+  useDueVocabularyQuery,
+  useSaveWordMutation,
+  useRemoveWordMutation,
+  useReviewWordSRSMutation,
+} from '../queries/useLessonQueries';
+import { useAuthContext } from '../context/AuthContext';
 
 export const useLesson = (lessonId = null) => {
-  const { user } = useProgressStore();
-  const {
-    modules,
-    currentLesson,
-    savedVocabulary,
-    isLoading,
-    error,
-    fetchModules,
-    setCurrentLesson,
-    fetchSavedVocabulary,
-    saveWord,
-    removeWord
-  } = useLessonStore();
+  const { user } = useAuthContext();
+  const userId = user?.id || null;
 
-  useEffect(() => {
-    if (modules.length === 0) {
-      fetchModules();
-    }
-  }, [modules, fetchModules]);
+  // React Query fetching with cache and automatic background re-fetch
+  const modulesQuery = useModulesQuery();
+  const lessonQuery = useLessonQuery(lessonId);
+  const vocabQuery = useSavedVocabularyQuery(userId);
+  const dueVocabQuery = useDueVocabularyQuery(userId);
 
-  useEffect(() => {
-    if (lessonId) {
-      setCurrentLesson(lessonId);
-    }
-  }, [lessonId, setCurrentLesson]);
+  const saveWordMutation = useSaveWordMutation();
+  const removeWordMutation = useRemoveWordMutation();
+  const reviewWordMutation = useReviewWordSRSMutation();
 
-  useEffect(() => {
-    const userId = user ? user.id : 'demo-user-123';
-    fetchSavedVocabulary(userId);
-  }, [user, fetchSavedVocabulary]);
+  const modules = useMemo(() => modulesQuery.data || [], [modulesQuery.data]);
+  const currentLesson = useMemo(() => lessonQuery.data || null, [lessonQuery.data]);
+  const savedVocabulary = useMemo(() => vocabQuery.data || [], [vocabQuery.data]);
+  const dueVocabulary = useMemo(() => dueVocabQuery.data || [], [dueVocabQuery.data]);
 
   const handleSaveWord = async (word) => {
-    const userId = user ? user.id : 'demo-user-123';
-    await saveWord(userId, word, lessonId);
+    return await saveWordMutation.mutateAsync({ userId, word, lessonId });
   };
 
   const handleRemoveWord = async (word) => {
-    const userId = user ? user.id : 'demo-user-123';
-    await removeWord(userId, word);
+    return await removeWordMutation.mutateAsync({ userId, word });
+  };
+
+  const handleReviewWordSRS = async (palabra, srsData) => {
+    return await reviewWordMutation.mutateAsync({ userId, palabra, srsData });
   };
 
   const isWordSaved = (word) => {
-    return savedVocabulary.some(v => v.palabra.toLowerCase() === word.toLowerCase());
+    if (!word) return false;
+    return savedVocabulary.some((v) => (v.palabra || '').toLowerCase() === word.toLowerCase());
   };
 
   return {
     modules,
     currentLesson,
     savedVocabulary,
-    lessonLoading: isLoading,
-    lessonError: error,
+    dueVocabulary,
+    dueVocabularyLoading: dueVocabQuery.isLoading,
+    lessonLoading: modulesQuery.isLoading || (Boolean(lessonId) && lessonQuery.isLoading),
+    lessonError: modulesQuery.error || lessonQuery.error || null,
+    refetchModules: modulesQuery.refetch,
+    refetchLesson: lessonQuery.refetch,
+    refetchDueVocabulary: dueVocabQuery.refetch,
     saveWord: handleSaveWord,
     removeWord: handleRemoveWord,
-    isWordSaved
+    reviewWordSRS: handleReviewWordSRS,
+    isWordSaved,
   };
 };
+
+export default useLesson;

@@ -1,213 +1,252 @@
 {
   "id_leccion": "L054",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Pronombres indefinidos: keegi, miski, ükski",
+  "nivel": "A2",
+  "modulo": "A2: Describiendo el Mundo",
+  "titulo": "Alguien, Algo y Nadie: Pronombres Indefinidos",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Pronombres indefinidos: keegi, miski, ükski"
+    "Dominar los cuatro pronombres indefinidos cardinales: keegi (alguien), mitte keegi (nadie), miski/midagi (algo) y mitte miski (nada).",
+    "Aprender a declinar 'keegi' en sus casos más usados: kellegi (de alguien), kedagi (a nadie / a alguien) y kellegagi (con alguien).",
+    "Comprender la regla de oro de la negación con indefinidos: 'ei ... kedagi' (no ... a nadie) y 'ei ... midagi' (no ... nada).",
+    "Utilizar pronombres cuantificadores cotidianos: kõik (todos/todo), mõni (alguno/unos pocos) e igaüks (cada uno)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (Módulo 7)",
+    "resumen": "A lo largo de este módulo aprendiste a describir el mundo con adjetivos en armonía (L025), a dominar el Astmevaheldus (L026), a comparar (L048), a coronar superlativos con kõige (L049), a señalar con see/need (L050), a reclamar propiedad con oma (L051) y a tejer preguntas y oraciones relativas (L052 y L053).",
+    "conexion": "Solo nos falta un ingrediente para completar el cuadro: ¿qué pasa cuando no sabes exactamente quién hizo algo o qué hay sobre la mesa? En español dices 'Alguien vino', 'Quiero comer algo' o 'No veo a nadie'. Hoy dominarás el mundo de los pronombres indefinidos para coronar con éxito el Módulo 7."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nLos pronombres indefinidos sirven para hacer referencia a personas, cosas o conceptos de una manera indeterminada, vaga o no especificada.\n\nEn términos informáticos, equivalen a **valores de comodín, opcionales o tipos genéricos (Wildcards / Generics / Optional types)**: representan una entidad abstracta (`T` o `any` o `null`) que no está instanciada y que se resolverá en tiempo de ejecución.\n\nAnalizaremos la sintaxis y uso de los tres indefinidos principales:\n\n**1. keegi (alguien / nadie en negativas):**\nSe refiere exclusivamente a personas. Su declinación es irregular en las raíces de los casos:\n- Nominativo: *keegi* (alguien)\n- Genitivo: **`kellegi`** (de alguien)\n- Partitivo: **`kedagi`** (a alguien)\n- Inesivo: *kelleski* (en alguien)\n- Comitativo: *kellegagi* (con alguien)\n  - *Kas **keegi** on kontoris?* (¿Hay alguien en la oficina?)\n  - *Ma ei näinud **kedagi**.* (No vi a nadie. *kedagi* = Partitivo de negación).\n\n**2. miski (algo / nada en negativas):**\nSe refiere a objetos, conceptos o cosas. Su declinación es:\n- Nominativo: *miski* (algo)\n- Genitivo: **`millegi`** (de algo)\n- Partitivo: **`midagi`** (algo / nada - de uso sumamente frecuente)\n- Inesivo: *milleski* (en algo)\n- Comitativo: *millegagi* (con algo)\n  - *Kas sul on **midagi** vaja?* (¿Necesitas algo? *midagi* = Partitivo).\n  - *Ma ei kuulnud **midagi**.* (No escuché nada).\n\n**3. ükski (ninguno / ni uno solo):**\nSe utiliza obligatoriamente en **oraciones negativas** para enfatizar la exclusión completa de elementos (un estado `empty` absoluto):\n- Nominativo: *ükski* (ninguno)\n- Genitivo: **`ühegi`** (de ninguno)\n- Partitivo: **`ühtegi`** (a ninguno)\n  - *Selles koodis ei ole **ühtegi** viga.* (En este código no hay ni un solo error. *ühtegi* = Partitivo).\n  - *Notar:* El verbo de la oración siempre debe estar en su forma negativa (*ei ole*, *ei tööta*).\n\n#### Vocabulario nuevo\n- **umbmäärane asesõna** (pronombre indefinido): *umbmäärane asesõna* (forma nominativa) (pronunciación: [umb-mæː-ra-ne a-se-se-na])\n- **keegi** (alguien / nadie): *keegi, kellegi, kedagi* (pronunciación: [keː-gi])\n- **miski** (algo / nada): *miski, millegi, midagi* (pronunciación: [mis-ki])\n- **ükski** (ninguno / ni uno solo): *ükski, ühegi, ühtegi* (pronunciación: [yks-ki])\n- **midagi** (algo / nada - partitivo de miski): *midagi* (pronunciación: [mi-da-gi])\n\n#### Ejemplos\n1. **Kas keegi on täna uut andmebaasi testinud?** (¿Ha probado alguien la base de datos nueva hoy?)\n2. **Ma ei näe selles failis midagi uut.** (No veo nada nuevo en este archivo. *midagi* = Partitivo).\n3. **Ükski seade ei ole praegu võrku ühendatud.** (Ningún dispositivo está conectado a la red actualmente.)\n4. **Mul ei ole täna ühtegi koosolekut.** (No tengo ninguna reunión hoy. *ühtegi* = Partitivo de *ükski*).\n5. **Kas sa räägid praegu kellegagi telefonis?** (¿Hablas con alguien por teléfono ahora? *kellegagi* = Comitativo).\n6. **Ta otsib andmebaasist millegi kohta teavet.** (Él/Ella busca información sobre algo en la base de datos. *millegi* = Genitivo).\n\n#### Diálogo contextualizado\n* **Martin:** Kas keegi (alguien) teab, miks server on maas? (¿Sabe alguien por qué el servidor está caído?)\n* **Laura:** Ei, keegi (nadie) ei tea seda. Ma küsisin kolleegilt, aga ta ei näinud midagi (nada). (No, nadie lo sabe. Le pregunté al colega, pero él no vio nada.)\n* **Martin:** Kas meil ei ole ühtegi (ninguna) varukoopiat? (¿No tenemos ninguna copia de seguridad?)\n* **Laura:** Kahjuks pole meil täna ühtegi varukoopiat salvestatud. (Lamentablemente, hoy no tenemos ninguna copia de seguridad guardada.)\n\n---",
+    "texto": "### El Territorio de lo Indefinido: KEEGI y MISKI\n\nAl igual que vimos con *kes* (personas) y *mis* (cosas), el estonio divide los pronombres indefinidos en dos reinos paralelos añadiéndoles el sufijo **`-gi / -ki`**:\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         LOS PRONOMBRES INDEFINIDOS ESENCIALES               │\n├─────────────────────┬──────────────────┬────────────────────┤\n│  Concepto           │  PERSONAS        │  COSAS             │\n├─────────────────────┼──────────────────┼────────────────────┤\n│  Alguien / Algo     │  keegi (alguien) │  miski / midagi    │\n│  (Afirmativo)       │                  │  (algo)            │\n├─────────────────────┼──────────────────┼────────────────────┤\n│  Nadie / Nada       │  mitte keegi     │  mitte miski       │\n│  (Enfático)         │  (nadie)         │  (nada)            │\n├─────────────────────┼──────────────────┼────────────────────┤\n│  De alguien / De algo│ kellegi         │  millegi           │\n│  (Genitivo)         │  (de alguien)    │  (de algo)         │\n├─────────────────────┼──────────────────┼────────────────────┤\n│  Objeto / Negación  │  kedagi          │  midagi            │\n│  (Partitivo)        │  (a nadie / a al)│  (nada / algo)     │\n├─────────────────────┼──────────────────┼────────────────────┤\n│  Con alguien/Con algo│ kellegagi       │  millegagi         │\n│  (Comitativo)       │  (con alguien)   │  (con algo)        │\n└─────────────────────┴──────────────────┴────────────────────┘\n```\n\n### El Secreto de la Negación: 'Ei ... Kedagi' y 'Ei ... Midagi'\nEn español decimos *'No vi a nadie'* o *'No quiero nada'*. En estonio, cuando la oración tiene el verbo en negativo con **`ei`**, el objeto indefinido se pone **automáticamente en Partitivo**:\n- *Ma **ei näe kedagi**.* = No veo a nadie.\n- *Ma **ei taha midagi**.* = No quiero nada.\n- *Me **ei rääkinud kellegagi**.* = No hablamos con nadie.\n\nSi 'nadie' o 'nada' actúa como el **sujeto de la oración**, se utiliza la partícula **`mitte`** al principio:\n- * **Mitte keegi ei tulnud** peole.* = Nadie vino a la fiesta.\n- * **Mitte miski ei tööta** siin.* = Nada funciona aquí.\n\n### Tres Compañeros Indispensables: KÕIK, MÕNI e IGAÜKS\n1. **kõik** = todo / todos (*Kõik on korras* = Todo está en orden; *Kõik inimesed* = Todas las personas).\n2. **mõni** = algún / algunos pocos (*Mul on mõni küsimus* = Tengo alguna duda / un par de preguntas).\n3. **igaüks** = cada uno (*Igaüks teab seda reeglit* = Cada uno conoce esta regla).",
     "ejemplos": [
       {
-        "estonio": "umbmäärane asesõna",
-        "traduccion": "pronombre indefinido",
-        "nota_fonetica": "[umbmäärane asesõna]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas keegi koputab uksele?",
+        "traduccion": "¿Alguien está tocando a la puerta?",
+        "nota_fonetica": "[kas kee-gi ko-pu-tab uk-se-le]",
+        "contexto": "Escuchando un ruido en la entrada de la casa",
+        "porque_cambia": "Pronombre indefinido 'keegi' (alguien) en función de sujeto."
       },
       {
-        "estonio": "keegi",
-        "traduccion": "alguien / nadie",
-        "nota_fonetica": "[keegi]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ma ei kuulnud koosolekul mitte midagi huvitavat.",
+        "traduccion": "No escuché nada interesante en la reunión.",
+        "nota_fonetica": "[ma ey kuul-nud koos-o-le-kul mit-te mi-da-gi hu-vi-ta-vat]",
+        "contexto": "Comentando una reunión aburrida de trabajo",
+        "porque_cambia": "Negación con 'ei kuulnud' + partitivo de cosa 'midagi'."
       },
       {
-        "estonio": "miski",
-        "traduccion": "algo / nada",
-        "nota_fonetica": "[miski]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Mitte keegi ei osanud sellele küsimusele vastata.",
+        "traduccion": "Nadie supo responder a esa pregunta.",
+        "nota_fonetica": "[mit-te kee-gi ey o-sa-nud sel-le-le kue-si-mu-se-le vas-ta-ta]",
+        "contexto": "Pregunta difícil en un examen o entrevista",
+        "porque_cambia": "Sujeto negativo 'mitte keegi' + verbo en pasado simple negativo 'ei osanud'."
       },
       {
-        "estonio": "ükski",
-        "traduccion": "ninguno / ni uno solo",
-        "nota_fonetica": "[ükski]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "See on kellegi unustatud vihmavari.",
+        "traduccion": "Este es el paraguas olvidado de alguien.",
+        "nota_fonetica": "[see on kel-le-gi u-nus-ta-tud vih-ma-va-ri]",
+        "contexto": "Encontrando un objeto perdido en la cafetería",
+        "porque_cambia": "Genitivo de posesión indefinida: 'kellegi' (de alguien)."
       },
       {
-        "estonio": "midagi",
-        "traduccion": "algo / nada - partitivo de miski",
-        "nota_fonetica": "[midagi]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas sa tahad minuga kohvikusse tulla või on sul täna midagi muud teha?",
+        "traduccion": "¿Quieres venir conmigo al café o tienes algo más que hacer hoy?",
+        "nota_fonetica": "[kas sa ta-had mi-nu-ga koh-vi-kus-se tul-la veoy on sul tae-na mi-da-gi muud te-ha]",
+        "contexto": "Invitando a un amigo a salir",
+        "porque_cambia": "Uso de 'midagi' (algo) en pregunta afirmativa."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Pronombres indefinidos: keegi, miski, ükski",
-        "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
-        ],
+        "titulo": "Matriz Comparativa de Indefinidos: Afirmativo vs. Negativo",
+        "encabezados": ["Significado en Español", "Forma Afirmativa", "Forma Negativa en Oración", "Ejemplo Práctico"],
         "filas": [
-          [
-            "umbmäärane asesõna",
-            "umbmäärane asesõna",
-            "pronombre indefinido"
-          ],
-          [
-            "keegi",
-            "keegi",
-            "alguien / nadie"
-          ],
-          [
-            "miski",
-            "miski",
-            "algo / nada"
-          ],
-          [
-            "ükski",
-            "ükski",
-            "ninguno / ni uno solo"
-          ],
-          [
-            "midagi",
-            "midagi",
-            "algo / nada - partitivo de miski"
-          ]
+          ["Persona (Sujeto)", "keegi (alguien)", "mitte keegi (nadie)", "Keegi helistab / Mitte keegi ei helista"],
+          ["Persona (Objeto)", "kedagi (a alguien)", "ei ... kedagi (a nadie)", "Nägin kedagi / Ma ei näe kedagi"],
+          ["Cosa (Sujeto)", "miski (algo)", "mitte miski (nada)", "Miski juhtus / Mitte miski ei juhtu"],
+          ["Cosa (Objeto)", "midagi (algo)", "ei ... midagi (nada)", "Tahan midagi / Ma ei taha midagi"],
+          ["Posesión", "kellegi (de alguien)", "mitte kellegi", "See on kellegi raamat"],
+          ["Compañía", "kellegagi (con alguien)", "ei ... kellegagi", "Räägin kellegagi / Ei räägi kellegagi"]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "umbmäärane asesõna",
-      "traduccion": "pronombre indefinido",
-      "pronunciacion_ipa": "[umbmäärane asesõna]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "umbmäärane asesõna",
-        "genitivo": "umbmäärane asesõna",
-        "partitivo": "umbmäärane asesõna"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
       "palabra": "keegi",
-      "traduccion": "alguien / nadie",
-      "pronunciacion_ipa": "[keegi]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "keegi",
-        "genitivo": "kellegi",
-        "partitivo": "kedagi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "alguien",
+      "ejemplo": "Keegi ootab sind esimesel korrusel.",
+      "audio": "keegi"
     },
     {
-      "palabra": "miski",
-      "traduccion": "algo / nada",
-      "pronunciacion_ipa": "[miski]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "miski",
-        "genitivo": "millegi",
-        "partitivo": "midagi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "ükski",
-      "traduccion": "ninguno / ni uno solo",
-      "pronunciacion_ipa": "[ükski]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "ükski",
-        "genitivo": "ühegi",
-        "partitivo": "ühtegi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "mitte keegi",
+      "traduccion": "nadie (como sujeto)",
+      "ejemplo": "Mitte keegi ei tea vastust.",
+      "audio": "mitte keegi"
     },
     {
       "palabra": "midagi",
-      "traduccion": "algo / nada - partitivo de miski",
-      "pronunciacion_ipa": "[midagi]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "midagi",
-        "genitivo": "midagi",
-        "partitivo": "midagi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "algo / nada (en oraciones negativas)",
+      "ejemplo": "Mul ei ole täna midagi selga panna.",
+      "audio": "midagi"
+    },
+    {
+      "palabra": "kellegi",
+      "traduccion": "de alguien (posesivo indefinido)",
+      "ejemplo": "See mantel on kellegi oma.",
+      "audio": "kellegi"
+    },
+    {
+      "palabra": "kõik",
+      "traduccion": "todo / todos",
+      "ejemplo": "Kõik said aru.",
+      "audio": "kõik"
+    },
+    {
+      "palabra": "mõni",
+      "traduccion": "algún / alguno / unos pocos",
+      "ejemplo": "Mul on veel mõni minut aega.",
+      "audio": "mõni"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Vaikne kontor reede õhtul (Oficina silenciosa el viernes por la tarde)",
+      "contexto": "Tarmo y Liina se quedan hasta tarde terminando un informe en Ülemiste City.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Tarmo",
+          "texto": "Liina, kas majas on veel keegi peale meie?",
+          "traduccion": "Liina, ¿hay todavía alguien en el edificio además de nosotros? (keegi)",
+          "audio": "Liina, kas majas on veel keegi peale meie?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Liina",
+          "texto": "Ei, mitte keegi teine ei ole siin. Kõik läksid juba kell viis koju.",
+          "traduccion": "No, nadie más está aquí (mitte keegi). Todos (kõik) se fueron a casa ya a las cinco.",
+          "audio": "Ei, mitte keegi teine ei ole siin. Kõik läksid juba kell viis koju."
+        },
+        {
+          "hablante": "Tarmo",
+          "texto": "Kas sul on kõht tühi? Kas me tellime midagi süüa?",
+          "traduccion": "¿Tienes hambre? ¿Pedimos algo de comer? (midagi süüa)",
+          "audio": "Kas sul on kõht tühi? Kas me tellime midagi süüa?"
+        },
+        {
+          "hablante": "Liina",
+          "texto": "Ei, aitäh, ma ei taha praegu midagi. Lõpetame parem töö ära ja läheme koju puhkama.",
+          "traduccion": "No, gracias, no quiero nada ahora (ei taha midagi). Mejor terminemos el trabajo y vamos a casa a descansar.",
+          "audio": "Ei, aitäh, ma ei taha praegu midagi. Lõpetame parem töö ära ja läheme koju puhkama."
+        },
+        {
+          "hablante": "Tarmo",
+          "texto": "Väga hea mõte! Siis ei pea me kellelegi aru andma.",
+          "traduccion": "¡Muy buena idea! Así no tenemos que rendir cuentas a nadie.",
+          "audio": "Väga hea mõte! Siis ei pea me kellelegi aru andma."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Laberinto de los Indefinidos",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Esta lección corona con honores todo el Módulo 7 (A2: Describiendo el Mundo), así que realizaremos una integración escrita exhaustiva a mano.",
+    "secciones": [
+      {
+        "seccion": "1. Clasificación de Indefinidos (Personas vs. Cosas)",
+        "tipo": "analisis",
+        "instruccion": "Completa la tabla en tu cuaderno con las formas correctas de personas y cosas.",
+        "items": [
+          "a) Afirmativo sujeto: Personas: _______ | Cosas: _______",
+          "b) Negativo sujeto: Personas: mitte _______ | Cosas: mitte _______",
+          "c) Objeto en negación: Personas: ma ei näe _______ | Cosas: ma ei taha _______",
+          "d) Posesión: Personas: see on _______ telefon | Cosas: see on _______ tagajärg"
+        ]
+      },
+      {
+        "seccion": "2. Transformación de Afirmación a Negación Absoluta",
+        "tipo": "transformacion",
+        "instruccion": "Convierte las siguientes oraciones afirmativas en negaciones absolutas usando 'mitte keegi' o 'ei ... midagi / kedagi'.",
+        "items": [
+          "1. Keegi teab seda saladust -> __________________________________________________ (Nadie sabe este secreto).",
+          "2. Ma nägin eile pargis kedagi -> _______________________________________________ (Ayer no vi a nadie en el parque).",
+          "3. Ta tahab poest midagi osta -> _______________________________________________ (Él no quiere comprar nada en la tienda).",
+          "4. Miski teeb mulle muret -> ____________________________________________________ (Nada me preocupa)."
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Situaciones Reales",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando con exactitud keegi, mitte keegi, midagi y kellegi.",
+        "items": [
+          "1. ¿Alguien olvidó sus llaves sobre la mesa de la cocina?",
+          "2. Hoy no tengo nada que hacer después del trabajo.",
+          "3. Nadie vino a la oficina porque era día festivo.",
+          "4. ¿Hablaste con alguien sobre el nuevo contrato?"
+        ]
+      },
+      {
+        "seccion": "4. Ensayo Personal de Culminación de Nivel",
+        "tipo": "redaccion",
+        "instruccion": "Redacta un texto integrador en tu cuaderno de al menos 5 oraciones donde emplees adjetivos concordados, un comparativo, un superlativo con kõige y pronombres indefinidos.",
+        "items": [
+          "Oración 1 (Descripción con adjetivos): Ma elan ...",
+          "Oración 2 (Comparativo en -m): Minu praegune töö / kodu on ... kui eelmine.",
+          "Oración 3 (Superlativo con kõige): Minu jaoks on kõige tähtsam ...",
+          "Oración 4 (Indefinido afirmativo): Mul on alati keegi / midagi, mis ...",
+          "Oración 5 (Indefinido negativo): Sest mitte miski ei ole võimatu!"
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "keegi (alguien), mitte keegi (nadie sujeto), kedagi (a nadie / a alguien objeto), kellegi (de alguien). miski (algo sujeto), midagi (algo / nada objeto), mitte miski (nada sujeto). kõik (todos/todo), mõni (alguno), igaüks (cada uno).",
+      "errores_comunes": "Decir 'ma ei näe keegi' (¡ERROR!). En oraciones negativas, el pronombre debe ir en Partitivo: 'ma ei näe kedagi' (no veo a nadie) y 'ma ei taha midagi' (no quiero nada).",
+      "consejo_estudio": "Memoriza la frase de victoria: 'Mitte miski ei ole võimatu!' (¡Nada es imposible!). Es el lema perfecto para culminar este módulo."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "¡Módulo 7 Conquistado! Siguiente Ingrediente: La Vida Social y Cotidiana (L027)",
+    "descripcion": "¡Enhorabuena! Has dominado los adjetivos, la gradación consonántica, comparativos, superlativos, demostrativos, posesivos, interrogativos, relativos e indefinidos.",
+    "puente": "En el Módulo 8 (A2: La Vida Social y Cotidiana) pondremos todos estos ingredientes en acción en la calle: aprenderás a decir la hora exacta, regatear precios, hacer compras en mercados estonios y moverte como pez en el agua en el transporte público."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Completa la pregunta: \"¿Hay alguien en la oficina?\"",
-      "pregunta": "Frase: `Kas ________ on kontoris?` Opciones: `keegi`, `miski`, `ükski`.",
+      "pregunta": "¿Cómo se dice correctamente en estonio 'No veo a nadie'?",
       "opciones": [
-        "keegi",
-        "miski",
-        "ükski."
+        "Ma ei näe kedagi.",
+        "Ma ei näe keegi.",
+        "Ma ei näe mitte keegi.",
+        "Ma näen mitte keegi."
       ],
-      "respuesta_correcta": "keegi",
-      "feedback": "Opción `keegi` es correcta. Feedback: *\"¡Perfecto! 'keegi' se utiliza para referirse a personas indeterminadas (alguien)\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "En las oraciones negativas con 'ei', el objeto directo indefinido va en caso Partitivo: 'Ma ei näe kedagi'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el indefinido \"ükski\" declinado en Partitivo (*ühtegi*) para completar: \"No he encontrado ningún error\". (Gen: *ühegi*).",
-      "pregunta": "Frase: `Ma ei leidnud ____________ viga.`",
-      "respuesta_correcta": "ühtegi",
-      "feedback": "Entrada esperada: `ühtegi`. Feedback: *\"¡Excelente! El partitivo negativo 'ühtegi' enfatiza que no encontraste ni un solo error\"*."
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Completa con el pronombre indefinido adecuado para cosas en negación: 'Mul ei ole täna _____ (nada) teha'.",
+      "opciones": ["midagi", "miski", "kedagi", "keegi"],
+      "respuesta_correcta": "midagi",
+      "explicacion": "'Midagi' es la forma en Partitivo de 'miski', usada para 'nada' en frases negativas: 'Mul ei ole midagi teha'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la forma correcta para decir 'Nadie vino hoy' (como sujeto)?",
+      "opciones": [
+        "Mitte keegi ei tulnud täna.",
+        "Mitte kedagi ei tulnud täna.",
+        "Keegi ei tulnud mitte täna.",
+        "Ei tulnud kedagi täna."
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Cuando 'nadie' es el sujeto que realiza la acción, se utiliza 'mitte keegi': 'Mitte keegi ei tulnud täna'."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el pronombre indefinido declinado con la función que representa.",
-      "pregunta": "- `midagi` -> `Objeto Indefinido Parcial (Algo / Nada)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado los tipos genéricos e indefinidos en estonio\"*.-"
+      "pregunta": "¿Es correcto decir 'See on kellegi unustatud mantel' para expresar 'Este es el abrigo olvidado de alguien'?",
+      "opciones": ["Verdadero", "Falso"],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. 'Kellegi' es el Genitivo singular de 'keegi', indicando 'de alguien'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "umbmäärane asesõna [[umbmäärane asesõna]]",
-      "keegi [[keegi]]",
-      "miski [[miski]]",
-      "ükski [[ükski]]",
-      "midagi [[midagi]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

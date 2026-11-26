@@ -1,0 +1,278 @@
+{
+  "id_leccion": "IT_07",
+  "nivel": "PROG (IT & Startups)",
+  "modulo": "Módulo 13: IT Tech: Estonio para Startups",
+  "titulo": "Entrevistas Técnicas y Negociación de Salario en IT",
+  "objetivos": [
+    "Preparar y responder preguntas frecuentes en entrevistas técnicas (tehniline tööintervjuu) en startups estonias.",
+    "Aprender a explicar tu experiencia previa, logros de ingeniería y proyectos pasados con soltura y precisión.",
+    "Dominar la distinción crucial entre salario bruto (brutopalk), salario neto (netopalk) e impuestos en Estonia.",
+    "Discutir paquetes de compensación: opciones sobre acciones (aktsiaoptsioonid), bonos y beneficios de trabajo remoto.",
+    "Formular preguntas inteligentes al entrevistador sobre la cultura de ingeniería y el stack tecnológico de la empresa."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "IT_06: Ciberseguridad y e-Residency: El Modelo e-Estonia",
+    "resumen": "Aprendiste los conceptos esenciales de la sociedad digital estonia: identidad electrónica, firma digital, el bus X-tee y ciberdefensa.",
+    "conexion": "Con el dominio integral de las tecnologías y la cultura técnica estonia, nos enfocamos en el proceso de contratación: la entrevista técnica, la presentación de tus proyectos y la negociación salarial."
+  },
+  "explicacion": {
+    "texto": "El mercado laboral de tecnología en Tallin y Tartu es sumamente dinámico y cosmopolita. Demostrar conocimiento del estonio durante el proceso de entrevista técnica (*tehniline vestlus* o *tööintervjuu*) genera una ventaja competitiva extraordinaria frente a candidatos internacionales.\n\n### 1. Fases Típicas del Proceso de Selección\n\n1. **Esmane tutvumisvestlus (Screening call):** Llamada inicial con Recursos Humanos para evaluar adecuación cultural y expectativas salariales.\n2. **Tehniline intervjuu ja reaalajas koodikirjutamine (Live coding / System design):** Conversación técnica profunda sobre arquitectura, patrones de diseño y resolución de problemas algorítmicos.\n3. **Kodune proovitöö (Take-home assignment):** Tarea práctica de desarrollo para entregar en un plazo de varios días.\n4. **Pakkumise arutelu (Offer stage):** Discusión formal del contrato, salario y beneficios.\n\n### 2. Impuestos y Salarios en Estonia (*Bruto vs Neto*)\n\nEn Estonia es imprescindible tener clara la estructura fiscal al negociar:\n* **Brutopalk:** El salario acordado en el contrato de trabajo antes de deducciones personales.\n* **Netopalk:** El dinero real que llega a la cuenta bancaria del empleado cada mes.\n  - En Estonia se deduce el impuesto sobre la renta (*tulumaks* - 20%), el seguro de desempleo (*töötuskindlustusmakse* - 1.6%) y el fondo obligatorio de pensiones (*kogumispension* - 2%).\n* **Palgakulu (Costo de empleador):** El coste total que paga la empresa, que incluye un 33% de impuesto social (*sotsiaalmaks*, que financia el sistema nacional de salud Haigekassa y pensiones) y un 0.8% de seguro patronal.\n\n### 3. Paquete de Compensación y Beneficios (*Hüvede pakett*)\n\n* **Aktsiaoptsioonid (Stock options):** Muy habituales en unicornios y startups para retener talento con periodos de consolidación (*vesting periood*).\n* **Kaugtöö ja paindlik tööaeg:** Posibilidad de trabajar 100% en remoto o en formato híbrido con horarios flexibles.\n* **Koolituseelarve:** Presupuesto anual asignado para cursos, conferencias técnicas y certificaciones.",
+    "ejemplos": [
+      {
+        "estonio": "Minu viimases projektis juhtisin ma makseliidese üleviimist mikroteenuste arhitektuurile.",
+        "traduccion": "En mi último proyecto lideré la migración de la pasarela de pagos a una arquitectura de microservicios.",
+        "nota_fonetica": "[ˈmi.nu ˈviː.mɑ.ses proˈjek.tis ˈjuh.ti.sin mɑ ˈmɑk.seˌliː.de.se ˈy.leˌviː.mist ˈmi.kro.teː.nus.te ˌɑr.hi.tekˈtuː.ri.le]",
+        "contexto": "Respuesta a la pregunta 'Räägi oma viimasest projektist' en una entrevista técnica.",
+        "porque_cambia": "'Juhtima' rige partitivo ('üleviimist'); 'üleviimine' rige alativo ('arhitektuurile')."
+      },
+      {
+        "estonio": "Milline on selle ametikoha pakutav brutopalga vahemik kuus?",
+        "traduccion": "¿Cuál es el rango salarial bruto mensual ofrecido para este puesto?",
+        "nota_fonetica": "[ˈmil.li.ne on ˈsel.le ˈɑ.me.tiˌko.hɑ ˈpɑ.ku.tɑv ˈbru.toˌpɑl.gɑ ˈvɑ.he.mik kuːs]",
+        "contexto": "Pregunta diplomática del candidato al reclutador durante la primera entrevista.",
+        "porque_cambia": "'Pakutav' es el participio presente pasivo de 'pakkuma' (ofrecido); 'kuus' está en inesivo (al mes)."
+      },
+      {
+        "estonio": "Kas ettevõte pakub ka aktsiaoptsioone ja võimalust töötada täielikult kaugtööl?",
+        "traduccion": "¿Ofrece la empresa también opciones sobre acciones (stock options) y la posibilidad de trabajar totalmente en remoto?",
+        "nota_fonetica": "[kɑs ˈet.teˌvɤ.te ˈpɑ.kub kɑ ˈɑkt.siɑ.opt.siˈoː.ne jɑ ˈvɤi.mɑ.lust ˈtøː.tɑ.dɑ ˈtæi.e.li.kult ˈkɑugˌtøːl]",
+        "contexto": "Consultando condiciones de trabajo y compensación a largo plazo.",
+        "porque_cambia": "'Aktsiaoptsioone' y 'võimalust' son objetos en partitivo regidos por 'pakkuma'."
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Estructura de la Negociación Laboral y Compensación en Estonia",
+        "encabezados": [
+          "Concepto Salarial / Laboral",
+          "Término en Estonio",
+          "Porcentaje o Forma",
+          "Detalle Práctico"
+        ],
+        "filas": [
+          [
+            "Salario Bruto",
+            "Brutopalk",
+            "Monto nominal del contrato",
+            "Base de cotización oficial"
+          ],
+          [
+            "Salario Neto",
+            "Netopalk",
+            "Bruto - impuestos personales",
+            "Dinero depositado en cuenta bancaria"
+          ],
+          [
+            "Impuesto Social",
+            "Sotsiaalmaks",
+            "33% pagado por la empresa",
+            "Financia salud (Tervisekassa) y pensión"
+          ],
+          [
+            "Impuesto sobre la Renta",
+            "Tulumaks",
+            "20% deducido del sueldo",
+            "Con exención básica (maksuvaba tulu)"
+          ],
+          [
+            "Opciones de acciones",
+            "Aktsiaoptsioonid",
+            "Vesting 3 o 4 años",
+            "Participación en el éxito de la startup"
+          ],
+          [
+            "Trabajo remoto",
+            "Kaugtöö / Kodukontor",
+            "Täielik või hübriidne",
+            "Libertad de lugar de trabajo en Estonia"
+          ]
+        ]
+      }
+    ]
+  },
+  "vocabulario": [
+    {
+      "palabra": "tööintervjuu",
+      "traduccion": "entrevista de trabajo",
+      "ejemplo": "Valmistusin põhjalikult homseks tehniliseks tööintervjuuks.",
+      "audio": "toointervjuu.mp3"
+    },
+    {
+      "palabra": "brutopalk",
+      "traduccion": "salario bruto",
+      "ejemplo": "Estonia IT-sektori keskmine brutopalk on riigi kõrgeimate seas.",
+      "audio": "brutopalk.mp3"
+    },
+    {
+      "palabra": "netopalk",
+      "traduccion": "salario neto",
+      "ejemplo": "Palgakalkulaator aitab täpselt arvutada, milline on igakuine netopalk.",
+      "audio": "netopalk.mp3"
+    },
+    {
+      "palabra": "aktsiaoptsioon",
+      "traduccion": "opción de compra de acciones (stock option)",
+      "ejemplo": "Startupi edu korral võivad aktsiaoptsioonid tuua märkimisväärset tulu.",
+      "audio": "aktsiaoptsioon.mp3"
+    },
+    {
+      "palabra": "kaugtöö",
+      "traduccion": "trabajo remoto / teletrabajo",
+      "ejemplo": "Meie tiim töötab peamiselt kaugtööl, aga saame kord kuus kontoris kokku.",
+      "audio": "kaugtoo.mp3"
+    },
+    {
+      "palabra": "töökogemus",
+      "traduccion": "experiencia laboral",
+      "ejemplo": "Mul on üle viie aasta töökogemust hajutatud süsteemide arendamisel.",
+      "audio": "tookogemus.mp3"
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Entrevista Técnica con el Director de Ingeniería (VP of Engineering)",
+      "contexto": "Martin (Engineering Lead) entrevista a Kaspar para un puesto de Senior Software Engineer.",
+      "lineas": [
+        {
+          "hablante": "Martin (Engineering Lead)",
+          "texto": "Tere Kaspar! Rõõm kohtuda. Räägi meile lühidalt, millised on olnud sinu suurimad tehnilised väljakutsed viimases töökohas?",
+          "traduccion": "¡Hola Kaspar! Un gusto conocerte. Cuéntanos brevemente, ¿cuáles han sido tus mayores desafíos técnicos en tu último empleo?"
+        },
+        {
+          "hablante": "Kaspar (Candidato)",
+          "texto": "Tere Martin! Suurimaks väljakutseks oli meie reaalajas maksete teenuse skaleerimine. Optimeerisime PostgreSQL päringud ja viisime kriitilised andmed Redis vahemällu, mis vähendas latentsust 80%.",
+          "traduccion": "¡Hola Martin! El mayor desafío fue escalar nuestro servicio de pagos en tiempo real. Optimizamos las consultas de PostgreSQL y movimos datos críticos a la caché de Redis, lo que redujo la latencia en un 80%."
+        },
+        {
+          "hablante": "Martin (Engineering Lead)",
+          "texto": "Muljetavaldav tulemus. Kuidas sa suhtud koodiülevaatustesse ja nooremate arendajate juhendamisse (mentoring)?",
+          "traduccion": "Un resultado impresionante. ¿Cómo enfocas las revisiones de código y la mentoría de desarrolladores más junior?"
+        },
+        {
+          "hablante": "Kaspar (Candidato)",
+          "texto": "Minu jaoks on koodiülevaatus õppimise koht. Kasutan alati konstruktiivset tooni ja selgitan, miks teatud arhitektuuriline valik on pikas plaanis parem.",
+          "traduccion": "Para mí la revisión de código es un espacio de aprendizaje. Siempre uso un tono constructivo y explico por qué cierta elección arquitectónica es mejor a largo plazo."
+        },
+        {
+          "hablante": "Martin (Engineering Lead)",
+          "texto": "See sobib meie tiimi kultuuriga suurepäraselt. Kas sul on küsimusi meie ootuste või hüvede paketi kohta?",
+          "traduccion": "Eso encaja perfectamente con la cultura de nuestro equipo. ¿Tienes alguna pregunta sobre nuestras expectativas o el paquete de beneficios?"
+        }
+      ]
+    }
+  ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Preparación de Entrevistas y Negociación en Startups",
+    "instrucciones": "Escribe a mano en tu cuaderno técnico las respuestas profesionales y el cálculo de compensación.",
+    "secciones": [
+      {
+        "seccion": "Sección 1: Tu Elevator Pitch Técnico en Estonio",
+        "tipo": "analisis",
+        "instruccion": "Redacta una presentación personal de 3 oraciones respondiendo a la consigna de entrevista: 'Palun tutvusta ennast ja oma tehnilist tausta' (Por favor preséntate y presenta tu experiencia técnica).",
+        "items": [
+          "1. Oración 1: Tu especialidad principal y años de experiencia (usando 'Mul on ... aastat kogemust...').",
+          "2. Oración 2: Tu stack tecnológico principal (backend, frontend, bases de datos o cloud).",
+          "3. Oración 3: Lo que más te apasiona resolver en ingeniería de software."
+        ]
+      },
+      {
+        "seccion": "Sección 2: Distinción Fiscal: Cálculo entre Bruto, Neto y Coste Social",
+        "tipo": "transformacion",
+        "instruccion": "Escribe en tu cuaderno las fórmulas y términos fiscales estonios que debes dominar al recibir una oferta.",
+        "items": [
+          "1. Escribe la definición de 'Brutopalk' y 'Netopalk' en estonio.",
+          "2. Explica qué cubre el 'Sotsiaalmaks' (33%) en la sociedad estonia.",
+          "3. Redacta la frase formal para preguntar por el presupuesto salarial: 'Milline on selle rolli eelarve?'",
+          "4. Formula una petición cortés sobre flexibilidad horaria: 'Kas teil on paindlik tööaeg?'"
+        ]
+      },
+      {
+        "seccion": "Sección 3: Traducción Activa de Preguntas de Negociación",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio las siguientes preguntas clave de negociación y cultura empresarial.",
+        "items": [
+          "1. '¿La empresa ofrece un presupuesto anual de formación para conferencias y certificaciones internacionales?'",
+          "2. '¿Cómo funciona el periodo de consolidación (vesting) de las opciones sobre acciones (stock options)?'",
+          "3. '¿Con qué frecuencia se realizan las evaluaciones de desempeño y las revisiones salariales?'",
+          "4. 'Agradezco sinceramente su oferta de trabajo y me gustaría discutir los detalles del contrato.'"
+        ]
+      },
+      {
+        "seccion": "Sección 4: Redacción Guiada: Carta Formal de Aceptación de Oferta",
+        "tipo": "redaccion",
+        "instruccion": "Redacta en tu libreta un correo electrónico formal breve (5 oraciones) en estonio aceptando una oferta de trabajo como ingeniero en una startup de Tallin.",
+        "items": [
+          "Oración 1 (Saludo y agradecimiento): 'Tere [Nimi], Suur aitäh ametliku tööpakkumise saatmise eest...'",
+          "Oración 2 (Aceptación entusiasta): 'Mul on suur rõõm teatada, et võtan teie pakkumise meeleldi vastu...'",
+          "Oración 3 (Fecha de inicio propuesta): 'Olen valmis alustama tööd esimesel kuupäeval...'",
+          "Oración 4 (Disposición de trámites): 'Allkirjastan töölepingu digitaalselt kohe, kui olete selle saatnud...'",
+          "Oración 5 (Cierre cordial): 'Ootan põnevusega tiimiga liitumist! Parimate soovidega, [Sinu Nimi].'"
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Entrevista técnica: tööintervjuu, tehniline vestlus, töökogemus. Compensación: brutopalk, netopalk, sotsiaalmaks, aktsiaoptsioonid (stock options), kaugtöö (trabajo remoto).",
+      "errores_comunes": "Recuerda que en Estonia todas las negociaciones salariales en contratos se expresan en salario BRUTO mensual (brutopalk kuus). Nunca asumas que una cifra ofrecida es salario neto sin preguntar explícitamente.",
+      "consejo_estudio": "Practica tu narración de logros usando la técnica STAR (Situatsioon, Ülesanne, Tegevus, Tulemus) formulando cada etapa con oraciones breves y contundentes en estonio."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "IT_08: Gestión de Incidentes Críticos y Post-Mortem sin Culpa",
+    "descripcion": "Aprenderás a mantener la calma y comunicarte con maestría en emergencias de producción, liderar salas de crisis (war rooms) y redactar análisis post-mortem constructivos.",
+    "puente": "Una vez que formas parte del equipo de ingeniería, el mayor desafío de madurez técnica es actuar con serenidad y rigor comunicativo cuando los sistemas críticos fallan en producción."
+  },
+  "ejercicios": [
+    {
+      "id": "it07_ex1",
+      "tipo": "multiple_choice",
+      "pregunta": "¿En qué formato se expresan habitualmente las ofertas salariales en los contratos de trabajo en Estonia?",
+      "opciones": [
+        "Brutopalk kuus (Salario bruto mensual).",
+        "Netopalk tunnis (Salario neto por hora).",
+        "Palgatšekk aastas ilma maksudeta.",
+        "Ainult aktsiate väärtuses."
+      ],
+      "respuesta_correcta": "Brutopalk kuus (Salario bruto mensual).",
+      "explicacion": "En Estonia, los salarios contractuales formales se negocian y redactan siempre en cifra bruta mensual ('brutopalk kuus')."
+    },
+    {
+      "id": "it07_ex2",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Qué cubre el impuesto social del 33% ('sotsiaalmaks') que paga el empleador en Estonia?",
+      "opciones": [
+        "El seguro de salud público (Tervisekassa) y los fondos estatales de pensiones.",
+        "El combustible del vehículo corporativo.",
+        "El alquiler de servidores en la nube.",
+        "El café y la fruta de la oficina."
+      ],
+      "respuesta_correcta": "El seguro de salud público (Tervisekassa) y los fondos estatales de pensiones.",
+      "explicacion": "El 'sotsiaalmaks' (33%) financia de forma integral el sistema nacional de salud y la seguridad social de los trabajadores."
+    },
+    {
+      "id": "it07_ex3",
+      "tipo": "fill_in",
+      "pregunta": "Completa la frase de entrevista: 'Mul on viis aastat töökogemust hajutatud süsteemide _______.'",
+      "opciones": [
+        "arendamisel",
+        "mängimisel",
+        "värvimisel",
+        "laulmisel"
+      ],
+      "respuesta_correcta": "arendamisel",
+      "explicacion": "'Arendamisel' es el caso adesivo del sustantivo deverbal 'arendamine' (desarrollo): en el desarrollo de sistemas distribuidos."
+    },
+    {
+      "id": "it07_ex4",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cómo se formula cordialmente una pregunta sobre la posibilidad de trabajar de forma remota?",
+      "opciones": [
+        "Kas sellel ametikohal on võimalik teha kaugtööd?",
+        "Ma ei taha kunagi kontorisse tulla.",
+        "Kas te vihkate kontoris käimist?",
+        "Kontor on minu jaoks keelatud ala."
+      ],
+      "respuesta_correcta": "Kas sellel ametikohal on võimalik teha kaugtööd?",
+      "explicacion": "'Kas on võimalik teha kaugtööd?' es la formulación más profesional, fluida y educada para consultar sobre teletrabajo."
+    }
+  ]
+}

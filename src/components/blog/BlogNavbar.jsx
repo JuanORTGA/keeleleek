@@ -10,18 +10,18 @@ export const BlogNavbar = ({ isArticlePage = false, blogLang = 'es', changeLangu
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-150 py-2.5 w-full select-none shadow-2xs">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-4">
+    <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 py-1.5 w-full select-none shadow-2xs">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-12 flex items-center justify-between gap-4">
         {/* Left Side: Logo */}
         <div className="flex items-center">
-          <Link to="/" className="flex items-center gap-3 group">
-            <img src="/images/logo.png" alt="Keeleleek Logo" className="h-10 sm:h-12 w-auto object-contain group-hover:scale-105 transition-transform" />
+          <Link to="/" className="flex items-center gap-2.5 group">
+            <img src="/images/logo.png" alt="Keeleleek Logo" className="h-8 sm:h-9 w-auto object-contain group-hover:scale-105 transition-transform" />
             <div className="flex flex-col">
-              <span className="font-mono text-lg sm:text-xl font-black tracking-widest text-[#002244] uppercase leading-none">
+              <span className="font-mono text-base sm:text-lg font-black tracking-widest text-[#002244] uppercase leading-none">
                 Keeleleek
               </span>
-              <span className="font-sans text-[11px] text-[#0072CE] font-bold tracking-wide mt-0.5">
-                Kultuuriblogi
+              <span className="font-sans text-[10.5px] text-[#0072CE] font-bold tracking-wide mt-0.5">
+                Kultuuriblogi · Revista Cultural
               </span>
             </div>
           </Link>

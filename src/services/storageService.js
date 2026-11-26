@@ -1,339 +1,263 @@
-import { supabase } from './supabaseClient';
+import { supabase, isSupabaseConfigured } from '../lib/supabase';
 
-const LOCAL_PREFIX = 'keeleleek_';
-
-const isValidUUID = (str) => {
-  return typeof str === 'string' && /^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$/.test(str);
-};
-
-const getLocal = (key, fallback) => {
-  try {
-    const data = localStorage.getItem(LOCAL_PREFIX + key);
-    if (!data || data === 'undefined') return fallback;
-    return JSON.parse(data);
-  } catch (e) {
-    console.warn(`Error parsing localStorage key "${LOCAL_PREFIX + key}", falling back:`, e);
-    return fallback;
+const checkSupabase = () => {
+  if (!isSupabaseConfigured || !supabase) {
+    throw new Error('Supabase no está configurado. Revisa tus variables VITE_SUPABASE_URL y VITE_SUPABASE_ANON_KEY en .env');
   }
 };
 
-const setLocal = (key, val) => {
-  localStorage.setItem(LOCAL_PREFIX + key, JSON.stringify(val));
+const checkUserId = (userId) => {
+  if (!userId || typeof userId !== 'string' || userId.trim() === '' || userId === 'demo-user-123') {
+    throw new Error('Se requiere un usuario autenticado para realizar esta operación en Supabase.');
+  }
 };
 
+/**
+ * Servicio de almacenamiento 100% Supabase-First.
+ * Toda la persistencia de datos de negocio (perfil, progreso, SRS, vocabulario) vive en PostgreSQL.
+ */
 export const storageService = {
-  get isDemoMode() {
-    return false;
-  },
-
   // --- USER PROFILE ---
   async getProfile(userId) {
-    if (this.isDemoMode || !userId || !isValidUUID(userId)) {
-      return getLocal('profile', {
-        id: userId || 'demo-user-123',
-        email: 'demo@keeleleek.ee',
-        nombre_usuario: 'Desarrollador',
-        nivel_actual: 'A1',
-        racha_dias: 3,
-        puntos_totales: 150
-      });
-    }
+    checkSupabase();
+    checkUserId(userId);
 
-    try {
-      const { data, error } = await supabase
-        .from('users')
-        .select('*')
-        .eq('id', userId)
-        .single();
-      if (error) throw error;
-      return data;
-    } catch (err) {
-      console.warn('Error fetching from Supabase, falling back to LocalStorage:', err.message);
-      return getLocal('profile', { id: userId, nivel_actual: 'A1', racha_dias: 0, puntos_totales: 0 });
-    }
+    const { data, error } = await supabase
+      .from('users')
+      .select('*')
+      .eq('id', userId)
+      .maybeSingle();
+
+    if (error) throw error;
+    return data;
   },
 
   async updateProfile(userId, profileUpdates) {
-    if (this.isDemoMode || !userId || !isValidUUID(userId)) {
-      const current = await this.getProfile(userId);
-      const updated = { ...current, ...profileUpdates };
-      setLocal('profile', updated);
-      return updated;
-    }
+    checkSupabase();
+    checkUserId(userId);
 
-    try {
-      const { data, error } = await supabase
-        .from('users')
-        .update(profileUpdates)
-        .eq('id', userId)
-        .select()
-        .single();
-      if (error) throw error;
-      return data;
-    } catch (err) {
-      console.error('Error updating profile in Supabase:', err.message);
-      const current = getLocal('profile', {});
-      const updated = { ...current, ...profileUpdates };
-      setLocal('profile', updated);
-      return updated;
-    }
+    const { data, error } = await supabase
+      .from('users')
+      .update(profileUpdates)
+      .eq('id', userId)
+      .select()
+      .single();
+
+    if (error) throw error;
+    return data;
   },
 
   // --- LESSON PROGRESS ---
   async getLessonProgress(userId) {
-    if (this.isDemoMode || !userId || !isValidUUID(userId)) {
-      return getLocal('lesson_progress', []);
-    }
+    checkSupabase();
+    checkUserId(userId);
 
-    try {
-      const { data, error } = await supabase
-        .from('progreso_usuario')
-        .select('*')
-        .eq('user_id', userId);
-      if (error) throw error;
-      return data || [];
-    } catch (err) {
-      console.warn('Error reading Supabase progress, fallback to local:', err.message);
-      return getLocal('lesson_progress', []);
-    }
+    const { data, error } = await supabase
+      .from('progreso_usuario')
+      .select('*')
+      .eq('user_id', userId);
+
+    if (error) throw error;
+    return data || [];
   },
 
   async saveLessonProgress(userId, progressData) {
-    if (this.isDemoMode || !userId || !isValidUUID(userId)) {
-      const progress = getLocal('lesson_progress', []);
-      const index = progress.findIndex(p => p.leccion_id === progressData.leccion_id);
-      const entry = {
-        ...progressData,
-        user_id: userId || 'demo-user-123',
-        ultimo_acceso: new Date().toISOString()
-      };
-      if (index > -1) {
-        progress[index] = { ...progress[index], ...entry };
-      } else {
-        progress.push(entry);
-      }
-      setLocal('lesson_progress', progress);
-      
-      if (progressData.completada) {
-        const prof = await this.getProfile(userId);
-        const xpGained = progressData.puntuacion || 10;
-        await this.updateProfile(userId, {
-          puntos_totales: (prof.puntos_totales || 0) + xpGained
-        });
-      }
-      return entry;
-    }
+    checkSupabase();
+    checkUserId(userId);
 
-    try {
-      const { data, error } = await supabase
-        .from('progreso_usuario')
-        .upsert({
+    const { data, error } = await supabase
+      .from('progreso_usuario')
+      .upsert(
+        {
           user_id: userId,
           leccion_id: progressData.leccion_id,
           completada: progressData.completada,
           puntuacion: progressData.puntuacion,
           intentos: progressData.intentos,
-          ultimo_acceso: new Date().toISOString()
-        }, { onConflict: 'user_id,leccion_id' })
-        .select()
-        .single();
-      if (error) throw error;
+          ultimo_acceso: new Date().toISOString(),
+        },
+        { onConflict: 'user_id,leccion_id' }
+      )
+      .select()
+      .single();
 
-      if (progressData.completada) {
-        const prof = await this.getProfile(userId);
-        const xpGained = progressData.puntuacion || 10;
-        await this.updateProfile(userId, {
-          puntos_totales: (prof.puntos_totales || 0) + xpGained
-        });
-      }
-      return data;
-    } catch (err) {
-      console.error('Error saving lesson progress in Supabase:', err.message);
-      return this.saveLessonProgress(null, progressData);
+    if (error) throw error;
+
+    // Actualizar puntos de XP en el perfil
+    if (progressData.completada) {
+      const prof = await this.getProfile(userId);
+      const xpGained = progressData.puntuacion || 10;
+      await this.updateProfile(userId, {
+        puntos_totales: (prof?.puntos_totales || 0) + xpGained,
+      });
     }
+
+    return data;
   },
 
   // --- MODULE PROGRESS (EXAMS) ---
   async getModuleProgress(userId) {
-    if (this.isDemoMode || !userId || !isValidUUID(userId)) {
-      return getLocal('module_progress', []);
-    }
+    checkSupabase();
+    checkUserId(userId);
 
-    try {
-      const { data, error } = await supabase
-        .from('progreso_modulo')
-        .select('*')
-        .eq('user_id', userId);
-      if (error) throw error;
-      return data || [];
-    } catch (err) {
-      console.warn('Fallback to local module progress:', err.message);
-      return getLocal('module_progress', []);
-    }
+    const { data, error } = await supabase
+      .from('progreso_modulo')
+      .select('*')
+      .eq('user_id', userId);
+
+    if (error) throw error;
+    return data || [];
   },
 
   async saveModuleProgress(userId, moduleData) {
-    if (this.isDemoMode || !userId || !isValidUUID(userId)) {
-      const progress = getLocal('module_progress', []);
-      const index = progress.findIndex(p => p.modulo_id === moduleData.modulo_id);
-      const entry = {
-        ...moduleData,
-        user_id: userId || 'demo-user-123',
-        fecha_intento: new Date().toISOString()
-      };
-      if (index > -1) {
-        progress[index] = { ...progress[index], ...entry };
-      } else {
-        progress.push(entry);
-      }
-      setLocal('module_progress', progress);
-      return entry;
-    }
+    checkSupabase();
+    checkUserId(userId);
 
-    try {
-      const { data, error } = await supabase
-        .from('progreso_modulo')
-        .upsert({
+    const { data, error } = await supabase
+      .from('progreso_modulo')
+      .upsert(
+        {
           user_id: userId,
           modulo_id: moduleData.modulo_id,
           aprobado: moduleData.aprobado,
           puntuacion_examen: moduleData.puntuacion_examen,
-          fecha_intento: new Date().toISOString()
-        }, { onConflict: 'user_id,modulo_id' })
-        .select()
-        .single();
-      if (error) throw error;
-      return data;
-    } catch (err) {
-      console.error('Error saving module progress in Supabase:', err.message);
-      return this.saveModuleProgress(null, moduleData);
-    }
+          fecha_intento: new Date().toISOString(),
+        },
+        { onConflict: 'user_id,modulo_id' }
+      )
+      .select()
+      .single();
+
+    if (error) throw error;
+    return data;
   },
 
-  // --- SAVED VOCABULARY ---
+  // --- SAVED VOCABULARY & SRS ---
   async getSavedVocabulary(userId) {
-    if (this.isDemoMode || !userId || !isValidUUID(userId)) {
-      return getLocal('saved_vocabulary', []);
-    }
+    checkSupabase();
+    checkUserId(userId);
 
-    try {
-      const { data, error } = await supabase
-        .from('vocabulario_guardado')
-        .select('*')
-        .eq('user_id', userId);
-      if (error) throw error;
-      return data || [];
-    } catch (err) {
-      console.warn('Fallback to local vocabulary:', err.message);
-      return getLocal('saved_vocabulary', []);
-    }
+    const { data, error } = await supabase
+      .from('vocabulario_guardado')
+      .select('*')
+      .eq('user_id', userId)
+      .order('fecha_guardado', { ascending: false });
+
+    if (error) throw error;
+    return data || [];
+  },
+
+  async getDueVocabulary(userId) {
+    checkSupabase();
+    checkUserId(userId);
+
+    const nowIso = new Date().toISOString();
+    const { data, error } = await supabase
+      .from('vocabulario_guardado')
+      .select('*')
+      .eq('user_id', userId)
+      .lte('proximo_repaso', nowIso)
+      .order('proximo_repaso', { ascending: true });
+
+    if (error) throw error;
+    return data || [];
   },
 
   async saveVocabulary(userId, vocabData) {
-    if (this.isDemoMode || !userId || !isValidUUID(userId)) {
-      const vocab = getLocal('saved_vocabulary', []);
-      if (!vocab.some(v => v.palabra === vocabData.palabra)) {
-        vocab.push({
-          id: Math.random().toString(),
-          user_id: userId || 'demo-user-123',
-          palabra: vocabData.palabra,
-          leccion_id: vocabData.leccion_id,
-          fecha_guardado: new Date().toISOString()
-        });
-        setLocal('saved_vocabulary', vocab);
-      }
-      return vocab;
-    }
+    checkSupabase();
+    checkUserId(userId);
 
-    try {
-      const { data, error } = await supabase
-        .from('vocabulario_guardado')
-        .insert({
+    const { data, error } = await supabase
+      .from('vocabulario_guardado')
+      .upsert(
+        {
           user_id: userId,
           palabra: vocabData.palabra,
-          leccion_id: vocabData.leccion_id
-        })
-        .select()
-        .single();
-      if (error) throw error;
-      return data;
-    } catch (err) {
-      console.error('Error saving vocabulary in Supabase:', err.message);
-      return this.saveVocabulary(null, vocabData);
-    }
+          leccion_id: vocabData.leccion_id || null,
+          ease_factor: 2.50,
+          interval_dias: 0,
+          repeticiones: 0,
+          proximo_repaso: new Date().toISOString(),
+        },
+        { onConflict: 'user_id,palabra' }
+      )
+      .select()
+      .single();
+
+    if (error) throw error;
+    return data;
+  },
+
+  async updateVocabularySRS(userId, palabra, srsData) {
+    checkSupabase();
+    checkUserId(userId);
+
+    const { data, error } = await supabase
+      .from('vocabulario_guardado')
+      .update({
+        ease_factor: srsData.ease_factor,
+        interval_dias: srsData.interval_dias,
+        repeticiones: srsData.repeticiones,
+        proximo_repaso: srsData.proximo_repaso,
+      })
+      .eq('user_id', userId)
+      .eq('palabra', palabra)
+      .select()
+      .single();
+
+    if (error) throw error;
+    return data;
   },
 
   async removeVocabulary(userId, palabra) {
-    if (this.isDemoMode || !userId || !isValidUUID(userId)) {
-      const vocab = getLocal('saved_vocabulary', []);
-      const filtered = vocab.filter(v => v.palabra !== palabra);
-      setLocal('saved_vocabulary', filtered);
-      return filtered;
-    }
+    checkSupabase();
+    checkUserId(userId);
 
-    try {
-      const { error } = await supabase
-        .from('vocabulario_guardado')
-        .delete()
-        .eq('user_id', userId)
-        .eq('palabra', palabra);
-      if (error) throw error;
-      return true;
-    } catch (err) {
-      console.error('Error deleting vocabulary from Supabase:', err.message);
-      return this.removeVocabulary(null, palabra);
-    }
+    const { error } = await supabase
+      .from('vocabulario_guardado')
+      .delete()
+      .eq('user_id', userId)
+      .eq('palabra', palabra);
+
+    if (error) throw error;
+    return true;
   },
 
   // --- USER SETTINGS ---
   async getSettings(userId) {
-    if (this.isDemoMode || !userId || !isValidUUID(userId)) {
-      return getLocal('settings', {
-        tema: 'dark',
-        idioma_blog: 'es',
-        notificaciones: true
-      });
-    }
+    checkSupabase();
+    checkUserId(userId);
 
-    try {
-      const { data, error } = await supabase
-        .from('configuracion_usuario')
-        .select('*')
-        .eq('user_id', userId)
-        .single();
-      if (error) throw error;
-      return data;
-    } catch (err) {
-      console.warn('Fallback to local settings:', err.message);
-      return getLocal('settings', { tema: 'dark', idioma_blog: 'es' });
-    }
+    const { data, error } = await supabase
+      .from('configuracion_usuario')
+      .select('*')
+      .eq('user_id', userId)
+      .maybeSingle();
+
+    if (error) throw error;
+    return data || { tema: 'light', idioma_blog: 'es', notificaciones: true };
   },
 
   async saveSettings(userId, settingsUpdates) {
-    if (this.isDemoMode || !userId || !isValidUUID(userId)) {
-      const current = await this.getSettings();
-      const updated = { ...current, ...settingsUpdates };
-      setLocal('settings', updated);
-      return updated;
-    }
+    checkSupabase();
+    checkUserId(userId);
 
-    try {
-      const { data, error } = await supabase
-        .from('configuracion_usuario')
-        .upsert({
+    const { data, error } = await supabase
+      .from('configuracion_usuario')
+      .upsert(
+        {
           user_id: userId,
           ...settingsUpdates,
-          updated_at: new Date().toISOString()
-        }, { onConflict: 'user_id' })
-        .select()
-        .single();
-      if (error) throw error;
-      return data;
-    } catch (err) {
-      console.error('Error saving settings in Supabase:', err.message);
-      return this.saveSettings(null, settingsUpdates);
-    }
-  }
+          updated_at: new Date().toISOString(),
+        },
+        { onConflict: 'user_id' }
+      )
+      .select()
+      .single();
+
+    if (error) throw error;
+    return data;
+  },
 };
 
 export default storageService;

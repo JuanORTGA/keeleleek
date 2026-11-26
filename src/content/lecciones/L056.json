@@ -1,213 +1,248 @@
 {
   "id_leccion": "L056",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Adverbios de tiempo y frecuencia: täna, homme, alati, mõnikord",
+  "nivel": "A2",
+  "modulo": "A2: Los 14 Casos al Completo",
+  "titulo": "El Tic-Tac del Reloj: Adverbios de Tiempo y Frecuencia",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Adverbios de tiempo y frecuencia: täna, homme, alati, mõnikord"
+    "Dominar la escala completa de frecuencia del 100% al 0%: alati (siempre), tavaliselt (habitualmente), tihti/sageli (a menudo), vahel/mõnikord (a veces), harva (rara vez) y mitte kunagi (nunca).",
+    "Aprender los adverbios de inmediatez y secuencia temporal: nüüd (ahora), praegu (en este momento), kohe (enseguida), varsti (pronto) e hiljem (más tarde).",
+    "Dominar el uso de los días de la semana en caso Adesivo temporal (-l): esmaspäeval, reedel, nädalavahetusel.",
+    "Comprender la diferencia entre 'juba' (ya), 'veel' (todavía) y 'enam' (ya no, en negaciones)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L055 y Módulo 8)",
+    "resumen": "En L055 aprendimos a situar acciones en el espacio (siin, seal, koju, kodus) y a describir su modo (kiiresti, hästi, vaikselt).",
+    "conexion": "¡Ha llegado el momento de sincronizar el reloj! ¿Con qué frecuencia haces deporte? ¿Cuándo te reúnes con tus amigos? En estonio, el ritmo de la vida se organiza con adverbios de tiempo y frecuencia sumamente elegantes. Hoy dominarás la escala del tiempo para coronar con éxito el Módulo 8."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nLos adverbios de tiempo y frecuencia se utilizan para indicar **cuándo** ocurre una acción y **con qué frecuencia** o regularidad se repite en la línea temporal.\n\nEn términos informáticos, equivalen a **programadores de tareas, planificadores o intervalos de ejecución (Schedules / Intervals / Cron Expressions)**: definen las condiciones de tiempo de disparo o el ciclo de repetición de un hilo de procesamiento (`frequency = always`, `scheduledTime = today`).\n\n**1. Adverbios de Tiempo Comunes:**\nDefinen el momento concreto de ejecución de una acción:\n- **täna** (hoy)\n- **homme** (mañana)\n- **eile** (ayer)\n- **varakult** (temprano)\n- **hilja** (tarde)\n\n**2. Adverbios de Frecuencia Comunes:**\nDefinen la recurrencia o ciclo de repetición:\n- **alati** (siempre)\n- **tihti** o **sageli** (a menudo / frecuentemente)\n- **mõnikord** (a veces)\n- **harva** (rara vez)\n- **mitte kunagi** (nunca): *¡Regla de oro!* Exige obligatoriamente que el verbo principal de la oración esté en su forma negativa:\n  - *Ma ei tee seda **mitte kunagi**.* (Yo nunca hago esto. *Literalmente: \"Yo no hago esto nunca\"*).\n\n```\nFrecuencia Máxima: [alati] ──► [sageli] ──► [mõnikord] ──► [harva] ──► [mitte kunagi] (Frecuencia Cero)\n```\n\n#### Vocabulario nuevo\n- **sagedusmäärsõna** (adverbio de frecuencia): *sagedusmäärsõna* (forma nominativa) (pronunciación: [sa-ge-dus-mæːr-se-na])\n- **alati** (siempre): *alati* (pronunciación: [a-la-ti])\n- **mõnikord** (a veces): *mõnikord* (pronunciación: [me-ni-kord])\n- **sageli** (a menudo / frecuentemente): *sageli* (pronunciación: [sa-ge-li])\n- **mitte kunagi** (nunca): *mitte kunagi* (pronunciación: [mit-te ku-na-gi])\n\n#### Ejemplos\n1. **Ma teen alati oma koodist varukoopia uude kausta.** (Siempre hago una copia de seguridad de mi código en la carpeta nueva.)\n2. **Meil on mõnikord koosolekud varakult hommikul.** (A veces tenemos reuniones temprano por la mañana.)\n3. **See andmebaas ei jookse kokku mitte kunagi.** (Esta base de datos nunca crasheá / se cuelga. *ei jookse* + *mitte kunagi* = nunca).\n4. **Kas sa saudad need failid täna või homme?** (¿Enviarás estos archivos hoy o mañana?)\n5. **Me kirjutame sageli tarkvara teste enne koodi.** (A menudo escribimos pruebas de software antes del código.)\n6. **Programmeerijad tulevad kontorisse üsna hilja.** (Los programadores vienen a la oficina bastante tarde.)\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa töötad alati (siempre) kodus või käid sa mõnikord (a veces) ka kontoris? (¿Trabajas siempre en casa o vas a veces también a la oficina?)\n* **Laura:** Ma töötan mõnikord ka kontoris. Täna ma olen siin, aga homme olen kodus. (Trabajo a veces en la oficina también. Hoy estoy aquí, pero mañana estaré en casa.)\n* **Martin:** Kas teie uus süsteem jookseb tihti (a menudo) kokku? (¿Crashea vuestro sistema nuevo a menudo?)\n* **Laura:** Ei, seda ei juhtu mitte kunagi (nunca). Süsteem on väga turvaline. (No, eso no ocurre nunca. El sistema es muy seguro.)\n\n---",
+    "texto": "### La Escala de Frecuencia del 100% al 0%\n\nPara hablar de tus hábitos diarios, de trabajo y ocio, necesitas dominar la escala métrica de frecuencia en estonio:\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         LA ESCALA DE FRECUENCIA EN ESTONIO                  │\n├──────────────┬──────────────────┬───────────────────────────┤\n│  Porcentaje  │  Adverbio        │  Ejemplo Práctico         │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  100%        │  alati (siempre) │  Ma joon alati hommikul   │\n│              │                  │  musta kohvi.             │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  80%         │  tavaliselt      │  Tavaliselt ärkan ma      │\n│              │  (habitualmente) │  kell seitse.             │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  60%         │  tihti / sageli  │  Käime tihti kinos uusi   │\n│              │  (a menudo)      │  filme vaatamas.          │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  40%         │  vahel / mõnikord│  Mõnikord sööme õhtust    │\n│              │  (a veces)       │  vanalinna restoranis.    │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  10%         │  harva (rara vez)│  Ma vaatan televiisorit   │\n│              │                  │  väga harva.              │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  0%          │  mitte kunagi    │  Ma ei suitseta mitte     │\n│              │  (nunca / jamás) │  kunagi.                  │\n└──────────────┴──────────────────┴───────────────────────────┘\n```\n\n### Los Días de la Semana en Caso Adesivo (-L)\nEn español decimos *'el lunes'*, *'el viernes'*. En estonio, los días de la semana toman la terminación del caso Adesivo **`-l`** para responder a la pregunta **Millal? (¿Cuándo?)**:\n\n- **esmaspäeval** (el lunes)\n- **teisipäeval** (el martes)\n- **kolmapäeval** (el miércoles)\n- **neljapäeval** (el jueves)\n- **reedel** (el viernes)\n- **laupäeval** (el sábado)\n- **pühapäeval** (el domingo)\n- **nädalavahetusel** (el fin de semana)\n\n### El Trío Dinámico: JUBA, VEEL y ENAM\n1. **juba** (ya): *Rong on **juba** kohal.* (El tren ya está aquí).\n2. **veel** (todavía / aún): *Ma **veel** töötan.* (Todavía estoy trabajando).\n3. **enam** (ya no — ¡exclusivo de oraciones negativas con *ei*!):\n   - *Ma **ei ela enam** seal.* (Ya no vivo allí).\n   - *Me **ei vaja enam** seda vana programmi.* (Ya no necesitamos ese programa viejo).",
     "ejemplos": [
       {
-        "estonio": "sagedusmäärsõna",
-        "traduccion": "adverbio de frecuencia",
-        "nota_fonetica": "[sagedusmäärsõna]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tavaliselt ärkan ma tööpäeviti kell seitse hommikul.",
+        "traduccion": "Habitualmente me levanto a las siete de la mañana en días laborales.",
+        "nota_fonetica": "[ta-va-li-selt aer-kan ma teoeoe-pae-vi-ti kell seit-se hom-mi-kul]",
+        "contexto": "Describiendo la rutina matutina",
+        "porque_cambia": "Adverbio de frecuencia alta 'tavaliselt' + tiempo 'hommikul'."
       },
       {
-        "estonio": "alati",
-        "traduccion": "siempre",
-        "nota_fonetica": "[alati]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Me kohtume kolleegidega igal reedel pärast lõunat.",
+        "traduccion": "Nos encontramos con los colegas cada viernes después del almuerzo.",
+        "nota_fonetica": "[me koh-tu-me kol-lee-gi-de-ga i-gal ree-del pae-rast leoe-nat]",
+        "contexto": "Reunión semanal fija de equipo",
+        "porque_cambia": "Día de la semana en Adesivo temporal: reede -> reedel."
       },
       {
-        "estonio": "mõnikord",
-        "traduccion": "a veces",
-        "nota_fonetica": "[mõnikord]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ma ei söö enam liha, ma olen nüüd taimetoitlane.",
+        "traduccion": "Ya no como carne, ahora soy vegetariano.",
+        "nota_fonetica": "[ma ey seoe e-nam li-ha ma o-len nueued tai-me-toit-la-ne]",
+        "contexto": "Explicando una preferencia alimenticia",
+        "porque_cambia": "Uso de 'ei ... enam' para expresar 'ya no'."
       },
       {
-        "estonio": "sageli",
-        "traduccion": "a menudo / frecuentemente",
-        "nota_fonetica": "[sageli]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Buss saabub kohe, ära mine kuskile kaugele!",
+        "traduccion": "El autobús llega enseguida, ¡no te vayas lejos a ninguna parte!",
+        "nota_fonetica": "[buss saa-bub ko-he ae-ra mi-ne kus-ki-le kau-ge-le]",
+        "contexto": "Esperando el transporte en la parada",
+        "porque_cambia": "Adverbio de inmediatez futura: 'kohe' (enseguida)."
       },
       {
-        "estonio": "mitte kunagi",
-        "traduccion": "nunca",
-        "nota_fonetica": "[mitte kunagi]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ta käib väga harva kinos, sest ta eelistab filme kodus vaadata.",
+        "traduccion": "Él/Ella va muy rara vez al cine porque prefiere ver películas en casa.",
+        "nota_fonetica": "[ta kaeib vae-ga har-va ki-nos sest ta ee-lis-tab fil-me ko-dus vaa-da-ta]",
+        "contexto": "Compartiendo aficiones personales",
+        "porque_cambia": "Adverbio de frecuencia baja 'harva' + conector causal 'sest'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Adverbios de tiempo y frecuencia: täna, homme, alati, mõnikord",
-        "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
-        ],
+        "titulo": "Calendario de Días y Partes del Día en Estonio",
+        "encabezados": ["Día / Momento", "Forma Base (Nominativo)", "Forma Temporal (Millal? - ¿Cuándo?)", "Traducción"],
         "filas": [
-          [
-            "sagedusmäärsõna",
-            "sagedusmäärsõna",
-            "adverbio de frecuencia"
-          ],
-          [
-            "alati",
-            "alati",
-            "siempre"
-          ],
-          [
-            "mõnikord",
-            "mõnikord",
-            "a veces"
-          ],
-          [
-            "sageli",
-            "sageli",
-            "a menudo / frecuentemente"
-          ],
-          [
-            "mitte kunagi",
-            "mitte kunagi",
-            "nunca"
-          ]
+          ["Lunes", "esmaspäev", "esmaspäeval", "el lunes"],
+          ["Martes", "teisipäev", "teisipäeval", "el martes"],
+          ["Miércoles", "kolmapäev", "kolmapäeval", "el miércoles"],
+          ["Jueves", "neljapäev", "neljapäeval", "el jueves"],
+          ["Viernes", "reede", "reedel", "el viernes"],
+          ["Sábado", "laupäev", "laupäeval", "el sábado"],
+          ["Domingo", "pühapäev", "pühapäeval", "el domingo"],
+          ["Fin de semana", "nädalavahetus", "nädalavahetusel", "el fin de semana"],
+          ["Mañana / Noche", "hommik / õhtu", "hommikul / õhtul", "por la mañana / por la noche"]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "sagedusmäärsõna",
-      "traduccion": "adverbio de frecuencia",
-      "pronunciacion_ipa": "[sagedusmäärsõna]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "sagedusmäärsõna",
-        "genitivo": "sagedusmäärsõna",
-        "partitivo": "sagedusmäärsõna"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
       "palabra": "alati",
       "traduccion": "siempre",
-      "pronunciacion_ipa": "[alati]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "alati",
-        "genitivo": "alati",
-        "partitivo": "alati"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "ejemplo": "Rong saabub alati õigel ajal.",
+      "audio": "alati"
     },
     {
-      "palabra": "mõnikord",
-      "traduccion": "a veces",
-      "pronunciacion_ipa": "[mõnikord]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "mõnikord",
-        "genitivo": "mõnikord",
-        "partitivo": "mõnikord"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "tavaliselt",
+      "traduccion": "habitualmente / normalmente",
+      "ejemplo": "Tavaliselt joon ma teed sidruniga.",
+      "audio": "tavaliselt"
     },
     {
       "palabra": "sageli",
-      "traduccion": "a menudo / frecuentemente",
-      "pronunciacion_ipa": "[sageli]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "sageli",
-        "genitivo": "sageli",
-        "partitivo": "sageli"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "a menudo / frecuentemente (sinónimo de tihti)",
+      "ejemplo": "Me käime sageli mere ääres.",
+      "audio": "sageli"
+    },
+    {
+      "palabra": "mõnikord",
+      "traduccion": "a veces / de vez en cuando (sinónimo de vahel)",
+      "ejemplo": "Mõnikord sajab Eestis lund ka mais.",
+      "audio": "mõnikord"
+    },
+    {
+      "palabra": "harva",
+      "traduccion": "rara vez / raramente",
+      "ejemplo": "Ta helistab mulle väga harva.",
+      "audio": "harva"
     },
     {
       "palabra": "mitte kunagi",
-      "traduccion": "nunca",
-      "pronunciacion_ipa": "[mitte kunagi]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "mitte kunagi",
-        "genitivo": "mitte kunagi",
-        "partitivo": "mitte kunagi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "nunca / jamás",
+      "ejemplo": "Ma ei unusta sind mitte kunagi.",
+      "audio": "mitte kunagi"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Nädala plaanid ja harjumused (Planes de la semana y hábitos)",
+      "contexto": "Rainer y Sandra comparan sus horarios laborales y aficiones deportivas.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Rainer",
+          "texto": "Sandra, kui tihti (kui tihti) sa spordiklubis trennis käid?",
+          "traduccion": "Sandra, ¿con qué frecuencia vas a entrenar al club de deportes?",
+          "audio": "Sandra, kui tihti sa spordiklubis trennis käid?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Sandra",
+          "texto": "Tavaliselt (tavaliselt) käin ma kolm korda nädalas: esmaspäeval, kolmapäeval ja reedel (reedel).",
+          "traduccion": "Habitualmente voy tres veces por semana: lunes, miércoles y viernes.",
+          "audio": "Tavaliselt käin ma kolm korda nädalas: esmaspäeval, kolmapäeval ja reedel."
+        },
+        {
+          "hablante": "Rainer",
+          "texto": "Vau, see on väga tubli! Mina käin trennis üsna harva (harva), võib-olla korra kuus.",
+          "traduccion": "¡Vaya, eso es muy diligente! Yo voy a entrenar muy rara vez, tal vez una vez al mes.",
+          "audio": "Vau, see on väga tubli! Mina käin trennis üsna harva, võib-olla korra kuus."
+        },
+        {
+          "hablante": "Sandra",
+          "texto": "Kas sa nädalavahetusel (nädalavahetusel) ka puhkad või teed tööd?",
+          "traduccion": "¿El fin de semana también descansas o trabajas?",
+          "audio": "Kas sa nädalavahetusel ka puhkad või teed tööd?"
+        },
+        {
+          "hablante": "Rainer",
+          "texto": "Laupäeval ja pühapäeval ma ei tee mitte kunagi (mitte kunagi) tööd. Siis puhkan perega.",
+          "traduccion": "El sábado y el domingo nunca trabajo. Entonces descanso con mi familia.",
+          "audio": "Laupäeval ja pühapäeval ma ei tee mitte kunagi tööd. Siis puhkan perega."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Reloj de la Frecuencia y la Rutina",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Dibuja un velocímetro o barra de progreso del 100% al 0% con los adverbios de frecuencia y completa a mano cada sección.",
+    "secciones": [
+      {
+        "seccion": "1. La Escala Gradual de Frecuencia",
+        "tipo": "analisis",
+        "instruccion": "Ordena en tu cuaderno los siguientes adverbios desde el más frecuente (100%) hasta el menos frecuente (0%): harva, alati, mitte kunagi, tihti, tavaliselt, vahel.",
+        "items": [
+          "a) 100% -> _______",
+          "b) 80% -> _______",
+          "c) 60% -> _______",
+          "d) 40% -> _______",
+          "e) 10% -> _______",
+          "f) 0% -> _______"
+        ]
+      },
+      {
+        "seccion": "2. Los Días de la Semana en Caso Adesivo (-L)",
+        "tipo": "transformacion",
+        "instruccion": "Transforma cada día de la semana en su forma temporal con la terminación -l en tu cuaderno.",
+        "items": [
+          "1. esmaspäev (lunes) -> ___________________ (el lunes)",
+          "2. kolmapäev (miércoles) -> ___________________ (el miércoles)",
+          "3. reede (viernes) -> ___________________ (el viernes)",
+          "4. laupäev (sábado) -> ___________________ (el sábado)",
+          "5. nädalavahetus (fin de semana) -> ___________________ (el fin de semana)"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Hábitos y Horarios",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando con precisión los adverbios de tiempo y frecuencia.",
+        "items": [
+          "1. Habitualmente tomo café por la mañana y té por la noche.",
+          "2. Nosotros nunca trabajamos los domingos.",
+          "3. El tren sale enseguida, date prisa.",
+          "4. Ya no vivo en Tartu, ahora vivo en Tallinn."
+        ]
+      },
+      {
+        "seccion": "4. Mi Cronograma Semanal Sincero",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno un párrafo de 5 oraciones sobre tu rutina semanal usando al menos 4 adverbios de frecuencia distintos y 2 días de la semana con -l.",
+        "items": [
+          "Línea 1 (tavaliselt): Tööpäeviti ma tavaliselt ...",
+          "Línea 2 (tihti / sageli): Esmaspäeval ja kolmapäeval ma tihti ...",
+          "Línea 3 (vahel / harva): Reedel ma vahel ...",
+          "Línea 4 (nädalavahetusel): Nädalavahetusel me alati ...",
+          "Línea 5 (mitte kunagi / enam): Ma ei tee mitte kunagi / enam ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Frecuencia: alati (100%), tavaliselt (80%), tihti (60%), vahel/mõnikord (40%), harva (10%), mitte kunagi (0%). Días de la semana llevan -l: esmaspäeval, reedel, nädalavahetusel. Secuencia: nüüd, praegu, kohe, varsti, hiljem. 'Ei ... enam' = ya no.",
+      "errores_comunes": "Decir 'esmaspäev ma lähen' olvidando el sufijo -l. Para responder a '¿Cuándo?' el día de la semana siempre lleva -l: 'esmaspäeval'.",
+      "consejo_estudio": "Escribe en tu agenda semanal tus compromisos en estonio: 'esmaspäeval trenn', 'reedel pidu', 'laupäeval puhkus'."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "¡Módulo 8 Conquistado! Siguiente Ingrediente: Los Modos Verbales (B1)",
+    "descripcion": "¡Felicidades! Has culminado con maestría todos los 14 casos en singular y plural, adjetivos, pronombres y adverbios del Nivel A2.",
+    "puente": "En el Módulo 9 cruzaremos la gran frontera hacia el Nivel B1 (Modos Verbales). Aprenderás el Modo Condicional (Tingiv kõneviis: 'oleksin', 'teeksin' = si yo fuera, si yo hiciera) y el Modo Imperativo para dar instrucciones y consejos."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el adverbio de tiempo adecuado para la frase: \"Enviarás los datos mañana\".",
-      "pregunta": "Frase: `Sa saadad andmed ________.` Opciones: `eile`, `homme`, `täna`.",
-      "opciones": [
-        "eile",
-        "homme",
-        "täna."
-      ],
-      "respuesta_correcta": "homme",
-      "feedback": "Opción `homme` es correcta. Feedback: *\"¡Excelente! 'homme' (mañana) proyecta la acción en presente hacia el futuro\"*."
+      "pregunta": "¿Qué terminación llevan los días de la semana en estonio para indicar 'el lunes', 'el viernes' (cuándo)?",
+      "opciones": ["La terminación del caso Adesivo '-l'", "La terminación del caso Inesivo '-s'", "La terminación '-sse'", "No llevan ninguna terminación"],
+      "respuesta_correcta": 0,
+      "explicacion": "Los días de la semana toman el sufijo '-l' para señalar el momento en el tiempo: 'esmaspäeval' (el lunes), 'reedel' (el viernes)."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el adverbio de frecuencia \"nunca\" (*mitte kunagi*) para completar la negación: \"Yo nunca he visto este error\". (verbo: *pole näinud*).",
-      "pregunta": "Frase: `Ma pole seda viga ____________ näinud.`",
-      "respuesta_correcta": "mitte kunagi",
-      "feedback": "Entrada esperada: `mitte kunagi`. Feedback: *\"¡Perfecto! 'mitte kunagi' requiere el auxiliar negativo 'pole' (no haber) para ser gramaticalmente correcto\"*."
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la palabra que completa la expresión para 'ya no': 'Ma ei tööta _____ (ya no) selles firmas'.",
+      "opciones": ["enam", "veel", "juba", "kohe"],
+      "respuesta_correcta": "enam",
+      "explicacion": "En oraciones negativas, 'enam' se combina con 'ei' para significar 'ya no': 'Ma ei tööta enam' (Ya no trabajo)."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es el adverbio estonio que significa 'habitualmente' o 'normalmente'?",
+      "opciones": ["tavaliselt", "harva", "mitte kunagi", "kohe"],
+      "respuesta_correcta": 0,
+      "explicacion": "'Tavaliselt' es el adverbio estándar para 'habitualmente' o 'normalmente'."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el adverbio de frecuencia en estonio con su equivalente en español.",
-      "pregunta": "- `alati` -> `Siempre (100% de los casos)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado con éxito la matriz de frecuencia\"*.-"
+      "pregunta": "¿Es correcto decir 'Kohtume laupäeval' para 'Nos vemos el sábado'?",
+      "opciones": ["Verdadero", "Falso"],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. 'Laupäeval' (laupäev + l) es la forma correcta para 'el sábado'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "sagedusmäärsõna [[sagedusmäärsõna]]",
-      "alati [[alati]]",
-      "mõnikord [[mõnikord]]",
-      "sageli [[sageli]]",
-      "mitte kunagi [[mitte kunagi]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

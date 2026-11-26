@@ -1,211 +1,308 @@
 {
   "id_leccion": "L072",
-  "nivel": "C1",
-  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
-  "titulo": "Oraciones subordinadas: et, kui, sest",
+  "nivel": "B1",
+  "modulo": "B1: Estructuras Complejas y Posposiciones",
+  "titulo": "Pensamiento Complejo: Subordinadas con Sest, Et y Kui",
   "objetivos": [
-    "Dominar el orden de palabras estándar (Sujeto + Verbo + Objeto) en oraciones complejas."
+    "Comprender la jerarquía sintáctica entre oración principal (pealause) y oración subordinada (kõrvallause).",
+    "Dominar la subordinación causal con 'sest' (porque) y su regla de coma estricta.",
+    "Dominar la subordinación completiva y final con 'et' (que / para que) y el uso del condicional de deseo.",
+    "Dominar la subordinación condicional y temporal con 'kui' (si / cuando) y la regla de la coma inicial.",
+    "Conocer las conjunciones concesivas y de contraste: 'kuigi' / 'ehkki' (aunque) y 'kuna' (puesto que / dado que)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De la Coordinación Simple (L071) a la Jerarquía Subordinada",
+    "resumen": "En L071 aprendimos a unir ideas al mismo nivel con conjunciones coordinantes (ja, aga, kuid, või, vaid).",
+    "conexion": "¿Cómo explicamos las razones profundas de nuestras decisiones, expresamos propósitos o formulamos condiciones con causa y efecto? En estonio, las oraciones subordinadas (kõrvallaused) introducidas por 'sest' (porque), 'et' (que / para que) y 'kui' (si / cuando) articulan el discurso argumentativo de nivel B1. Además, dominarás la regla de oro de la puntuación estonia: la coma obligatoria ante conjunciones subordinantes."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nUna oración subordinada (**kõrvallause**) es una cláusula que depende de una oración principal (**pealause**) para completar su sentido, aportando detalles de tiempo, causa, condición o finalidad.\n\nEn el desarrollo de software, equivale a un **bloque de código anidado o subrutina (Nested Block / Sub-routine)**: una subfunción que se ejecuta dentro del contexto de un proceso padre y cuyo resultado es devuelto a la función principal para su procesamiento final.\n\nAnalizaremos los tres tipos de subordinación más importantes de nivel avanzado:\n\n**1. Subordinación de Finalidad u Objeto con *et* (que / para que):**\nIntroduce cláusulas completivas u objetivos de deseo:\n- *Ma tahan, **et** sa kirjutaksid koodi.* (Quiero que escribas el código).\n- *¡Regla de puntuación!* La cláusula introducida por *et* siempre debe estar separada por una coma de la oración principal.\n\n**2. Subordinación de Tiempo y Condición con *kui* (si / cuando):**\nIntroduce cláusulas condicionales (IF) o temporales:\n- *Ma teen selle töö valmis, **kui** mul on aega.* (Completaré este trabajo si tengo tiempo).\n- *¡Regla de puntuación!* Si la cláusula de *kui* contiene un verbo conjugado, debe llevar una coma antes. Si la oración subordinada condicional va al principio de la frase, la coma se coloca al final de dicha cláusula:\n  - *kui mul on aega, teen ma selle töö valmis.* (Si tengo tiempo, completaré este trabajo).\n\n**3. Subordinación de Causa con *sest* (porque):**\nIntroduce la justificación o causa de una acción:\n- *Server jooksis kokku, **sest** andmeid oli liiga palju.* (El servidor crasheó porque había demasiados datos).\n- *¡Regla de puntuación!* Siempre se coloca coma antes de *sest*.\n\n#### Vocabulario nuevo\n- **pealause** (oración principal): *pealause, pealause, pealauset* (pronunciación: [pea-lɑu-se])\n- **kõrvallause** (oración subordinada): *kõrvallause, kõrvallause, kõrvallauset* (pronunciación: [ker-val-lɑu-se])\n- **sest** (porque / ya que): *sest* (pronunciación: [sest])\n- **kui** (si / cuando): *kui* (pronunciación: [kui])\n- **et** (que / para que): *et* (pronunciación: [et])\n\n#### Ejemplos\n1. **Ma loodan, et uus andmebaasi seadistus töötab kiiresti.** (Espero que la nueva configuración de la base de datos funcione rápido. *et* con coma).\n2. **Kui koosolek lõppeb, lähen ma otse oma töölauale.** (Cuando termine la reunión, iré directo a mi mesa de trabajo. *Subordinada temporal primero -> lleva coma*).\n3. **Arendaja on täna väsinud, sest ta töötas öösel uue failiga.** (El desarrollador está cansado hoy porque trabajó por la noche con el archivo nuevo.)\n4. **Me testime tarkvara põhjalikult, et vigu leida.** (Probamos el software a fondo para encontrar errores. *et* de finalidad).\n5. **Kui sul on andmeserveriga probleeme, helista administraatorile.** (Si tienes problemas con el servidor de datos, llama al administrador.)\n6. **Ta teab, et andmed on uues serveris turvalises kohas.** (Él sabe que los datos están en un lugar seguro en el servidor nuevo.)\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa tead, et (et) meil on täna uue projekti esitlus? (¿Sabes que hoy tenemos la presentación del nuevo proyecto?)\n* **Laura:** Jah, ma tean, sest (porque) ma testisin koodi eile hilja. (Sí, lo sé, porque probé el código ayer tarde.)\n* **Martin:** Kuidas süsteem töötab, kui (cuando) andmebaasis on palju faile? (¿Cómo funciona el sistema cuando hay muchos archivos en la base de datos?)\n* **Laura:** Süsteem töötab hästi, kui (si) kõik seadistused on serveris korras. (El sistema funciona bien si todas las configuraciones están en orden en el servidor.)\n\n---",
+    "texto": "### El Pensamiento Complejo: Oraciones Subordinadas (Kõrvallaused)\n\nUna oración subordinada (**kõrvallause**) no puede sostenerse por sí sola; depende de una oración principal (**pealause**) a la que complementa explicando causas, metas, tiempos o condiciones.\n\nEn estonio, el dominio de las subordinadas marca el auténtico paso de principiante (A2) a usuario independiente y reflexivo (B1).\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     LAS TRES REINAS DE LA SUBORDINACIÓN                  │\n├──────────────┬──────────────────┬──────────────────┬─────────────────────┤\n│  Conjunción  │  Función         │  Ejemplo         │  Regla de Puntuación│\n├──────────────┼──────────────────┼──────────────────┼─────────────────────┤\n│  sest        │  Causa (porque)  │  Ma õpin, sest   │  ¡SIEMPRE lleva coma│\n│              │                  │  keel on ilus.   │  inmediata antes!   │\n├──────────────┼──────────────────┼──────────────────┼─────────────────────┤\n│  et          │  Completiva/Meta │  Ma tean, et sa  │  ¡SIEMPRE lleva coma│\n│              │  (que/para que)  │  oled väsinud.   │  inmediata antes!   │\n├──────────────┼──────────────────┼──────────────────┼─────────────────────┤\n│  kui         │  Tiempo/Condición│  Kui sajab,      │  Lleva coma entre   │\n│              │  (cuando / si)   │  jääme koju.     │  ambas cláusulas.   │\n└──────────────┴──────────────────┴──────────────────┴─────────────────────┘\n```\n\n### 1. Causalidad con SEST y KUNA\n- **sest** (porque): Explica el motivo. Casi siempre se coloca en la segunda cláusula:\n  - *Ma ei tulnud eile tööle, **sest** mul oli palavik.* (No vine ayer a trabajar porque tenía fiebre).\n- **kuna** (puesto que / ya que): Se suele utilizar cuando queremos poner la causa al principio de la frase:\n  - ***Kuna** ilm oli väga halb, lükati lend edasi.* (Puesto que el clima era muy malo, el vuelo fue aplazado).\n\n### 2. Contenido y Finalidad con ET (Que / Para Que)\n- **Completiva (que):** Introduce lo que alguien piensa, dice, sabe o siente:\n  - *Ma loodan, **et** kõik läheb hästi.* (Espero que todo salga bien).\n  - *Arst ütles, **et** ma pean puhkama.* (El médico dijo que debo descansar).\n- **Finalidad (para que):** Cuando expresa un deseo o meta, suele combinarse con el **condicional en -ks**:\n  - *Ma räägin aeglaselt, **et** sa saaksid aru.* (Hablo despacio para que puedas entender).\n\n### 3. Tiempo y Condición con KUI (Cuando / Si)\n- **Temporal (cuando):**\n  - ***Kui** ma olin noor, elasin ma Tartus.* (Cuando era joven, vivía en Tartu).\n- **Condicional (si):**\n  - *Me läheme jalutama, **kui** vihm lakkab.* (Iremos a pasear si la lluvia cesa).\n  - ***Kui** sul on aega, tule mulle külla.* (Si tienes tiempo, ven a visitarme).\n\n### 4. Concesión con KUIGI / EHKKI (Aunque)\nPara expresar que algo ocurre a pesar de un obstáculo:\n- *Ta läks matkama, **kuigi** väljas tuiskas lund.* (Él fue de excursión, aunque afuera había ventisca de nieve).\n- ***Ehkki** eksam oli raske, tegid kõik selle edukalt ära.* (Aunque el examen era difícil, todos lo aprobaron con éxito).\n\n### La Regla de Oro de la Puntuación Estonia\nEn estonio no hay excepciones: **toda oración subordinada que contenga un verbo conjugado debe separarse de la principal mediante una COMA**. Si la subordinada va en medio, lleva coma antes y después: *Ta teadis, et buss hilineb, aga ei muretsenud.*",
     "ejemplos": [
       {
-        "estonio": "pealause",
-        "traduccion": "oración principal",
-        "nota_fonetica": "[pealause]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ma õpin iga päev eesti keelt, sest ma tahan sooritada B1-taseme eksami.",
+        "traduccion": "Estudio estonio todos los días porque quiero aprobar el examen de nivel B1.",
+        "nota_fonetica": "[ma eop-pin i-ga paev ees-ti keelt sest ma ta-han soo-ri-ta-da bee ueks ta-se-me ek-sa-mi]",
+        "contexto": "Explicando la motivación académica personal",
+        "porque_cambia": "Subordinada causal introducida por 'sest' con coma previa obligatoria."
       },
       {
-        "estonio": "kõrvallause",
-        "traduccion": "oración subordinada",
-        "nota_fonetica": "[kõrvallause]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Õpetaja palus, et me loeksime selle teksti homseks läbi.",
+        "traduccion": "El profesor pidió que leyéramos este texto para mañana.",
+        "nota_fonetica": "[eop-pe-ta-ya pa-lus et me loek-si-me sel-le teks-ti hom-seks lae-bi]",
+        "contexto": "Instrucción de deberes en el aula de idiomas",
+        "porque_cambia": "Subordinada de petición/deseo con 'et' + condicional 'loeksime'."
       },
       {
-        "estonio": "sest",
-        "traduccion": "porque / ya que",
-        "nota_fonetica": "[sest]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kui sa jõuad õhtul koju, palun helista mulle kohe!",
+        "traduccion": "Cuando llegues a casa por la noche, ¡por favor llámame enseguida!",
+        "nota_fonetica": "[kui sa yeou-ad eoh-tul ko-yu pa-lun he-lis-ta mul-le ko-he]",
+        "contexto": "Petición afectuosa y de seguridad entre amigos",
+        "porque_cambia": "Subordinada temporal inicial con 'kui', separada por coma de la principal."
       },
       {
-        "estonio": "kui",
-        "traduccion": "si / cuando",
-        "nota_fonetica": "[kui]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kuna väljas oli väga pime ja libe, sõitsime autoga aeglaselt.",
+        "traduccion": "Puesto que afuera estaba muy oscuro y resbaladizo, fuimos despacio en coche.",
+        "nota_fonetica": "[ku-na vael-yas o-li vae-ga pi-me ya li-be seoeit-si-me au-to-ga aeg-la-selt]",
+        "contexto": "Conducción prudente en las carreteras nórdicas en invierno",
+        "porque_cambia": "Causal antepuesta con 'kuna' + coma separadora."
       },
       {
-        "estonio": "et",
-        "traduccion": "que / para que",
-        "nota_fonetica": "[et]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Me läksime randa ujuma, kuigi merevesi oli veel üsna jahe.",
+        "traduccion": "Fuimos a la playa a nadar, aunque el agua del mar estaba todavía bastante fresca.",
+        "nota_fonetica": "[me laek-si-me ran-da u-yu-ma kui-gi me-re-ve-si o-li veel ues-na ya-he]",
+        "contexto": "Disfrutando del verano estonio a principios de junio",
+        "porque_cambia": "Subordinada concesiva con 'kuigi' (aunque)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Oraciones subordinadas: et, kui, sest",
+        "titulo": "Conjunciones Subordinantes del Nivel B1",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Conjunción",
+          "Significado",
+          "Tipo de Relación",
+          "Posición Habitual"
         ],
         "filas": [
           [
-            "pealause",
-            "pealause",
-            "oración principal"
-          ],
-          [
-            "kõrvallause",
-            "kõrvallause",
-            "oración subordinada"
-          ],
-          [
             "sest",
-            "sest",
-            "porque / ya que"
+            "porque",
+            "Causal",
+            "Segunda cláusula (tras la principal)"
           ],
           [
-            "kui",
-            "kui",
-            "si / cuando"
+            "kuna",
+            "puesto que / ya que",
+            "Causal explicativa",
+            "Frecuente al inicio de la frase"
           ],
           [
             "et",
-            "et",
-            "que / para que"
+            "que / para que",
+            "Completiva / Final",
+            "Tras verbos de habla, pensamiento o deseo"
+          ],
+          [
+            "kui",
+            "si / cuando",
+            "Condicional / Temporal",
+            "Al inicio o tras la principal"
+          ],
+          [
+            "kuigi / ehkki",
+            "aunque / a pesar de que",
+            "Concesiva",
+            "Al inicio o tras la principal"
+          ],
+          [
+            "kuni",
+            "hasta que",
+            "Temporal límite",
+            "Tras la principal"
+          ],
+          [
+            "enne kui",
+            "antes de que",
+            "Temporal anterioridad",
+            "Entre cláusulas"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "pealause",
-      "traduccion": "oración principal",
-      "pronunciacion_ipa": "[pealause]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "pealause",
-        "genitivo": "pealause",
-        "partitivo": "pealauset"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
       "palabra": "kõrvallause",
       "traduccion": "oración subordinada",
-      "pronunciacion_ipa": "[kõrvallause]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kõrvallause",
-        "genitivo": "kõrvallause",
-        "partitivo": "kõrvallauset"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "ejemplo": "Kõrvallause eraldatakse komaga.",
+      "audio": "korvallause"
+    },
+    {
+      "palabra": "pealause",
+      "traduccion": "oración principal",
+      "ejemplo": "Pealause väljendab põhimõtet.",
+      "audio": "pealause"
     },
     {
       "palabra": "sest",
-      "traduccion": "porque / ya que",
-      "pronunciacion_ipa": "[sest]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "sest",
-        "genitivo": "sest",
-        "partitivo": "sest"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "porque",
+      "ejemplo": "Ma ei söö, sest mul pole nälg.",
+      "audio": "sest"
     },
     {
-      "palabra": "kui",
-      "traduccion": "si / cuando",
-      "pronunciacion_ipa": "[kui]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kui",
-        "genitivo": "kui",
-        "partitivo": "kui"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kuna",
+      "traduccion": "ya que / puesto que",
+      "ejemplo": "Kuna sajab, võtame takso.",
+      "audio": "kuna"
     },
     {
       "palabra": "et",
       "traduccion": "que / para que",
-      "pronunciacion_ipa": "[et]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "et",
-        "genitivo": "et",
-        "partitivo": "et"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "ejemplo": "Ma tahan, et sa aitaksid mind.",
+      "audio": "et"
+    },
+    {
+      "palabra": "kui",
+      "traduccion": "si / cuando",
+      "ejemplo": "Kui ilm on soe, läheme randa.",
+      "audio": "kui"
+    },
+    {
+      "palabra": "kuigi",
+      "traduccion": "aunque",
+      "ejemplo": "Ta tuli, kuigi oli väsinud.",
+      "audio": "kuigi"
+    },
+    {
+      "palabra": "kuni",
+      "traduccion": "hasta que",
+      "ejemplo": "Oota siin, kuni ma tagasi tulen.",
+      "audio": "kuni"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Planes Académicos y de Carrera",
+      "contexto": "Dos amigos conversan en la cafetería universitaria sobre sus metas profesionales.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Kaur",
+          "texto": "Liisa, miks sa otsustasid infotehnoloogiat õppima hakata?",
+          "traduccion": "Liisa, ¿por qué decidiste empezar a estudiar tecnologías de la información?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Liisa",
+          "texto": "Ma valisin selle eriala, sest Eestis on väga palju põnevaid idufirmasid ja häid töövõimalusi.",
+          "traduccion": "Elegí esta especialidad porque en Estonia hay muchísimas startups apasionantes y buenas oportunidades laborales."
+        },
+        {
+          "personaje": "Kaur",
+          "texto": "Kas sa usud, et programmeerimine on kõigile jõukohane?",
+          "traduccion": "¿Crees que la programación está al alcance de todos?"
+        },
+        {
+          "personaje": "Liisa",
+          "texto": "Jah, kui inimesel on huvi ja kannatlikkust, saab igaüks selle selgeks õppida.",
+          "traduccion": "Sí, si uno tiene interés y paciencia, cualquiera puede aprenderlo."
+        },
+        {
+          "personaje": "Kaur",
+          "texto": "Ma soovin sulle edu, et sa leiaksid pärast lõpetamist oma unistuste töökoha!",
+          "traduccion": "¡Te deseo mucho éxito para que encuentres el trabajo de tus sueños tras graduarte!"
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Subordinadas Complejas con Sest, Et y Kui",
+    "instrucciones": "Realiza en tu cuaderno estos 4 ejercicios a mano para dominar la subordinación lógica y la correcta puntuación con comas.",
+    "secciones": [
+      {
+        "seccion": "1. Puntuación y Comas en Oraciones Complejas",
+        "tipo": "analisis",
+        "instruccion": "Copia las siguientes oraciones en tu cuaderno insertando la COMA en la posición exacta que exige la gramática estonia.",
+        "items": [
+          "1. 'Ma tean et sa räägid tõtt.' -> Con coma: _________________________________",
+          "2. 'Me jäime hiljaks sest buss ei tulnud.' -> Con coma: ______________________",
+          "3. 'Kui rong saabub lähme perroonile.' -> Con coma: ___________________________",
+          "4. 'Ta tuli trenni kuigi tal oli selg valus.' -> Con coma: ____________________"
+        ]
+      },
+      {
+        "seccion": "2. Unión de Frases con Conjunciones Subordinantes",
+        "tipo": "transformacion",
+        "instruccion": "Une los dos pensamientos independientes en una sola oración compleja utilizando la conjunción indicada entre paréntesis.",
+        "items": [
+          "1. (sest) Ma ostan uue jope. Vana jope on liiga õhuke. -> ____________________",
+          "2. (et) Arst soovitas. Ma pean rohkem vett jooma. -> _________________________",
+          "3. (kui) Homme on päikesepaiste. Me sõidame jalgratastega maale. -> _________",
+          "4. (kuigi) Kohv oli väga kuum. Ta jõi selle kohe ära. -> _____________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Explicaciones y Metas",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando con precisión 'sest', 'et' y 'kui' con sus comas correspondientes.",
+        "items": [
+          "1. Estudio estonio porque quiero entender a mis amigos y colegas.",
+          "2. Espero que mañana no llueva durante nuestro viaje.",
+          "3. Si tienes alguna duda o pregunta, escribe un correo electrónico.",
+          "4. Aunque teníamos mucho trabajo, nos tomamos una pausa para almorzar."
+        ]
+      },
+      {
+        "seccion": "4. Mis Razones y Planes Futuros",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones complejas con tus motivos personales usando 'sest', 'et', 'kui' y 'kuigi'.",
+        "items": [
+          "Línea 1 (sest): Ma tahan rääkida eesti keelt, sest ...",
+          "Línea 2 (et): Ma loodan, et tulevikus ...",
+          "Línea 3 (kui): Kui mul on vaba päev, siis ma ...",
+          "Línea 4 (kuigi): Kuigi grammatika on keeruline, ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "sest = porque (siempre lleva coma antes). et = que / para que (siempre lleva coma antes). kui = cuando / si (separa cláusulas con coma). kuna = ya que / puesto que. kuigi = aunque.",
+      "errores_comunes": "Olvidar la coma antes de 'et' y 'sest'. En estonio la coma no es opcional ni depende de la respiración: es una regla ortográfica estricta y obligatoria ante cualquier conjunción subordinante.",
+      "consejo_estudio": "Al revisar cualquier redacción en estonio, busca con la mirada cada 'et' y cada 'sest' y verifica que tengan una coma inmediatamente a su izquierda."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Oraciones de Relativo Avanzadas (Kes y Mis) (L073)",
+    "descripcion": "Sabes conectar causas, metas y condiciones con 'sest', 'et' y 'kui'.",
+    "puente": "En L073 aprenderemos a describir con precisión a personas y objetos específicos conectando cláusulas de relativo con 'kes' (quien/que para personas) y 'mis' (que para cosas) en todos sus casos gramaticales ('kellega', 'mille', 'milles')."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la opción que tenga el orden y puntuación correctos para: \"Cuando el servidor falla, se guardan los logs\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Cuál de las siguientes oraciones estonias tiene la puntuación de coma correctamente aplicada?",
       "opciones": [
-        "- a) *Kui server jookseb kokku salvestatakse logid.*"
+        "Ma tean, et sa räägid tõtt.",
+        "Ma tean et sa räägid tõtt.",
+        "Ma tean, et, sa räägid tõtt.",
+        "Ma tean et, sa räägid tõtt."
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! Al iniciar con una cláusula condicional 'kui', se debe separar de la principal con una coma\"*.-"
+      "respuesta_correcta": 0,
+      "explicacion": "En estonio siempre se debe colocar una coma inmediatamente antes de la conjunción subordinante 'et' (ej. 'Ma tean, et...')."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la conjunción causal \"porque\" con su respectiva coma (*, sest*) para completar la oración.",
-      "pregunta": "Frase: `Andmed kadusid ____________ server jooksis kokku.`",
-      "respuesta_correcta": ", sest",
-      "feedback": "Entrada esperada: `, sest`. Feedback: *\"¡Perfecto! ', sest' introduce la justificación causal del crash del servidor\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la conjunción causal adecuada: 'Ma jään täna koju, _____ (porque) mul on pea valus'.",
+      "opciones": [
+        "sest",
+        "ja",
+        "või",
+        "aga"
+      ],
+      "respuesta_correcta": "sest",
+      "explicacion": "'Sest' es la conjunción estándar de causa equivalente a 'porque'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué significado introduce la conjunción subordinante 'kuigi'?",
+      "opciones": [
+        "aunque / a pesar de que",
+        "porque / dado que",
+        "hasta que",
+        "a no ser que"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "'Kuigi' (o su sinónimo culto 'ehkki') es la conjunción concesiva estonia que significa 'aunque' o 'a pesar de que'."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Empareja el tipo de cláusula subordinada con la conjunción estonia que la introduce.",
-      "pregunta": "- `kui` -> `Cláusula Temporal o Condicional (Cuando / Si)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado el control sintáctico de las oraciones subordinadas\"*.-"
+      "pregunta": "¿En estonio 'kuna' se utiliza con frecuencia para colocar la causa al comienzo de la frase (ej. 'Kuna sajab, võtame vihmavarju')?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. Mientras que 'sest' casi siempre va en la segunda cláusula, 'kuna' es ideal para iniciar oraciones con la causa."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "pealause [[pealause]]",
-      "kõrvallause [[kõrvallause]]",
-      "sest [[sest]]",
-      "kui [[kui]]",
-      "et [[et]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

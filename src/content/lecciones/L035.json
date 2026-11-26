@@ -1,211 +1,252 @@
 {
   "id_leccion": "L035",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Los dos infinitivos -ma y -da: cuándo usar cada uno",
+  "nivel": "A1",
+  "modulo": "A1: Verbos en Presente (-ma / -da)",
+  "titulo": "La Gran Batalla: El Doble Infinitivo (-MA vs. -DA)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Los dos infinitivos -ma y -da: cuándo usar cada uno"
+    "Descubrir la gran seña de identidad del estonio: la existencia de dos formas de infinitivo (-ma y -da).",
+    "Comprender el mapa mental: cuándo la acción exige el infinitivo en -MA (movimiento, inicio, deber) y cuándo exige -DA (deseo, gusto, capacidad, posibilidad).",
+    "Dominar las estructuras más usadas del idioma: 'lähen ...-ma' (voy a...), 'hakkama ...-ma' (empezar a...), 'pean ...-ma' (debo...) frente a 'tahan ...-da' (quiero...) y 'mulle meeldib ...-da' (me gusta...).",
+    "Construir oraciones complejas con dos verbos sin titubear."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L033 y L034)",
+    "resumen": "En las dos clases previas aprendimos a conjugar verbos en presente (-n, -d, -b...) y practicamos las acciones del día a día (sööma, jooma, lugema, vaatama). Hasta ahora, cada frase tenía un solo verbo conjugado.",
+    "conexion": "¿Pero qué pasa cuando quieres unir dos verbos en la misma oración, como 'Quiero dormir', 'Voy a cenar' o 'Tengo que estudiar'? En español ambos terminan en -ar/-er/-ir, pero en estonio hay dos tipos de infinitivo completamente distintos: -MA y -DA. Esta lección te enseñará la brújula para no confundirlos jamás."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEn español o en inglés, los verbos tienen una única forma de infinitivo (como *hablar* o *to speak*). En estonio, sin embargo, nos encontramos con **dos infinitivos**: el **infinitivo en -ma** (*ma-infinitiiv*) y el **infinitivo en -da** (*da-infinitiiv*).\n\nHaciendo una analogía con el desarrollo de software, podemos pensar en esta diferencia como un **control de firmas o contratos de interfaz (Type Constraint o Callback Signature)**: ciertos verbos actúan como \"funciones receptoras\" que exigen de forma obligatoria que el verbo secundario implemente la interfaz `-ma`, mientras que otros exigen la interfaz `-da`.\n\n**1. Cuándo usar el Infinitivo en -ma (ma-tegevus):**\n- Es la forma principal en la que aparecen los verbos en los diccionarios.\n- Se utiliza siempre después de **verbos de movimiento** (ir, venir, viajar, etc.):\n  - *minema* (ir), *tulema* (venir), *sõitma* (viajar).\n- Se utiliza después de verbos que expresan **obligación, preparación o inicio de acción**:\n  - *pidama* (deber/tener que), *hakkama* (empezar a), *valmistuma* (prepararse para).\n  - *Ma pean õppima.* (Tengo que estudiar).\n\n**2. Cuándo usar el Infinitivo en -da (da-tegevus):**\n- Se utiliza siempre después de verbos que expresan **deseo, habilidad mental, posibilidad o gustos**:\n  - *tahtma* (querer), *oskama* (saber hacer), *võima* (poder), *meeldima* (gustar), *suutma* (ser capaz de).\n  - *Ma tahan õppida.* (Quiero estudiar. Nota: el infinitivo -da de *õppima* es *õppida*).\n\n```\n   ┌──► Verbos de Movimiento/Obligación (minema, pidama) ──► Rigen -MA (töötama)\nVerbo\n   └──► Verbos de Deseo/Habilidad (tahtma, oskama)       ──► Rigen -DA (töötada)\n```\n\nDominar qué verbo principal rige cada infinitivo evitará que escribas oraciones con errores de tipado gramatical que rompan la comunicación.\n\n#### Vocabulario nuevo\n- **ma-infinitiiv** (infinitivo en -ma): *ma-infinitiiv* (forma nominativa) (pronunciación: [ma-in-fi-ni-tiːv])\n- **da-infinitiiv** (infinitivo en -da): *da-infinitiiv* (forma nominativa) (pronunciación: [da-in-fi-ni-tiːv])\n- **pidama** (deber / tener que): *pidama / pidada* (presente: *pean*) (pronunciación: [pi-da-ma])\n- **tahtma** (querer): *tahtma / tahta* (presente: *tahan*) (pronunciación: [taht-ma])\n- **oskama** (saber hacer / tener habilidad): *oskama / osata* (presente: *oskan*) (pronunciación: [os-ka-ma])\n\n#### Ejemplos\n1. **Ma lähen täna kontorisse töötama.** (Voy a la oficina a trabajar. *minema* exige infinitivo -ma).\n2. **Ma tahan täna uut koodi kirjutada.** (Quiero escribir código nuevo hoy. *tahtma* exige infinitivo -da: *kirjutada*).\n3. **Arendaja peab serveri tarkvara testima.** (El desarrollador debe probar el software del servidor. *pidama* exige infinitivo -ma).\n4. **Kas sa oskad eesti keeles rääkida?** (¿Sabes hablar en estonio? *oskama* exige infinitivo -da: *rääkida*).\n5. **Mulle meeldib programmitööd teha.** (Me gusta hacer trabajo de programación. *meeldima* exige infinitivo -da: *teha*).\n6. **Arendaja hakkab uut andmebaasi looma.** (El desarrollador empieza a crear una base de datos nueva. *hakkama* exige infinitivo -ma).\n\n#### Diálogo contextualizado\n* **Jaan:** Kas sa tahad täna koosolekule tulla (da-inf)? (¿Quieres venir hoy a la reunión?)\n* **Mari:** Ei, ma pean kontoris töötama (ma-inf). Mul on palju asju teha (da-inf). (No, tengo que trabajar en la oficina. Tengo muchas cosas que hacer.)\n* **Jaan:** Kas sa oskad seda viga andmebaasis parandada (da-inf)? (¿Sabes corregir este error en la base de datos?)\n* **Mari:** Jah, ma oskan seda teha. See on üsna lihtne. (Sí, sé hacer eso. Es bastante sencillo.)\n\n---",
+    "texto": "### El Misterio del Doble Infinitivo Revelado\n\nSi abres un diccionario estonio, todos los verbos aparecen con la terminación **`-ma`** (*lugema*, *kirjutama*, *elama*). Esta es la forma de citación estándar. Sin embargo, en cuanto combinas dos verbos, el estonio te obliga a elegir entre la **forma en -MA** y la **forma en -DA**.\n\nPara no dudar nunca, memoriza esta regla de oro conceptual:\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│               EL DUELO DE LOS INFINITIVOS                   │\n├──────────────────────────┬──────────────────────────────────┤\n│  RUTA -MA (Movimiento,   │  RUTA -DA (Deseo, Habilidad,     │\n│  Inicio y Obligación)    │  Gusto y Valoración Abstracta)   │\n├──────────────────────────┼──────────────────────────────────┤\n│  • Verbos de movimiento  │  • Deseo y voluntad              │\n│    lähen sööma (voy a co)│    tahan süüa (quiero comer)     │\n│                          │                                  │\n│  • Inicio de una acción  │  • Capacidad y habilidad         │\n│    hakkab sadama (emp. a)│    oskan rääkida (sé hablar)     │\n│                          │                                  │\n│  • Obligación / Deber    │  • Permiso y posibilidad         │\n│    pean õppima (debo est)│    saan aidata (puedo ayudar)    │\n│                          │                                  │\n│  • Invitar / Enseñar     │  • Gusto personal                │\n│    kutsun sööma (invito) │    mulle meeldib lugeda (me gus) │\n│                          │                                  │\n│                          │  • Juicios impersonales          │\n│                          │    on hea teada (es bueno saber) │\n└──────────────────────────┴──────────────────────────────────┘\n```\n\n### Los Tres Comandantes del Infinitivo en -MA\n1. **minema** (ir): *Ma lähen koju magama* (Voy a casa a dormir). ¡Siempre que te desplaces físicamente hacia una acción, usas -MA!\n2. **hakkama** (empezar a): *Hakkame nüüd rääkima!* (¡Empecemos a hablar ahora!).\n3. **pidama** (tener que / deber): *Ma pean täna kaua töötama* (Tengo que trabajar hasta tarde hoy).\n\n### Los Cinco Comandantes del Infinitivo en -DA\n1. **tahtma** (querer): *Ma tahan eesti keelt õppida* (Quiero aprender estonio).\n2. **oskama** (saber / tener la habilidad): *Kas sa oskad autot juhtida?* (¿Sabes conducir un auto?).\n3. **saama** (poder / ser posible): *Ma saan sind aidata* (Puedo ayudarte).\n4. **meeldima** (gustar): *Mulle meeldib mere ääres jalutada* (Me gusta caminar junto al mar).\n5. **on vaja / on tore / on raske** (es necesario / es lindo / es difícil): *On tore siin olla* (Es lindo estar aquí).",
     "ejemplos": [
       {
-        "estonio": "ma-infinitiiv",
-        "traduccion": "infinitivo en -ma",
-        "nota_fonetica": "[ma-infinitiiv]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ma lähen poodi toitu ostma.",
+        "traduccion": "Voy a la tienda a comprar comida.",
+        "nota_fonetica": "[ma lae-hen poo-di toy-tu ost-ma]",
+        "contexto": "Saliendo del apartamento por la tarde",
+        "porque_cambia": "Verbo de movimiento 'lähen' exige infinitivo en -MA: 'ostma'."
       },
       {
-        "estonio": "da-infinitiiv",
-        "traduccion": "infinitivo en -da",
-        "nota_fonetica": "[da-infinitiiv]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ma tahan täna õhtul uut filmi vaadata.",
+        "traduccion": "Quiero ver una película nueva esta noche.",
+        "nota_fonetica": "[ma ta-han tae-na eoh-tul uut fil-mi vaa-da-ta]",
+        "contexto": "Plan de ocio para después del trabajo",
+        "porque_cambia": "Verbo de deseo 'tahan' exige infinitivo en -DA: 'vaadata'."
       },
       {
-        "estonio": "pidama",
-        "traduccion": "deber / tener que",
-        "nota_fonetica": "[pidama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Peeter peab homme hommikul vara ärkama.",
+        "traduccion": "Peeter tiene que levantarse temprano mañana por la mañana.",
+        "nota_fonetica": "[pee-ter pe-ab hom-me hom-mi-kul va-ra aer-ka-ma]",
+        "contexto": "Explicando por qué alguien se va a dormir temprano",
+        "porque_cambia": "Verbo de obligación 'peab' (pidama) exige infinitivo en -MA: 'ärkama'."
       },
       {
-        "estonio": "tahtma",
-        "traduccion": "querer",
-        "nota_fonetica": "[tahtma]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas sa oskad eesti keeles kirjutada?",
+        "traduccion": "¿Sabes escribir en estonio?",
+        "nota_fonetica": "[kas sa os-kad ees-ti kee-les kir-ju-ta-da]",
+        "contexto": "Evaluación de competencias lingüísticas",
+        "porque_cambia": "Verbo de habilidad 'oskad' (oskama) exige infinitivo en -DA: 'kirjutada'."
       },
       {
-        "estonio": "oskama",
-        "traduccion": "saber hacer / tener habilidad",
-        "nota_fonetica": "[oskama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Mulle meeldib hommikuti pargis joosta.",
+        "traduccion": "Me gusta correr por las mañanas en el parque.",
+        "nota_fonetica": "[mul-le meel-dib hom-mi-ku-ti par-gis yoos-ta]",
+        "contexto": "Compartiendo aficiones y deportes",
+        "porque_cambia": "Construcción de gusto 'mulle meeldib' exige infinitivo en -DA: 'joosta'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Los dos infinitivos -ma y -da: cuándo usar cada uno",
-        "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
-        ],
+        "titulo": "Comparativa de Verbos Rectores: ¿Rige -MA o rige -DA?",
+        "encabezados": ["Verbo Rector", "Significado", "Infinitivo Requerido", "Ejemplo Práctico"],
         "filas": [
-          [
-            "ma-infinitiiv",
-            "ma-infinitiiv",
-            "infinitivo en -ma"
-          ],
-          [
-            "da-infinitiiv",
-            "da-infinitiiv",
-            "infinitivo en -da"
-          ],
-          [
-            "pidama",
-            "pidama / pidada",
-            "deber / tener que"
-          ],
-          [
-            "tahtma",
-            "tahtma / tahta",
-            "querer"
-          ],
-          [
-            "oskama",
-            "oskama / osata",
-            "saber hacer / tener habilidad"
-          ]
+          ["minema (lähen...)", "ir (desplazamiento)", "-MA", "Lähen magama (Voy a dormir)"],
+          ["hakkama (hakkan...)", "empezar a", "-MA", "Hakkan sööma (Empiezo a comer)"],
+          ["pidama (pean...)", "tener que / deber", "-MA", "Pean minema (Tengo que irme)"],
+          ["kutsuma (kutsun...)", "invitar a", "-MA", "Kutsun sind sööma (Te invito a comer)"],
+          ["tahtma (tahan...)", "querer / desear", "-DA", "Tahan süüa (Quiero comer)"],
+          ["oskama (oskan...)", "saber / ser capaz", "-DA", "Oskan ujuda (Sé nadar)"],
+          ["saama (saan...)", "poder / conseguir", "-DA", "Saan tulla (Puedo venir)"],
+          ["meeldima (meeldib...)", "gustar", "-DA", "Meeldib reisida (Gusta viajar)"],
+          ["on vaja / on raske", "hace falta / es difícil", "-DA", "On vaja oodata (Hay que esperar)"]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "ma-infinitiiv",
-      "traduccion": "infinitivo en -ma",
-      "pronunciacion_ipa": "[ma-infinitiiv]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "ma-infinitiiv",
-        "genitivo": "ma-infinitiiv",
-        "partitivo": "ma-infinitiiv"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "da-infinitiiv",
-      "traduccion": "infinitivo en -da",
-      "pronunciacion_ipa": "[da-infinitiiv]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "da-infinitiiv",
-        "genitivo": "da-infinitiiv",
-        "partitivo": "da-infinitiiv"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "tahtma",
+      "traduccion": "querer / desear (+ DA)",
+      "ejemplo": "Mida sa soovid või tahad teha?",
+      "audio": "tahtma"
     },
     {
       "palabra": "pidama",
-      "traduccion": "deber / tener que",
-      "pronunciacion_ipa": "[pidama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "pidama / pidada",
-        "genitivo": "pidama / pidada",
-        "partitivo": "pidama / pidada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "tener que / deber (+ MA)",
+      "ejemplo": "Ma pean nüüd rongi peale jooksma.",
+      "audio": "pidama"
     },
     {
-      "palabra": "tahtma",
-      "traduccion": "querer",
-      "pronunciacion_ipa": "[tahtma]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "tahtma / tahta",
-        "genitivo": "tahtma / tahta",
-        "partitivo": "tahtma / tahta"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "hakkama",
+      "traduccion": "empezar a / ponerse a (+ MA)",
+      "ejemplo": "Väljas hakkab lund sadama.",
+      "audio": "hakkama"
     },
     {
       "palabra": "oskama",
-      "traduccion": "saber hacer / tener habilidad",
-      "pronunciacion_ipa": "[oskama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "oskama / osata",
-        "genitivo": "oskama / osata",
-        "partitivo": "oskama / osata"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "saber / tener la habilidad (+ DA)",
+      "ejemplo": "Ta oskab kolme võõrkeelt.",
+      "audio": "oskama"
+    },
+    {
+      "palabra": "meeldima",
+      "traduccion": "gustar (+ DA)",
+      "ejemplo": "Mulle meeldib Eestis elada.",
+      "audio": "meeldima"
+    },
+    {
+      "palabra": "magama",
+      "traduccion": "dormir (infinitivo -ma: magama, -da: magada)",
+      "ejemplo": "Lähen magama, head ööd!",
+      "audio": "magama"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Reede õhtu plaanid (Planes para el viernes por la noche)",
+      "contexto": "Kadri y Rasmus deciden qué hacer tras terminar la semana laboral.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Rasmus",
+          "texto": "Hei, Kadri! Kas sa tahad täna õhtul kinno tulla?",
+          "traduccion": "¡Hola, Kadri! ¿Quieres venir al cine esta noche? (tahad + tulla: -DA)",
+          "audio": "Hei, Kadri! Kas sa tahad täna õhtul kinno tulla?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Kadri",
+          "texto": "Oi, ma tahaksin väga, aga ma pean täna korterit koristama.",
+          "traduccion": "Uy, me gustaría mucho, pero tengo que limpiar el apartamento hoy. (pean + koristama: -MA)",
+          "audio": "Oi, ma tahaksin väga, aga ma pean täna korterit koristama."
+        },
+        {
+          "hablante": "Rasmus",
+          "texto": "Kahju! Aga kas sa homme saad tulla?",
+          "traduccion": "¡Qué lástima! ¿Pero mañana puedes venir? (saad + tulla: -DA)",
+          "audio": "Kahju! Aga kas sa homme saad tulla?"
+        },
+        {
+          "hablante": "Kadri",
+          "texto": "Jah, homme ma olen vaba. Siis lähme koos kohvikusse kooki sööma!",
+          "traduccion": "Sí, mañana estoy libre. ¡Entonces vamos juntos al café a comer pastel! (lähme + sööma: -MA)",
+          "audio": "Jah, homme ma olen vaba. Siis lähme koos kohvikusse kooki sööma!"
+        },
+        {
+          "hablante": "Rasmus",
+          "texto": "Kokkulepitud! Mulle väga meeldib sealne kook.",
+          "traduccion": "¡Trato hecho! A mí me gusta mucho el pastel de allí.",
+          "audio": "Kokkulepitud! Mulle väga meeldib sealne kook."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Ring de Combate -MA vs. -DA",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Dibuja dos columnas: a la izquierda el bando de los verbos -MA y a la derecha el bando de los verbos -DA.",
+    "secciones": [
+      {
+        "seccion": "1. Clasificación de Verbos Rectores",
+        "tipo": "analisis",
+        "instruccion": "Clasifica cada uno de los siguientes verbos según exijan infinitivo en -MA o infinitivo en -DA. Anota el significado de cada uno.",
+        "items": [
+          "a) tahan (tahtma) -> Rige: _______ (Significado: _______)",
+          "b) lähen (minema) -> Rige: _______ (Significado: _______)",
+          "c) pean (pidama) -> Rige: _______ (Significado: _______)",
+          "d) oskan (oskama) -> Rige: _______ (Significado: _______)",
+          "e) hakkan (hakkama) -> Rige: _______ (Significado: _______)",
+          "f) mulle meeldib -> Rige: _______ (Significado: _______)"
+        ]
+      },
+      {
+        "seccion": "2. Elección del Infinitivo Correcto",
+        "tipo": "transformacion",
+        "instruccion": "Completa los espacios en blanco eligiendo la forma adecuada (-ma o -da) del verbo entre paréntesis.",
+        "items": [
+          "1. Ma lähen kööki vett (jooma / juua) -> _________________________________________",
+          "2. Ta tahab täna õhtul (magama / magada) -> _____________________________________",
+          "3. Me peame homme palju (töötama / töötada) -> __________________________________",
+          "4. Kas sa oskad hispaania keelt (rääkima / rääkida)? -> ___________________________",
+          "5. Mulle meeldib mere ääres (jalutama / jalutada) -> _______________________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Dos Verbos",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando con precisión el doble infinitivo.",
+        "items": [
+          "1. Voy a dormir ahora. (minema + magama)",
+          "2. Quiero aprender estonio con mis amigos. (tahtma + õppida)",
+          "3. Él tiene que escribir un informe largo. (pidama + kirjutama)",
+          "4. ¿Puedes ayudarme hoy? (saama + aidata)"
+        ]
+      },
+      {
+        "seccion": "4. Mis Deseos y Obligaciones Reales",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones contrastando lo que tienes que hacer hoy (obligación con pean + -ma) frente a lo que realmente quieres hacer (deseo con tahan + -da).",
+        "items": [
+          "Línea 1 (Obligación): Täna ma pean ... (una tarea o trabajo obligatorio en -ma).",
+          "Línea 2 (Movimiento): Pärast tööd lähen ma ... (adónde vas y a qué en -ma).",
+          "Línea 3 (Deseo): Aga ma tahan ... (lo que tu corazón quiere hacer en -da).",
+          "Línea 4 (Gusto): Sest mulle meeldib ... (una actividad placentera en -da)."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Usa -MA con movimiento físico (lähen), comienzo (hakkan) y obligación (pean). Usa -DA con deseo (tahan), saber/habilidad (oskan), poder (saan), gusto (meeldib) y adjetivos impersonales (on tore, on vaja).",
+      "errores_comunes": "Decir 'Ma tahan magama' en vez de 'Ma tahan magada'. Recuerda: 'tahtma' es volición/deseo mental, por lo que exige siempre el infinitivo en -DA.",
+      "consejo_estudio": "Asocia la 'M' de -MA con 'Movimiento' y 'Mandato/Obligación'. Asocia la 'D' de -DA con 'Deseo' y 'Destreza/Habilidad'."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: La Ruta -MA a Fondo (L036)",
+    "descripcion": "Ahora que conoces la frontera entre -MA y -DA, exploraremos a fondo la familia completa del infinitivo en -MA.",
+    "puente": "En la lección L036 descubrirás que el infinitivo en -ma tiene declinaciones propias (-ma, -mas, -mast, -mata), permitiéndote decir con elegancia 'estoy comiendo' (olen söömas), 'vengo de correr' (tulen jooksmast) o 'sin comer' (söömata)."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el verbo que completa correctamente la frase: \"Ma lähen kontorisse...\" (Voy a la oficina a trabajar).",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Qué infinitivo exige el verbo de movimiento 'minema' (lähen...)?",
+      "opciones": ["Infinitivo en -MA", "Infinitivo en -DA", "Cualquiera de los dos indistintamente", "Ninguno, solo sustantivos"],
+      "respuesta_correcta": 0,
+      "explicacion": "Los verbos de desplazamiento físico como 'minema' siempre rigen el infinitivo en -MA con valor de propósito: 'lähen magama', 'lähen sööma'."
+    },
+    {
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Completa la frase con la forma correcta de 'sööma' (comer): 'Kell on palju, ma tahan juba _____'.",
+      "opciones": ["süüa", "sööma", "söön", "sööd"],
+      "respuesta_correcta": "süüa",
+      "explicacion": "El verbo de deseo 'tahan' (tahtma) rige obligatoriamente el infinitivo en -DA, cuya forma irregular para comer es 'süüa'."
+    },
+    {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál de las siguientes oraciones es gramaticalmente CORRECTA?",
       "opciones": [
-        "- a) *töötada* (infinitivo -da)"
+        "Ma pean täna palju õppima.",
+        "Ma pean täna palju õppida.",
+        "Ma tahan täna palju õppima.",
+        "Mulle meeldib täna palju õppima."
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Correcto! El verbo de movimiento 'lähen' exige la firma -ma ('töötama')\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "'Pidama' (pean) rige -MA ('õppima'), mientras que 'tahan' y 'meeldib' exigen -DA ('õppida'). Por tanto, solo la primera es correcta."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el infinitivo del verbo \"hablar\" en la forma correcta (*rääkida*) tras el verbo de deseo \"tahan\".",
-      "pregunta": "Frase: `Ma tahan eesti keeles ____________ (rääkima).`",
-      "respuesta_correcta": "rääkida",
-      "feedback": "Entrada esperada: `rääkida`. Feedback: *\"¡Perfecto! El verbo 'tahtma' (querer) exige el infinitivo en -da ('rääkida')\"*."
-    },
-    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el verbo rector con la forma de infinitivo correspondiente.",
-      "pregunta": "- `Ma pean` (Tengo que) -> `õppima` (-ma)",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has asimilado la lógica de firmas del infinitivo\"*.-"
+      "pregunta": "¿Es correcto decir 'Kas sa oskad eesti keelt rääkida?' para preguntar si alguien sabe hablar estonio?",
+      "opciones": ["Verdadero", "Falso"],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. 'Oskama' (habilidad o destreza) rige siempre el infinitivo en -DA ('rääkida')."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "ma-infinitiiv [[ma-infinitiiv]]",
-      "da-infinitiiv [[da-infinitiiv]]",
-      "pidama [[pidama]]",
-      "tahtma [[tahtma]]",
-      "oskama [[oskama]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

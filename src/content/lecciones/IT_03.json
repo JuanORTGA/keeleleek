@@ -1,0 +1,279 @@
+{
+  "id_leccion": "IT_03",
+  "nivel": "PROG (IT & Startups)",
+  "modulo": "Módulo 13: IT Tech: Estonio para Startups",
+  "titulo": "Arquitectura en la Nube y Microservicios en Estonio",
+  "objetivos": [
+    "Comprender y utilizar el vocabulario estonio para la arquitectura de microservicios y sistemas distribuidos.",
+    "Aprender los términos relativos a la infraestructura en la nube (AWS, GCP, Kubernetes, Docker, contenedores).",
+    "Hablar con soltura sobre despliegues automatizados (juurutamine), pipelines de CI/CD y entornos de ejecución.",
+    "Dominar las estructuras gramaticales para describir latencia, escalabilidad, balanceo de carga y tolerancia a fallos.",
+    "Describir problemas de red y recursos de servidor (CPU, mälu, kettaruum) con precisión técnica."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "IT_02: Code Review y Pull Requests sin Fricción",
+    "resumen": "Dominaste la interacción asertiva en la revisión de código, el condicional para sugerencias y las respuestas constructivas a comentarios de equipo.",
+    "conexion": "Con el código aprobado y mergeado en el repositorio, la aplicación entra a la fase de infraestructura: despliegues en contenedores, clústeres en la nube y microservicios."
+  },
+  "explicacion": {
+    "texto": "Estonia es reconocida mundialmente por su infraestructura gubernamental y corporativa digital basada en microservicios distribuidos (como el sistema nacional *X-tee*). En las startups de Tallin, dominar el léxico de la nube (*pilvandmetöötlus*) es fundamental para coordinarse con ingenieros de DevOps y Site Reliability Engineering (SRE).\n\n### 1. Términos Clave de Infraestructura\n\n* **Pilveserver:** Servidor en la nube (cloud server).\n* **Konteinerdamine:** Contenedorización (Docker).\n* **Klastrihaldus:** Gestión de clústeres (Kubernetes / K8s).\n* **Koormusjaotur:** Balanceador de carga (load balancer).\n* **Skaleeritavus:** Escalabilidad (horisontaalne ja vertikaalne skaleerimine).\n* **Latentsus:** Latencia de red o de respuesta.\n* **Juurutamine:** Despliegue / puesta en producción (*deployment*).\n\n### 2. Ambientes de Ejecución (*Keskkonnad*)\n\nEn las empresas estonias se distingue rigurosamente entre:\n1. **Arenduskeskkond (Dev):** Donde los desarrolladores prueban localmente o en un entorno compartido de desarrollo.\n2. **Testimiskeskkond / Testkeskkond (Staging / QA):** Donde se corren pruebas automatizadas de integración y control de calidad.\n3. **Toodangukeskkond (Production / Prod):** El entorno en vivo donde operan los usuarios reales. Desplegar aquí se denomina *toodangusse viimine* o *toodangujuurutus*.\n\n### 3. Expresar Causa, Condición y Consecuencia Técnica\n\nPara justificar decisiones de arquitectura se usan conectores avanzados:\n* *Kuna päringute maht kasvas hüppeliselt, peame klastrit skaleerima* (Dado que el volumen de consultas creció exponencialmente, debemos escalar el clúster).\n* *Selleks et vähendada latentsust, võtame kasutusele vahemälu (Redis)* (Para reducir la latencia, implementaremos memoria caché - Redis).",
+    "ejemplos": [
+      {
+        "estonio": "Me jagasime monoliitse rakenduse mitmeks iseseisvaks mikroteenuseks.",
+        "traduccion": "Dividimos la aplicación monolítica en varios microservicios independientes.",
+        "nota_fonetica": "[me ˈjɑ.gɑ.si.me mo.noˈliːt.se ˈrɑ.ken.du.se ˈmit.meks ˈi.se.seis.vɑks ˈmi.kro.teː.nu.seks]",
+        "contexto": "Explicando la arquitectura del sistema a un nuevo integrante del equipo.",
+        "porque_cambia": "Uso del caso traslativo (-ks) para indicar transformación de estado ('mitmeks mikroteenuseks')."
+      },
+      {
+        "estonio": "Koormusjaotur suunab liikluse automaatselt tervete serverite vahel.",
+        "traduccion": "El balanceador de carga redirige el tráfico automáticamente entre servidores sanos.",
+        "nota_fonetica": "[ˈkoːr.musˌjɑo.tur ˈsuː.nɑb ˈliːk.lu.se ˌɑu.toˈmɑːt.sekt ˈter.ve.te ˈser.ve.ri.te ˈvɑ.hel]",
+        "contexto": "Descripción del comportamiento de alta disponibilidad en AWS o GCP.",
+        "porque_cambia": "La posposición 'vahel' rige genitivo plural ('tervete serverite vahel')."
+      },
+      {
+        "estonio": "Uus juurutus toodangukeskkonda toimus ilma igasuguse seisakuta.",
+        "traduccion": "El nuevo despliegue a producción se llevó a cabo sin ninguna interrupción (zero downtime).",
+        "nota_fonetica": "[uːs ˈjuː.ru.tus ˈtoː.dɑŋ.guˌkesk.kon.dɑ ˈtoi.mus ˈil.mɑ ˈi.gɑ.su.gu.se ˈsei.sɑ.ku.tɑ]",
+        "contexto": "Informe de éxito de un pipeline de despliegue continuo tras la medianoche.",
+        "porque_cambia": "La preposición 'ilma' rige caso abesivo (-ta): 'ilma igasuguse seisakuta'."
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Mapeo de Conceptos Cloud & DevOps (Estonio - Inglés - Español)",
+        "encabezados": [
+          "Término en Estonio",
+          "Equivalente Inglés",
+          "Traducción al Español",
+          "Ejemplo Práctico"
+        ],
+        "filas": [
+          [
+            "Juurutamine",
+            "Deployment",
+            "Despliegue / Lanzamiento",
+            "Automaatne juurutus õnnestus"
+          ],
+          [
+            "Koormusjaotur",
+            "Load Balancer",
+            "Balanceador de carga",
+            "Koormusjaotur jaotab päringud"
+          ],
+          [
+            "Vahemälu",
+            "Cache memory",
+            "Memoria caché (Redis/Memcached)",
+            "Andmed salvestatakse vahemällu"
+          ],
+          [
+            "Tõrkekindlus",
+            "Fault tolerance / Resilience",
+            "Tolerancia a fallos / Resiliencia",
+            "Süsteemil on kõrge tõrkekindlus"
+          ],
+          [
+            "Kettaruum",
+            "Disk storage",
+            "Espacio en disco",
+            "Kettaruum hakkab otsa saama"
+          ],
+          [
+            "Seisakuaeg",
+            "Downtime",
+            "Tiempo de inactividad / Caída",
+            "Null-seisakuaeg (zero downtime)"
+          ]
+        ]
+      }
+    ]
+  },
+  "vocabulario": [
+    {
+      "palabra": "juurutamine",
+      "traduccion": "despliegue / puesta en marcha (deployment)",
+      "ejemplo": "Pideva juurutamise (CI/CD) torujuhe käivitub iga kord, kui kood liidetakse.",
+      "audio": "juurutamine.mp3"
+    },
+    {
+      "palabra": "pilveserver",
+      "traduccion": "servidor en la nube (cloud server)",
+      "ejemplo": "Meie pilveserverid asuvad Frankfurdi andmekeskuses.",
+      "audio": "pilveserver.mp3"
+    },
+    {
+      "palabra": "skaleeritavus",
+      "traduccion": "escalabilidad",
+      "ejemplo": "Mikroteenuste peamine eelis on nende hea horisontaalne skaleeritavus.",
+      "audio": "skaleeritavus.mp3"
+    },
+    {
+      "palabra": "vahemälu",
+      "traduccion": "memoria caché",
+      "ejemplo": "Võtame päringu vastused vahemälust, et säästa andmebaasi.",
+      "audio": "vahemalu.mp3"
+    },
+    {
+      "palabra": "tõrge",
+      "traduccion": "fallo / avería / error técnico",
+      "ejemplo": "Süsteem tuvastas tõrke võrguühenduses ja tegi automaatse taaskäivituse.",
+      "audio": "torge.mp3"
+    },
+    {
+      "palabra": "liiklus",
+      "traduccion": "tráfico de red / tráfico de datos",
+      "ejemplo": "Musta Reede (Black Friday) ajal kasvab veebiliiklus mitmekordseks.",
+      "audio": "liiklus.mp3"
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Discusión sobre Escalabilidad y Despliegue en la Nube",
+      "contexto": "Elena (Tech Lead) y Kaspar (Backend Dev) planifican la migración a Kubernetes.",
+      "lineas": [
+        {
+          "hablante": "Elena (Tech Lead)",
+          "texto": "Kaspar, kuidas edeneb autentimisteenuse viimine uude Kubernetes klastrisse?",
+          "traduccion": "Kaspar, ¿cómo avanza la migración del servicio de autenticación al nuevo clúster de Kubernetes?"
+        },
+        {
+          "hablante": "Kaspar (Backend Dev)",
+          "texto": "Konteinerdamine on valmis. Tegin Dockerfile'i võimalikult väikseks ja turvaliseks. Nüüd seadistan klastri skaleerimise reegleid.",
+          "traduccion": "La contenedorización está lista. Hice el Dockerfile lo más pequeño y seguro posible. Ahora estoy configurando las reglas de escalado del clúster."
+        },
+        {
+          "hablante": "Elena (Tech Lead)",
+          "texto": "Väga hea. Kuidas me lahendame vahemälu küsimuse? Kas me kasutame hallatavat Redis pilveteenust?",
+          "traduccion": "Muy bien. ¿Cómo resolvemos el asunto de la caché? ¿Utilizamos un servicio cloud gestionado de Redis?"
+        },
+        {
+          "hablante": "Kaspar (Backend Dev)",
+          "texto": "Jah, see tagab parema tõrkekindluse ja madalama latentsuse. Kui koormus tõuseb, käivitatakse automaatselt uued konteinerid.",
+          "traduccion": "Sí, eso garantiza mejor tolerancia a fallos y menor latencia. Si la carga aumenta, se iniciarán nuevos contenedores automáticamente."
+        },
+        {
+          "hablante": "Elena (Tech Lead)",
+          "texto": "Suurepärane plaan. Teeme esimese juurutuse testimiskeskkonda homme hommikul.",
+          "traduccion": "Excelente plan. Haremos el primer despliegue al entorno de test mañana por la mañana."
+        }
+      ]
+    }
+  ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Arquitectura Cloud y Sistemas Distribuidos",
+    "instrucciones": "Desarrolla en tu libreta técnica los siguientes ejercicios de ingeniería. Utiliza diagramas esquemáticos cuando se solicite.",
+    "secciones": [
+      {
+        "seccion": "Sección 1: Terminología de Ambientes y Procesos DevOps",
+        "tipo": "analisis",
+        "instruccion": "Describe con precisión en estonio los tres ambientes de software de una empresa tecnológica (arenduskeskkond, testimiskeskkond, toodangukeskkond) indicando quién tiene acceso y qué pruebas se ejecutan.",
+        "items": [
+          "1. 'Arenduskeskkond (Dev):' Define su propósito en estonio usando el verbo 'katsetama' (experimentar).",
+          "2. 'Testimiskeskkond (Staging):' Define su propósito usando 'automaattestid' (pruebas automáticas).",
+          "3. 'Toodangukeskkond (Prod):' Define su propósito enfatizando 'lõppkasutajad' (usuarios finales) y 'stabiilsus' (estabilidad).",
+          "4. Explica la diferencia entre 'horisontaalne skaleerimine' y 'vertikaalne skaleerimine' en estonio."
+        ]
+      },
+      {
+        "seccion": "Sección 2: Conectores de Causa y Finalidad Técnica",
+        "tipo": "transformacion",
+        "instruccion": "Une las siguientes premisas de ingeniería en una sola oración coherente utilizando los conectores indicados (kuna, selleks et, seetõttu).",
+        "items": [
+          "1. Premisa A: 'Serveri mälu sai otsa.' Premisa B: 'Rakendus jooksis kokku.' (Usa 'Kuna...').",
+          "2. Premisa A: 'Optimeerisime andmebaasi indeksid.' Premisa B: 'Päringute latentsus vähenes poole võrra.' (Usa '..., seetõttu...').",
+          "3. Premisa A: 'Kasutame koormusjaoturit.' Premisa B: 'Liiklus jaotub ühtlaselt serverite vahel.' (Usa 'Selleks et...').",
+          "4. Premisa A: 'Ehitame mikroteenuseid.' Premisa B: 'Iga tiim saab oma teenust iseseisvalt juurutada.' (Usa '..., et...')."
+        ]
+      },
+      {
+        "seccion": "Sección 3: Traducción Activa de Especificaciones Técnicas",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio las siguientes especificaciones de infraestructura en la nube.",
+        "items": [
+          "1. 'El balanceador de carga monitorea constantemente el estado de salud de cada contenedor.'",
+          "2. 'Si el uso de CPU supera el 85%, el sistema añadirá automáticamente dos réplicas adicionales.'",
+          "3. 'Nuestra base de datos réplica de lectura reduce la carga sobre el nodo principal de escritura.'",
+          "4. 'El tiempo medio de respuesta de la API es inferior a 45 milisegundos.'"
+        ]
+      },
+      {
+        "seccion": "Sección 4: Redacción Guiada: Informe de Incidencia de Infraestructura",
+        "tipo": "redaccion",
+        "instruccion": "Redacta un reporte técnico de 5 oraciones en estonio explicando un cuello de botella superado gracias a la nube.",
+        "items": [
+          "Oración 1 (Identificación del problema): 'Eile õhtul kell 20:00 tuvastasime suure koormustõusu...'",
+          "Oración 2 (Causa raíz): 'Põhjuseks oli andmete lugemine ilma vahemäluta...'",
+          "Oración 3 (Acción inmediata): 'Käivitasime ajutiselt täiendavad pilveserverid...'",
+          "Oración 4 (Solución definitiva): 'Seadistasime Redise vahemälu ja parandasime päringu loogikat...'",
+          "Oración 5 (Resultado medible): 'Praegu töötab süsteem stabiilselt ja latentsus on madal.'"
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Cloud en estonio: pilv, pilveserver, pilvandmetöötlus. Deployment es 'juurutamine' o 'toodangusse viimine'. Para indicar propósito usa 'selleks et' + verbo en indicativo/condicional.",
+      "errores_comunes": "No traduzcas 'deployment' literalmente por 'lähetamine' (eso es despacho postal). En IT se utiliza exclusivamente 'juurutamine' o 'paigaldamine'.",
+      "consejo_estudio": "Copia en una ficha los sufijos técnicos: -us (skaleeritavus, tõrkekindlus, latentsus), -mine (juurutamine, konteinerdamine, optimeerimine)."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "IT_04: Bases de Datos, SQL y Optimización de Rendimiento",
+    "descripcion": "Aprenderás a hablar de esquemas relacionales, consultas complejas, índices, transacciones ACID y cuellos de botella de bases de datos en estonio.",
+    "puente": "Los microservicios y servidores en la nube no pueden funcionar en el vacío: necesitan persistir datos de forma consistente y veloz en sistemas de bases de datos."
+  },
+  "ejercicios": [
+    {
+      "id": "it03_ex1",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cómo se denomina en estonio técnico el entorno de producción donde operan los usuarios reales?",
+      "opciones": [
+        "Toodangukeskkond",
+        "Arenduskeskkond",
+        "Mängukeskkond",
+        "Alguskeskkond"
+      ],
+      "respuesta_correcta": "Toodangukeskkond",
+      "explicacion": "'Toodangukeskkond' proviene de 'toodang' (producción/output) y es el término canónico para Production."
+    },
+    {
+      "id": "it03_ex2",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Qué componente de red se encarga de repartir el tráfico web entre múltiples instancias de servidores?",
+      "opciones": [
+        "Koormusjaotur",
+        "Kaablivalvur",
+        "Koodikirjutaja",
+        "Ekraanisäästja"
+      ],
+      "respuesta_correcta": "Koormusjaotur",
+      "explicacion": "'Koormusjaotur' se compone de 'koormus' (carga) y 'jaotur' (distribuidor/repartidor): balanceador de carga."
+    },
+    {
+      "id": "it03_ex3",
+      "tipo": "fill_in",
+      "pregunta": "Completa con el término adecuado: 'Kasutame vahemälu, et vähendada andmebaasi _______.'",
+      "opciones": [
+        "koormust",
+        "kõrgust",
+        "pikkust",
+        "hinda"
+      ],
+      "respuesta_correcta": "koormust",
+      "explicacion": "'Koormust' (caso partitivo de 'koormus'): la caché se utiliza para reducir la carga de la base de datos."
+    },
+    {
+      "id": "it03_ex4",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Qué significa el concepto de 'tõrkekindlus' en la arquitectura de software?",
+      "opciones": [
+        "Tolerancia a fallos y alta resiliencia.",
+        "Velocidad de escritura en disco duro.",
+        "Capacidad de apagar servidores manualmente.",
+        "Precio mensual del proveedor de nube."
+      ],
+      "respuesta_correcta": "Tolerancia a fallos y alta resiliencia.",
+      "explicacion": "'Tõrkekindlus' combina 'tõrge' (fallo/avería) y 'kindlus' (seguridad/firmeza): cualidad de resistir fallos sin caerse."
+    }
+  ]
+}

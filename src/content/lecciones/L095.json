@@ -1,213 +1,285 @@
 {
   "id_leccion": "L095",
-  "nivel": "C1",
-  "modulo": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
-  "titulo": "Conversación: entrevista de trabajo para desarrollador",
+  "nivel": "B1",
+  "modulo": "B1: Rumbo a la Certificación Oficial HARNO",
+  "titulo": "Simulacro en Vivo: Examen Teórico-Práctico A1",
   "objetivos": [
-    "Preparar y sostener una entrevista de trabajo técnica (*tööintervjuu*) en estonio para puestos de desarrollo."
+    "Realizar un simulacro completo cronometrado de nivel A1 con formato idéntico al examen estatal oficial.",
+    "Resolver ejercicios reales de comprensión auditiva a partir de audios contextualizados y megafonía.",
+    "Completar tareas de lectura rápida de anuncios breves, carteles de precios y correos informales.",
+    "Redactar una nota de disculpa y cita de 20-30 palabras con ortografía y puntuación correcta.",
+    "Autoevaluar el desempeño con una tabla de baremo para identificar fortalezas y áreas de repaso."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De la Guía Teórica (L094) al Simulacro en Vivo",
+    "resumen": "En L094 analizamos la estructura de 4 partes del examen oficial de HARNO.",
+    "conexion": "La mejor manera de perder el miedo a un examen es haberlo vivido antes. En este simulacro pondrás a prueba tu comprensión auditiva, lectura de carteles y anuncios sencillos, redacción de un mensaje breve a un amigo o colega y respuestas orales de presentación personal."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nAfrontar una entrevista técnica de trabajo en el ecosistema informático estonio exige no solo destreza en código, sino también el dominio de fórmulas conversacionales formales y específicas de la cultura laboral del país (donde prima la honestidad técnica, el trabajo en equipo y el enfoque ágil).\n\nEn la comunicación de sistemas, este diálogo funciona como **el protocolo de enlace y autenticación (Authentication Handshake / Connection Protocol)**: validamos nuestras credenciales ante el servidor (el entrevistador) para autorizar el establecimiento de una sesión de trabajo de confianza.\n\nRevisemos las preguntas típicas de entrevista y sus estructuras de respuesta recomendadas:\n\n1. **Räägi oma töökogemusest.** (Habla de tu experiencia laboral).\n   - *Respuesta:* **Mul on viis aastat kogemust tarkvaraarenduse valdkonnas.** (Tengo cinco años de experiencia en el ámbito del desarrollo de software. *kogemust* = Partitivo).\n2. **Mis programmeerimiskeeli sa valdad kõige paremini?** (¿Qué lenguajes de programación dominas mejor?).\n   - *Respuesta:* **Ma valdan vabalt Pythonit, Java-t ja JavaScripti.** (Domino con fluidez Python, Java y JavaScript. *Pythonit* = Partitivo).\n3. **Kuidas sa lahendad ootamatuid andmebaasi vigu?** (¿Cómo resuelves errores inesperados en la base de datos?).\n   - *Respuesta:* **Esiteks ma kontrollin serveri logisid ja teen süsteemi analüüsi.** (Primero compruebo los registros del servidor y realizo un análisis del sistema).\n\n#### Vocabulario nuevo\n- **tööintervjuu** (entrevista de trabajo): *tööintervjuu, tööintervjuu, tööintervjuud* (pronunciación: [teː-in-ter-vyː])\n- **kogemus** (experiencia): *kogemus, kogemuse, kogemust* (pronunciación: [ko-ge-mus])\n- **valdama** (dominar / poseer conocimientos): *valdama / vallata* (presente: *valdan*) (pronunciación: [val-da-ma])\n- **meeskonnatöö** (trabajo en equipo): *meeskonnatöö, meeskonnatööd* (pronunciación: [meːs-kon-na-teː])\n- **tugevus** (fortaleza / punto fuerte): *tugevus, tugevuse, tugevust* (pronunciación: [tu-ge-vus])\n\n#### Ejemplos\n1. **Minu peamine tugevus on keerulise koodi silumine ja analüüs.** (Mi fortaleza principal es la depuración y el análisis de código complejo.)\n2. **Ma valdan väga hästi nii relatsioonilisi andmebaase kui ka pilveteenuseid.** (Domino muy bien tanto las bases de datos relacionales como los servicios en la nube. *andmebaase* = Partitivo pl.).\n3. **Miks sa soovid just meie ettevõttes arendajana töötada?** (¿Por qué deseas trabajar como desarrollador precisamente en nuestra empresa?)\n4. **Kuidas sa tegeled kiirete tähtaegadega meeskonnatöös?** (¿Cómo lidias con los plazos de entrega ajustados en el trabajo en equipo? *tähtaegadega* = Comitativo pl.).\n5. **Mul on pikaajaline kogemus suurte IT projektide juhtimisel.** (Tengo experiencia a largo plazo en la gestión de grandes proyectos de TI.)\n6. **Kas sa saaksid kirjeldada ühte tehtud tööd, mille üle sa oled uhke?** (¿Podrías describir un trabajo realizado del cual te sientas orgulloso? *mille üle* = posposición).\n\n#### Diálogo contextualizado\n* **Intervjueerija:** Tere! Räägi meile palun natuke oma töökogemusest (experiencia) IT valdkonnas. (Hello! Please tell us a bit about your work experience in the IT field.)\n* **Kandidaat:** Tere! Mul on viis aastat kogemust (experiencia) tarkvaraarenduses. Ma valdan (domino) Pythoni ja Java keeli ning olen loonud pilvelahendusi. (Hello! I have five years of experience in software development. I master Python and Java and have created cloud solutions.)\n* **Intervjueerija:** Mis on sinu peamine tugevus (fortaleza) ja kuidas teed sa meeskonnatööd (trabajo en equipo)? (What is your main strength and how do you do teamwork?)\n* **Kandidaat:** Minu tugevus on vigade kiire silumine. Meeskonnatöös meeldib mulle teisi arendajaid aidata ja koodi koos üle vaadata. (My strength is fast debugging of errors. In teamwork, I like to help other developers and review code together.)\n\n---",
+    "texto": "### Simulacro General Oficial: Nivel A1\n\nEste simulacro reproduce fielmente la experiencia del examen real de HARNO. Prepárate con papel y bolígrafo, ponte cómodo y cronometra tu tiempo:\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     HOJA DE EXAMEN: SIMULACRO A1                         │\n├─────────────────┬────────────────────────────────┬───────────────────────┤\n│  Sección        │  Tipo de Pregunta              │  Puntos Máximos       │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  1. Kuulamine   │  Identificar horas, precios    │  25 puntos            │\n│                 │  y lugares en avisos cortos    │                       │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  2. Lugemine    │  Leer anuncio de tienda y nota │  25 puntos            │\n│                 │  de un compañero de piso       │                       │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  3. Kirjutamine │  Mensaje breve a un amigo      │  25 puntos            │\n│                 │  (motivo, hora y lugar)        │                       │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  4. Rääkimine   │  Presentación y 3 preguntas    │  25 puntos            │\n│                 │  directas sobre tu rutina      │                       │\n└─────────────────┴────────────────────────────────┴───────────────────────┘\n```\n\n### Ejemplo de Tarea de Lectura (Lugemine)\n*Lee el siguiente anuncio de una cafetería de Tallinn:*\n> **KOHVIK KROON**  \n> Avatud: E-R 8:00 - 19:00, L 10:00 - 16:00, P suletud.  \n> Lõunapakkumine tööpäeviti kell 12:00 - 14:30: päevasupp 3.50 €, praad 6.00 €.  \n> Asukoht: Lai tänav 12, vanalinn.\n\n*Preguntas de comprobación:*\n1. Kas pühapäeval saab kohvikusse minna? -> **Ei, pühapäeval on kohvik suletud.**\n2. Mis kell algab lõunapakkumine? -> **Kell kaksteist päeval.**\n3. Kus kohvik asub? -> **Tallinna vanalinnas, Lai tänav 12.**",
     "ejemplos": [
       {
-        "estonio": "tööintervjuu",
-        "traduccion": "entrevista de trabajo",
-        "nota_fonetica": "[tööintervjuu]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tähelepanu! Rong number 021 Tartusse väljub teiselt teelt kell pool neli.",
+        "traduccion": "¡Atención! El tren número 021 a Tartu sale de la vía dos a las tres y media.",
+        "nota_fonetica": "[tae-he-le-pa-nu rong num-ber 021 tar-tus-se vael-yub tei-selt teelt kell pool ne-li]",
+        "contexto": "Megafonía típica de la prueba de audición de HARNO en Balti jaam",
+        "porque_cambia": "Comprensión auditiva clave: número de tren, destino en Ilativo y hora 'pool neli'."
       },
       {
-        "estonio": "kogemus",
-        "traduccion": "experiencia",
-        "nota_fonetica": "[kogemus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Pühapäeviti on toidupood avatud kella kümnest hommikul kella kuueni õhtul.",
+        "traduccion": "Los domingos la tienda de alimentación está abierta de las diez de la mañana a las seis de la tarde.",
+        "nota_fonetica": "[pue-ha-pae-vi-ti on toi-du-pood a-va-tud kel-la kuem-nest hom-mi-kul kel-la kuue-ni eoh-tul]",
+        "contexto": "Datos de horarios comerciales habituales en ejercicios de lectura",
+        "porque_cambia": "Casos de límite temporal: Seestütlev 'kümnest' (desde las 10) y Terminativo 'kuueni' (hasta las 6)."
       },
       {
-        "estonio": "valdama",
-        "traduccion": "dominar / poseer conocimientos",
-        "nota_fonetica": "[valdama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tere, Anna! Kahjuks ma ei saa täna tulla, sest mul on arstiaeg kell viis.",
+        "traduccion": "¡Hola, Anna! Desgraciadamente no puedo ir hoy porque tengo cita médica a las cinco.",
+        "nota_fonetica": "[te-re an-na kah-yuks ma ey saa tae-na tul-la sest mul on ars-ti-aeg kell viis]",
+        "contexto": "Modelo de redacción corta de 20 palabras de nivel A1",
+        "porque_cambia": "Estructura ejemplar de nota breve con disculpa, causa y horario."
       },
       {
-        "estonio": "meeskonnatöö",
-        "traduccion": "trabajo en equipo",
-        "nota_fonetica": "[meeskonnatöö]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kus te töötate ja mis on teie elukutse? — Ma töötan koolis õpetajana.",
+        "traduccion": "¿Dónde trabaja usted y cuál es su profesión? — Trabajo en la escuela como profesor.",
+        "nota_fonetica": "[kus te teoeoe-ta-te ya mis on tei-e e-lu-kut-se — ma teoeoe-tan koo-lis eop-pe-ta-ya-na]",
+        "contexto": "Pregunta y respuesta modelo de la prueba oral de A1",
+        "porque_cambia": "Lugar interior 'koolis' + caso Essivo de profesión 'õpetajana'."
       },
       {
-        "estonio": "tugevus",
-        "traduccion": "fortaleza / punto fuerte",
-        "nota_fonetica": "[tugevus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Palju õnne! Te kogusite simulatsioonis 92 punkti ja sooritasite eksami edukalt.",
+        "traduccion": "¡Felicidades! Ha obtenido 92 puntos en el simulacro y ha aprobado el examen con éxito.",
+        "nota_fonetica": "[pal-yu eon-ne te ko-gu-si-te si-mu-lat-si-oo-nis 92 punk-ti ya soo-ri-ta-si-te ek-sa-mi e-du-kalt]",
+        "contexto": "Mensaje de felicitación y baremo aprobatorio final",
+        "porque_cambia": "Pretérito simple 'kogusite' y 'sooritasite'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Conversación: entrevista de trabajo para desarrollador",
+        "titulo": "Baremo de Autoevaluación del Simulacro A1",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Rango de Puntos",
+          "Nivel Alcanzado",
+          "Calificación Oficial",
+          "Recomendación"
         ],
         "filas": [
           [
-            "tööintervjuu",
-            "tööintervjuu",
-            "entrevista de trabajo"
+            "90 — 100 punkti",
+            "A1 Sobresaliente",
+            "Sooritatud suurepäraselt!",
+            "Listo para inscribirse al examen de HARNO"
           ],
           [
-            "kogemus",
-            "kogemus",
-            "experiencia"
+            "75 — 89 punkti",
+            "A1 Notable",
+            "Sooritatud hästi!",
+            "Buen nivel; repasar comas y ortografía"
           ],
           [
-            "valdama",
-            "valdama / vallata",
-            "dominar / poseer conocimientos"
+            "60 — 74 punkti",
+            "A1 Aprobado",
+            "Sooritatud rahuldavalt",
+            "Aprobado oficial; reforzar audición y notas"
           ],
           [
-            "meeskonnatöö",
-            "meeskonnatöö",
-            "trabajo en equipo"
-          ],
-          [
-            "tugevus",
-            "tugevus",
-            "fortaleza / punto fuerte"
+            "0 — 59 punkti",
+            "No superado",
+            "Mitte sooritatud",
+            "Repasar Módulo 1 y Trío de Oro antes de la fecha"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "tööintervjuu",
-      "traduccion": "entrevista de trabajo",
-      "pronunciacion_ipa": "[tööintervjuu]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tööintervjuu",
-        "genitivo": "tööintervjuu",
-        "partitivo": "tööintervjuud"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "simulatsioon",
+      "traduccion": "simulacro / simulación",
+      "ejemplo": "Simulatsioon aitab eksamiks valmistuda.",
+      "audio": "simulatsioon"
     },
     {
-      "palabra": "kogemus",
-      "traduccion": "experiencia",
-      "pronunciacion_ipa": "[kogemus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kogemus",
-        "genitivo": "kogemuse",
-        "partitivo": "kogemust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "sooritatud",
+      "traduccion": "aprobado / superado",
+      "ejemplo": "Eksam on sooritatud!",
+      "audio": "sooritatud"
     },
     {
-      "palabra": "valdama",
-      "traduccion": "dominar / poseer conocimientos",
-      "pronunciacion_ipa": "[valdama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "valdama / vallata",
-        "genitivo": "valdama / vallata",
-        "partitivo": "valdama / vallata"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "mitte sooritatud",
+      "traduccion": "no superado / suspenso",
+      "ejemplo": "Tulemus: mitte sooritatud.",
+      "audio": "mitte_sooritatud"
     },
     {
-      "palabra": "meeskonnatöö",
-      "traduccion": "trabajo en equipo",
-      "pronunciacion_ipa": "[meeskonnatöö]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "meeskonnatöö",
-        "genitivo": "meeskonnatööd",
-        "partitivo": "meeskonnatööd"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "lõunapakkumine",
+      "traduccion": "menú del día / oferta de mediodía",
+      "ejemplo": "Lõunapakkumine kestab kella kaheni.",
+      "audio": "lounapakkumine"
     },
     {
-      "palabra": "tugevus",
-      "traduccion": "fortaleza / punto fuerte",
-      "pronunciacion_ipa": "[tugevus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tugevus",
-        "genitivo": "tugevuse",
-        "partitivo": "tugevust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "arstiaeg",
+      "traduccion": "cita con el médico",
+      "ejemplo": "Mul on arstiaeg kell kolm.",
+      "audio": "arstiaeg"
+    },
+    {
+      "palabra": "tähelepanu",
+      "traduccion": "¡atención! (megafonía)",
+      "ejemplo": "Tähelepanu, rong saabub!",
+      "audio": "tahelepanu"
+    },
+    {
+      "palabra": "asukoht",
+      "traduccion": "ubicación / dirección",
+      "ejemplo": "Mis on restorani asukoht?",
+      "audio": "asukoht"
+    },
+    {
+      "palabra": "tulemus",
+      "traduccion": "resultado",
+      "ejemplo": "Eksami tulemus tuli posti teel.",
+      "audio": "tulemus"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Prueba Oral de Simulacro: El Diálogo con el Examinador",
+      "contexto": "El profesor simula las preguntas oficiales del tribunal de HARNO.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Eksamineerija",
+          "texto": "Tere! Palun rääkige lühidalt oma igapäevasest rutiinist. Mida te teete hommikuti?",
+          "traduccion": "¡Hola! Por favor cuénteme brevemente su rutina diaria. ¿Qué hace usted por las mañanas?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Kandidaat",
+          "texto": "Hommikuti ärkan ma tavaliselt kell seitse. Ma joon musta kohvi, söön võileiba ja sõidan kell kaheksa bussiga tööle.",
+          "traduccion": "Por las mañanas habitualmente me despierto a las siete. Tomo café negro, como un bocadillo y viajo a las ocho en autobús al trabajo."
+        },
+        {
+          "personaje": "Eksamineerija",
+          "texto": "Väga selge ja ladus vastus! Ja mida te teete nädalavahetusel vabal ajal?",
+          "traduccion": "¡Una respuesta muy clara y fluida! ¿Y qué hace usted el fin de semana en su tiempo libre?"
+        },
+        {
+          "personaje": "Kandidaat",
+          "texto": "Nädalavahetusel meeldib mulle perega pargis jalutada, süüa teha ja eesti keele harjutusi teha.",
+          "traduccion": "El fin de semana me gusta pasear por el parque con mi familia, cocinar y hacer ejercicios de estonio."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Examen Escrito de Simulacro A1",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios simulando las secciones reales del examen de HARNO.",
+    "secciones": [
+      {
+        "seccion": "1. Comprensión Lectora de un Anuncio Real",
+        "tipo": "analisis",
+        "instruccion": "Lee el anuncio de Kohvik Kroon de la teoría y responde en tu cuaderno con oraciones completas a las 3 preguntas en estonio.",
+        "items": [
+          "1. Kas kohvik on laupäeval avatud? -> _________________________________________",
+          "2. Kui palju maksab päevasupp tööpäeviti? -> ________________________________",
+          "3. Mis kellani on kohvik avatud reede õhtul? -> ______________________________",
+          "4. Kus tänaval kohvik asub? -> _______________________________________________"
+        ]
+      },
+      {
+        "seccion": "2. Redacción Oficial del Mensaje Corto (Lühike teade)",
+        "tipo": "transformacion",
+        "instruccion": "Redacta a mano en tu cuaderno una nota de 25 palabras para tu amigo Martin indicando: 1) por qué no puedes ir hoy al cine, 2) qué día sí puedes y 3) proponiendo la hora.",
+        "items": [
+          "Línea 1: Tere, Martin!",
+          "Línea 2: Ma vabandan, aga täna ma ei saa kinosse tulla, sest ...",
+          "Línea 3: Kas me saaksime minna reedel kell ...?",
+          "Línea 4: Tervitades, (tu nombre)"
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Respuestas a Preguntas Personales",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio para la prueba oral.",
+        "items": [
+          "1. Vivo en un apartamento de dos habitaciones en el centro de Tallinn.",
+          "2. Mi familia es pequeña: mi esposa, nuestro hijo y yo.",
+          "3. Trabajo en una empresa de tecnología como diseñador.",
+          "4. En mi tiempo libre me gusta cocinar y escuchar música estonia."
+        ]
+      },
+      {
+        "seccion": "4. Mi Hoja de Resultados y Compromiso de Repaso",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno una evaluación honesta de tu simulacro indicando qué parte te resultó más fácil y qué parte necesitas repasar.",
+        "items": [
+          "Línea 1 (lihtne osa): Simulatsioonis oli minu jaoks kõige lihtsam ...",
+          "Línea 2 (raske osa): Veidi rohkem tähelepanu vajab veel ...",
+          "Línea 3 (plaan): Enne ametlikku eksamit kordan ma veel üle ...",
+          "Línea 4 (tulemus): Ma olen kindel, et kogun eksamil üle 80 punkti."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "En la prueba de lectura responde con frases breves y directas. En el mensaje corto asegúrate de incluir saludo, disculpa con causa ('sest...'), propuesta alternativa y despedida.",
+      "errores_comunes": "Escribir textos demasiado largos en la nota breve de A1 que aumenten el riesgo de cometer faltas ortográficas. Lo ideal son entre 20 y 30 palabras exactas y bien estructuradas.",
+      "consejo_estudio": "Cuenta las palabras con el dedo al terminar tu redacción: si tienes entre 20 y 30 palabras y tienes la coma antes de 'sest', habrás asegurado la puntuación máxima de esa tarea."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: El Gran Salto: Guía y Estructura del Examen A2 (L096)",
+    "descripcion": "Has superado con éxito el simulacro de nivel A1.",
+    "puente": "En L096 daremos el salto al examen oficial de nivel A2 (requisito indispensable para el permiso de residencia de larga duración en Estonia): audios más rápidos, textos descriptivos y redacción de correos formales."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el caso correcto para el lenguaje dominado en: \"Domino Python\".",
-      "pregunta": "Frase: `Ma valdan ________.` Opciones: `Pythoni`, `Pythonit`, `Pythonis`.",
+      "pregunta": "¿Qué información clave transmite el anuncio 'Lõunapakkumine tööpäeviti kell 12:00 - 14:30'?",
       "opciones": [
-        "Pythoni",
-        "Pythonit",
-        "Pythonis."
+        "La oferta de almuerzo está disponible de lunes a viernes de 12:00 a 14:30",
+        "La cafetería solo abre a las 14:30",
+        "El almuerzo es solo los fines de semana",
+        "El almuerzo cuesta 12 euros"
       ],
-      "respuesta_correcta": "Pythonit",
-      "feedback": "Opción `Pythonit` es correcta. Feedback: *\"¡Perfecto! El verbo valdama exige el objeto directo en caso Partitivo ('Pythonit')\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "'Tööpäeviti' significa los días laborables (de lunes a viernes) y 'lõunapakkumine' es la oferta de almuerzo / menú del día."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la palabra \"fortaleza/punto fuerte\" (*tugevus*) en Nominativo para completar la frase de la app.",
-      "pregunta": "Frase: `Minu suurim ____________ on andmete analüüs.`",
-      "respuesta_correcta": "tugevus",
-      "feedback": "Entrada esperada: `tugevus`. Feedback: *\"¡Correcto! 'tugevus' funciona como el sujeto de la oración de identidad\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la palabra adecuada para un mensaje de disculpa: 'Ma _____ (pido disculpas), et ma ei saa tulla'.",
+      "opciones": [
+        "vabandan",
+        "tänan",
+        "tervitan",
+        "palun"
+      ],
+      "respuesta_correcta": "vabandan",
+      "explicacion": "'Ma vabandan' es la fórmula en 1.ª persona singular para decir 'pido disculpas / me disculpo'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la extensión recomendada para la nota breve (lühike teade) en el examen oficial de nivel A1?",
+      "opciones": [
+        "Entre 20 y 30 palabras",
+        "Más de 150 palabras",
+        "Una sola palabra",
+        "Exactamente 100 palabras"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "En el nivel A1 se evalúan notas concisas y bien estructuradas de 20 a 30 palabras."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une la pregunta del entrevistador con el tipo de información profesional que solicita del candidato.",
-      "pregunta": "- `Räägi oma kogemusest` -> `Trayectoria laboral y tecnologías usadas (Experiencia)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el protocolo de enlace de la entrevista técnica en estonio C1\"*.-"
+      "pregunta": "¿En la audición de megáfonos de transportes de HARNO el audio se repite habitualmente dos veces para que el candidato confirme sus respuestas?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. Cada fragmento de audio en el examen oficial se escucha dos veces."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "tööintervjuu [[tööintervjuu]]",
-      "kogemus [[kogemus]]",
-      "valdama [[valdama]]",
-      "meeskonnatöö [[meeskonnatöö]]",
-      "tugevus [[tugevus]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

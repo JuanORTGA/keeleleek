@@ -1,211 +1,326 @@
 {
   "id_leccion": "L074",
-  "nivel": "C1",
-  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
-  "titulo": "Posposiciones: üle, alla, taga, ees (con genitivo)",
+  "nivel": "B1",
+  "modulo": "B1: Estructuras Complejas y Posposiciones",
+  "titulo": "Pensando al Revés: Posposiciones en Vez de Preposiciones (Tagasõnad)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Posposiciones: üle, alla, taga, ees (con genitivo)"
+    "Comprender la lógica de las posposiciones (tagasõnad): palabras espaciales y relacionales que se colocan DESPUÉS del sustantivo.",
+    "Dominar la regla de oro: la posposición rige que el sustantivo precedente esté en caso Genitivo (laua all, maja taga).",
+    "Aprender la tríada direccional estonia en las posposiciones: kuhu? (hacia dónde), kus? (dónde estático) y kust? (de dónde).",
+    "Dominar las posposiciones espaciales más frecuentes: peal/peale/pealt, all/alla/alt, ees/ette/eest, taga/taha/tagant, sees/sisse/seest, juures/juurde/juurest.",
+    "Aprender posposiciones relacionales abstractas: pärast (después de), jaoks (para), tõttu (debido a), kohta (acerca de)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De las Oraciones de Relativo (L073) al Espacio Posposicional",
+    "resumen": "En L073 aprendimos a precisar identidades con 'kes' y 'mis' declinados en casos oblicuos.",
+    "conexion": "En español colocamos las partículas de ubicación antes del sustantivo: 'debajo de la mesa', 'delante de la casa', 'detrás de la puerta'. En estonio y las lenguas finougrias, la mente nórdica opera en orden inverso: primero se sitúa el punto de referencia en caso Genitivo (la posesión) y luego la posposición de posición: 'laua all' (de la mesa debajo), 'maja ees' (de la casa delante), 'ukse taga' (de la puerta detrás). Además, dominarás la tríada espacial de movimiento (kuhu, kus, kust) aplicada a las posposiciones."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEn español, para ubicar objetos en el espacio, utilizamos preposiciones que se colocan **antes** del sustantivo (por ejemplo: *\"delante de la mesa\"*, *\"detrás del servidor\"*). En el idioma estonio, este orden se invierte: utilizamos **posposiciones (kaassõnad)** que se colocan **después** del sustantivo al que califican.\n\nEn términos de arquitectura de software, equivale a aplicar un **decorador de sufijo o un filtro de tubería post-procesamiento (Post-process Pipe / Suffix Decorator)**: primero declaramos el objeto de datos (el sustantivo en caso Genitivo) y luego le aplicamos la posposición para definir su posición relativa en el sistema.\n\nEl sustantivo que precede a la posposición debe ir **siempre en caso Genitivo** (segunda forma básica):\n\n- **ees** (delante de): *laud* (mesa) -> Gen: *laua* -> **laua ees** (delante de la mesa).\n- **taga** (detrás de): *laud* (mesa) -> Gen: *laua* -> **laua taga** (detrás de la mesa).\n- **peal** (sobre / encima de): *laud* (mesa) -> Gen: *laua* -> **laua peal** (sobre la mesa).\n- **all** (debajo de - ubicación estática): *laud* (mesa) -> Gen: *laua* -> **laua all** (debajo de la mesa).\n- **alla** (hacia debajo de - movimiento): *laud* (mesa) -> Gen: *laua* -> **laua alla** (hacia debajo de la mesa).\n- **üle** (por encima de / a través de): *üle* puede funcionar como preposición o posposición. Cuando actúa como preposición, va antes del sustantivo en Genitivo: **üle laua** (a través de la mesa).\n\n```\nSustantivo en Genitivo  +  Posposición de Espacio  ──►  laua + taga  =  laua taga\n  (Objeto de datos)           (Filtro de posición)\n```\n\nDominar la colocación posposicional evitará que cometas errores sintácticos de inversión de punteros que confundan al oyente.\n\n#### Vocabulario nuevo\n- **kaassõna** (preposición / posposición): *kaassõna, kaassõna, kaassõna* (pronunciación: [kɑːs-se-na])\n- **ees** (delante de): *ees* (pronunciación: [eːs])\n- **taga** (detrás de): *taga* (pronunciación: [ta-ga])\n- **all** (debajo de): *all* (pronunciación: [all])\n- **peal** (sobre / encima de): *peal* (pronunciación: [peɑl])\n\n#### Ejemplos\n1. **Minu tool on suure töölaua taga.** (Mi silla está detrás de la gran mesa de trabajo. *töölaua* = Genitivo de töölau).\n2. **Pane uued andmed seadme alla.** (Pon los datos nuevos debajo del dispositivo. *seadme* = Genitivo de seade, *alla* = posposición de movimiento).\n3. **Meie uus kontor on Tallinna pargi ees.** (Nuestra oficina nueva está delante del parque de Tallin. *pargi* = Genitivo de park).\n4. **Kass magab uue ja suure kuvari taga.** (El gato duerme detrás del monitor nuevo y grande.)\n5. **Kõik paberid ja kaablid on arvuti all.** (Todos los papeles y cables están debajo del ordenador. *arvuti* = Genitivo).\n6. **Ta kõndis üle tee teise kontoriruumi.** (Él caminó a través de la calle hacia la otra sala de oficina. *üle* actúa como preposición con Genitivo *tee*).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas sa tead, kus minu telefoni laadija on? (Laura, ¿sabes dónde está mi cargador de teléfono?)\n* **Laura:** Vaata, see on sinu sülearvuti peal (sobre) laual. (Mira, está sobre tu portátil en la mesa.)\n* **Martin:** Ei, seal on ainult minu must hiir, laadijat pole. (No, allí está solo mi ratón negro, el cargador no está.)\n* **Laura:** Ah, tõesti! See kukkus vist laua alla (debajo - dirección). Vaata laua alla. (¡Ah, de verdad! Tal vez cayó debajo de la mesa. Mira debajo de la mesa.)\n\n---",
+    "texto": "### La Lógica de las Posposiciones (Tagasõnad)\n\nMientras que el español es una lengua eminentemente **preposicional** (*'sobre la mesa'*, *'debajo de la cama'*, *'detrás del árbol'*), el estonio es un idioma **posposicional**.\n\nEn estonio, el objeto de referencia actúa como el poseedor del espacio (en **caso Genitivo**) y la palabra espacial se coloca **después** (**taga-sõna** = palabra trasera / posposición):\n\n```\n   ESPAÑOL:     [Preposición]   + [Sustantivo]    ──►  debajo de la mesa\n   ESTONIO:     [Genitivo]      + [Posposición]   ──►  laua        all\n                                                       (de la mesa) (debajo)\n```\n\n### La Tríada Espacial de las Posposiciones: KUHU? - KUS? - KUST?\n¡Al igual que los casos de lugar que aprendiste en A1 (Sisseütlev, Seesütlev, Seestütlev), cada posposición espacial tiene **tres formas** según haya movimiento hacia adentro, permanencia estática o salida!\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│               LA TRÍADA DIRECCIONAL DE LAS POSPOSICIONES                 │\n├─────────────────┬────────────────────┬─────────────────┬─────────────────┤\n│  Concepto       │  ¿Hacia dónde?     │  ¿Dónde?        │  ¿De dónde?     │\n│                 │  (KUHU?)           │  (KUS?)         │  (KUST?)        │\n├─────────────────┼────────────────────┼─────────────────┼─────────────────┤\n│  Sobre / encima │  peale             │  peal           │  pealt          │\n│                 │  (Pane laua peale!)│  (On laua peal) │  (Võta pealt!)  │\n├─────────────────┼────────────────────┼─────────────────┼─────────────────┤\n│  Debajo         │  alla              │  all            │  alt            │\n│                 │  (Lenda laua alla!)│  (On laua all)  │  (Tuli alt)     │\n├─────────────────┼────────────────────┼─────────────────┼─────────────────┤\n│  Delante        │  ette              │  ees            │  eest           │\n│                 │  (Seisa maja ette!)│  (On maja ees)  │  (Võta eest ära)│\n├─────────────────┼────────────────────┼─────────────────┼─────────────────┤\n│  Detrás         │  taha              │  taga           │  tagant         │\n│                 │  (Mine puu taha!)  │  (On puu taga)  │  (Tule tagant!) │\n├─────────────────┼────────────────────┼─────────────────┼─────────────────┤\n│  Junto a / cerca│  juurde            │  juures         │  juurest        │\n│                 │  (Tule minu juurde)│  (On minu juures│  (Tulen juurest)│\n├─────────────────┼────────────────────┼─────────────────┼─────────────────┤\n│  Entre          │  vahele            │  vahel          │  vahelt         │\n│                 │  (Pane vahele!)    │  (On kahe vahel)│  (Võta vahelt!) │\n└─────────────────┴────────────────────┴─────────────────┴─────────────────┘\n```\n\n### Posposiciones Abstractas e Intelectuales del Nivel B1\nLas posposiciones no solo sitúan muebles en habitaciones; expresan relaciones de tiempo, causalidad y propósito:\n\n1. **jaoks** (para / destinado a):\n   - *See kingitus on **sinu jaoks**.* (Este regalo es para ti).\n   - *Programm on mõeldud **õppijate jaoks**.* (El programa está pensado para los estudiantes).\n2. **kohta** (acerca de / sobre un tema):\n   - *Mul on küsimus **selle projekti kohta**.* (Tengo una pregunta acerca de este proyecto).\n3. **tõttu** (debido a / por causa de):\n   - *Rongi hilinemise **tõttu** jäime koosolekule hiljaks.* (Debido al retraso del tren llegamos tarde a la reunión).\n4. **pärast** (después de / por causa de):\n   - *Kohtume **tunni aja pärast**.* (Nos encontramos dentro de [después de] una hora).\n   - *Ära muretse **minu pärast**!* (¡No te preocupes por mí!).\n5. **vastu** (contra / hacia - en este caso especial rige Partitivo):\n   - *Ravim **nohu vastu**.* (Medicina contra el resfriado).",
     "ejemplos": [
       {
-        "estonio": "kaassõna",
-        "traduccion": "preposición / posposición",
-        "nota_fonetica": "[kaassõna]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kass hüppas diivani pealt maha ja jooksis voodi alla.",
+        "traduccion": "El gato saltó de encima del sofá al suelo y corrió debajo de la cama.",
+        "nota_fonetica": "[kass huep-pas dii-va-ni pealt ma-ha ya yook-sis voo-di al-la]",
+        "contexto": "Describiendo las travesuras de una mascota en casa",
+        "porque_cambia": "Tríada direccional: 'pealt' (de encima de) y 'alla' (hacia debajo de)."
       },
       {
-        "estonio": "ees",
-        "traduccion": "delante de",
-        "nota_fonetica": "[ees]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Meie maja ees kasvab suur vana tammepuu.",
+        "traduccion": "Delante de nuestra casa crece un gran y viejo roble.",
+        "nota_fonetica": "[mei-e ma-ya ees kas-vab suur va-na tam-me-puu]",
+        "contexto": "Describiendo la entrada de la casa familiar",
+        "porque_cambia": "Genitivo 'maja' + posposición estática 'ees' (delante de)."
       },
       {
-        "estonio": "taga",
-        "traduccion": "detrás de",
-        "nota_fonetica": "[taga]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tule homme minu juurde kohvile ja võta sõber ka kaasa!",
+        "traduccion": "¡Ven mañana a mi casa [junto a mí] a tomar café y tráete a tu amigo también!",
+        "nota_fonetica": "[tu-le hom-me mi-nu yuur-de koh-vi-le ya veot-ta seoe-ber ka kaa-sa]",
+        "contexto": "Invitación cálida entre amigos de confianza",
+        "porque_cambia": "Genitivo de pronombre 'minu' + posposición de dirección 'juurde' (hacia donde estoy yo)."
       },
       {
-        "estonio": "all",
-        "traduccion": "debajo de",
-        "nota_fonetica": "[all]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Mul on sulle üks väga oluline küsimus eilse otsuse kohta.",
+        "traduccion": "Tengo para ti una pregunta muy importante acerca de la decisión de ayer.",
+        "nota_fonetica": "[mul on sul-le ueks vae-ga o-lu-li-ne kue-si-mus eil-se ot-su-se koh-ta]",
+        "contexto": "Consulta profesional seria entre colegas",
+        "porque_cambia": "Genitivo 'otsuse' + posposición temática 'kohta' (acerca de)."
       },
       {
-        "estonio": "peal",
-        "traduccion": "sobre / encima de",
-        "nota_fonetica": "[peal]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tormi tõttu katkes saarel mitmeks tunniks elektrivarustus.",
+        "traduccion": "Debido a la tormenta se interrumpió el suministro eléctrico en la isla durante varias horas.",
+        "nota_fonetica": "[tor-mi teot-tu kat-kes saa-rel mit-meks tun-niks e-lek-tri-va-rus-tus]",
+        "contexto": "Noticia de actualidad sobre las consecuencias de un temporal",
+        "porque_cambia": "Genitivo 'tormi' + posposición causal 'tõttu' (debido a)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Posposiciones: üle, alla, taga, ees (con genitivo)",
+        "titulo": "Posposiciones Espaciales y Abstractas Esenciales",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Posposición",
+          "Caso que rige",
+          "Significado",
+          "Ejemplo Práctico"
         ],
         "filas": [
           [
-            "kaassõna",
-            "kaassõna",
-            "preposición / posposición"
+            "ees / ette / eest",
+            "Genitivo",
+            "Delante / hacia delante / de delante",
+            "maja ees (delante de la casa)"
           ],
           [
-            "ees",
-            "ees",
-            "delante de"
+            "taga / taha / tagant",
+            "Genitivo",
+            "Detrás / hacia detrás / de detrás",
+            "ukse taga (detrás de la puerta)"
           ],
           [
-            "taga",
-            "taga",
-            "detrás de"
+            "peal / peale / pealt",
+            "Genitivo",
+            "Encima / sobre / de encima",
+            "laua peal (sobre la mesa)"
           ],
           [
-            "all",
-            "all",
-            "debajo de"
+            "all / alla / alt",
+            "Genitivo",
+            "Debajo / hacia debajo / de debajo",
+            "silla all (debajo del puente)"
           ],
           [
-            "peal",
-            "peal",
-            "sobre / encima de"
+            "juures / juurde / juurest",
+            "Genitivo",
+            "Junto a / a casa de / de donde",
+            "arsti juures (en el médico)"
+          ],
+          [
+            "vahel / vahele / vahelt",
+            "Genitivo",
+            "Entre / en medio de",
+            "kahe puu vahel (entre dos árboles)"
+          ],
+          [
+            "jaoks",
+            "Genitivo",
+            "Para / destinado a",
+            "sinu jaoks (para ti)"
+          ],
+          [
+            "kohta",
+            "Genitivo",
+            "Acerca de / sobre un tema",
+            "selle kohta (acerca de eso)"
+          ],
+          [
+            "tõttu",
+            "Genitivo",
+            "Debido a / por causa de",
+            "vihma tõttu (debido a la lluvia)"
+          ],
+          [
+            "pärast",
+            "Genitivo",
+            "Después de / a causa de",
+            "tunni pärast (dentro de una hora)"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "kaassõna",
-      "traduccion": "preposición / posposición",
-      "pronunciacion_ipa": "[kaassõna]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kaassõna",
-        "genitivo": "kaassõna",
-        "partitivo": "kaassõna"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "tagasõna",
+      "traduccion": "posposición",
+      "ejemplo": "Tagasõna seisab nimisõna järel.",
+      "audio": "tagasona"
     },
     {
       "palabra": "ees",
-      "traduccion": "delante de",
-      "pronunciacion_ipa": "[ees]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "ees",
-        "genitivo": "ees",
-        "partitivo": "ees"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "delante de (estático)",
+      "ejemplo": "Auto seisab maja ees.",
+      "audio": "ees"
     },
     {
       "palabra": "taga",
-      "traduccion": "detrás de",
-      "pronunciacion_ipa": "[taga]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "taga",
-        "genitivo": "taga",
-        "partitivo": "taga"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "detrás de (estático)",
+      "ejemplo": "Aed on maja taga.",
+      "audio": "taga"
     },
     {
       "palabra": "all",
-      "traduccion": "debajo de",
-      "pronunciacion_ipa": "[all]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "all",
-        "genitivo": "all",
-        "partitivo": "all"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "debajo de (estático)",
+      "ejemplo": "Võti on vaiba all.",
+      "audio": "all"
     },
     {
       "palabra": "peal",
-      "traduccion": "sobre / encima de",
-      "pronunciacion_ipa": "[peal]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "peal",
-        "genitivo": "peal",
-        "partitivo": "peal"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "encima de / sobre (estático)",
+      "ejemplo": "Raamat on laua peal.",
+      "audio": "peal"
+    },
+    {
+      "palabra": "juures",
+      "traduccion": "junto a / en casa de",
+      "ejemplo": "Olen arsti juures.",
+      "audio": "juures"
+    },
+    {
+      "palabra": "jaoks",
+      "traduccion": "para / destinado a",
+      "ejemplo": "See kohv on sinu jaoks.",
+      "audio": "jaoks"
+    },
+    {
+      "palabra": "kohta",
+      "traduccion": "acerca de / sobre",
+      "ejemplo": "Mida sa selle kohta arvad?",
+      "audio": "kohta"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "¿Dónde Están las Llaves del Coche?",
+      "contexto": "Dos compañeros de piso buscan apresuradamente las llaves antes de salir de viaje.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Hendrik",
+          "texto": "Grete, kas sa oled autovõtmeid näinud? Me peame kohe lennujaama sõitma!",
+          "traduccion": "Grete, ¿has visto las llaves del coche? ¡Tenemos que salir de inmediato hacia el aeropuerto!"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Grete",
+          "texto": "Vaata esikus kummuti peale! Tavaliselt paned sa need peegli ette.",
+          "traduccion": "¡Mira encima de la cómoda en el recibidor! Habitualmente las pones delante del espejo."
+        },
+        {
+          "personaje": "Hendrik",
+          "texto": "Siin neid ei ole. Vaatasin ka diivani alla ja patjade vahele.",
+          "traduccion": "Aquí no están. Miré también debajo del sofá y entre los cojines."
+        },
+        {
+          "personaje": "Grete",
+          "texto": "Oota, vaata oma mantlit! Võtmed paistavad tasku seest välja.",
+          "traduccion": "¡Espera, mira tu abrigo! Las llaves asoman de dentro del bolsillo."
+        },
+        {
+          "personaje": "Hendrik",
+          "texto": "Oi, oligi nii! Aitäh, jookseme nüüd maja taha parklasse auto juurde!",
+          "traduccion": "¡Uy, así era! ¡Gracias, corramos ahora al aparcamiento detrás de la casa junto al coche!"
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Las Posposiciones Estonias (Tagasõnad)",
+    "instrucciones": "Completa en tu cuaderno estos 4 ejercicios a mano para asimilar la estructura Genitivo + Posposición y la tríada direccional.",
+    "secciones": [
+      {
+        "seccion": "1. Identificación del Genitivo Rector",
+        "tipo": "analisis",
+        "instruccion": "Copia las oraciones, subraya la posposición y escribe la palabra en Genitivo que la precede, indicando su nominativo base.",
+        "items": [
+          "1. 'Kass magab laua all.' -> Posposición: _______, Genitivo: _______ (Nominativo: _______)",
+          "2. 'Me kohtume kino ees.' -> Posposición: _______, Genitivo: _______ (Nominativo: _______)",
+          "3. 'Auto seisab maja taga.' -> Posposición: _______, Genitivo: _______ (Nominativo: _______)",
+          "4. 'See kiri on direktori jaoks.' -> Posposición: _______, Genitivo: _______ (Nominativo: _______)"
+        ]
+      },
+      {
+        "seccion": "2. La Tríada Direccional (Kuhu? Kus? Kust?)",
+        "tipo": "transformacion",
+        "instruccion": "Elige la forma direccional correcta entre paréntesis según haya movimiento de entrada, estado o salida.",
+        "items": [
+          "1. Ta pani raamatu (laua peal / laua peale): __________________________________",
+          "2. Koer jooksis (voodi all / voodi alla): _____________________________________",
+          "3. Ma võtsin koti (kummuti pealt / kummuti peale): ____________________________",
+          "4. Me jalutasime (arsti juurde / arsti juures): Me olime _____________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Ubicaciones y Motivos",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando la fórmula [Genitivo + Posposición].",
+        "items": [
+          "1. Hay una farmacia justo delante del hospital.",
+          "2. El aparcamiento está detrás de aquel gran edificio.",
+          "3. Este libro de ejercicios es para los estudiantes de nivel B1.",
+          "4. No pudimos viajar a la isla debido a la tormenta."
+        ]
+      },
+      {
+        "seccion": "4. Mi Habitación y Mi Espacio Descriptos con Posposiciones",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones describiendo la disposición de objetos en tu habitación usando 'laua peal', 'akna all', 'voodi kõrval' y 'ukse taga'.",
+        "items": [
+          "Línea 1 (laua peal): Minu laua peal on ...",
+          "Línea 2 (akna all): Akna all seisab ...",
+          "Línea 3 (voodi kõrval / taga): Voodi kõrval on ...",
+          "Línea 4 (ukse taga / ees): Ukse ees / taga on ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "La posposición va DESPUÉS del sustantivo y este va en Genitivo: laua all (debajo de la mesa), maja ees (delante de la casa). Tríada: peale (hacia sobre), peal (sobre), pealt (de sobre); alla (hacia debajo), all (debajo), alt (de debajo); juurde (hacia), juures (en), juurest (desde).",
+      "errores_comunes": "Poner la posposición antes del nombre como en español: *'All laua'* (incorrecto). El estonio exige el orden: 'laua all'.",
+      "consejo_estudio": "Dibuja en tu cuaderno una mesa y pon flechas señalando: 'laua peale' (hacia arriba), 'laua peal' (quieta arriba), 'laua alla' (hacia abajo), 'laua all' (quieta abajo). La memoria visual espacial afianza estas 3 formas para siempre."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Pequeños Gigantes con Prefijos y Partículas Verbales (L075)",
+    "descripcion": "Dominas la orientación espacial con las posposiciones estonias ('peal', 'all', 'taga', 'juures', 'jaoks').",
+    "puente": "En L075 completaremos el Módulo 10 estudiando las partículas adverbiales y prefijales que transforman por completo el significado de los verbos estonios ('ära minema' = marcharse del todo, 'välja lülitama' = apagar, 'sisse astuma' = entrar)."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la opción que traduzca de forma correcta: \"Detrás de la computadora\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Qué caso gramatical exige la posposición sobre el sustantivo que la precede (ej. 'laua all')?",
       "opciones": [
-        "- a) *arvuti taga* (Genitivo + posposición)"
+        "Caso Genitivo (-a, -e, -i)",
+        "Caso Nominativo",
+        "Caso Partitivo",
+        "Caso Inesivo"
       ],
-      "respuesta_correcta": "a",
-      "feedback": "Opción a es correcta. Feedback: *\"¡Excelente! Las posposiciones se colocan siempre después de la palabra en Genitivo\"*.-"
+      "respuesta_correcta": 0,
+      "explicacion": "La regla de oro de las posposiciones estonias es que rigen obligatoriamente el caso Genitivo: laua all, maja taga."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la posposición de movimiento hacia abajo (*alla*) para completar: \"El lápiz cayó debajo de la mesa\". (mesa: *laua* - Gen.).",
-      "pregunta": "Frase: `Pliiats kukkus laua ____________.`",
-      "respuesta_correcta": "alla",
-      "feedback": "Entrada esperada: `alla`. Feedback: *\"¡Correcto! 'alla' expresa movimiento hacia debajo del objeto, a diferencia de 'all' que es estático\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la forma direccional hacia dónde (kuhu?) en: 'Pane palun see raamat laua _____ (hacia encima de la mesa)'.",
+      "opciones": [
+        "peale",
+        "peal",
+        "pealt",
+        "all"
+      ],
+      "respuesta_correcta": "peale",
+      "explicacion": "'Peale' es la forma direccional (kuhu? - ¿hacia dónde poner?) de la posposición 'peal'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué expresa la posposición abstracta 'jaoks' en la oración 'See kingitus on sinu jaoks'?",
+      "opciones": [
+        "Destinatario o propósito (para ti)",
+        "Ubicación espacial detrás de ti",
+        "Causa temporal",
+        "Procedencia de ti"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "'Jaoks' es la posposición estándar para indicar destino o propósito ('para / destinado a')."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Conecta la posposición en estonio con la relación espacial que describe.",
-      "pregunta": "- `ees` -> `Delante de (Ubicación frontal)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las coordenadas de las kaassõnad en C1\"*.-"
+      "pregunta": "¿En estonio es correcto decir 'all laua' colocando la posposición antes del sustantivo como en español?",
+      "opciones": [
+        "Falso",
+        "Verdadero"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Falso. En estonio las posposiciones se colocan estrictamente DESPUÉS del sustantivo en Genitivo: 'laua all'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "kaassõna [[kaassõna]]",
-      "ees [[ees]]",
-      "taga [[taga]]",
-      "all [[all]]",
-      "peal [[peal]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

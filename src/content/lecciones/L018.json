@@ -1,241 +1,329 @@
 {
   "id_leccion": "L018",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Casos locativos externos: Adesivo, Ablativo, Alativo (sobre/de sobre/a sobre)",
+  "nivel": "A1",
+  "modulo": "A1: Ubicación y Posesión",
+  "titulo": "Sobre la Mesa, de la Mesa y a la Mesa: Locativos Externos",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Casos locativos externos: Adesivo, Ablativo, Alativo (sobre/de sobre/a sobre)"
+    "Dominar los tres casos de ubicación exterior: Adesivo (-l), Ablativo (-lt) y Alativo (-le).",
+    "Aprender la fórmula mágica del estonio para expresar 'TENER': [Pronombre en -l] + on (Mul on... = Yo tengo).",
+    "Memorizar los 6 pronombres posesivos de tener: mul, sul, tal, meil, teil, neil.",
+    "Comprender cómo se expresan regalos, cartas y mensajes dirigidos a personas (-le) o recibidos de ellas (-lt)."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L001 - L017)",
+    "resumen": "En la lección L017 conquistamos los 3 casos de lugar interior: entrar (-sse), estar dentro (-s) y salir (-st) de espacios cerrados como casas, habitaciones o ciudades.",
+    "conexion": "¿Pero qué ocurre cuando algo está sobre una superficie plana como una mesa o una pared, o cuando nos referimos a seres humanos? En estonio entra en juego la tríada exterior (-le, -l, -lt), y con ella descubriremos el secreto de cómo decir 'yo tengo' sin necesidad de verbo tener."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "La Trilogía del Espacio Exterior: Superficies y Personas",
+      "texto": "Cuando un objeto no está 'metido dentro', sino **apoyado sobre una superficie abierta**, usamos los casos exteriores:\n\n1. **Kuhu? / Kellele?** (¿Adónde? / ¿A quién?) → **Alativo (-le)**: *lauale* (a la mesa) / *sõbrale* (para el amigo)\n2. **Kus? / Kellel?** (¿Dónde? / ¿En quién?) → **Adesivo (-l)**: *laual* (en la mesa) / *minul* o *mul* (en mí)\n3. **Kust? / Kellelt?** (¿De dónde? / ¿De quién?) → **Ablativo (-lt)**: *laualt* (de la mesa) / *sõbralt* (del amigo)"
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "La Fórmula de 'Tener' en Estonio (Mul on...)",
+      "encabezados": [
+        "Pronombre en Adesivo (-l)",
+        "Verbo 'on'",
+        "Objeto",
+        "Significado Literal",
+        "Traducción en Español"
+      ],
+      "filas": [
+        [
+          "Mul (minul)",
+          "on",
+          "auto",
+          "En mí está un coche",
+          "Yo tengo un coche"
+        ],
+        [
+          "Sul (sinul)",
+          "on",
+          "aeg",
+          "En ti está tiempo",
+          "Tú tienes tiempo"
+        ],
+        [
+          "Tal (temal)",
+          "on",
+          "raamat",
+          "En él/ella está un libro",
+          "Él/Ella tiene un libro"
+        ],
+        [
+          "Meil (meiel)",
+          "on",
+          "plaan",
+          "En nosotros está un plan",
+          "Nosotros tenemos un plan"
+        ],
+        [
+          "Teil (teiel)",
+          "on",
+          "küsimus",
+          "En ustedes está una pregunta",
+          "Ustedes tienen una pregunta"
+        ],
+        [
+          "Neil (nendel)",
+          "on",
+          "koer",
+          "En ellos está un perro",
+          "Ellos tienen un perro"
+        ]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "La Negación de Tener: 'Mul ei ole...' + Partitivo",
+      "texto": "Aquí es donde todos los ingredientes de la sopa se conectan mágicamente. Cuando dices que NO tienes algo, combinas la negación 'ei ole' (L009) con el objeto en caso **Partitivo** (L014):\n• *Mul on auto.* (Tengo coche.) → *Mul **ei ole autot**.* (No tengo coche.)\n• *Sul on aeg.* (Tienes tiempo.) → *Sul **ei ole aega**.* (No tienes tiempo.)"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Personas como Destinatarios y Remitentes",
+      "texto": "Cuando le das algo a alguien o recibes algo de alguien, usas esta misma familia:\n• Dar a alguien: *Saadan kirja sõbra**le**.* (Envío una carta a mi amigo).\n• Recibir de alguien: *Sain kirja sõbra**lt**.* (Recibí una carta de mi amigo)."
+    }
   ],
   "explicacion": {
-    "texto": "#### Explicación teórica\nA diferencia de los casos internos, los **casos locativos externos** del estonio se emplean cuando nos referimos a **superficies abiertas, objetos sobre los que nos apoyamos** (como mesas, sillas, pantallas, pisos), **instituciones de trabajo/estudio** y de manera muy especial, **personas**.\n\nEn términos de comunicación en red o arquitectura de servidores, podemos mapear los casos externos de la siguiente manera:\n\n- **Adesivo (Sufijo `-l`):** Equivale a un método **GET** sobre un recurso expuesto o a un estado de lectura en un bus físico. Responde a **kus?** (¿dónde?).\n  - *laud* (mesa) -> Genitivo: *laua* -> *laual* (sobre la mesa).\n  - **Uso en Posesión:** El estonio carece del verbo \"tener\". En su lugar, utiliza el Adesivo sobre el pronombre de la persona: *Minul on arvuti* (literalmente: *\"Sobre mí está un ordenador\"* -> Yo tengo un ordenador).\n- **Ablativo (Sufijo `-lt`):** Equivale a recibir un paquete de datos desde un remitente o descargar de una dirección de origen. Responde a **kust?** (¿de/desde dónde?).\n  - *laual* -> *laualt* (desde/de encima de la mesa).\n  - *sõber* (amigo) -> Genitivo: *sõbra* -> *sõbralt* (de/de parte de un amigo).\n- **Alativo (Sufijo `-le`):** Equivale a un método **POST/PUT** enviando una petición a un puerto o dirección de destino. Responde a **kuhu?** (¿hacia dónde?).\n  - *laual* -> *lauale* (hacia la mesa / colocar sobre la mesa).\n  - *sõber* -> *sõbra* -> *sõbrale* (hacia/para el amigo).\n\n```\n   [ABLATIVO] <- (desde la superficie/persona) <- [  ADESIVO  ] <- (hacia la superficie/persona) <- [ALATIVO]\n     -lt                                          [  -l  ]                                           -le\n```\n\nRecuerda que todas las interacciones que involucren dar, recibir o poseer cosas con personas requieren obligatoriamente el uso de este grupo de casos externos.\n\n#### Vocabulario nuevo\n- **alaleütlev** (caso alativo): *alaleütlev, alaleütleva, alaleütlevat* (pronunciación: [a-la-le-yt-lev])\n- **alalütlev** (caso adesivo): *alalütlev, alalütleva, alalütlevat* (pronunciación: [a-lal-yt-lev])\n- **alaltütlev** (caso ablativo): *alaltütlev, alaltütleva, alaltütlevat* (pronunciación: [a-lalt-yt-lev])\n- **laud** (mesa): *laud, laua, lauda* (pronunciación: [lɑud])\n- **tool** (silla): *tool, tooli, tooli* (pronunciación: [toːl])\n- **sõber** (amigo): *sõber, sõbra, sõpra* (pronunciación: [se-ber])\n\n#### Ejemplos\n1. **Minu arvuti on suure laua peal / laual.** (Mi ordenador está sobre la mesa.)\n2. **Palun pane uus kuvar minu lauale.** (Por favor, pon el nuevo monitor sobre mi mesa.)\n3. **Võta see sülearvuti toolilt ära.** (Quita ese portátil de la silla.)\n4. **Mul (Minul) on uus telefoni laadija.** (Yo tengo un cargador de teléfono nuevo. *Mul* es el adesivo de *ma*).\n5. **Ma sain selle e-kirja oma sõbralt.** (Recibí este correo electrónico de mi amigo.)\n6. **Saada see fail otse arendajale.** (Envía este archivo directamente al desarrollador. *arendajale* es alativo de *arendaja*).\n\n#### Diálogo contextualizado\n* **Martin:** Kas sul on minu uus klaviatuur? (¿Tienes mi teclado nuevo?)\n* **Laura:** Ei, see on praegu direktori laual (Adesivo). (No, está ahora en la mesa del director.)\n* **Martin:** Kas ma võin selle laualt (Ablativo) ära võtta? (¿Puedo quitarlo de la mesa?)\n* **Laura:** Jah, võta ja vii see oma töölauale (Alativo). (Sí, tómalo y llévalo a tu mesa de trabajo.)\n\n---",
+    "texto": "Los casos locativos externos expresan posición sobre superficies o relación con personas. Adesivo (-l) indica ubicación estática y se usa para la estructura de posesión 'Mul on' (Yo tengo). Alativo (-le) indica dirección hacia la superficie o destinatario. Ablativo (-lt) indica origen desde la superficie o remitente.",
     "ejemplos": [
       {
-        "estonio": "alaleütlev",
-        "traduccion": "caso alativo",
-        "nota_fonetica": "[alaleütlev]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tere! Minu sülearvuti on suurel laual.",
+        "traduccion": "¡Hola! Mi ordenador portátil está sobre la mesa grande.",
+        "nota_fonetica": "[TE-re MI-nu SÜ-le-arv-ti on SUU-rel LAU-al]",
+        "porque_cambia": "Adjetivo y sustantivo en adesivo: 'suurel laual' (sobre la gran mesa)."
       },
       {
-        "estonio": "alalütlev",
-        "traduccion": "caso adesivo",
-        "nota_fonetica": "[alalütlev]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Mul on sulle üks väga tore kingitus, aitäh!",
+        "traduccion": "¡Tengo para ti un regalo muy bonito, gracias!",
+        "nota_fonetica": "[mul on SUL-le üks VÆ-ga TO-re KIN-gi-tus ai-tæh]",
+        "porque_cambia": "'Mul on' (yo tengo) + 'sulle' (alativo: para ti) + 'aitäh' (L001)."
       },
       {
-        "estonio": "alaltütlev",
-        "traduccion": "caso ablativo",
-        "nota_fonetica": "[alaltütlev]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas sul on täna vaba aega? — Jah, natuke on.",
+        "traduccion": "¿Tienes tiempo libre hoy? — Sí, un poco tengo.",
+        "nota_fonetica": "[kas sul on TÆ-na VA-ba AE-ga — jah NA-tu-ke on]",
+        "porque_cambia": "Pregunta con 'Kas' (L010), posesión 'sul on', 'täna' (L005) y partitivo 'aega' (L014)."
       },
       {
-        "estonio": "laud",
-        "traduccion": "mesa",
-        "nota_fonetica": "[laud]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
-      },
-      {
-        "estonio": "tool",
-        "traduccion": "silla",
-        "nota_fonetica": "[tool]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
-      },
-      {
-        "estonio": "sõber",
-        "traduccion": "amigo",
-        "nota_fonetica": "[sõber]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Võta see tass laualt ja vii riiulile.",
+        "traduccion": "Toma esa taza de la mesa y llévala a la estantería.",
+        "nota_fonetica": "[VÕ-ta see tass LAU-alt ja vii RII-u-li-le]",
+        "porque_cambia": "Contraste ablativo de salida ('laualt') y alativo de llegada ('riiulile')."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Casos locativos externos: Adesivo, Ablativo, Alativo (sobre/de sobre/a sobre)",
+        "titulo": "Resumen Práctico de las 3 Preguntas Exteriores",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Pregunta",
+          "¿Qué expresa?",
+          "Sufijo Clave",
+          "Ejemplo Práctico"
         ],
         "filas": [
           [
-            "alaleütlev",
-            "alaleütlev",
-            "caso alativo"
+            "Kuhu? / Kellele?",
+            "Dirección hacia la superficie o destinatario",
+            "-le",
+            "Pane lauale. (Ponlo en la mesa.) / kirjuta mulle (escríbeme)"
           ],
           [
-            "alalütlev",
-            "alalütlev",
-            "caso adesivo"
+            "Kus? / Kellel?",
+            "Ubicación sobre superficie o posesión (Tener)",
+            "-l",
+            "See on laual. (Está en la mesa.) / Mul on koer. (Tengo perro.)"
           ],
           [
-            "alaltütlev",
-            "alaltütlev",
-            "caso ablativo"
-          ],
-          [
-            "laud",
-            "laud",
-            "mesa"
-          ],
-          [
-            "tool",
-            "tool",
-            "silla"
-          ],
-          [
-            "sõber",
-            "sõber",
-            "amigo"
+            "Kust? / Kellelt?",
+            "Procedencia desde superficie o remitente",
+            "-lt",
+            "Võta laualt. (Quítalo de la mesa.) / sain sõbralt (recibí del amigo)"
           ]
         ]
       }
     ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    "notes_culturales": "En la mentalidad estonia, la idea de posesión no es de dominio agresivo (como 'poseer' o 'tener'), sino de compañía: las cosas 'están junto a ti' (*minul on*). Esta sutileza filosófica hace que el idioma sea especialmente respetuoso y armónico."
   },
   "vocabulario": [
     {
-      "palabra": "alaleütlev",
-      "traduccion": "caso alativo",
-      "pronunciacion_ipa": "[alaleütlev]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "alaleütlev",
-        "genitivo": "alaleütleva",
-        "partitivo": "alaleütlevat"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "alalütlev",
-      "traduccion": "caso adesivo",
-      "pronunciacion_ipa": "[alalütlev]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "alalütlev",
-        "genitivo": "alalütleva",
-        "partitivo": "alalütlevat"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "alaltütlev",
-      "traduccion": "caso ablativo",
-      "pronunciacion_ipa": "[alaltütlev]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "alaltütlev",
-        "genitivo": "alaltütleva",
-        "partitivo": "alaltütlevat"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
       "palabra": "laud",
       "traduccion": "mesa",
-      "pronunciacion_ipa": "[laud]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "laud",
-        "genitivo": "laua",
-        "partitivo": "lauda"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "pronunciacion_ipa": "[lɑud]",
+      "tipo": "sustantivo (Gen: laua)",
+      "frase_ejemplo": "Raamat on laual.",
+      "traduccion_ejemplo": "El libro está en la mesa."
     },
     {
       "palabra": "tool",
       "traduccion": "silla",
-      "pronunciacion_ipa": "[tool]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tool",
-        "genitivo": "tooli",
-        "partitivo": "tooli"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "pronunciacion_ipa": "[toːl]",
+      "tipo": "sustantivo (Gen: tooli)",
+      "frase_ejemplo": "Kass magab toolil.",
+      "traduccion_ejemplo": "El gato duerme en la silla."
     },
     {
-      "palabra": "sõber",
-      "traduccion": "amigo",
-      "pronunciacion_ipa": "[sõber]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "sõber",
-        "genitivo": "sõbra",
-        "partitivo": "sõpra"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "tänav",
+      "traduccion": "calle",
+      "pronunciacion_ipa": "[ˈtæ.nɑv]",
+      "tipo": "sustantivo (Gen: tänava)",
+      "frase_ejemplo": "Me jalutame tänaval.",
+      "traduccion_ejemplo": "Paseamos por la calle."
+    },
+    {
+      "palabra": "kingitus",
+      "traduccion": "regalo",
+      "pronunciacion_ipa": "[ˈkiŋ.gi.tus]",
+      "tipo": "sustantivo (Gen: kingituse)",
+      "frase_ejemplo": "See on kingitus sulle.",
+      "traduccion_ejemplo": "Este es un regalo para ti."
+    },
+    {
+      "palabra": "riiul",
+      "traduccion": "estantería / repisa",
+      "pronunciacion_ipa": "[ˈriː.ul]",
+      "tipo": "sustantivo (Gen: riiuli)",
+      "frase_ejemplo": "Pane raamat riiulile.",
+      "traduccion_ejemplo": "Pon el libro en la estantería."
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Coordinación en la Mesa de Trabajo",
+      "contexto": "Dos diseñadores organizan sus bocetos y materiales en el estudio.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Kertu",
+          "estonio": "Tere! Kas sul on minu joonlaud?",
+          "traduccion": "¡Hola! ¿Tienes mi regla?",
+          "audio_url": null
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Mikk",
+          "estonio": "Tere! Ei, mul ei ole seda. Vaata, see on seal aknalaual.",
+          "traduccion": "¡Hola! No, no la tengo. Mira, está allí en el alféizar de la ventana.",
+          "audio_url": null
+        },
+        {
+          "personaje": "Kertu",
+          "estonio": "Aitäh! Kas ma panen uued paberid sinu töölauale?",
+          "traduccion": "¡Gracias! ¿Pongo los nuevos papeles en tu mesa de trabajo?",
+          "audio_url": null
+        },
+        {
+          "personaje": "Mikk",
+          "estonio": "Jah, palun pane need lauale. Mul on neid kohe vaja!",
+          "traduccion": "Sí, por favor ponlos en la mesa. ¡Los necesito ahora mismo!",
+          "audio_url": null
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Töövihik: Tarea Escrita para el Cuaderno",
+    "instrucciones": "Toma tu cuaderno de notas de estonio. Hoy entrenaremos a mano la fórmula mágica de 'tener' y los movimientos sobre superficies (-le, -l, -lt).",
+    "secciones": [
+      {
+        "titulo": "1. El Cuadro de 'Tener' (Mul on...)",
+        "descripcion": "Copia en tu cuaderno la conjugación completa de 'tener' para las 6 personas con la palabra 'auto' (afirmativo y negativo en partitivo):",
+        "tipo": "tabla_escritura",
+        "items": [
+          "Yo tengo: Mul on auto. — No tengo: Mul ei ole autot.",
+          "Tú tienes: Sul on auto. — No tienes: Sul ei ole autot.",
+          "Él/Ella tiene: Tal on auto. — No tiene: Tal ei ole autot.",
+          "Nosotros tenemos: Meil on auto. — No tenemos: Meil ei ole autot.",
+          "Ustedes tienen: Teil on auto. — No tienen: Teil ei ole autot.",
+          "Ellos tienen: Neil on auto. — No tienen: Neil ei ole autot."
+        ]
+      },
+      {
+        "titulo": "2. Movimientos sobre Superficies (-le, -l, -lt)",
+        "descripcion": "Copia las siguientes oraciones en tu cuaderno y complétalas con la terminación correcta usando la palabra 'laud' (Gen: laua):",
+        "tipo": "completar",
+        "items": [
+          "a) Raamat on laua______ (¿Dónde? Sobre la mesa).",
+          "b) Ma võtan tassi laua______ (¿De dónde? Quitarlo de la mesa).",
+          "c) Palun pane võtmed laua______ (¿Adónde? Poner sobre la mesa).",
+          "d) Kass hüppab tooli______ (Hacia la silla)."
+        ]
+      },
+      {
+        "titulo": "3. Traducción y Conexión de Ingredientes",
+        "descripcion": "Traduce al estonio en tu cuaderno integrando saludos, pronombres posesivos y la fórmula de tener:",
+        "tipo": "traduccion_escrita",
+        "items": [
+          "a) '¡Hola! Yo tengo un libro interesante sobre mi mesa, gracias.'",
+          "b) '¿Tú tienes tiempo libre hoy? — No, no tengo tiempo.'",
+          "c) 'Este regalo es para mi amigo Kaspar.'",
+          "d) 'Recibí un mensaje muy bueno de mi profesor.'"
+        ]
+      },
+      {
+        "titulo": "4. Escribe 3 Cosas que Tienes y 1 que No Tienes",
+        "descripcion": "Escribe en tu cuaderno frases reales sobre ti usando 'Mul on...' y 'Mul ei ole...':",
+        "tipo": "redaccion_personal",
+        "items": [
+          "Línea 1 (Tengo): Mul on ...",
+          "Línea 2 (Tengo): Mul on ka ...",
+          "Línea 3 (No tengo con partitivo): Mul ei ole ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "• Kuhu? / Kellele? (¿Adónde? / ¿Para quién?) = sufijo -le.\n• Kus? / Kellel? (¿Dónde? / ¿En quién?) = sufijo -l.\n• Kust? / Kellelt? (¿De dónde? / ¿De quién?) = sufijo -lt.\n• Tener: Mul on... / No tener: Mul ei ole + partitivo.",
+      "consejo_estudio": "Asocia mentalmente: la letra 'l' es como una mesa plana. Los casos con 'l' (-le, -l, -lt) son para superficies y posesión."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Próximo Ingrediente: El Duelo Espacial (L019)",
+    "resumen": "Ya dominas los casos interiores (-s, -st, -sse) y los exteriores (-l, -lt, -le).",
+    "conexion": "En la lección L019 pondremos a competir a ambas familias en un fascinante duelo espacial: ¿por qué los estonios dicen 'koolis' (en la escuela, interior) pero 'tööl' (en el trabajo, exterior)?, ¿o 'Tallinnas' pero 'Saaremaal'?"
+  },
   "ejercicios": [
     {
       "tipo": "opcion_multiple",
-      "instruccion": "¿Cuál es la forma correcta de decir \"Nosotros tenemos Internet\" en estonio?",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Cómo se dice 'Yo tengo un coche' en estonio?",
       "opciones": [
-        "- a) *Meie oleme internet.*"
+        "Ma on auto",
+        "Mul on auto",
+        "Minu on auto",
+        "Mul olen auto"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! El pronombre en adesivo 'meil' + 'on' es la estructura para denotar posesión\"*."
+      "respuesta_correcta": 1,
+      "explicacion": "En estonio no existe el verbo 'tener'. Se utiliza el pronombre en caso adesivo ('Mul') seguido de 'on': 'Mul on auto' (literalmente: en mí está un coche)."
     },
     {
       "tipo": "opcion_multiple",
-      "instruccion": "Coloca la pantalla \"sobre la mesa\" usando el sufijo alativo (`-le`).",
-      "pregunta": "Frase: `Pane ekraan laua____.` Sufijos: `-s`, `-l`, `-le`.",
+      "pregunta": "¿Qué terminación se utiliza para decir 'para ti' o 'a la mesa'?",
       "opciones": [
-        "Verdadero",
-        "Falso"
+        "-le",
+        "-l",
+        "-lt",
+        "-sse"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Sufijo correcto: `-le`. Feedback: *\"¡Correcto! El sufijo -le indica movimiento hacia la superficie exterior de la mesa (Alativo)\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "El caso alativo con terminación '-le' indica dirección hacia la superficie o hacia un destinatario: 'sulle' (para ti), 'lauale' (a la mesa)."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el remitente en caso Ablativo (*sõbralt*) para completar la frase: \"El correo es de un amigo\".",
-      "pregunta": "Frase: `E-kiri on ____________ (sõber).`",
-      "respuesta_correcta": "sõbralt",
-      "feedback": "Entrada esperada: `sõbralt`. Feedback: *\"¡Perfecto! El ablativo 'sõbralt' indica procedencia desde una persona\"*.-"
+      "tipo": "verdadero_falso",
+      "pregunta": "Para decir 'No tengo tiempo', el sustantivo 'aeg' debe ir en caso Partitivo ('Mul ei ole aega').",
+      "respuesta_correcta": true,
+      "explicacion": "¡Verdadero! En la negación de pertenencia con 'Mul ei ole', el objeto pasa obligatoriamente al caso Partitivo ('aega')."
+    },
+    {
+      "id": "l018_ex4",
+      "tipo": "fill_in",
+      "pregunta": "Completa con el caso elativo (-st, procedencia del interior): 'Ma tulen praegu _______ (kool).' ",
+      "opciones": [
+        "koolist",
+        "kooli",
+        "koolis",
+        "koolile"
+      ],
+      "respuesta_correcta": "koolist",
+      "explicacion": "El caso elativo termina en '-st' y responde a la pregunta 'Kust?' (¿De dónde?): 'koolist' (de la escuela)."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "alaleütlev [[alaleütlev]]",
-      "alalütlev [[alalütlev]]",
-      "alaltütlev [[alaltütlev]]",
-      "laud [[laud]]",
-      "tool [[tool]]",
-      "sõber [[sõber]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

@@ -1,211 +1,309 @@
 {
   "id_leccion": "L075",
-  "nivel": "C1",
-  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
-  "titulo": "Prefijos verbales: ära, välja, sisse, etc.",
+  "nivel": "B1",
+  "modulo": "B1: Estructuras Complejas y Posposiciones",
+  "titulo": "Pequeños Gigantes: Prefijos Verbales que lo Cambian Todo",
   "objetivos": [
-    "Dominar el uso de partículas clave (*ära*, *välja*, *sisse*, *üle*) para matizar el aspecto y significado del verbo."
+    "Comprender el concepto de los verbos compuestos con partículas adverbiales (ühendverbid): verbos cuyo significado se transforma radicalmente con una partícula espacial o de aspecto.",
+    "Dominar la partícula culminativa 'ära' (completitud / desaparición total): ära minema (marcharse), ära sööma (comerse todo), ära unustama (olvidar por completo).",
+    "Dominar las partículas direccionales de movimiento: välja (hacia fuera), sisse (hacia dentro), maha (hacia abajo), üles (hacia arriba), tagasi (de vuelta).",
+    "Aprender verbos técnicos e informáticos imprescindibles: välja lülitama (apagar/desconectar), sisse logima (iniciar sesión), välja printima (imprimir).",
+    "Dominar la posición sintáctica de la partícula en oraciones afirmativas, negativas e imperativas."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De las Posposiciones Espaciales (L074) a las Partículas Verbales Dinámicas",
+    "resumen": "En L074 dominamos la orientación espacial mediante posposiciones que rigen Genitivo (laua all, maja ees, metsa taga).",
+    "conexion": "¿Cómo cambia un verbo simple como 'minema' (ir) cuando le añadimos un matiz de salida ('välja minema' = salir), de entrada ('sisse minema' = entrar) o de culminación total ('ära minema' = marcharse definitivamente)? En estonio no existen los prefijos inseparables como en alemán o ruso; en su lugar, se utilizan partículas adverbiales separables (ühendverbid) como 'ära', 'välja', 'sisse', 'läbi', 'üle' y 'maha', que dan una riqueza y precisión quirúrgica a las acciones."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEl idioma estonio carece de prefijos verbales integrados que se escriban pegados al verbo (a diferencia de lenguas como el alemán o el ruso). En su lugar, emplea **partículas verbales direccionales (ühendverbi osad)** que se escriben por separado pero modifican radicalmente el significado o el aspecto de la acción.\n\nEn el desarrollo de software, actúan exactamente como **decoradores de funciones o middlewares (Method Decorators / Middlewares)**: la función principal (`read()`) se combina con un parámetro o decorador de flujo (`read_out()`) que altera o amplía su comportamiento y el resultado devuelto.\n\nAnalizaremos las partículas de uso diario más importantes en el ámbito tecnológico:\n\n1. **ära (finalización total / eliminación):** Expresa que una acción se ha completado en su totalidad (aspecto perfectivo) o que un elemento se ha borrado/removido.\n   - *kirjutama* (escribir) -> *ära kirjutama* (terminar de escribir por completo).\n   - *kustutama* (borrar) -> *ära kustutama* (eliminar de forma definitiva / borrar del todo).\n2. **välja (hacia afuera / desarrollo):** Expresa extracción de datos o diseño final.\n   - *tooma* (traer) -> *välja tooma* (extraer / destacar / traer afuera).\n   - *töötama* (trabajar) -> *välja töötama* (desarrollar / elaborar un sistema).\n3. **sisse (hacia adentro / ingreso):** Expresa inserción o registro de credenciales.\n   - *logima* (loguear) -> *sisse logima* (iniciar sesión / log in).\n   - *laadima* (cargar) -> *sisse laadima* (cargar hacia el interior / importar).\n4. **üle (sobre / de nuevo):** Expresa auditoría, revisión o repetición.\n   - *vaatama* (mirar) -> *üle vaatama* (revisar / comprobar).\n\n*Regla de Colocación:* En oraciones afirmativas simples en presente o pasado, la partícula suele ir **al final de la oración** o directamente después del verbo. En imperativo, se coloca indistintamente antes o después: **Logi sisse!** (¡Inicia sesión!).\n\n#### Vocabulario nuevo\n- **ühendverb** (verbo con partícula / compuesto): *ühendverb, ühendverbi, ühendverbi* (pronunciación: [y-hent-verp])\n- **sisse logima** (iniciar sesión): *sisse logima / sisse logida* (presente: *login sisse*) (pronunciación: [sis-se lo-gi-ma])\n- **välja tooma** (extraer / destacar): *välja tooma / välja tuua* (presente: *toon välja*) (pronunciación: [væl-ya toː-ma])\n- **üle vaatama** (revisar / examinar): *üle vaatama / üle vaadata* (presente: *vaatan üle*) (pronunciación: [y-le vɑː-ta-ma])\n- **ära kustutama** (borrar del todo / eliminar): *ära kustutama / ära kustutada* (presente: *kustutan ära*) (pronunciación: [æ-ra kus-tu-ta-ma])\n\n#### Ejemplos\n1. **Palun logi meie uude arenduskeskkonda sisse.** (Por favor, inicia sesión en nuestro nuevo entorno de desarrollo. *sisse* al final).\n2. **Me peame selle koodi read enne test esitlust üle vaatama.** (Debemos revisar las líneas de este código antes de la presentación de prueba.)\n3. **Arendaja kustutas kõik uued failid andmebaasist ära.** (El desarrollador borró todos los archivos nuevos de la base de datos por completo. *ära* indica acción concluida).\n4. **Too kõik andmed vanast serverist välja.** (Extrae todos los datos del servidor viejo.)\n5. **Ma laadisin kõik uued pildid ja logid süsteemi sisse.** (Cargué todas las fotos y registros nuevos en el sistema.)\n6. **Kas sa vaatasid uue projekti andmed juba üle?** (¿Ya revisaste los datos del proyecto nuevo?)\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa oled juba koodi valmis kirjutanud ja salvestanud? (¿Has terminado de escribir y guardar el código ya?)\n* **Jüri:** Jah, ma kirjutasin selle valmis ja vaatasin (revisé) kõik funktsioonid üle. (Sí, lo terminé de escribir y revisé todas las funciones.)\n* **Martin:** Väga hea! Logi nüüd süsteemi sisse (inicia sesión) ja laadi failid üles. (¡Muy bien! Inicia sesión ahora en el sistema y sube los archivos.)\n* **Jüri:** Selge, ma login sisse ja teen seda kohe. (Entendido, inicio sesión y lo haré de inmediato.)\n\n---",
+    "texto": "### Los Pequeños Gigantes del Verbo: Ühendverbid\n\nEn estonio, muchas de las acciones más expresivas de la vida diaria no se expresan con un verbo simple, sino con la combinación de un **verbo base** y una **partícula adverbial separable** (**ühendverb**). En inglés equivalen a los célebres *phrasal verbs* (*turn on, turn off, give up, run away*).\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     ARQUITECTURA DE LOS ÜHENDVERBID                      │\n├──────────────┬──────────────────┬──────────────────────┬─────────────────┤\n│  Partícula   │  Sentido Base    │  Verbo Compuesto     │  Significado    │\n├──────────────┼──────────────────┼──────────────────────┼─────────────────┤\n│  ära         │  Culminación /   │  ära minema          │  marcharse      │\n│              │  Totalidad       │  ära sööma           │  comerse todo   │\n│              │                  │  ära tegema          │  completar      │\n├──────────────┼──────────────────┼──────────────────────┼─────────────────┤\n│  välja       │  Hacia fuera     │  välja lülitama      │  apagar         │\n│              │                  │  välja võtma         │  sacar / retirar│\n├──────────────┼──────────────────┼──────────────────────┼─────────────────┤\n│  sisse       │  Hacia dentro    │  sisse lülitama      │  encender       │\n│              │                  │  sisse astuma        │  pasar adentro  │\n├──────────────┼──────────────────┼──────────────────────┼─────────────────┤\n│  maha        │  Hacia abajo     │  maha istuma         │  sentarse       │\n│              │                  │  maha jätma          │  abandonar      │\n├──────────────┼──────────────────┼──────────────────────┼─────────────────┤\n│  üles        │  Hacia arriba    │  üles tõusma         │  levantarse     │\n│              │                  │  üles ärkama         │  despertarse    │\n├──────────────┼──────────────────┼──────────────────────┼─────────────────┤\n│  tagasi      │  De regreso      │  tagasi tulema       │  volver / regres│\n│              │                  │  tagasi helistama    │  devolver llamad│\n└──────────────┴──────────────────┴──────────────────────┴─────────────────┘\n```\n\n### 1. El Mágico 'ÄRA': El Rey de la Culminación Perfectiva\nLa partícula **ära** no significa necesariamente 'lejos'; su magia principal es indicar que **la acción se completa de principio a fin, dejando el asunto totalmente zanjado**:\n- *Ma teen seda.* (Lo hago - presente en progreso).\n- *Ma tegin selle **ära**!* (¡Lo hice del todo! ¡Tarea finiquitada!).\n- *Söö oma supp **ära**!* (¡Cómete toda tu sopa!).\n- *Ma unustasin oma võtmed **ära**.* (Olvidé por completo mis llaves).\n- *Ta müüs oma vana auto **ära**.* (Vendió definitivamente su coche viejo).\n\n### 2. Acciones Cotidianas y Digitales (Lülitama, Logima, Helistama)\n- **sisse lülitama** (encender aparato) vs. **välja lülitama** (apagar):\n  - *Palun lülita arvuti **välja**!* (¡Por favor, apaga el ordenador!).\n  - *Lülita tuli **sisse**!* (¡Enciende la luz!).\n- **sisse logima** (iniciar sesión) vs. **välja logima** (cerrar sesión):\n  - *Ma ei saa oma kontole **sisse logida**.* (No puedo iniciar sesión en mi cuenta).\n- **tagasi helistama** (devolver la llamada):\n  - *Ma olen praegu koosolekul, ma helistan sulle hiljem **tagasi**.* (Estoy en reunión, te devuelvo la llamada más tarde).\n\n### 3. Posición Sintáctica de la Partícula\n- **En oraciones afirmativas principales:** El verbo va en 2ª posición y la partícula **se desplaza al final** de la cláusula o de la frase:\n  - *Buss sõidab varsti **ära**.* (El autobús se marchará pronto).\n- **En imperativo:**\n  - *Tule **tagasi**!* (¡Regresa!).\n  - *Ära lülita arvutit **välja**!* (¡No apagues el ordenador!).\n- **En infinitivo compuesto:** La partícula antecede al infinitivo en una o dos palabras:\n  - *Mul on vaja see töö **ära teha**.* (Necesito terminar este trabajo).",
     "ejemplos": [
       {
-        "estonio": "ühendverb",
-        "traduccion": "verbo con partícula / compuesto",
-        "nota_fonetica": "[ühendverb]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Palun lülita teler välja, kui sa seda enam ei vaata!",
+        "traduccion": "¡Por favor apaga el televisor si ya no lo estás viendo!",
+        "nota_fonetica": "[pa-lun lue-li-ta te-ler vael-ya kui sa se-da e-nam ey vaa-ta]",
+        "contexto": "Instrucción de ahorro energético en el hogar",
+        "porque_cambia": "Verbo compuesto: 'välja lülitama' (apagar)."
       },
       {
-        "estonio": "sisse logima",
-        "traduccion": "iniciar sesión",
-        "nota_fonetica": "[sisse logima]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ma olen praegu hõivatud, aga ma helistan sulle kindlasti tagasi.",
+        "traduccion": "Estoy ocupado ahora, pero sin falta te devuelvo la llamada.",
+        "nota_fonetica": "[ma o-len prae-gu heoy-va-tud a-ga ma he-lis-tan sul-le kind-las-ti ta-ga-si]",
+        "contexto": "Mensaje rápido a alguien que interrumpe una llamada de trabajo",
+        "porque_cambia": "Verbo compuesto: 'tagasi helistama' (devolver la llamada)."
       },
       {
-        "estonio": "välja tooma",
-        "traduccion": "extraer / destacar",
-        "nota_fonetica": "[välja tooma]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Söö oma hommikusöök ilusti ära, siis on sul terve päeva palju energiat!",
+        "traduccion": "¡Cómete bien todo tu desayuno, así tendrás mucha energía durante todo el día!",
+        "nota_fonetica": "[seoe o-ma hom-mi-ku-seoeok i-lus-ti ae-ra siis on sul ter-ve pae-va pal-yu e-ner-gi-at]",
+        "contexto": "Consejo cariñoso durante el desayuno matutino",
+        "porque_cambia": "Partícula completiva: 'ära sööma' (comerse todo por completo)."
       },
       {
-        "estonio": "üle vaatama",
-        "traduccion": "revisar / examinar",
-        "nota_fonetica": "[üle vaatama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Meie külalised astusid tuppa sisse ja võtsid mantlid seljast ära.",
+        "traduccion": "Nuestros invitados pasaron adentro de la habitación y se quitaron los abrigos.",
+        "nota_fonetica": "[mei-e kue-la-li-sed as-tu-sid tup-pa sis-se ya veot-sid mant-lid sel-yast ae-ra]",
+        "contexto": "Recibiendo visitas en una velada invernal",
+        "porque_cambia": "Dos verbos compuestos: 'sisse astuma' (entrar) y 'ära võtma' (quitarse)."
       },
       {
-        "estonio": "ära kustutama",
-        "traduccion": "borrar del todo / eliminar",
-        "nota_fonetica": "[ära kustutama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ta otsustas vana töökoha maha jätta ja alustada uut elu Tartus.",
+        "traduccion": "Él decidió dejar atrás su viejo trabajo y empezar una nueva vida en Tartu.",
+        "nota_fonetica": "[ta ot-sus-tas va-na teoeoe-ko-ha ma-ha yaet-ta ya a-lus-ta-da uut e-lu tar-tus]",
+        "contexto": "Comentando un cambio radical y positivo de rumbo vital",
+        "porque_cambia": "Verbo compuesto metafórico: 'maha jätma' (dejar atrás / abandonar)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Prefijos verbales: ära, välja, sisse, etc.",
+        "titulo": "Verbos Compuestos (Ühendverbid) Imprescindibles",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Partícula",
+          "Verbo Base",
+          "Verbo Compuesto",
+          "Significado en Español"
         ],
         "filas": [
           [
-            "ühendverb",
-            "ühendverb",
-            "verbo con partícula / compuesto"
+            "ära",
+            "minema (ir)",
+            "ära minema",
+            "marcharse / irse definitivamente"
           ],
           [
-            "sisse logima",
-            "sisse logima / sisse logida",
-            "iniciar sesión"
+            "ära",
+            "tegema (hacer)",
+            "ära tegema",
+            "completar del todo una tarea"
           ],
           [
-            "välja tooma",
-            "välja tooma / välja tuua",
-            "extraer / destacar"
+            "ära",
+            "unustama (olvidar)",
+            "ära unustama",
+            "olvidar por completo"
           ],
           [
-            "üle vaatama",
-            "üle vaatama / üle vaadata",
-            "revisar / examinar"
+            "välja",
+            "lülitama (conmutar)",
+            "välja lülitama",
+            "apagar / desconectar aparato"
           ],
           [
-            "ära kustutama",
-            "ära kustutama / ära kustutada",
-            "borrar del todo / eliminar"
+            "sisse",
+            "lülitama (conmutar)",
+            "sisse lülitama",
+            "encender aparato o luz"
+          ],
+          [
+            "tagasi",
+            "tulema (venir)",
+            "tagasi tulema",
+            "regresar / volver"
+          ],
+          [
+            "maha",
+            "istuma (sentarse)",
+            "maha istuma",
+            "tomar asiento"
+          ],
+          [
+            "üles",
+            "tõusma (levantarse)",
+            "üles tõusma",
+            "ponerse de pie / levantarse de la cama"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
       "palabra": "ühendverb",
-      "traduccion": "verbo con partícula / compuesto",
-      "pronunciacion_ipa": "[ühendverb]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "ühendverb",
-        "genitivo": "ühendverbi",
-        "partitivo": "ühendverbi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "verbo compuesto con partícula",
+      "ejemplo": "Ühendverbid muudavad tegusõna tähendust.",
+      "audio": "uhendverb"
     },
     {
-      "palabra": "sisse logima",
-      "traduccion": "iniciar sesión",
-      "pronunciacion_ipa": "[sisse logima]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "sisse logima / sisse logida",
-        "genitivo": "sisse logima / sisse logida",
-        "partitivo": "sisse logima / sisse logida"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "ära minema",
+      "traduccion": "marcharse / irse",
+      "ejemplo": "Ta läks juba ära.",
+      "audio": "ara_minema"
     },
     {
-      "palabra": "välja tooma",
-      "traduccion": "extraer / destacar",
-      "pronunciacion_ipa": "[välja tooma]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "välja tooma / välja tuua",
-        "genitivo": "välja tooma / välja tuua",
-        "partitivo": "välja tooma / välja tuua"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "ära tegema",
+      "traduccion": "terminar del todo / culminar",
+      "ejemplo": "Ma teen selle töö ära.",
+      "audio": "ara_tegema"
     },
     {
-      "palabra": "üle vaatama",
-      "traduccion": "revisar / examinar",
-      "pronunciacion_ipa": "[üle vaatama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "üle vaatama / üle vaadata",
-        "genitivo": "üle vaatama / üle vaadata",
-        "partitivo": "üle vaatama / üle vaadata"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "välja lülitama",
+      "traduccion": "apagar / desconectar",
+      "ejemplo": "Lülita arvuti välja.",
+      "audio": "valja_lulitama"
     },
     {
-      "palabra": "ära kustutama",
-      "traduccion": "borrar del todo / eliminar",
-      "pronunciacion_ipa": "[ära kustutama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "ära kustutama / ära kustutada",
-        "genitivo": "ära kustutama / ära kustutada",
-        "partitivo": "ära kustutama / ära kustutada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "sisse lülitama",
+      "traduccion": "encender (luz, dispositivo)",
+      "ejemplo": "Lülita lamp sisse.",
+      "audio": "sisse_lulitama"
+    },
+    {
+      "palabra": "tagasi helistama",
+      "traduccion": "devolver la llamada",
+      "ejemplo": "Ma helistan sulle kohe tagasi.",
+      "audio": "tagasi_helistama"
+    },
+    {
+      "palabra": "maha istuma",
+      "traduccion": "sentarse",
+      "ejemplo": "Istu palun maha.",
+      "audio": "maha_istuma"
+    },
+    {
+      "palabra": "üles ärkama",
+      "traduccion": "despertarse",
+      "ejemplo": "Ma ärkan tavaliselt kell seitse üles.",
+      "audio": "ules_arkama"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Cerrando la Oficina al Final de la Jornada",
+      "contexto": "Dos empleados revisan que todo quede en orden antes de irse a casa.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Kristel",
+          "texto": "Kas meil on tänased ülesanded kõik ilusti ära tehtud?",
+          "traduccion": "¿Tenemos todas las tareas de hoy bien terminadas del todo?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Oskar",
+          "texto": "Jah, raportid on saadetud ja failid on salvestatud. Kas sa lülitasid printeri välja?",
+          "traduccion": "Sí, los informes están enviados y los archivos guardados. ¿Apagaste la impresora?"
+        },
+        {
+          "personaje": "Kristel",
+          "texto": "Jah, printer on välja lülitatud ja tuled on kustutatud. Kas sa tuled ka kohe ära?",
+          "traduccion": "Sí, la impresora está apagada y las luces apagadas. ¿Te marchas tú también de inmediato?"
+        },
+        {
+          "personaje": "Oskar",
+          "texto": "Panen mantli selga ja tulen. Lukustan ukse ja lähme koos bussi peale!",
+          "traduccion": "Me pongo el abrigo y voy. ¡Cierro con llave la puerta y vamos juntos al autobús!"
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Verbos Compuestos con Partículas (Ühendverbid)",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios para dominar el uso y posición de las partículas verbales estonias.",
+    "secciones": [
+      {
+        "seccion": "1. Identificación y Significado de Partículas",
+        "tipo": "analisis",
+        "instruccion": "Copia las oraciones, subraya el verbo compuesto (verbo + partícula) y escribe su traducción completa al español.",
+        "items": [
+          "1. 'Buss sõidab viie minuti pärast ära.' -> Verbo compuesto: _______________ (Español: _______________)",
+          "2. 'Palun lülita enne magamaminekut tuli välja.' -> Verbo compuesto: _______________ (Español: _______________)",
+          "3. 'Ta helistas mulle poole tunni pärast tagasi.' -> Verbo compuesto: _______________ (Español: _______________)",
+          "4. 'Ma unustasin selle koosoleku täiesti ära.' -> Verbo compuesto: _______________ (Español: _______________)"
+        ]
+      },
+      {
+        "seccion": "2. Construcción con la Partícula Culminativa 'ÄRA'",
+        "tipo": "transformacion",
+        "instruccion": "Transforma cada oración de acción en progreso a una acción concluida y finiquitada añadiendo 'ära'.",
+        "items": [
+          "1. Ma söön oma õuna. -> Acción culminada: Ma söön oma õuna ____________________.",
+          "2. Me teeme selle ülesande. -> Acción culminada: Me teeme selle ülesande _______.",
+          "3. Ta joob klaasi vett. -> Acción culminada: Ta joob klaasi vett _______________.",
+          "4. Õpetaja kontrollib töid. -> Acción culminada: Õpetaja kontrollib tööd _______."
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Acciones Tecnológicas y Cotidianas",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio usando los verbos compuestos correctos ('välja lülitama', 'tagasi helistama', 'ära minema').",
+        "items": [
+          "1. Apaga el ordenador antes de marcharte de la oficina.",
+          "2. No te preocupes, te devolveré la llamada en diez minutos.",
+          "3. Los niños se comieron toda la fruta que estaba en la mesa.",
+          "4. ¿A qué hora te despiertas habitualmente por la mañana?"
+        ]
+      },
+      {
+        "seccion": "4. Mi Rutina de Cierre Diario",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones describiendo cómo terminas tu día usando al menos 3 verbos compuestos diferentes ('ära tegema', 'välja lülitama', 'ära minema', 'maha istuma').",
+        "items": [
+          "Línea 1 (ära tegema): Õhtul teen ma kõik oma kodutööd ...",
+          "Línea 2 (välja lülitama): Enne magamaminekut lülitan ma oma telefoni ...",
+          "Línea 3 (maha istuma): Siis istun ma diivanile ...",
+          "Línea 4 (tagasi mõtlema): Ma mõtlen tänasele päevale ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Los ühendverbid unen un verbo con una partícula: ära minema (irse), ära tegema (finiquitar), välja lülitama (apagar), sisse lülitama (encender), tagasi helistama (devolver llamada). En oraciones simples, la partícula se sitúa al final de la cláusula.",
+      "errores_comunes": "Olvidar trasladar la partícula al final en la oración afirmativa: no digas *'Ma lülitan välja arvuti'*, sino 'Ma lülitan arvuti välja'.",
+      "consejo_estudio": "La partícula 'ära' es la joya del idioma estonio para expresar satisfacción de trabajo terminado: di con entusiasmo 'Tegin ära!' cada vez que superes un reto."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "¡Módulo 10 Conquistado! Siguiente Ingrediente: Fábrica de Palabras y Derivación (B1 - Módulo 11)",
+    "descripcion": "Has dominado las conjunciones coordinantes (ja, aga, või), subordinadas (sest, et, kui), oraciones de relativo (kes, mis), posposiciones con Genitivo y partículas verbales (ühendverbid).",
+    "puente": "En el Módulo 11 (Fábrica de Palabras y Números) aprenderás a crear tus propias palabras en estonio mediante los sufijos más productivos (-ja, -us, -lik, -line), a descifrar palabras compuestas kilométricas (liitsõnad) y a dominar los números en todos sus casos."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el verbo compuesto correcto para decir: \"Inicio sesión\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Qué expresa la partícula 'ära' cuando se combina con el verbo 'tegema' en 'Ma tegin selle töö ära'?",
       "opciones": [
-        "- a) *Ma login sisse.*"
+        "Que la acción se completó del todo y el trabajo quedó finiquitado",
+        "Que el trabajo se hizo mal",
+        "Que el trabajo se dejó para mañana",
+        "Que el trabajo lo hizo otra persona"
       ],
-      "respuesta_correcta": "a",
-      "feedback": "Opción a es correcta. Feedback: *\"¡Excelente! El verbo es sisse logima, y al conjugarse en presente se divide: 'login sisse'\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "'Ära' actúa como partícula de aspecto perfectivo, indicando culminación total de la acción ('lo terminé por completo')."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la partícula del verbo \"revisar\" (*üle*) para completar: \"Tengo que revisar el código\". (verbo: *vaatama*).",
-      "pregunta": "Frase: `Ma pean koodi ____________ vaatama.`",
-      "respuesta_correcta": "üle",
-      "feedback": "Entrada esperada: `üle`. Feedback: *\"¡Correcto! 'üle vaatama' es la combinación para indicar inspección o revisión\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la partícula correcta para 'apagar el televisor': 'Palun lülita teler _____'.",
+      "opciones": [
+        "välja",
+        "sisse",
+        "maha",
+        "üles"
+      ],
+      "respuesta_correcta": "välja",
+      "explicacion": "'Välja lülitama' (literalmente 'conmutar hacia fuera') es la expresión estándar para apagar un aparato."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la expresión estonia para 'devolver la llamada'?",
+      "opciones": [
+        "tagasi helistama",
+        "ära helistama",
+        "sisse helistama",
+        "üles helistama"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "'Tagasi helistama' significa 'devolver la llamada' (llamar de regreso)."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el verbo compuesto en estonio con el tipo de acción lógica que describe.",
-      "pregunta": "- `sisse logima` -> `Acción de acceso (Login)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado con éxito la matriz de ühendverbid en C1\"*.-"
+      "pregunta": "¿En una oración enunciativa afirmativa simple la partícula del verbo compuesto suele desplazarse al final de la frase (ej. 'Ta läks eile ära')?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. En la sintaxis estonia, la partícula adverbial se coloca típicamente al final de la cláusula o frase."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "ühendverb [[ühendverb]]",
-      "sisse logima [[sisse logima]]",
-      "välja tooma [[välja tooma]]",
-      "üle vaatama [[üle vaatama]]",
-      "ära kustutama [[ära kustutama]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

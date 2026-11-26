@@ -1,244 +1,336 @@
 {
   "id_leccion": "L013",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Genitivo: posesión, complemento del nombre",
+  "nivel": "A1",
+  "modulo": "A1: El Trío de Oro (Nom, Gen, Part)",
+  "titulo": "¿De Quién es Esto? Genitivo y Posesión",
   "objetivos": [
-    "Dominar el orden de las palabras en las construcciones posesivas del estonio."
+    "Dominar el Genitivo (Omastav kääne): el segundo miembro del Trío de Oro y el rey de la gramática estonia.",
+    "Aprender a responder a las preguntas 'Kelle?' (¿De quién?) y 'Mille?' (¿De qué?).",
+    "Comprender la regla del orden posesivo estonio: el poseedor va SIEMPRE PRIMERO antes del objeto poseído.",
+    "Aprender los pronombres posesivos cotidianos (minu/mu, sinu/su, tema/ta, meie/me, teie/te, nende).",
+    "Practicar la escritura y formulación de posesiones a mano en tu cuaderno."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L001 - L012)",
+    "resumen": "En la lección L012 aprendimos el Nominativo (*Nimetav*): la palabra pura y limpia del diccionario para el sujeto ('raamat', 'kass', 'maja').",
+    "conexion": "Pero en la vida real las cosas tienen dueño o pertenencia: 'el coche de Laura', 'la casa de mi amigo', 'el café de Estonia'. En español usamos la preposición 'de'. En estonio usamos el Genitivo (*Omastav*) y colocamos al dueño en primer lugar."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "La Regla de Oro: El Dueño va Siempre Primero",
+      "texto": "En español decimos: *'El libro (objeto) de Kaspar (dueño)'*.\nEn estonio la fórmula se invierte rigurosamente: **[Dueño en Genitivo] + [Objeto poseído]**.\n\n• Kaspar (dueño) + raamat (objeto) → **Kaspari raamat** (el libro de Kaspar)\n• Eesti (Estonia) + pealinn (capital) → **Eesti pealinn** (la capital de Estonia)\n• Laura (Laura) + auto (coche) → **Laura auto** (el coche de Laura)"
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "Los Pronombres Posesivos en Acción",
+      "encabezados": [
+        "Pronombre en Genitivo",
+        "Forma Corta (Coloquial)",
+        "Significado en Español",
+        "Ejemplo Práctico"
+      ],
+      "filas": [
+        [
+          "minu",
+          "mu",
+          "mi / de mí",
+          "minu sõber / mu sõber (mi amigo)"
+        ],
+        [
+          "sinu",
+          "su",
+          "tu / de ti",
+          "sinu telefon / su telefon (tu teléfono)"
+        ],
+        [
+          "tema",
+          "ta",
+          "su / de él / de ella",
+          "tema raamat / ta raamat (su libro)"
+        ],
+        [
+          "meie",
+          "me",
+          "nuestro / de nosotros",
+          "meie maja / me maja (nuestra casa)"
+        ],
+        [
+          "teie",
+          "te",
+          "su / vuestro / de ustedes",
+          "teie võti / te võti (su llave / vuestra llave)"
+        ],
+        [
+          "nende",
+          "nende",
+          "su / de ellos / de ellas",
+          "nende kontor (la oficina de ellos)"
+        ]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "La Regla Sagrada: El Genitivo Singular Siempre Termina en Vocal",
+      "texto": "¡Fíjate bien en este detalle fonético! Mientras que el Nominativo puede terminar en consonante (*raamat, keel, kood*), la forma del **Genitivo singular termina siempre en vocal**: *raamatu, keele, koodi*. Esta vocal final es el puente indispensable para construir 11 casos más."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "¿Cómo se pregunta '¿De quién es esto?'?",
+      "texto": "Utilizamos la palabra interrogativa **Kelle?**:\n• *Kelle raamat see on?* = ¿De quién es este libro?\n• *See on minu raamat.* = Este es mi libro.\n• *See on Markuse oma.* = Es el de Markus."
+    }
   ],
   "explicacion": {
-    "texto": "#### Explicación teórica\nEl caso **Genitivo (Omastav kääne)** responde a las preguntas **kelle?** (¿de quién?) y **mille?** (¿de qué?). Es uno de los pilares más importantes de la gramática estonia.\n\nSi hacemos una analogía con la programación orientada a objetos, el Genitivo funciona exactamente como la **notación de puntos (dot notation)** para acceder a las propiedades de un objeto. \nEn español decimos: *\"El código de Laura\"*.\nEn estonio, el poseedor se coloca **en genitivo y siempre va antes** del objeto poseído (objeto.propiedad):\n* **Laura (poseedor en Genitivo) + kood (objeto)** -> *Laura kood*.\n\n```\nEspañol:      La pantalla   del ordenador\n                 |             |\nEstonio:       Arvuti       ekraan (Genitivo + Nominativo)\n```\n\nLa característica principal del Genitivo singular en estonio es que **siempre termina en vocal** (a, e, i, o, u, õ, ä, ö, ü). No existe una regla única para predecir cuál será la vocal final de una palabra en Genitivo, por lo que es obligatorio aprenderse esta forma de memoria junto con el Nominativo.\n\n*Ejemplos de variación de vocal:*\n- Nominativo: *raamat* (libro) -> Genitivo: *raamatu* (del libro)\n- Nominativo: *kood* (código) -> Genitivo: *koodi* (del código)\n- Nominativo: *keel* (idioma) -> Genitivo: *keele* (del idioma)\n\nAdemás de indicar posesión, el Genitivo singular es la **\"clase base\" (base class)** de la declinación: para formar los casos locativos (como decir \"en la casa\" o \"al ordenador\"), tomamos la forma en Genitivo y le pegamos el sufijo del caso.\n\n#### Vocabulario nuevo\n- **omastav** (genitivo): *omastav, omastava, omastavat* (pronunciación: [o-mas-tav])\n- **omanik** (dueño / propietario): *omanik, omaniku, omanikku* (pronunciación: [o-ma-nik])\n- **kood** (código): *kood, koodi, koodi* (pronunciación: [koːd])\n- **raamat** (libro): *raamat, raamatu, raamatut* (pronunciación: [raː-mat])\n- **telefon** (teléfono): *telefon, telefoni, telefoni* (pronunciación: [te-le-fon])\n- **nimi** (nombre): *nimi, nime, nime* (pronunciación: [ni-mi])\n\n#### Ejemplos\n1. **See on minu sülearvuti.** (Este es mi ordenador portátil. *minu* es el genitivo de *mina*).\n2. **Andmebaasi parool on konfidentsiaalne.** (La contraseña de la base de datos es confidencial.)\n3. **Telefoni ekraan on katki.** (La pantalla del teléfono está rota.)\n4. **See on minu õpetaja raamat.** (Este es el libro de mi profesor.)\n5. **Kassil on omaniku nimi kaelas.** (El gato tiene el nombre del dueño en el cuello.)\n6. **Programmeerija koodi struktuur on puhas.** (La estructura del código del programador es limpia.)\n\n#### Diálogo contextualizado\n* **Martin:** Kas see on sinu auto võti? (¿Es esta la llave de tu coche?)\n* **Laura:** Ei, see on minu venna auto võti. (No, es la llave del coche de mi hermano.)\n* **Martin:** Kus su venna auto on? (¿Dónde está el coche de tu hermano?)\n* **Laura:** Auto on maja ees. (El coche está frente a la casa.)\n\n---",
+    "texto": "El Genitivo (Omastav) indica posesión, relación y complemento del nombre. Responde a 'Kelle?' (¿De quién?) o 'Mille?' (¿De qué?). En estonio, el poseedor en caso Genitivo precede obligatoriamente al elemento poseído. El Genitivo singular termina invariablemente en vocal.",
     "ejemplos": [
       {
-        "estonio": "omastav",
-        "traduccion": "genitivo",
-        "nota_fonetica": "[omastav]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tere! See on minu hea sõbra uus auto.",
+        "traduccion": "¡Hola! Este es el coche nuevo de mi buen amigo.",
+        "nota_fonetica": "[TE-re see on MI-nu hea SÕB-ra uus AU-to]",
+        "porque_cambia": "'Minu sõbra' (genitivo de 'minu sõber') precede a 'uus auto'."
       },
       {
-        "estonio": "omanik",
-        "traduccion": "dueño / propietario",
-        "nota_fonetica": "[omanik]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kelle telefon see on? — See on Laura telefon.",
+        "traduccion": "¿De quién es este teléfono? — Es el teléfono de Laura.",
+        "nota_fonetica": "[KEL-le TE-le-fon see on — see on LAU-ra TE-le-fon]",
+        "porque_cambia": "Pregunta de posesión con 'Kelle' y respuesta con el nombre del poseedor primero."
       },
       {
-        "estonio": "kood",
-        "traduccion": "código",
-        "nota_fonetica": "[kood]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tallinna vanalinn on väga kuulus, aitäh!",
+        "traduccion": "El casco antiguo de Tallin es muy famoso, ¡gracias!",
+        "nota_fonetica": "[TAL-lin-na VA-na-linn on VÆ-ga KUU-lus ai-tæh]",
+        "porque_cambia": "Genitivo 'Tallinna' (de Tallin) modificando a 'vanalinn' (casco antiguo)."
       },
       {
-        "estonio": "raamat",
-        "traduccion": "libro",
-        "nota_fonetica": "[raamat]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
-      },
-      {
-        "estonio": "telefon",
-        "traduccion": "teléfono",
-        "nota_fonetica": "[telefon]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
-      },
-      {
-        "estonio": "nimi",
-        "traduccion": "nombre",
-        "nota_fonetica": "[nimi]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas need on sinu korteri võtmed?",
+        "traduccion": "¿Son estas las llaves de tu apartamento?",
+        "nota_fonetica": "[kas need on SI-nu KOR-te-ri VÕT-med]",
+        "porque_cambia": "'Sinu korteri' (de tu apartamento, genitivo) antes de 'võtmed' (llaves)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Genitivo: posesión, complemento del nombre",
+        "titulo": "Muestrario de Nominativo vs Genitivo Singular",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Nominativo (1ª forma)",
+          "Genitivo (2ª forma)",
+          "Vocal Final",
+          "Significado Genitivo"
         ],
         "filas": [
           [
-            "omastav",
-            "omastav",
-            "genitivo"
+            "raamat (libro)",
+            "raamatu",
+            "-u",
+            "del libro"
           ],
           [
-            "omanik",
-            "omanik",
-            "dueño / propietario"
+            "keel (idioma)",
+            "keele",
+            "-e",
+            "del idioma"
           ],
           [
-            "kood",
-            "kood",
-            "código"
+            "kass (gato)",
+            "kassi",
+            "-i",
+            "del gato"
           ],
           [
-            "raamat",
-            "raamat",
-            "libro"
+            "linn (ciudad)",
+            "linna",
+            "-a",
+            "de la ciudad"
           ],
           [
-            "telefon",
-            "telefon",
-            "teléfono"
-          ],
-          [
-            "nimi",
-            "nimi",
-            "nombre"
+            "õpetaja (profesor)",
+            "õpetaja",
+            "-a",
+            "del profesor"
           ]
         ]
       }
     ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    "notes_culturales": "En la administración estonia, términos como 'Eesti Vabariik' (República de Estonia) o 'e-Eesti' colocan siempre la nación o entidad en Genitivo al principio. Es la forma natural y ordenada en que el pensamiento nórdico estructura los nombres de marcas e instituciones."
   },
   "vocabulario": [
     {
       "palabra": "omastav",
-      "traduccion": "genitivo",
-      "pronunciacion_ipa": "[omastav]",
+      "traduccion": "genitivo (caso de posesión)",
+      "pronunciacion_ipa": "[ˈo.mɑs.tɑv]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "omastav",
-        "genitivo": "omastava",
-        "partitivo": "omastavat"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "Omastav näitab omanikku.",
+      "traduccion_ejemplo": "El genitivo muestra al dueño."
     },
     {
-      "palabra": "omanik",
-      "traduccion": "dueño / propietario",
-      "pronunciacion_ipa": "[omanik]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "omanik",
-        "genitivo": "omaniku",
-        "partitivo": "omanikku"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kelle",
+      "traduccion": "¿de quién?",
+      "pronunciacion_ipa": "[ˈkel.le]",
+      "tipo": "pronombre interrogativo",
+      "frase_ejemplo": "Kelle oma see on?",
+      "traduccion_ejemplo": "¿De quién es esto?"
     },
     {
-      "palabra": "kood",
-      "traduccion": "código",
-      "pronunciacion_ipa": "[kood]",
+      "palabra": "pealinn",
+      "traduccion": "capital (ciudad principal)",
+      "pronunciacion_ipa": "[ˈpeɑ.linː]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kood",
-        "genitivo": "koodi",
-        "partitivo": "koodi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "Tallinn on Eesti pealinn.",
+      "traduccion_ejemplo": "Tallin es la capital de Estonia."
     },
     {
-      "palabra": "raamat",
-      "traduccion": "libro",
-      "pronunciacion_ipa": "[raamat]",
+      "palabra": "võti",
+      "traduccion": "llave",
+      "pronunciacion_ipa": "[ˈvɤ.ti]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "raamat",
-        "genitivo": "raamatu",
-        "partitivo": "raamatut"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "Kus minu võti on?",
+      "traduccion_ejemplo": "¿Dónde está mi llave?"
     },
     {
-      "palabra": "telefon",
-      "traduccion": "teléfono",
-      "pronunciacion_ipa": "[telefon]",
+      "palabra": "kott",
+      "traduccion": "bolso / mochila / bolsa",
+      "pronunciacion_ipa": "[kotː]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "telefon",
-        "genitivo": "telefoni",
-        "partitivo": "telefoni"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "nimi",
-      "traduccion": "nombre",
-      "pronunciacion_ipa": "[nimi]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "nimi",
-        "genitivo": "nime",
-        "partitivo": "nime"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "See on minu kott.",
+      "traduccion_ejemplo": "Este es mi bolso."
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Las Llaves Olvidadas en el Coworking",
+      "contexto": "Dos compañeros de trabajo recogen sus cosas al terminar la jornada.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Anneli",
+          "estonio": "Tere, Tanel! Kelle võtmed need siin laual on?",
+          "traduccion": "¡Hola, Tanel! ¿De quién son estas llaves aquí en la mesa?",
+          "audio_url": null
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Tanel",
+          "estonio": "Tere! Oota, need on minu sõbra Markuse võtmed.",
+          "traduccion": "¡Hola! Espera, son las llaves de mi amigo Markus.",
+          "audio_url": null
+        },
+        {
+          "personaje": "Anneli",
+          "estonio": "Aga kelle must kott see toolil on?",
+          "traduccion": "Pero ¿de quién es esta bolsa negra en la silla?",
+          "audio_url": null
+        },
+        {
+          "personaje": "Tanel",
+          "estonio": "See on minu oma. Suur tänu, et märkasid, aitäh!",
+          "traduccion": "Esa es la mía. ¡Muchas gracias por notar, gracias!",
+          "audio_url": null
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Töövihik: Tarea Escrita para el Cuaderno",
+    "instrucciones": "Toma tu cuaderno de notas de estonio. Hoy entrenaremos el orden posesivo estonio para que tu cerebro invierta de forma natural la relación 'objeto de dueño'.",
+    "secciones": [
+      {
+        "titulo": "1. El Transformador Posesivo (Español → Estonio)",
+        "descripcion": "En tu cuaderno, reordena y traduce las siguientes expresiones colocando al poseedor en Genitivo primero:",
+        "tipo": "transformacion",
+        "items": [
+          "a) 'El coche de Kaspar' → [Kaspar + auto] → Kaspari auto",
+          "b) 'La casa de Laura' → [Laura + maja] → _______________________________",
+          "c) 'El libro del profesor' → [õpetaja + raamat] → _____________________",
+          "d) 'La capital de Estonia' → [Eesti + pealinn] → ______________________"
+        ]
+      },
+      {
+        "titulo": "2. Tabla de Pronombres Posesivos",
+        "descripcion": "Escribe en tu cuaderno una tabla de dos columnas: en la izquierda el pronombre en español ('mi, tu, su...') y en la derecha su forma en estonio (larga y corta):",
+        "tipo": "tabla_escritura",
+        "items": [
+          "mi → minu / mu",
+          "tu → sinu / su",
+          "su (de él/ella) → tema / ta",
+          "nuestro → meie / me",
+          "vuestro / su (de ustedes) → teie / te",
+          "su (de ellos) → nende"
+        ]
+      },
+      {
+        "titulo": "3. Preguntas de Investigación con 'Kelle?'",
+        "descripcion": "Traduce al estonio en tu cuaderno usando 'Kelle?' e integrando los ingredientes acumulados:",
+        "tipo": "traduccion_escrita",
+        "items": [
+          "a) '¿De quién es este teléfono nuevo?'",
+          "b) '¿Son estas las llaves de tu casa? — Sí, son mis llaves, gracias.'",
+          "c) 'Este es el bolso de mi amiga Laura.'",
+          "d) 'El casco antiguo de Tallin es muy hermoso.'"
+        ]
+      },
+      {
+        "titulo": "4. Escribe 3 Posesiones Reales de tu Entorno",
+        "descripcion": "Escribe en tu cuaderno 3 frases sobre cosas que tienes a tu alrededor usando 'See on minu...' o 'See on mu...':",
+        "tipo": "redaccion_personal",
+        "items": [
+          "Ejemplo: See on minu arvuti.",
+          "Línea 1: See on minu ...",
+          "Línea 2: See on mu sõbra ...",
+          "Línea 3: See on meie ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "• Genitivo (Omastav) = caso de posesión (responde a Kelle? / Mille?).\n• El dueño va SIEMPRE antes de la cosa: 'Laura auto', no 'auto de Laura'.\n• El Genitivo singular termina SIEMPRE en vocal (raamatu, keele, kassi).\n• Es la base constructiva de 11 casos más.",
+      "consejo_estudio": "Al aprender una nueva palabra estonia, apréndete siempre de memoria su Nominativo y su Genitivo juntos: 'raamat, raamatu'."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Próximo Ingrediente: El Partitivo (L014)",
+    "resumen": "Ya dominas el Nominativo (Sujeto) y el Genitivo (Posesión y Raíz en vocal).",
+    "conexion": "En la lección L014 completamos el Trío de Oro con el caso más famoso del estonio: el Partitivo (*Osastav*). Responde a Keda? / Mida? y sirve para contar cantidades, pedir comida o bebida y expresar procesos continuos."
+  },
   "ejercicios": [
     {
       "tipo": "opcion_multiple",
-      "instruccion": "Ordena las palabras en estonio para traducir correctamente la frase: *\"La contraseña del usuario\"*.",
-      "pregunta": "Palabras desordenadas: `parool` / `kasutaja` (Genitivo de *kasutaja* es *kasutaja*).",
+      "pregunta": "¿Cuál es el orden correcto en estonio para decir 'El libro de Laura'?",
       "opciones": [
-        "Verdadero",
-        "Falso"
+        "Raamat Laura",
+        "Laura raamat",
+        "Raamat de Laura",
+        "Laura de raamat"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Orden correcto: `kasutaja parool`. Feedback: *\"¡Correcto! En estonio el poseedor 'kasutaja' va primero\"*."
+      "respuesta_correcta": 1,
+      "explicacion": "En estonio el poseedor en caso Genitivo va siempre en primer lugar: 'Laura raamat' (el libro de Laura)."
     },
     {
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la forma correcta en Genitivo singular de la palabra *raamat* (libro).",
-      "pregunta": "Opciones: `raamatae`, `raamatu`, `raamatio`, `raamatis`.",
+      "pregunta": "¿En qué tipo de letra termina SIEMPRE la forma del Genitivo singular en estonio?",
       "opciones": [
-        "raamatae",
-        "raamatu",
-        "raamatio",
-        "raamatis."
+        "Siempre en consonante (d, t, s)",
+        "Siempre en vocal (a, e, i, o, u, õ, ä, ö, ü)",
+        "Siempre en la letra -d",
+        "Depende de si es femenino o masculino"
       ],
-      "respuesta_correcta": "raamatae",
-      "feedback": "Opción correcta: `raamatu`. Feedback: *\"¡Correcto! El genitivo de raamat es raamatu (del libro)\"*."
+      "respuesta_correcta": 1,
+      "explicacion": "La regla sagrada del Genitivo singular es que termina invariablemente en vocal (raamatu, keele, linna, kassi)."
     },
     {
       "tipo": "verdadero_falso",
-      "instruccion": "Empareja la frase en español con su traducción equivalente en estonio.",
-      "pregunta": "- *El teléfono de Martin* -> `Martini telefon`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar todos correctamente: *\"¡Excelente! Dominas la relación de propiedad en genitivo\"*."
+      "pregunta": "La palabra 'kelle?' se utiliza para preguntar '¿de quién?' en caso Genitivo.",
+      "respuesta_correcta": true,
+      "explicacion": "¡Verdadero! 'Kelle?' significa '¿de quién?' y pregunta por el poseedor de algo."
+    },
+    {
+      "id": "l013_ex4",
+      "tipo": "multiple_choice",
+      "pregunta": "¿En qué situación es estrictamente obligatorio usar el caso partitivo (osastav)?",
+      "opciones": [
+        "Después de numerales mayores a uno (nt 'kaks kassi', 'viis eurot') y con objetos no contables o negaciones.",
+        "Solo al final de la oración cuando hay una pregunta.",
+        "Únicamente con sustantivos propios de personas.",
+        "Nunca, es un caso opcional."
+      ],
+      "respuesta_correcta": "Después de numerales mayores a uno (nt 'kaks kassi', 'viis eurot') y con objetos no contables o negaciones.",
+      "explicacion": "El partitivo es obligatorio con cantidades mayores a uno (kaks tassi kohvi), tras verbos de emoción/proceso incompleto y en oraciones negativas."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "omastav [[omastav]]",
-      "omanik [[omanik]]",
-      "kood [[kood]]",
-      "raamat [[raamat]]",
-      "telefon [[telefon]]",
-      "nimi [[nimi]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

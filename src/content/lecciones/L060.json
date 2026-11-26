@@ -1,211 +1,308 @@
 {
   "id_leccion": "L060",
-  "nivel": "B2",
-  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
-  "titulo": "Modo condicional: -ksin, -ksid, etc.",
+  "nivel": "B1",
+  "modulo": "B1: Modos Verbales y Pasiva",
+  "titulo": "Soñando con Hipótesis: El Modo Condicional con -KS (Tingiv kõneviis)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Modo condicional: -ksin, -ksid, etc."
+    "Comprender la función del modo condicional (Tingiv kõneviis): expresar hipótesis, deseos y cortesía diplomática.",
+    "Dominar el sufijo característico '-ks' añadido a la raíz vocal fuerte del verbo.",
+    "Aprender las terminaciones personales del condicional: -ksin, -ksid, -ks, -ksime, -ksite, -ksid.",
+    "Aprender la negación en condicional con 'ei' + raíz con '-ks' invariable (ma ei teeks, me ei teeks).",
+    "Formular oraciones hipotéticas completas con la estructura 'Kui mul oleks..., ma teeksin...' (Si tuviera..., haría...)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De la Orden Directa (L059) a la Diplomacia Hipotética",
+    "resumen": "En L059 aprendimos a ordenar, sugerir y pedir amablemente con el imperativo (Tule! / Tulge!, Ära tee!).",
+    "conexion": "¿Y si no quieres ordenar, sino proponer con cortesía exquisita o imaginar mundos hipotéticos? Para eso existe el Modo Condicional (Tingiv kõneviis) con su sufijo mágico `-ks`. En español decimos 'yo compraría' o 'si fuera rico'; en estonio sólo añades `-ks` a la raíz."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEl modo **Condicional (tingiv kõneviis)** se emplea para describir acciones hipotéticas, deseos o peticiones de cortesía en el discurso formal e informal.\n\nEn programación, equivale de manera directa a la **evaluación lógica de sentencias condicionales (`if / else`)**: definimos qué bloque de instrucciones se ejecutaría en caso de que una variable booleana o condición evaluada resultara verdadera (`if (condition == true) { execute() }`).\n\nPara construir el condicional en estonio, insertamos el infijo **`-ks-`** a la raíz de presente del verbo, seguido de las desinencias personales habituales:\n\n| Persona | Raíz + Infijo + Desinencia | Ejemplo: kirjutama | Traducción |\n|---|---|---|---|\n| Mina / Ma | Raíz + **`-ksin`** | *kirjuta* + *ksin* = *kirjutaksin* | Yo escribiría / si yo escribiera |\n| Sina / Sa | Raíz + **`-ksid`** | *kirjuta* + *ksid* = *kirjutaksid* | Tú escribirías |\n| Tema / Ta | Raíz + **`-ks`** | *kirjuta* + *ks* = *kirjutaks* | Él/Ella escribiría |\n| Meie / Me | Raíz + **`-ksime`** | *kirjuta* + *ksime* = *kirjutaksime*| Nosotros escribiríamos |\n| Teie / Te | Raíz + **`-ksite`** | *kirjuta* + *ksite* = *kirjutaksite*| Vosotros escribiríais |\n| Nemad / Nad | Raíz + **`-ksid`** | *kirjuta* + *ksid* = *kirjutaksid* | Ellos/Ellas escribirían |\n\n**La Negación en Condicional:**\nPara negar una hipótesis o posibilidad, utilizamos la partícula invariable **ei** seguida del verbo en su forma condicional de tercera persona singular (terminada en **`-ks`**). Esta estructura no cambia según la persona gramatical:\n- *Ma **ei kirjutaks**.* (Yo no escribiría).\n- *Nad **ei õpiks**.* (Ellos no estudiarían).\n\n#### Vocabulario nuevo\n- **tingiv kõneviis** (modo condicional): *tingiv kõneviis* (forma nominativa) (pronunciación: [tin-giv ke-ne-viːs])\n- **oletus** (hipótesis / suposición): *oletus, oletuse, oletust* (pronunciación: [o-le-tus])\n- **oleks** (sería / estaría / hubiera - condicional de *olema*): *oleks* (pronunciación: [o-leks])\n- **parandama** (corregir / reparar): *parandama / parandada* (presente: *parandan*) (pronunciación: [pa-ran-da-ma])\n- **aitama** (ayudar / dar soporte): *aitama / aidata* (presente: *aitan*) (pronunciación: [ai-ta-ma])\n\n#### Ejemplos\n1. **Kui mul oleks vaba aega, õpiksin ma uusi keeli.** (Si tuviera tiempo libre, estudiaría idiomas nuevos. *oleks* y *õpiksin* = Condicionales).\n2. **Kas sa parandaksid selle andmebaasi vea täna ära?** (¿Corregirías este error de la base de datos hoy? *parandaksid* = Condicional de cortesía).\n3. **Ta aitaks meid uue lahendusega, kui tal oleks aega.** (Él nos ayudaría con la nueva solución si tuviera tiempo.)\n4. **Me ei kirjutaks seda tarkvara uuesti ilma uute reegliteta.** (Nosotros no escribiríamos este software de nuevo sin reglas nuevas.)\n5. **Nad töötaksid kodus, kui internet oleks siin kiirem.** (Ellos trabajarían en casa si el Internet fuera más rápido aquí.)\n6. **Kas te tuleksite homme meie kontorisse koosolekule?** (¿Vendríais mañana a nuestra oficina a la reunión? *tuleksite* = Condicional de cortesía).\n\n#### Diálogo contextualizado\n* **Jaan:** Kui meil oleks (Condicional) parem andmeserver, kas tarkvara töötaks (Condicional) kiiremini? (Si tuviéramos un servidor de datos mejor, ¿funcionaría el software más rápido?)\n* **Mari:** Jah, süsteemi andmeedastus töötaks kiiremini ja me ei peaks (Condicional) koodi refaktoreerima. (Sí, la transmisión de datos del sistema funcionaría más rápido y no tendríamos que refactorizar el código.)\n* **Jaan:** Ma helistaksin (Condicional) administraatorile, kui mul oleks tema telefoninumber. (Llamaría al administrador si tuviera su número de teléfono.)\n* **Mari:** Ära muretse, number on siin laual paberil. (No te preocupes, el número está aquí en el papel sobre la mesa.)\n\n---",
+    "texto": "### El Modo Condicional (Tingiv kõneviis) y su Marca Mágica: -KS\n\nEl modo condicional se utiliza en estonio exactamente igual que en español para dos propósitos fundamentales:\n1. **Imaginar situaciones hipotéticas o irreales:** *'Si tuviera dinero, viajaría por el mundo'*.\n2. **Peticiones diplomáticas y máxima cortesía:** *'Quisiera un café'*, *'¿Podrías ayudarme?'*.\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│               CONJUGACIÓN DEL CONDICIONAL: VERBO TEGEMA                  │\n├─────────────┬────────────────────────────────┬───────────────────────────┤\n│  Pronombre  │  Afirmativo                    │  Negativo                 │\n├─────────────┼────────────────────────────────┼───────────────────────────┤\n│  Mina / Ma  │  teeksin (yo haría)            │  ma ei teeks              │\n│  Sina / Sa  │  teeksid (tú harías)           │  sa ei teeks              │\n│  Tema / Ta  │  teeks (él/ella haría)         │  ta ei teeks              │\n│  Meie / Me  │  teeksime (nosotros haríamos)  │  me ei teeks              │\n│  Teie / Te  │  teeksite (vosotros haríais)   │  te ei teeks              │\n│  Nemad / Nad│  teeksid (ellos harían)        │  nad ei teeks             │\n└─────────────┴────────────────────────────────┴───────────────────────────┘\n```\n\n*Nota coloquial clave:* En estonio hablado moderno, es muy común utilizar la forma corta terminada en **`-ks`** para todas las personas: *ma teeks, me teeks, nad teeks*.\n\n### El Verbo Clave: OLEMA en Condicional (Oleks)\nEl verbo *olema* es el corazón de todas las hipótesis:\n- **Ma oleksin** (yo sería / estaría / tendría)\n- **Sa oleksid** (tú serías / estarías)\n- **Ta oleks** (él/ella sería / estaría)\n- **Me oleksime** (nosotros seríamos / estaríamos)\n- **Te oleksite** (vosotros seríais / estaríais)\n- **Nad oleksid** (ellos serían / estarían)\n- **Negativo:** *ei oleks* (o en el habla rápida: *poleks*)\n\n### La Estructura Condicional: KUI ... OLEKS ..., MA ...-KSIN\nPara armar frases condicionales completas, enlazamos dos cláusulas con **kui** (si condicional):\n- **Kui mul oleks aega**, ma loeksin rohkem raamatuid.  \n  *(Si tuviera tiempo, leería más libros).* \n- **Kui ilm oleks soe**, me läheksime randa ujuma.  \n  *(Si el tiempo estuviera cálido, iríamos a la playa a nadar).* \n- **Kui sa räägiksid aeglasemalt**, ma saaksin paremini aru.  \n  *(Si hablaras más despacio, entendería mejor).*\n\n### Cortesía en Tiendas, Restaurantes y Oficinas\nEn vez de decir *'Ma tahan kohvi'* (Quiero café - muy directo), el hablante educado dice:\n- **Ma sooviksin kohvi** o **Ma võtaksin kohvi** *(Desearía / tomaría un café)*.\n- **Kas te saaksite aidata?** *(¿Podría usted ayudar?)*.",
     "ejemplos": [
       {
-        "estonio": "tingiv kõneviis",
-        "traduccion": "modo condicional",
-        "nota_fonetica": "[tingiv kõneviis]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kui mul oleks miljon eurot, ostaksin ma maja Saaremaale.",
+        "traduccion": "Si tuviera un millón de euros, me compraría una casa en Saaremaa.",
+        "nota_fonetica": "[kui mul o-leks mil-yon eu-rot os-tak-sin ma ma-ya saa-re-maa-le]",
+        "contexto": "Soñando despierto con un futuro ideal",
+        "porque_cambia": "Estructura 'Kui mul oleks' + condicional 'ostaksin' (ostma -> ostaksin)."
       },
       {
-        "estonio": "oletus",
-        "traduccion": "hipótesis / suposición",
-        "nota_fonetica": "[oletus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas sa saaksid palun mulle seda dokumenti näidata?",
+        "traduccion": "¿Podrías por favor mostrarme ese documento?",
+        "nota_fonetica": "[kas sa saak-sid pa-lun mul-le se-da do-ku-men-ti naei-da-ta]",
+        "contexto": "Petición cordial a un compañero de oficina",
+        "porque_cambia": "Condicional de cortesía: 'saaksid' (saama + ksid)."
       },
       {
-        "estonio": "oleks",
-        "traduccion": "sería / estaría / hubiera - condicional de *olema*",
-        "nota_fonetica": "[oleks]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Me läheksime matkama, kui täna ei sajaks vihma.",
+        "traduccion": "Iríamos de excursión si hoy no lloviera.",
+        "nota_fonetica": "[me lae-hek-si-me mat-ka-ma kui tae-na ey sa-yaks vih-ma]",
+        "contexto": "Planes condicionados por el tiempo meteorológico",
+        "porque_cambia": "'läheksime' (iríamos) + condicional negativo 'ei sajaks' (no lloviera)."
       },
       {
-        "estonio": "parandama",
-        "traduccion": "corregir / reparar",
-        "nota_fonetica": "[parandama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ma sooviksin ühe tassi musta kohvi ja tükikese kooki, palun.",
+        "traduccion": "Quisiera una taza de café negro y un trozo de pastel, por favor.",
+        "nota_fonetica": "[ma soo-vik-sin ue-he tas-si mus-ta koh-vi ya tue-ki-ke-se koo-ki pa-lun]",
+        "contexto": "Pidiendo en una cafetería de Tallinn",
+        "porque_cambia": "Verbo 'soovima' en condicional 'sooviksin' para máxima cortesía."
       },
       {
-        "estonio": "aitama",
-        "traduccion": "ayudar / dar soporte",
-        "nota_fonetica": "[aitama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kui meil poleks internetti, oleks elu palju keerulisem.",
+        "traduccion": "Si no tuviéramos internet, la vida sería mucho más complicada.",
+        "nota_fonetica": "[kui meil po-leks in-ter-net-ti o-leks e-lu pal-yu kee-ru-li-sem]",
+        "contexto": "Reflexión filosófica sobre la tecnología",
+        "porque_cambia": "Negativo corto 'poleks' (ei oleks) y condicional 'oleks'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Modo condicional: -ksin, -ksid, etc.",
+        "titulo": "Verbos Esenciales en Modo Condicional (-ks)",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Infinitivo",
+          "Presente Indicativo",
+          "Condicional (1ª sing)",
+          "Condicional Corto / 3ª sing",
+          "Negativo Condicional"
         ],
         "filas": [
           [
-            "tingiv kõneviis",
-            "tingiv kõneviis",
-            "modo condicional"
+            "olema (ser/estar)",
+            "olen (soy)",
+            "oleksin (sería)",
+            "oleks (sería)",
+            "ei oleks / poleks"
           ],
           [
-            "oletus",
-            "oletus",
-            "hipótesis / suposición"
+            "tegema (hacer)",
+            "teen (hago)",
+            "teeksin (haría)",
+            "teeks (haría)",
+            "ei teeks"
           ],
           [
-            "oleks",
-            "oleks",
-            "sería / estaría / hubiera - condicional de *olema*"
+            "minema (ir)",
+            "lähen (voy)",
+            "läheksin (iría)",
+            "läheks (iría)",
+            "ei läheks"
           ],
           [
-            "parandama",
-            "parandama / parandada",
-            "corregir / reparar"
+            "saama (poder/recibir)",
+            "saan (puedo)",
+            "saaksin (podría)",
+            "saaks (podría)",
+            "ei saaks"
           ],
           [
-            "aitama",
-            "aitama / aidata",
-            "ayudar / dar soporte"
+            "ostma (comprar)",
+            "ostan (compro)",
+            "ostaksin (compraría)",
+            "ostaks (compraría)",
+            "ei ostaks"
+          ],
+          [
+            "soovima (desear)",
+            "soovin (deseo)",
+            "sooviksin (quisiera)",
+            "sooviks (quisiera)",
+            "ei sooviks"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
       "palabra": "tingiv kõneviis",
       "traduccion": "modo condicional",
-      "pronunciacion_ipa": "[tingiv kõneviis]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tingiv kõneviis",
-        "genitivo": "tingiv kõneviis",
-        "partitivo": "tingiv kõneviis"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "oletus",
-      "traduccion": "hipótesis / suposición",
-      "pronunciacion_ipa": "[oletus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "oletus",
-        "genitivo": "oletuse",
-        "partitivo": "oletust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "ejemplo": "Tingiv kõneviis lõpeb täheühendiga -ks.",
+      "audio": "tingiv_koneviis"
     },
     {
       "palabra": "oleks",
-      "traduccion": "sería / estaría / hubiera - condicional de *olema*",
-      "pronunciacion_ipa": "[oleks]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "oleks",
-        "genitivo": "oleks",
-        "partitivo": "oleks"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "sería / estaría / hubiera / tuviera",
+      "ejemplo": "Kui mul oleks aega, puhkaksin.",
+      "audio": "oleks"
     },
     {
-      "palabra": "parandama",
-      "traduccion": "corregir / reparar",
-      "pronunciacion_ipa": "[parandama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "parandama / parandada",
-        "genitivo": "parandama / parandada",
-        "partitivo": "parandama / parandada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "sooviksin",
+      "traduccion": "quisiera / desearía",
+      "ejemplo": "Ma sooviksin teed sidruniga.",
+      "audio": "sooviksin"
     },
     {
-      "palabra": "aitama",
-      "traduccion": "ayudar / dar soporte",
-      "pronunciacion_ipa": "[aitama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "aitama / aidata",
-        "genitivo": "aitama / aidata",
-        "partitivo": "aitama / aidata"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "saaksin",
+      "traduccion": "podría (yo)",
+      "ejemplo": "Kas ma saaksin küsida ühe küsimuse?",
+      "audio": "saaksin"
+    },
+    {
+      "palabra": "kui",
+      "traduccion": "si (condicional) / cuando",
+      "ejemplo": "Kui sajab vihma, jään koju.",
+      "audio": "kui"
+    },
+    {
+      "palabra": "poleks",
+      "traduccion": "no fuera / no hubiera (ei oleks)",
+      "ejemplo": "Kui teda poleks siin, oleks kurb.",
+      "audio": "poleks"
+    },
+    {
+      "palabra": "teeksin",
+      "traduccion": "yo haría",
+      "ejemplo": "Ma teeksin seda meeleldi.",
+      "audio": "teeksin"
+    },
+    {
+      "palabra": "läheksime",
+      "traduccion": "iríamos",
+      "ejemplo": "Me läheksime täna õhtul kontserdile.",
+      "audio": "laheksime"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "¿Qué Harías si Ganaras la Lotería?",
+      "contexto": "Dos compañeros de trabajo conversan durante la pausa del café sobre sus sueños.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Kristjan",
+          "texto": "Laura, mida sa teeksid, kui sa võidaksid loteriiga miljon eurot?",
+          "traduccion": "Laura, ¿qué harías si ganaras un millón de euros en la lotería?"
         },
         {
           "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "texto": "Oi, esiteks reisiksin ma ümber maailma ja ostaksin ilusa korteri Kadriorgu!",
+          "traduccion": "¡Uy, primero viajaría alrededor del mundo y me compraría un lindo apartamento en Kadriorg!"
+        },
+        {
+          "personaje": "Kristjan",
+          "texto": "Kas sa enam ei töötakski üldse?",
+          "traduccion": "¿Ya no trabajarías en absoluto?"
+        },
+        {
+          "personaje": "Laura",
+          "texto": "Töötaksin küll, aga ainult poole kohaga. Ja mida sina teeksid?",
+          "traduccion": "Sí trabajaría, pero solo a media jornada. ¿Y qué harías tú?"
+        },
+        {
+          "personaje": "Kristjan",
+          "texto": "Mina aitaksin oma vanemaid ja avaksin hubase kohviku vanalinnas.",
+          "traduccion": "Yo ayudaría a mis padres y abriría una cafetería acogedora en el casco antiguo."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Modo Condicional con -KS (Tingiv kõneviis)",
+    "instrucciones": "Completa estas 4 actividades en tu cuaderno manuscrito para consolidar la formulación de hipótesis y la cortesía verbal.",
+    "secciones": [
+      {
+        "seccion": "1. Identificación y Conjugación de Formas con -KS",
+        "tipo": "analisis",
+        "instruccion": "Copia las oraciones y subraya el verbo en condicional. Anota el infinitivo del que proviene y la persona gramatical.",
+        "items": [
+          "1. 'Ma ostaksin uue auto, kui mul oleks raha.' -> Verbos: _______ (de _______) y _______ (de _______).",
+          "2. 'Kas te sooviksite midagi juua?' -> Verbo: _______ (Infinitivo: _______, Persona: _______).",
+          "3. 'Me ei läheks sinna üksi pimedas.' -> Verbo: _______ (Infinitivo: _______, Forma: afirmativa/negativa).",
+          "4. 'Ta tuleks meile külla, kui ta ei oleks haige.' -> Verbos: _______ y _______."
+        ]
+      },
+      {
+        "seccion": "2. Transformación de Indicativo a Condicional Diplomático",
+        "tipo": "transformacion",
+        "instruccion": "Convierte cada petición o afirmación en presente directo a una fórmula de cortesía en condicional.",
+        "items": [
+          "1. 'Ma tahan vett.' -> Cortesía: Ma _______________________________________.",
+          "2. 'Kas sa aitad mind?' -> Cortesía: Kas sa _________________________________?",
+          "3. 'Me sööme midagi head.' -> Hipótesis: Me _________________________________.",
+          "4. 'Kas te ütlete mulle kellaaja?' -> Cortesía: Kas te ______________________?"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Hipótesis 'Kui... ma...'",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio usando la estructura condicional 'Kui mul oleks..., ma...'.",
+        "items": [
+          "1. Si tuviera más tiempo libre, estudiaría estonio todos los días.",
+          "2. Si hiciera buen tiempo, iríamos al bosque a caminar.",
+          "3. ¿Podrías prestarme tu bolígrafo un momento, por favor?",
+          "4. Si nosotros no tuviéramos amigos, la vida sería muy aburrida."
+        ]
+      },
+      {
+        "seccion": "4. Mis Tres Grandes Sueños Hipotéticos",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 3 oraciones completas con tus propios deseos hipotéticos siguiendo el patrón 'Kui mul oleks... ma...'.",
+        "items": [
+          "Sueño 1 (Kui mul oleks palju vaba aega...): ma ...",
+          "Sueño 2 (Kui ma elaksin Eestis...): ma ...",
+          "Sueño 3 (Kui ma räägiksin vabalt eesti keelt...): ma ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "La marca del condicional es siempre '-ks': teeksin (yo haría), teeksid (tú harías), teeks (él/ella haría), teeksime (haríamos), teeksite (haríais), teeksid (harían). Negación: 'ei' + forma en -ks ('ei teeks').",
+      "errores_comunes": "Olvidar el '-ks' en la segunda cláusula: 'Kui mul oleks raha, ma ostan' (incorrecto). Lo correcto es: 'Kui mul oleks raha, ma ostaksin' (ambas cláusulas en condicional).",
+      "consejo_estudio": "Al pedir en cafeterías estonias, sustituye siempre 'Ma tahan...' por 'Ma sooviksin...' o 'Ma võtaksin...'. Notarás una sonrisa inmediata en el camarero."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Posibilidades en el Aire con el Modo Potencial (L061)",
+    "descripcion": "Dominas las hipótesis y la cortesía con -KS ('Ma sooviksin', 'Kui oleks').",
+    "puente": "En L061 exploraremos el Modo Potencial (-ne): la forma en que los estonios expresan duda razonable y probabilidad sin dar nada por sentado ('ta teadnev' = probablemente sabe)."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la traducción correcta al estonio para: \"Nosotros escribiríamos\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Qué sufijo identifica inequívocamente al Modo Condicional en estonio?",
       "opciones": [
-        "- a) *Me kirjutame.* (presente)"
+        "-ks",
+        "-nud",
+        "-tud",
+        "-vat"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Correcto! El infijo -ks- más la desinencia personal -me forma el condicional 'kirjutaksime'\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "El sufijo '-ks' (tingiv kõneviis) es la marca invariable del condicional: teeksin, oleks, sooviksime."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el condicional del verbo *olema* (*oleks*) para completar: \"Si tuviera tiempo...\".",
-      "pregunta": "Frase: `Kui mul ____________ (olema) aega, ma töötaksin.`",
-      "respuesta_correcta": "oleks",
-      "feedback": "Entrada esperada: `oleks`. Feedback: *\"¡Perfecto! 'oleks' es la forma condicional del verbo olema para cualquier persona en cláusulas condicionales\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la forma condicional educada para pedir en un restaurante: 'Tere! Ma _____ (quisiera) ühe kohvi, palun'.",
+      "opciones": [
+        "sooviksin",
+        "soovin",
+        "soovisin",
+        "soovida"
+      ],
+      "respuesta_correcta": "sooviksin",
+      "explicacion": "'Sooviksin' (soovima + -ksin) es la fórmula estándar de cortesía equivalente a 'quisiera / me gustaría'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la forma negativa del condicional 'ta teeks' (él/ella haría)?",
+      "opciones": [
+        "ta ei teeks",
+        "ta ei tee",
+        "ta pole teinud",
+        "ta ärgu teeks"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "La negación del condicional se forma con la partícula 'ei' + la raíz con el sufijo '-ks' invariable: 'ta ei teeks'."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Conecta la expresión en estonio con el tipo de ejecución lógica que representa.",
-      "pregunta": "- `Ma kirjutaksin koodi` -> `Ejecución Hipotética (Condicional / IF)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el control de flujo condicional en estonio\"*.-"
+      "pregunta": "En estonio hablado coloquial, ¿es común usar la terminación '-ks' para todas las personas (ej. 'me teeks' en vez de 'me teeksime')?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. En el habla cotidiana los estonios frecuentemente acortan el condicional a la forma base '-ks' para todos los pronombres."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "tingiv kõneviis [[tingiv kõneviis]]",
-      "oletus [[oletus]]",
-      "oleks [[oleks]]",
-      "parandama [[parandama]]",
-      "aitama [[aitama]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

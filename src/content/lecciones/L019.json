@@ -1,211 +1,311 @@
 {
   "id_leccion": "L019",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Comparativa de casos locativos: ejercicios de contraste",
+  "nivel": "A1",
+  "modulo": "A1: Ubicación y Posesión",
+  "titulo": "El Duelo Espacial: ¿Dentro o Sobre la Superficie?",
   "objetivos": [
-    "Dominar la matriz lógica de tres direcciones (destino, ubicación, origen) que rige la geografía mental del estonio."
+    "Resolver para siempre la ambigüedad del 'en' español dominando el contraste entre casos interiores (-s) y exteriores (-l).",
+    "Dominar la matriz espacial de 3x2 (Dirección: ¿Adónde? ¿Dónde? ¿De dónde? × Espacio: Interior vs Exterior).",
+    "Aprender las parejas culturales clave: 'koolis' (en la escuela) vs 'tööl' (en el trabajo), 'Tallinnas' vs 'Saaremaal'.",
+    "Completar la práctica de discriminación espacial escrita a mano en el cuaderno."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L017 y L018)",
+    "resumen": "En L017 aprendimos los casos de lugar interior (-sse, -s, -st) para cajas y habitaciones. En L018 aprendimos los casos de lugar exterior (-le, -l, -lt) para superficies y posesión ('Mul on').",
+    "conexion": "En español la palabra 'en' sirve para todo: 'estoy en la casa' (interior), 'estoy en la mesa' (superficie), 'estoy en el trabajo' (actividad). En estonio esa ambigüedad no existe: tienes que elegir entre la caja (-s) o la mesa (-l). Hoy las ponemos frente a frente en un duelo clarificador."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "La Matriz Maestra de las 6 Coordenadas Espaciales",
+      "texto": "Para que tu mente organice los 6 casos locativos de forma instantánea, visualízalos como una matriz de 3 direcciones por 2 tipos de espacio:\n\n• **Fila 1: ¿Hacia dónde? (Kuhu?)** → Interior: **-sse** (majasse) | Exterior: **-le** (lauale)\n• **Fila 2: ¿Dónde? (Kus?)** → Interior: **-s** (majas) | Exterior: **-l** (laual)\n• **Fila 3: ¿De dónde? (Kust?)** → Interior: **-st** (majast) | Exterior: **-lt** (laualt)"
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "Matriz Comparativa: Interior (-s) vs Exterior (-l)",
+      "encabezados": [
+        "Pregunta Espacial",
+        "Casos Interiores (Contenedor / Techo)",
+        "Casos Exteriores (Superficie / Actividad)"
+      ],
+      "filas": [
+        [
+          "Kuhu? (¿Adónde? Destino)",
+          "-sse: majasse (a la casa) / linna (a la ciudad)",
+          "-le: lauale (a la mesa) / tööle (al trabajo)"
+        ],
+        [
+          "Kus? (¿Dónde? Estancia)",
+          "-s: majas (en la casa) / linnas (en la ciudad)",
+          "-l: laual (en la mesa) / tööl (en el trabajo)"
+        ],
+        [
+          "Kust? (¿De dónde? Origen)",
+          "-st: majast (de la casa) / linnast (de la ciudad)",
+          "-lt: laualt (de la mesa) / töölt (del trabajo)"
+        ]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "El Duelo Cultural: ¿Koolis o Tööl?",
+      "texto": "¡Fíjate en esta diferencia cultural estonia!\n• **Estar en la escuela = koolis (-s)**: La escuela se visualiza como un edificio protector con aulas y techo.\n• **Estar en el trabajo = tööl (-l)**: El trabajo se visualiza como una plataforma o actividad abierta sobre la que actúas.\n• **Ir a la escuela = kooli (-sse corto)** | **Ir al trabajo = tööle (-le)**."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "¿Y qué pasa con las Islas y Calles?",
+      "texto": "Todo lo que contenga la palabra *maa* (tierra / país) o sea una isla abierta usa casos exteriores:\n• *Saaremaal* (en la isla de Saaremaa) / *Hiiumaal* (en Hiiumaa)\n• *tänaval* (en la calle) / *turul* (en el mercado al aire libre)"
+    }
   ],
   "explicacion": {
-    "texto": "#### Explicación teórica\nEn español, la palabra **\"en\"** es extremadamente ambigua: sirve para ubicar algo dentro de un espacio tridimensional (*\"estoy en la casa\"*) o sobre una superficie plana (*\"las llaves están en la mesa\"*). En estonio, esta ambigüedad no está permitida. Debes evaluar de manera estricta la naturaleza física del espacio y seleccionar el caso correcto.\n\nPara ayudarte a estructurar este proceso en tu mente, visualiza los casos locativos como una **matriz lógica bidimensional de 3x2**:\n\n| Dirección / Espacio | Interno (Cajas, Ciudades, Países) | Externo (Superficies, Personas, Instituciones) |\n|---|---|---|\n| **¿Hacia dónde? (Kuhu?)** | Ilativo (`-sse` / corta) | Alativo (`-le`) |\n| **¿Dónde? (Kus?)** | Inesivo (`-s`) | Adesivo (`-l`) |\n| **¿De dónde? (Kust?)** | Elativo (`-st`) | Ablativo (`-lt`) |\n\nA la hora de aplicar este sistema de coordenadas, ten en cuenta las siguientes reglas especiales:\n\n1. **Ciudades y Países:** Generalmente usan los casos internos (*Tallinnas* - en Tallin, *Hispaanias* - en España). Sin embargo, si la región o ciudad se percibe históricamente como una isla o territorio abierto, usará los casos externos (*Saaremaal* - en Saaremaa).\n2. **El Trabajo y el Estudio:** Las actividades institucionales se consideran \"plataformas\" abiertas. Por eso, estar en el trabajo se dice *tööl* (Adesivo) y estar en la escuela se dice *koolis* (Inesivo).\n3. **Transportes:** Viajar dentro de un vehículo cerrado requiere casos internos (*bussis* - en el autobús), pero si es un medio de transporte abierto o plataforma, requiere externos.\n\n#### Vocabulario nuevo\n- **suund** (dirección / sentido): *suund, suuna, suunda* (pronunciación: [suːnt])\n- **ruum** (espacio / habitación): *ruum, ruumi, ruumi* (pronunciación: [ruːm])\n- **vahe** (diferencia / brecha): *vahe, vahe, vahet* (pronunciación: [va-he])\n- **jaam** (estación / terminal): *jaam, jaama, jaama* (pronunciación: [yɑːm])\n- **tööl** (en el trabajo - forma adverbial habitual): *töö, töö, tööd* (pronunciación: [teː])\n\n#### Ejemplos\n1. **Ma elan Tallinnas, aga töötan Tartus.** (Vivo en Tallin, pero trabajo en Tartu. *Casos internos*).\n2. **Me oleme bussis ja sõidame jaama.** (Estamos en el autobús y viajamos a la estación. *bussis* = interno, *jaama* = ilativo corto).\n3. **Jaan on tööl, ta ei ole praegu kodus.** (Jaan está en el trabajo, no está en casa ahora. *tööl* = externo, *kodus* = inesivo irregular).\n4. **Võta võti taskust ja pane see lauale.** (Saca la llave del bolsillo y ponla sobre la mesa. *taskust* = de dentro, *lauale* = a sobre).\n5. **Ma sain kirja välismaalt.** (Recibí una carta del extranjero. *välismaalt* = ablativo externo).\n6. **Rong saabub jaamast kell viis.** (El tren llega de la estación a las cinco. *jaamast* = elativo interno).\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa oled kontoris või tööl kodus? (¿Estás en la oficina o trabajando en casa?)\n* **Laura:** Ma olen kontoris (Inesivo). Aga ma lähen varsti koosolekule (Alativo). (Estoy en la oficina. Pero iré pronto a una reunión.)\n* **Martin:** Kas koosolek on teises majas? (¿La reunión es en el otro edificio?)\n* **Laura:** Ei, see on samas majas, kolmandal korrusel (Adesivo). (No, es en el mismo edificio, en el tercer piso.)\n\n---",
+    "texto": "El estonio distingue de manera estricta entre ubicaciones interiores (-s, -st, -sse) para espacios tridimensionales cerrados y ubicaciones exteriores (-l, -lt, -le) para superficies, actividades e islas. 'Koolis' (en la escuela) usa inesivo, mientras que 'tööl' (en el trabajo) usa adesivo.",
     "ejemplos": [
       {
-        "estonio": "suund",
-        "traduccion": "dirección / sentido",
-        "nota_fonetica": "[suund]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kass on kastis, aga koer magab diivanil.",
+        "traduccion": "El gato está dentro de la caja, pero el perro duerme sobre el sofá.",
+        "nota_fonetica": "[kass on KAS-tis A-ga koer MA-gab DII-va-nil]",
+        "porque_cambia": "Contraste puro: 'kastis' (dentro de la caja, -s) vs 'diivanil' (sobre el sofá, -l)."
       },
       {
-        "estonio": "ruum",
-        "traduccion": "espacio / habitación",
-        "nota_fonetica": "[ruum]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kaspar on täna tööl, aga tema lapsed on koolis.",
+        "traduccion": "Kaspar está hoy en el trabajo, pero sus hijos están en la escuela.",
+        "nota_fonetica": "[KAS-par on TÆ-na tööl A-ga TE-ma LAP-sed on KOO-lis]",
+        "porque_cambia": "Par contrastivo cultural: 'tööl' (actividad exterior, -l) vs 'koolis' (institución cerrada, -s)."
       },
       {
-        "estonio": "vahe",
-        "traduccion": "diferencia / brecha",
-        "nota_fonetica": "[vahe]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Võta võti taskust ja pane see lauale, aitäh!",
+        "traduccion": "Saca la llave del bolsillo y ponla sobre la mesa, ¡gracias!",
+        "nota_fonetica": "[VÕ-ta VÕ-ti TAS-kust ja PA-ne see LAU-a-le ai-tæh]",
+        "porque_cambia": "Movimiento cruzado: salir de adentro ('taskust', elativo) y posarse sobre la superficie ('lauale', alativo)."
       },
       {
-        "estonio": "jaam",
-        "traduccion": "estación / terminal",
-        "nota_fonetica": "[jaam]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
-      },
-      {
-        "estonio": "tööl",
-        "traduccion": "en el trabajo - forma adverbial habitual",
-        "nota_fonetica": "[tööl]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Me elame Tallinnas, aga puhkame suvel Saaremaal.",
+        "traduccion": "Nosotros vivimos en Tallin, pero descansamos en verano en Saaremaa.",
+        "nota_fonetica": "[me E-la-me TAL-lin-nas A-ga PUH-ka-me SU-vel SAA-re-maal]",
+        "porque_cambia": "Ciudad continental 'Tallinnas' (-s) vs isla abierta 'Saaremaal' (-l)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Comparativa de casos locativos: ejercicios de contraste",
+        "titulo": "Guía Rápida de Decisión Espacial: ¿Caja o Mesa?",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Entorno",
+          "Caso a Elegir",
+          "Terminación 'Dónde'",
+          "Ejemplos Típicos"
         ],
         "filas": [
           [
-            "suund",
-            "suund",
-            "dirección / sentido"
+            "Habitaciones y edificios",
+            "Interior",
+            "-s",
+            "toas (en la habitación), majas (en la casa), koolis (en la escuela)"
           ],
           [
-            "ruum",
-            "ruum",
-            "espacio / habitación"
+            "Superficies y muebles planos",
+            "Exterior",
+            "-l",
+            "laual (en la mesa), toolil (en la silla), põrandal (en el suelo)"
           ],
           [
-            "vahe",
-            "vahe",
-            "diferencia / brecha"
+            "Ciudades y países continentales",
+            "Interior",
+            "-s",
+            "Tallinnas, Tartus, Hispaanias, Saksamaal (excepción por 'maa')"
           ],
           [
-            "jaam",
-            "jaam",
-            "estación / terminal"
+            "Islas y calles abiertas",
+            "Exterior",
+            "-l",
+            "Saaremaal (en Saaremaa), tänaval (en la calle)"
           ],
           [
-            "tööl",
-            "töö",
-            "en el trabajo - forma adverbial habitual"
+            "El Trabajo",
+            "Exterior",
+            "-l",
+            "tööl (en el trabajo) / tööle (al trabajo) / töölt (del trabajo)"
           ]
         ]
       }
     ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    "notes_culturales": "Los estonios tienen una conexión muy profunda con sus islas (Saaremaa, Hiiumaa, Muhu). Ir a las islas en verano es la gran tradición nacional, y decir correctamente 'Saaremaale' (hacia la isla) y 'Saaremaal' (en la isla) marca la diferencia entre un principiante y alguien que entiende la cultura nórdica."
   },
   "vocabulario": [
     {
-      "palabra": "suund",
-      "traduccion": "dirección / sentido",
-      "pronunciacion_ipa": "[suund]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "suund",
-        "genitivo": "suuna",
-        "partitivo": "suunda"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
       "palabra": "ruum",
-      "traduccion": "espacio / habitación",
-      "pronunciacion_ipa": "[ruum]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "ruum",
-        "genitivo": "ruumi",
-        "partitivo": "ruumi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "espacio / sala / cuarto",
+      "pronunciacion_ipa": "[ruːm]",
+      "tipo": "sustantivo (Gen: ruumi)",
+      "frase_ejemplo": "See ruum on suur ja valge.",
+      "traduccion_ejemplo": "Esta sala es grande y luminosa."
     },
     {
-      "palabra": "vahe",
-      "traduccion": "diferencia / brecha",
-      "pronunciacion_ipa": "[vahe]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "vahe",
-        "genitivo": "vahe",
-        "partitivo": "vahet"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "saar",
+      "traduccion": "isla",
+      "pronunciacion_ipa": "[sɑːr]",
+      "tipo": "sustantivo (Gen: saare)",
+      "frase_ejemplo": "Saaremaa on ilus saar.",
+      "traduccion_ejemplo": "Saaremaa es una isla hermosa."
     },
     {
-      "palabra": "jaam",
-      "traduccion": "estación / terminal",
-      "pronunciacion_ipa": "[jaam]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "jaam",
-        "genitivo": "jaama",
-        "partitivo": "jaama"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "diivan",
+      "traduccion": "sofá",
+      "pronunciacion_ipa": "[ˈdiː.vɑn]",
+      "tipo": "sustantivo (Gen: diivani)",
+      "frase_ejemplo": "Kass magab diivanil.",
+      "traduccion_ejemplo": "El gato duerme en el sofá."
     },
     {
       "palabra": "tööl",
-      "traduccion": "en el trabajo - forma adverbial habitual",
-      "pronunciacion_ipa": "[tööl]",
+      "traduccion": "en el trabajo (adesivo)",
+      "pronunciacion_ipa": "[tøːl]",
+      "tipo": "adverbio / forma fija",
+      "frase_ejemplo": "Isa on praegu tööl.",
+      "traduccion_ejemplo": "Papá está ahora en el trabajo."
+    },
+    {
+      "palabra": "vahe",
+      "traduccion": "diferencia / distancia",
+      "pronunciacion_ipa": "[ˈvɑ.he]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "töö",
-        "genitivo": "töö",
-        "partitivo": "tööd"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "Mis on nende vahe?",
+      "traduccion_ejemplo": "¿Cuál es la diferencia entre ellos?"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Coordinando una Tarde de Trabajo y Descanso",
+      "contexto": "Dos colegas discuten si quedarse en la oficina o salir a una cafetería al aire libre.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Oliver",
+          "estonio": "Tere! Kas sa oled veel kontoris?",
+          "traduccion": "¡Hola! ¿Estás todavía en la oficina?",
+          "audio_url": null
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Triin",
+          "estonio": "Tere! Jah, aga ma lähen varsti tänavale jalutama. Ilm on väga ilus!",
+          "traduccion": "¡Hola! Sí, pero iré pronto a caminar a la calle. ¡El tiempo está muy bonito!",
+          "audio_url": null
+        },
+        {
+          "personaje": "Oliver",
+          "estonio": "Väga tore. Kas me joome kohvi seal välikohvikus terrassil?",
+          "traduccion": "¡Muy bien! ¿Tomamos un café en ese café al aire libre en la terraza?",
+          "audio_url": null
+        },
+        {
+          "personaje": "Triin",
+          "estonio": "Jah, istume terrassil päikese käes, aitäh!",
+          "traduccion": "¡Sí, sentémonos en la terraza al sol, gracias!",
+          "audio_url": null
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Töövihik: Tarea Escrita para el Cuaderno",
+    "instrucciones": "Toma tu cuaderno de notas de estonio. Hoy entrenaremos el discernimiento mental: elegir al instante entre el sufijo interior (-s) y el exterior (-l).",
+    "secciones": [
+      {
+        "titulo": "1. El Gran Duelo: ¿Interior (-s) o Exterior (-l)?",
+        "descripcion": "Copia las siguientes 6 frases en tu cuaderno y complétalas eligiendo la terminación correcta (-s o -l):",
+        "tipo": "completar",
+        "items": [
+          "a) Raamat on laua______ (en la mesa).",
+          "b) Telefon on tasku______ (en el bolsillo).",
+          "c) Isa on täna töö______ (en el trabajo).",
+          "d) Lapsed on kooli______ (en la escuela).",
+          "e) Me elame Tallinna______ (en Tallin).",
+          "f) Suvel puhkame Saaremaa______ (en Saaremaa)."
+        ]
+      },
+      {
+        "titulo": "2. Dibuja la Matriz 3x2 en tu Cuaderno",
+        "descripcion": "Dibuja en tu cuaderno una tabla de 3 filas y 2 columnas para tenerla como referencia permanente:",
+        "tipo": "esquema_visual",
+        "items": [
+          "Fila Kuhu? (¿Adónde?): [Interior: -sse] vs [Exterior: -le]",
+          "Fila Kus? (¿Dónde?): [Interior: -s] vs [Exterior: -l]",
+          "Fila Kust? (¿De dónde?): [Interior: -st] vs [Exterior: -lt]"
+        ]
+      },
+      {
+        "titulo": "3. Traducción de Contrastes Reales",
+        "descripcion": "Traduce al estonio en tu cuaderno prestando máxima atención a las terminaciones espaciales:",
+        "tipo": "traduccion_escrita",
+        "items": [
+          "a) 'El gato está en la caja y el perro está en el sofá, gracias.'",
+          "b) '¿Dónde está tu amigo? — Él está en el trabajo.'",
+          "c) 'Saca el libro de la mochila y ponlo en la mesa.'",
+          "d) 'Ellos viajan de Tallin a la isla de Saaremaa.'"
+        ]
+      },
+      {
+        "titulo": "4. Escribe 2 Frases Contrastivas sobre tu Día",
+        "descripcion": "Escribe en tu cuaderno una frase con un lugar interior (-s) y otra con una superficie o actividad exterior (-l):",
+        "tipo": "redaccion_personal",
+        "items": [
+          "Ejemplo: Hommikul olen ma toas, aga päeval olen ma tööl.",
+          "Tu frase 1 (Interior con -s): ...",
+          "Tu frase 2 (Exterior con -l): ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "• Espacios cerrados / contenedores / ciudades = casos interiores (-sse, -s, -st).\n• Superficies / actividades / personas / islas = casos exteriores (-le, -l, -lt).\n• Pareja clave: koolis (en la escuela) vs tööl (en el trabajo).\n• Siempre recuerda: Genitivo singular es la raíz a la que se unen estos sufijos.",
+      "consejo_estudio": "Cuando dudes entre -s y -l, hazte la pregunta física: '¿Estoy encerrado entre 4 paredes (-s) o sobre una superficie plana (-l)?'"
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Próximo Ingrediente: Multiplicando Palabras (L021)",
+    "resumen": "Ya dominas los 6 casos de ubicación espacial (3 interiores y 3 exteriores) en singular.",
+    "conexion": "En la lección L021 aprenderemos a multiplicar las palabras: cómo pasar del singular al plural en Nominativo y Genitivo (*raamatud* = libros, *raamatute* = de los libros) y cómo esto abre las puertas a los plurales locativos."
+  },
   "ejercicios": [
     {
-      "tipo": "verdadero_falso",
-      "instruccion": "Empareja la pregunta de dirección con su respuesta en caso locativo adecuado.",
-      "pregunta": "- *Kuhu? (¿Hacia dónde?)* -> `kontorisse` (Ilativo)",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al completar las parejas: *\"¡Excelente! Comprendes el vector de dirección de los casos locativos\"*."
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se dice 'en el trabajo' en estonio, teniendo en cuenta que es una actividad sobre una plataforma?",
+      "opciones": [
+        "Töös",
+        "Tööl",
+        "Töölt",
+        "Töösse"
+      ],
+      "respuesta_correcta": 1,
+      "explicacion": "En estonio 'en el trabajo' se dice usando el caso adesivo exterior con terminación '-l': 'tööl'."
     },
     {
       "tipo": "opcion_multiple",
-      "instruccion": "Elige la oración correcta para expresar: \"Vivo en España\". (España: *Hispaania*).",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Por qué se dice 'Tallinnas' con '-s', pero 'Saaremaal' con '-l'?",
       "opciones": [
-        "- a) *Ma elan Hispaanial.*"
+        "Porque una es ciudad cerrada continental (-s) y la otra es una isla abierta terminada en 'maa' (-l)",
+        "Porque una es femenina y la otra masculina",
+        "Es un error del idioma y se pueden usar indistintamente",
+        "Porque Tallinn tiene más habitantes"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "La opción b es correcta. Feedback: *\"¡Perfecto! Los países se consideran contenedores cerrados y usan el caso Inesivo (-s)\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "Las ciudades continentales se consideran contenedores cerrados (-s: Tallinnas), mientras que las islas abiertas como Saaremaa usan casos exteriores (-l: Saaremaal)."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Completa la frase escribiendo \"el ordenador\" en caso Ablativo (*arvutilt*) para expresar: \"Quito el polvo de la computadora\".",
-      "pregunta": "Frase: `Ma võtan tolmu ____________ (arvuti).`",
-      "respuesta_correcta": "arvutilt",
-      "feedback": "Entrada esperada: `arvutilt`. Feedback: *\"¡Correcto! Quitar algo de la superficie exterior del ordenador requiere el ablativo -lt\"*."
+      "tipo": "verdadero_falso",
+      "pregunta": "Para decir que algo está sobre la mesa se usa el caso inesivo con terminación '-s' ('lauas').",
+      "respuesta_correcta": false,
+      "explicacion": "¡Falso! La mesa es una superficie exterior plana, por lo que se utiliza el caso adesivo con terminación '-l': 'laual'."
+    },
+    {
+      "id": "l019_ex4",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Qué caso y terminación se utiliza para indicar ubicación sobre una superficie abierta o isla ('en la mesa', 'en la plaza')?",
+      "opciones": [
+        "Adesivo con terminación -l ('laual', 'väljakul').",
+        "Inesivo con -s.",
+        "Elativo con -st.",
+        "Genitivo sin sufijo."
+      ],
+      "respuesta_correcta": "Adesivo con terminación -l ('laual', 'väljakul').",
+      "explicacion": "Los casos externos utilizan la serie en 'l': adesivo '-l' (en la superficie), ablativo '-lt' (desde la superficie), alativo '-le' (hacia la superficie)."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "suund [[suund]]",
-      "ruum [[ruum]]",
-      "vahe [[vahe]]",
-      "jaam [[jaam]]",
-      "tööl [[tööl]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

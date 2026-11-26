@@ -1,213 +1,247 @@
 {
   "id_leccion": "L050",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Pronombres demostrativos: see, too, need",
+  "nivel": "A2",
+  "modulo": "A2: Describiendo el Mundo",
+  "titulo": "Señalando con Precisión: Pronombres Demostrativos (See, Need)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Pronombres demostrativos: see, too, need"
+    "Dominar la declinación completa del pronombre demostrativo singular 'see' (este/ese/aquel) y plural 'need' (estos/esos/aquellos).",
+    "Comprender la concordancia demostrativo-sustantivo en casos espaciales: selles majas (en esta casa), sellest linnast (de esta ciudad).",
+    "Aprender las formas de objeto directo: seda (Partitivo) y selle (Genitivo de resultado).",
+    "Utilizar las formas con preposiciones y casos comitativos: sellega (con esto) y selleta (sin esto)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (Módulo 4 y L025)",
+    "resumen": "En L025 aprendimos cómo los adjetivos concuerdan con el sustantivo (uues majas, ilusa autoga).",
+    "conexion": "Los pronombres demostrativos funcionan exactamente con la misma lógica: si quieres decir 'en este edificio' o 'con esta persona', la palabra 'see' debe declinarse en el mismo caso que el sustantivo. Hoy dominarás la tabla completa de 'see' y 'need' para señalar con puntería quirúrgica."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nLos pronombres demostrativos identifican y sitúan objetos, personas o conceptos en el espacio o en el tiempo en relación con el hablante.\n\nEn términos de programación, los demostrativos equivalen a **referencias de objeto o punteros (`this` / `that` / `pointer`)**: apuntan de manera unívoca a una posición de memoria física o a un elemento cargado en el ámbito actual de ejecución.\n\nLos demostrativos básicos en estonio son:\n- **see** (este / esto): Para objetos o ideas cercanos en el espacio o el tiempo.\n- **too** (aquel / aquello): Para objetos alejados (de uso frecuente en el habla coloquial estonia).\n- **need** (estos / esos): Forma plural de *see*.\n\n**Declinación del Demostrativo Singular (see -> selle -> seda):**\nAl acompañar a un sustantivo declinado, el demostrativo debe concordar obligatoriamente en el mismo caso. Esto requiere memorizar la raíz del Genitivo singular (**`selle-`**) y del Partitivo singular (**`seda`**), a partir de las cuales se construyen los demás casos:\n\n| Caso | Singular: see (este) | Ejemplo de Uso | Traducción |\n|---|---|---|---|\n| Nominativo | *see* | *see arvuti* | este ordenador |\n| Genitivo | *selle* | *selle arvuti* | de este ordenador |\n| Partitivo | *seda* | *seda arvutit* | a este ordenador (objeto parcial) |\n| Inesivo | *selles* | *selles arvutis* | en este ordenador |\n| Elativo | *sellest* | *sellest arvutist* | de este ordenador (origen/tema) |\n| Ilativo | *sellesse* | *sellesse arvutisse* | a este ordenador (dirección) |\n\n**Declinación del Demostrativo Plural (need -> nende -> neid):**\nLa declinación plural se apoya en la raíz del Genitivo plural (**`nende-`**) y el Partitivo plural (**`neid`**):\n- Nominativo Plural: *need* (*need failid* - estos archivos)\n- Genitivo Plural: *nende* (*nende failide* - de estos archivos)\n- Inesivo Plural: *nendes* (*nendes failides* - en estos archivos)\n- Elativo Plural: *nendest* (*nendest failidest* - de estos archivos)\n\n#### Vocabulario nuevo\n- **näitav asesõna** (pronombre demostrativo): *näitav asesõna, näitava asesõna, näitavat asesõna* (pronunciación: [næi-tav a-se-se-na])\n- **see** (este / esto): *see, selle, seda* (pronunciación: [seː])\n- **need** (estos): *need, nende, neid* (pronunciación: [neːd])\n- **too** (aquel / aquello): *too, tolle, toda* (pronunciación: [toː])\n- **kohustuslik** (obligatorio): *kohustuslik, kohustusliku, kohustuslikku* (pronunciación: [ko-hus-tus-lik])\n\n#### Ejemplos\n1. **See arvuti on palju kiirem kui tolle kontori oma.** (Este ordenador es mucho más rápido que el de aquella oficina. *see* = este, *tolle* = Genitivo de too).\n2. **Ma salvestan andmed sellesse (Ilativo) uude faili.** (Guardo los datos en este archivo nuevo. *sellesse* concuerda con *faili*).\n3. **Me räägime täna sellest (Elativo) IT projektist.** (Hablaremos hoy sobre este proyecto de TI.)\n4. **Need failid on serveris rikutud.** (Estos archivos están corruptos en el servidor.)\n5. **Meil on nendes (Inesivo) seadmetes palju andmeid.** (Tenemos muchos datos en estos dispositivos.)\n6. **Selle (Genitivo) tarkvara parool on kohustuslik.** (La contraseña de este software es obligatoria.)\n\n#### Diálogo contextualizado\n* **Martin:** Mis fail see sinu laual on? (¿Qué archivo es ese en tu mesa?)\n* **Laura:** See on meie uue veebiprojekti dokumentatsioon. (Es la documentación de nuestro nuevo proyecto web.)\n* **Martin:** Kas andmed on ka selles (Inesivo) failis kirjas? (¿Están los datos también escritos en este archivo?)\n* **Laura:** Ei, andmed on salvestatud nendes (Inesivo pl.) teistes andmebaasides. (No, los datos están guardados en esas otras bases de datos.)\n\n---",
+    "texto": "### El Puntero Láser del Idioma: SEE y NEED\n\nEn español distinguimos tres distancias (*este, ese, aquel*). El estonio simplifica el mundo en **un solo pronombre demostrativo para singular (`see`) y uno para plural (`need`)**, cuyo significado ('este' o 'aquel') se define por el contexto o el gesto de la mano.\n\nSin embargo, cuando una frase entra en acción, **`see` cambia de forma según el caso gramatical**:\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         DECLINACIÓN DE 'SEE' (Singular) Y 'NEED' (Plural)   │\n├─────────────────────┬──────────────────┬────────────────────┤\n│  Caso               │  Singular (see)  │  Plural (need)     │\n├─────────────────────┼──────────────────┼────────────────────┤\n│  Nominativo (¿Qué?) │  see maja (esta) │  need majad (estas)│\n│  Genitivo (¿De qué?)│  selle maja      │  nende majade      │\n│  Partitivo (Porción)│  seda maja       │  neid maju         │\n├─────────────────────┼──────────────────┼────────────────────┤\n│  Inesivo (¿Dónde?)  │  selles majas    │  nendes majades    │\n│  Elativo (¿De dón?) │  sellest majast  │  nendest majadest  │\n│  Ilativo (¿Adónde?) │  sellesse majasse│  nendesse majadesse│\n├─────────────────────┼──────────────────┼────────────────────┤\n│  Alativo (¿A/Para?) │  sellele majale  │  nendele majadele  │\n│  Adesivo (¿Sobre?)  │  sellel laual    │  nendel laudadel   │\n│  Ablativo (¿De enc?)│  sellelt laualt  │  nendelt laudadelt │\n├─────────────────────┼──────────────────┼────────────────────┤\n│  Comitativo (¿Con?) │  sellega         │  nendega           │\n│  Abesivo (¿Sin?)    │  selleta         │  nendeta           │\n└─────────────────────┴──────────────────┴────────────────────┘\n```\n\n### Tres Formas que Escucharás Todo el Día en Estonia\n1. **seda** (Partitivo singular):\n   - Se usa como objeto de acciones en curso o negativas: *Ma tahan **seda**.* (Quiero esto); *Ma ei tea **seda**.* (No sé eso).\n2. **sellest** (Elativo singular = de esto / sobre esto):\n   - Se usa para indicar el tema del que se habla: *Me räägime **sellest** hiljem.* (Hablaremos de esto más tarde).\n3. **sellega** (Comitativo singular = con esto / de acuerdo):\n   - Expresa acuerdo o instrumento: *Ma olen **sellega** nõus!* (¡Estoy de acuerdo con eso!).",
     "ejemplos": [
       {
-        "estonio": "näitav asesõna",
-        "traduccion": "pronombre demostrativo",
-        "nota_fonetica": "[näitav asesõna]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ma elan praegu selles vanas majas.",
+        "traduccion": "Vivo actualmente en esta casa vieja.",
+        "nota_fonetica": "[ma e-lan prae-gu sel-les va-nas ma-yas]",
+        "contexto": "Señalando el edificio donde resides",
+        "porque_cambia": "Concordancia triple en Inesivo singular: selles + vanas + majas (-s)."
       },
       {
-        "estonio": "see",
-        "traduccion": "este / esto",
-        "nota_fonetica": "[see]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas sa saad mulle seda raamatut laenata?",
+        "traduccion": "¿Puedes prestarme este libro?",
+        "nota_fonetica": "[kas sa saad mul-le se-da raa-ma-tut lae-na-ta]",
+        "contexto": "Pidiendo un libro prestado en la biblioteca",
+        "porque_cambia": "Objeto directo en Partitivo singular: 'seda' + 'raamatut'."
       },
       {
-        "estonio": "need",
-        "traduccion": "estos",
-        "nota_fonetica": "[need]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Me rääkisime eile pikalt sellest uuest projektist.",
+        "traduccion": "Ayer hablamos largo y tendido sobre este nuevo proyecto.",
+        "nota_fonetica": "[me raea-ki-si-me ey-le pi-kalt sel-lest uuest pro-yek-tist]",
+        "contexto": "Reunión de trabajo",
+        "porque_cambia": "Verbo rääkima rige Elativo de tema (-st): sellest + uuest + projektist."
       },
       {
-        "estonio": "too",
-        "traduccion": "aquel / aquello",
-        "nota_fonetica": "[too]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Jah, ma olen täiesti sellega nõus!",
+        "traduccion": "¡Sí, estoy completamente de acuerdo con eso!",
+        "nota_fonetica": "[yah ma o-len taeies-ti sel-le-ga neous]",
+        "contexto": "Aprobando una propuesta o idea",
+        "porque_cambia": "Construcción 'nõus olema' con comitativo: 'sellega nõus'."
       },
       {
-        "estonio": "kohustuslik",
-        "traduccion": "obligatorio",
-        "nota_fonetica": "[kohustuslik]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Need inimesed tulid siia teisest linnast.",
+        "traduccion": "Estas personas vinieron aquí desde otra ciudad.",
+        "nota_fonetica": "[need i-ni-me-sed tu-lid sii-a tei-sest lin-nast]",
+        "contexto": "Explicando la procedencia de un grupo de visitantes",
+        "porque_cambia": "Nominativo plural: 'need' + 'inimesed'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Pronombres demostrativos: see, too, need",
-        "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
-        ],
+        "titulo": "Resumen Práctico de Casos del Pronombre 'SEE'",
+        "encabezados": ["Pregunta en Estonio", "Forma de 'SEE'", "Ejemplo con Sustantivo", "Traducción al Español"],
         "filas": [
-          [
-            "näitav asesõna",
-            "näitav asesõna",
-            "pronombre demostrativo"
-          ],
-          [
-            "see",
-            "see",
-            "este / esto"
-          ],
-          [
-            "need",
-            "need",
-            "estos"
-          ],
-          [
-            "too",
-            "too",
-            "aquel / aquello"
-          ],
-          [
-            "kohustuslik",
-            "kohustuslik",
-            "obligatorio"
-          ]
+          ["Mis? (¿Qué? Nom.)", "see", "see auto", "este auto"],
+          ["Mille? (¿De qué? Gen.)", "selle", "selle auto hind", "el precio de este auto"],
+          ["Mida? (¿Qué? Part.)", "seda", "Ostan seda autot", "Compro este auto (en proceso)"],
+          ["Kus? (¿Dónde? Ines.)", "selles", "selles autos", "en este auto"],
+          ["Kust? (¿De dónde? Elat.)", "sellest", "sellest autost", "de este auto"],
+          ["Millega? (¿Con qué? Com.)", "sellega", "Sõidan selle autoga", "Viajo con este auto"],
+          ["Kellele? (¿Para qué? Alat.)", "sellele", "sellele mehele", "para este hombre"]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "näitav asesõna",
-      "traduccion": "pronombre demostrativo",
-      "pronunciacion_ipa": "[näitav asesõna]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "näitav asesõna",
-        "genitivo": "näitava asesõna",
-        "partitivo": "näitavat asesõna"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
       "palabra": "see",
-      "traduccion": "este / esto",
-      "pronunciacion_ipa": "[see]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "see",
-        "genitivo": "selle",
-        "partitivo": "seda"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "este / esta / esto / ese / aquel",
+      "ejemplo": "See on minu uus telefon.",
+      "audio": "see"
     },
     {
       "palabra": "need",
-      "traduccion": "estos",
-      "pronunciacion_ipa": "[need]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "need",
-        "genitivo": "nende",
-        "partitivo": "neid"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "estos / estas / esos / aquellas",
+      "ejemplo": "Need kingad on väga mugavad.",
+      "audio": "need"
     },
     {
-      "palabra": "too",
-      "traduccion": "aquel / aquello",
-      "pronunciacion_ipa": "[too]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "too",
-        "genitivo": "tolle",
-        "partitivo": "toda"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "seda",
+      "traduccion": "a esto / esto (partitivo de see)",
+      "ejemplo": "Ma ei taha seda kuulda.",
+      "audio": "seda"
     },
     {
-      "palabra": "kohustuslik",
-      "traduccion": "obligatorio",
-      "pronunciacion_ipa": "[kohustuslik]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kohustuslik",
-        "genitivo": "kohustusliku",
-        "partitivo": "kohustuslikku"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "sellepärast",
+      "traduccion": "por eso / por esa razón",
+      "ejemplo": "Sellepärast ma tulingi siia.",
+      "audio": "sellepärast"
+    },
+    {
+      "palabra": "nõus olema",
+      "traduccion": "estar de acuerdo (+ sellega)",
+      "ejemplo": "Kas sa oled minuga nõus?",
+      "audio": "nõus olema"
+    },
+    {
+      "palabra": "laenama",
+      "traduccion": "prestar / pedir prestado",
+      "ejemplo": "Kas sa laenad mulle pastakat?",
+      "audio": "laenama"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Uue korteri ülevaatus (Revisando el apartamento nuevo)",
+      "contexto": "Margus y Kadri inspeccionan una vivienda antes de firmar el contrato.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Margus",
+          "texto": "Vaata, Kadri! Selles elutoas (selles) on väga palju valgust.",
+          "traduccion": "¡Mira, Kadri! En esta sala de estar hay muchísima luz.",
+          "audio": "Vaata, Kadri! Selles elutoas on väga palju valgust."
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Kadri",
+          "texto": "Jah, aga mis sa arvad sellest köögist (sellest)? Kas see ei ole liiga väike?",
+          "traduccion": "Sí, ¿pero qué opinas de esta cocina? ¿No es demasiado pequeña?",
+          "audio": "Jah, aga mis sa arvad sellest köögist? Kas see ei ole liiga väike?"
+        },
+        {
+          "hablante": "Margus",
+          "texto": "Köök on veidi kitsas, aga sellel korteril (sellel) on suurepärane rõdu.",
+          "traduccion": "La cocina es un poco estrecha, pero este apartamento tiene un balcón magnífico.",
+          "audio": "Köök on veidi kitsas, aga sellel korteril on suurepärane rõdu."
+        },
+        {
+          "hablante": "Kadri",
+          "texto": "Sul on õigus. Ja need aknad (need) avanevad vaiksesse sisehoovi.",
+          "traduccion": "Tienes razón. Y estas ventanas dan a un patio interior tranquilo.",
+          "audio": "Sul on õigus. Ja need aknad avanevad vaiksesse sisehoovi."
+        },
+        {
+          "hablante": "Margus",
+          "texto": "Ma olen selle korteriga (sellega) väga rahul. Võtame selle ära!",
+          "traduccion": "Estoy muy satisfecho con este apartamento. ¡Vamos a quedárnoslo!",
+          "audio": "Ma olen selle korteriga väga rahul. Võtame selle ära!"
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Puntero Declinado de SEE y NEED",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Dibuja dos listas: 'SEE (Ainsus / Singular)' y 'NEED (Mitmus / Plural)' y completa a mano cada sección.",
+    "secciones": [
+      {
+        "seccion": "1. Tabla de Declinación de 'SEE'",
+        "tipo": "analisis",
+        "instruccion": "Completa la declinación de 'see' en los casos solicitados en tu cuaderno.",
+        "items": [
+          "a) Nominativo: see -> Genitivo: _______ -> Partitivo: _______",
+          "b) Inesivo (en esto): _______ -> Elativo (de esto): _______ -> Ilativo (a esto): _______",
+          "c) Adesivo (sobre esto / tener esto): _______ -> Alativo (a esto): _______",
+          "d) Comitativo (con esto): _______ -> Abesivo (sin esto): _______"
+        ]
+      },
+      {
+        "seccion": "2. Concordancia Demostrativo + Sustantivo",
+        "tipo": "transformacion",
+        "instruccion": "Declina la pareja 'see mees' (este hombre) o 'need majad' (estas casas) en tu cuaderno según el caso indicado.",
+        "items": [
+          "1. (see mees / Inesivo: ¿en este hombre?) -> ____________________________________________",
+          "2. (see mees / Comitativo: ¿con este hombre?) -> ________________________________________",
+          "3. (need majad / Elativo plural: ¿de estas casas?) -> ___________________________________",
+          "4. (need majad / Comitativo plural: ¿con estas casas?) -> _______________________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa con Demostrativos",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando con exactitud los casos de 'see' y 'need'.",
+        "items": [
+          "1. No quiero hablar sobre este tema hoy.",
+          "2. En este restaurante la comida es muy sabrosa.",
+          "3. ¿Estás de acuerdo con esta propuesta?",
+          "4. Estas personas trabajan en nuestra empresa."
+        ]
+      },
+      {
+        "seccion": "4. Señalando mi Entorno Cercano",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones sobre cosas que tienes cerca de ti en este momento usando see, seda, selles y sellega.",
+        "items": [
+          "Línea 1 (see): See arvuti / märkmik on ...",
+          "Línea 2 (seda): Ma kasutan praegu seda ...",
+          "Línea 3 (selles): Selles toas / kohas on ...",
+          "Línea 4 (sellega): Ma olen sellega ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "see (este) -> selle (Gen) -> seda (Part) -> selles (Ines) -> sellest (Elat) -> sellele (Alat) -> sellega (Com). Plural: need (estos) -> nende (Gen pl) -> neid (Part pl) -> nendes (Ines pl) -> nendega (Com pl).",
+      "errores_comunes": "Decir 'ma räägin sellest teema' olvidando declinar el sustantivo. ¡Recuerda que ambos concuerdan!: 'sellest teemast'.",
+      "consejo_estudio": "Memoriza la frase todoterreno estonia: 'Ma olen sellega nõus' (Estoy de acuerdo con eso). La usarás en reuniones, debates y compras."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Lo Mío es Mío (L051)",
+    "descripcion": "Has aprendido a señalar cosas con 'see' y 'need'.",
+    "puente": "En la lección L051 exploraremos la posesión enfática con la palabra mágica 'oma' (minu oma, sinu oma) y el pronombre reflexivo de posesión ('ma armastan oma peret')."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el pronombre demostrativo correcto para completar la frase: \"Trabajo en esta oficina\". (oficina: *kontoris* - Inesivo).",
-      "pregunta": "Frase: `Ma töötan ________ kontoris.` Opciones: `see`, `selle`, `selles`.",
+      "pregunta": "¿Cuál es la forma correcta en caso Inesivo (¿dónde?) del pronombre 'see' para decir 'en este edificio'?",
+      "opciones": ["selles", "sees", "sellest", "sellele"],
+      "respuesta_correcta": 0,
+      "explicacion": "El pronombre 'see' en caso Inesivo es 'selles': 'selles hoones' (en este edificio)."
+    },
+    {
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Completa con la forma correcta en Partitivo: 'Ma ei taha _____ (see) vana autot osta'.",
+      "opciones": ["seda", "selle", "selles", "need"],
+      "respuesta_correcta": "seda",
+      "explicacion": "El Partitivo singular de 'see' es 'seda': 'seda vana autot'."
+    },
+    {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se dice correctamente en estonio 'Estoy de acuerdo con esto'?",
       "opciones": [
-        "see",
-        "selle",
-        "selles."
+        "Ma olen sellega nõus.",
+        "Ma olen sellest nõus.",
+        "Ma olen seda nõus.",
+        "Ma olen see nõus."
       ],
-      "respuesta_correcta": "selles",
-      "feedback": "Opción `selles` es correcta. Feedback: *\"¡Perfecto! 'selles' es el inesivo singular de see y concuerda con kontoris\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "La expresión fija es 'nõus olema' con el caso Comitativo: 'sellega nõus' (de acuerdo con esto)."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el demostrativo en caso Genitivo plural (*nende*) para completar: \"Los datos de estos ordenadores\". (ordenadores: *arvutite* - Gen. pl.).",
-      "pregunta": "Frase: `Uute ____________ (need) arvutite paroolid.`",
-      "respuesta_correcta": "nende",
-      "feedback": "Entrada esperada: `nende`. Feedback: *\"¡Correcto! El genitivo plural de need es nende (de estos)\"*."
-    },
-    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el pronombre demostrativo en estonio con su equivalente declinado en español.",
-      "pregunta": "- `sellest` -> `de este (Elativo)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado con éxito la matriz de demostrativos declinados\"*.-"
+      "pregunta": "¿Es correcto decir que el plural nominativo de 'see' es 'need'?",
+      "opciones": ["Verdadero", "Falso"],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. 'Need' es la forma plural directa de 'see' (need raamatud = estos libros)."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "näitav asesõna [[näitav asesõna]]",
-      "see [[see]]",
-      "need [[need]]",
-      "too [[too]]",
-      "kohustuslik [[kohustuslik]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

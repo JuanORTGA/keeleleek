@@ -1,213 +1,309 @@
 {
   "id_leccion": "L091",
-  "nivel": "C1",
-  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
-  "titulo": "Vocabulario técnico: redes y ciberseguridad",
+  "nivel": "B1",
+  "modulo": "B1: Rumbo a la Certificación Oficial HARNO",
+  "titulo": "Estonia por Dentro: Cultura, Historia y Mentalidad",
   "objetivos": [
-    "Dominar el vocabulario técnico de redes, cortafuegos (*tulemüür*), cifrado, vulnerabilidades y ciberseguridad en estonio."
+    "Comprender los valores culturales centrales de la sociedad estonia: el amor a la naturaleza, la sobriedad verbal y la devoción por la educación.",
+    "Conocer el fenómeno histórico y espiritual del Festival de la Canción (Laulupidu) y la 'Revolución Cantada' (Laulev revolutsioon).",
+    "Dominar la cultura de la sauna (saunakultuur) y su etiqueta tradicional (vihtlemine, leil, suitsusaun).",
+    "Comprender la mentalidad de e-Estonia: el Estado digital, la firma electrónica (digiallkiri) y el concepto de e-Residency.",
+    "Aprender a interpretar los códigos de comunicación nórdicos: la sinceridad, la puntualidad estricta y el valor positivo del silencio."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De la Sintaxis Gramatical (L087) al Alma Cultural Estonia",
+    "resumen": "En L087 cerramos el cofre sintáctico de B1 consolidando modos verbales, pasiva y conectores.",
+    "conexion": "Un idioma no es sólo un conjunto de reglas gramaticales; es el reflejo de la historia, la naturaleza y el carácter de su pueblo. En esta lección aprenderás los códigos culturales que ningún libro de gramática explica: por qué los estonios valoran tanto el espacio personal y el silencio, el significado profundo de la sauna, la emoción del Festival de Canto (Laulupidu) y cómo desenvolverte con naturalidad en la sociedad digital más avanzada del mundo."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEl entorno de red moderno exige un conocimiento riguroso de la seguridad. En Estonia, referente global en digitalización estatal y ciberdefensa corporativa, existe un léxico técnico de seguridad de la información sumamente consolidado, el cual es implementado en las normativas del sector público y privado (*küberturvalisus*).\n\nEn la arquitectura de sistemas, este vocabulario de ciberseguridad actúa como **las directivas de políticas de control de acceso y encriptación de datos (Access Control Policies & Encryption Layers)**: definen las defensas perimetrales y los algoritmos criptográficos que blindan el backend de nuestra aplicación.\n\nAnalizaremos la morfología y el régimen de casos de los cinco términos de seguridad más importantes:\n\n1. **võrk** (red): *võrk, võrgu, võrku* (declinación temática en `-u`, gradación consonántica por pérdida de *g*).\n   - *Me testime **võrku**.* (Probamos la red - Partitivo).\n2. **tulemüür** (firewall / cortafuegos): *tulemüür, tulemüüri, tulemüüri* (compuesto de *tuli* / fuego y *müür* / muro).\n   - *Seadistan **tulemüüri**.* (Configuro el firewall - Genitivo total).\n3. **krüpteerimine** (cifrado / encriptación): *krüpteerimine, krüpteerimise, krüpteerimist* (sufijo `-mine`).\n   - *Andmete **krüpteerimine** on oluline.* (El cifrado de datos es importante - Nominativo).\n4. **turvaauk** (vulnerabilidad / brecha): *turvaauk, turvaaugu, turvaauku* (compuesto de *turve/turva* y *auk* / agujero).\n   - *Leidsin uue **turvaaugu**.* (Encontré una vulnerabilidad nueva - Genitivo total).\n5. **pääsuõigus** (derechos / permiso de acceso): *pääsuõigus, pääsuõiguse, pääsuõigust* (compuesto de *pääs* / entrada y *õigus* / derecho).\n   - *Kasutajal on **pääsuõigus**.* (El usuario tiene permiso de acceso - Nominativo).\n\n```\n   Cardinals:   [ tulemüür ] (Nominativo)  ──►  [ tulemüüri ] (Genitivo)\n   Uso en TI:   \"Tulemüüri seadistus blokeerib vigu\" (La configuración del firewall bloquea errores)\n```\n\n#### Vocabulario nuevo\n- **tulemüür** (firewall / cortafuegos): *tulemüür, tulemüüri, tulemüüri* (pronunciación: [tu-le-myːr])\n- **krüpteerimine** (cifrado / encriptación): *krüpteerimine, krüpteerimise, krüpteerimist* (pronunciación: [kryp-teː-ri-mi-ne])\n- **turvaauk** (vulnerabilidad): *turvaauk, turvaaugu, turvaauku* (pronunciación: [tur-va-ɑuk])\n- **pääsuõigus** (permiso / derecho de acceso): *pääsuõigus, pääsuõiguse, pääsuõigust* (pronunciación: [pæː-su-eigus])\n- **küberturvalisus** (ciberseguridad): *küberturvalisus, küberturvalisuse, küberturvalisust* (pronunciación: [ky-per-tur-va-li-sus])\n\n#### Ejemplos\n1. **Uus tulemüür blokeerib kõik kahtlased päringud meie võrgus.** (El firewall nuevo bloquea todas las consultas sospechosas en nuestra red. *tulemüür* = Sujeto).\n2. **Andmete krüpteerimine on kohustuslik meie andmebaasi turvalisuse jaoks.** (El cifrado de datos es obligatorio para la seguridad de nuestra base de datos. *krüpteerimine* = Sujeto).\n3. **Turvaauditi käigus leiti süsteemist üks uus kriitiline turvaauk.** (Durante la auditoría de seguridad se encontró una nueva vulnerabilidad crítica en el sistema. *turvaauk* = Sujeto pasivo).\n4. **Kasutajale antakse pääsuõigus alles pärast kaheetapilist sisselogimist.** (Al usuario se le otorga el permiso de acceso solo después del inicio de sesión en dos pasos. *pääsuõigus* = Sujeto).\n5. **Küberturvalisus on meie Tallinna ja Tartu kontorite peamine teema.** (La ciberseguridad es el tema principal de nuestras oficinas de Tallin y Tartu.)\n6. **Me peame kiiresti krüpteerima kõik paroolid ja pääsuõigused.** (Tenemos que cifrar rápidamente todas las contraseñas y permisos de acceso.)\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas me oleme uue tulemüüri (firewall) võrgus juba käivitanud? (Laura, have we already launched the new firewall on the network?)\n* **Laura:** Jah, tulemüür töötab ja andmete krüpteerimine (cifrado) on samuti seadistatud. (Yes, the firewall is working and data encryption is also configured.)\n* **Martin:** Kas meie süsteemist leiti mõni uus turvaauk (vulnerabilidad) testi ajal? (Was any new vulnerability found in our system during the test?)\n* **Laura:** Ei, me kontrollisime kõiki pääsuõigusi (permiso de acceso) ja ühtegi turvaauku ei leitud. (No, we checked all access rights and no vulnerability was found.)\n\n---",
+    "texto": "### El Alma de Estonia: Naturaleza, Canto y Vanguardia Digital\n\nPara hablar estonio con naturalidad no basta con conjugar verbos; es esencial comprender la cosmovisión (**maailmapilt**) de su gente. Estonia es un puente único entre la reverencia ancestral por los bosques y la tecnología punta del siglo XXI:\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     LOS CUATRO PILARES DE LA IDENTIDAD ESTONIA           │\n├─────────────────┬────────────────────────────────┬───────────────────────┤\n│  Pilar          │  Concepto Clave                │  Impacto Lingüístico  │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  1. Laulupidu   │  El Festival de Canto          │  Orgullo nacional,    │\n│                 │  (cada 5 años en Tallinn)      │  himnos de identidad  │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  2. Saunakultuur│  Espacio sagrado de limpieza   │  leil (vapor), viht   │\n│                 │  física y espiritual           │  (ramas de abedul)    │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  3. Loodus      │  50% del país son bosques      │  mari (baya), seen    │\n│                 │  y turberas (rabad)            │  (seta), rabamatk     │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  4. e-Estonia   │  Digitalización del 99% de los │  digiallkiri, ID-kaart│\n│                 │  servicios públicos            │  e-riik (e-estado)    │\n└─────────────────┴────────────────────────────────┴───────────────────────┘\n```\n\n### 1. El Sagrado 'Laulupidu' y la Revolución Cantada\nEn 1869 se celebró en Tartu el primer festival general de canto. En 1988, cientos de miles de estonios se reunieron pacíficamente en el auditorio al aire libre (**Lauluväljak**) cantando juntos canciones patrióticas prohibidas para recuperar la independencia de la Unión Soviética. Este acontecimiento histórico se conoce mundialmente como la **Laulev revolutsioon (Revolución Cantada)**.\n- *Eestlased on laulurahvas.* (Los estonios son un pueblo cantor).\n\n### 2. La Cultura de la Sauna (Saunakultuur)\nLa sauna en Estonia no es un lujo ni un spa recreativo; es una tradición milenaria de purificación y diálogo sincero. La sauna de humo de Võromaa (**suitsusaun**) está reconocida como Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO.\n- **leil:** El golpe de vapor caliente al arrojar agua a las piedras ardientes: *Viska leili!* (¡Echa vapor!).\n- **viht / vihtlemine:** Ramo de ramas tiernas de abedul con el que se masajea la piel para estimular la circulación.\n\n### 3. La Mentalidad Nórdica de Comunicación\n- **El valor del silencio:** En el mundo hispanohablante, el silencio en una conversación a veces se interpreta como incomodidad o tensión. En Estonia, **el silencio es una muestra suprema de respeto, prudencia y escucha activa**.\n- **Palabra dada es ley:** Los estonios son reservados al principio, pero su lealtad y fiabilidad una vez establecida la confianza son absolutas.",
     "ejemplos": [
       {
-        "estonio": "tulemüür",
-        "traduccion": "firewall / cortafuegos",
-        "nota_fonetica": "[tulemüür]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Laulupidu on eesti rahva suurim püha ja vabaduse sümbol.",
+        "traduccion": "El Festival de Canto es la fiesta más grande y el símbolo de libertad del pueblo estonio.",
+        "nota_fonetica": "[lau-lu-pi-du on ees-ti rah-va suu-rim pue-ha ya va-ba-du-se suem-bol]",
+        "contexto": "Explicando el significado del evento nacional a un extranjero",
+        "porque_cambia": "Vocabulario de identidad: 'laulupidu', superlativo 'suurim'."
       },
       {
-        "estonio": "krüpteerimine",
-        "traduccion": "cifrado / encriptación",
-        "nota_fonetica": "[krüpteerimine]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Eesti suitsusaunakultuur on kantud UNESCO maailmapärandi nimekirja.",
+        "traduccion": "La cultura de la sauna de humo estonia está inscrita en la lista del patrimonio mundial de la UNESCO.",
+        "nota_fonetica": "[ees-ti suit-su-sau-na-kul-tuur on kan-tud u-nes-co maa-il-ma-pae-ran-di ni-me-kir-ya]",
+        "contexto": "Dato cultural de reconocimiento internacional",
+        "porque_cambia": "Palabra compuesta: 'suitsusaunakultuur' + pasiva 'on kantud'."
       },
       {
-        "estonio": "turvaauk",
-        "traduccion": "vulnerabilidad",
-        "nota_fonetica": "[turvaauk]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Eestis saab peaaegu kõiki riigiasju ajada internetis digiallkirjaga.",
+        "traduccion": "En Estonia se pueden gestionar casi todos los trámites públicos en internet con firma digital.",
+        "nota_fonetica": "[ees-tis saab pea-ae-gu keoy-ki rii-gi-as-yu a-ya-da in-ter-ne-tis di-gi-all-kir-ya-ga]",
+        "contexto": "Comentando las ventajas del modelo de gobierno electrónico",
+        "porque_cambia": "Término digital clave: 'digiallkirjaga' (caso comitativo)."
       },
       {
-        "estonio": "pääsuõigus",
-        "traduccion": "permiso / derecho de acceso",
-        "nota_fonetica": "[pääsuõigus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Eestlased väärtustavad vaikust, täpsust ja looduslähedast eluviisi.",
+        "traduccion": "Los estonios valoran el silencio, la puntualidad y un estilo de vida cercano a la naturaleza.",
+        "nota_fonetica": "[eest-la-sed vae-aer-tus-ta-vad vai-kust taep-sust ya loo-dus-lae-he-dast e-lu-vii-si]",
+        "contexto": "Retrato sociológico de las costumbres nórdicas",
+        "porque_cambia": "Sustantivos abstractos de cualidad en Partitivo: 'vaikust', 'täpsust'."
       },
       {
-        "estonio": "küberturvalisus",
-        "traduccion": "ciberseguridad",
-        "nota_fonetica": "[küberturvalisus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Nädalavahetusel armastavad pered minna rabamatkale ja korjata mustikaid.",
+        "traduccion": "Los fines de semana a las familias les encanta ir de excursión a las ciénagas y recoger arándanos.",
+        "nota_fonetica": "[nae-da-la-va-he-tu-sel ar-mas-ta-vad pe-red min-na ra-ba-mat-ka-le ya kor-ya-ta mus-ti-kaid]",
+        "contexto": "Costumbre de fin de semana en contacto con los parques naturales",
+        "porque_cambia": "Compuesta: 'rabamatkale' (excursión por la ciénaga/turbera)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Vocabulario técnico: redes y ciberseguridad",
+        "titulo": "Glosario Esencial de la Cultura y Tradición Estonia",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Término Estonio",
+          "Pronunciación",
+          "Significado Cultural",
+          "Contexto de Uso"
         ],
         "filas": [
           [
-            "tulemüür",
-            "tulemüür",
-            "firewall / cortafuegos"
+            "Laulupidu",
+            "[lau-lu-pi-du]",
+            "Festival General de la Canción",
+            "Tradición nacional cada 5 años"
           ],
           [
-            "krüpteerimine",
-            "krüpteerimine",
-            "cifrado / encriptación"
+            "Lauluväljak",
+            "[lau-lu-vael-yak]",
+            "Auditorio del Festival de Canto",
+            "Lugar histórico en Tallinn"
           ],
           [
-            "turvaauk",
-            "turvaauk",
-            "vulnerabilidad"
+            "leil",
+            "[leil]",
+            "Vapor de la sauna",
+            "Lanzar agua a las piedras de la sauna"
           ],
           [
-            "pääsuõigus",
-            "pääsuõigus",
-            "permiso / derecho de acceso"
+            "viht",
+            "[viht]",
+            "Ramo de ramas de abedul",
+            "Para frotarse en la sauna"
           ],
           [
-            "küberturvalisus",
-            "küberturvalisus",
-            "ciberseguridad"
+            "suitsusaun",
+            "[suit-su-saun]",
+            "Sauna de humo tradicional",
+            "Patrimonio cultural de Võrumaa"
+          ],
+          [
+            "digiallkiri",
+            "[di-gi-all-ki-ri]",
+            "Firma digital en formato asice/bdoc",
+            "Trámites legales y comerciales"
+          ],
+          [
+            "rabamatk",
+            "[ra-ba-matk]",
+            "Excursión por las turberas",
+            "Paseo por senderos de madera"
+          ],
+          [
+            "rukkileib",
+            "[ruk-ki-leib]",
+            "Pan negro de centeno tradicional",
+            "Base de la gastronomía nacional"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "tulemüür",
-      "traduccion": "firewall / cortafuegos",
-      "pronunciacion_ipa": "[tulemüür]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tulemüür",
-        "genitivo": "tulemüüri",
-        "partitivo": "tulemüüri"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "laulupidu",
+      "traduccion": "festival de canto",
+      "ejemplo": "Laulupidu toimub Tallinnas.",
+      "audio": "laulupidu"
     },
     {
-      "palabra": "krüpteerimine",
-      "traduccion": "cifrado / encriptación",
-      "pronunciacion_ipa": "[krüpteerimine]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "krüpteerimine",
-        "genitivo": "krüpteerimise",
-        "partitivo": "krüpteerimist"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "saun",
+      "traduccion": "sauna",
+      "ejemplo": "Laupäeviti käime saunas.",
+      "audio": "saun"
     },
     {
-      "palabra": "turvaauk",
-      "traduccion": "vulnerabilidad",
-      "pronunciacion_ipa": "[turvaauk]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "turvaauk",
-        "genitivo": "turvaaugu",
-        "partitivo": "turvaauku"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "leil",
+      "traduccion": "vapor de sauna",
+      "ejemplo": "Viska veel veidi leili!",
+      "audio": "leil"
     },
     {
-      "palabra": "pääsuõigus",
-      "traduccion": "permiso / derecho de acceso",
-      "pronunciacion_ipa": "[pääsuõigus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "pääsuõigus",
-        "genitivo": "pääsuõiguse",
-        "partitivo": "pääsuõigust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "digiallkiri",
+      "traduccion": "firma digital",
+      "ejemplo": "Allkirjastasin lepingu digiallkirjaga.",
+      "audio": "digiallkiri"
     },
     {
-      "palabra": "küberturvalisus",
-      "traduccion": "ciberseguridad",
-      "pronunciacion_ipa": "[küberturvalisus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "küberturvalisus",
-        "genitivo": "küberturvalisuse",
-        "partitivo": "küberturvalisust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "raba",
+      "traduccion": "ciénaga / turbera virgen",
+      "ejemplo": "Kõrvemaa raba on väga vaikne.",
+      "audio": "raba"
+    },
+    {
+      "palabra": "vaikus",
+      "traduccion": "silencio / calma",
+      "ejemplo": "Mulle meeldib metsa vaikus.",
+      "audio": "vaikus"
+    },
+    {
+      "palabra": "rukkileib",
+      "traduccion": "pan negro de centeno",
+      "ejemplo": "Värske rukkileib maitseb hästi.",
+      "audio": "rukkileib"
+    },
+    {
+      "palabra": "täpsus",
+      "traduccion": "puntualidad / precisión",
+      "ejemplo": "Eestis hinnatakse täpsust.",
+      "audio": "tapsus"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Una Invitación a la Sauna Tradicional",
+      "contexto": "Un compañero de trabajo estonio invita a su colega extranjero a su casa de campo de fin de semana.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Toomas",
+          "texto": "Carlos, tule laupäeval meile maale külla! Kütame sauna ja teeme head sööki.",
+          "traduccion": "Carlos, ¡ven el sábado a visitarnos a la casa de campo! Calentaremos la sauna y haremos buena comida."
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Carlos",
+          "texto": "Suur aitäh kutse eest! Ma pole kunagi varem päris Eesti saunas käinud. Kuidas see käib?",
+          "traduccion": "¡Muchas gracias por la invitación! Nunca antes he estado en una auténtica sauna estonia. ¿Cómo funciona?"
+        },
+        {
+          "personaje": "Toomas",
+          "texto": "Võtame rahulikult leili, teeme kasevihaga vihtlemist ja pärast hüppame tiiki jahtuma.",
+          "traduccion": "Tomamos vapor con calma, nos frotamos con el ramo de abedul y después saltamos al estanque a refrescarnos."
+        },
+        {
+          "personaje": "Carlos",
+          "texto": "Kõlab väga põnevalt ja värskendavalt! Ootan seda laupäeva suure huviga.",
+          "traduccion": "¡Suena fascinante y reconstituyente! Espero ese sábado con gran interés."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Cultura, Tradición y Mentalidad Estonia",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios para asimilar los conceptos culturales que enriquecen tu fluidez.",
+    "secciones": [
+      {
+        "seccion": "1. Definición de Conceptos Tradicionales",
+        "tipo": "analisis",
+        "instruccion": "Escribe en tu cuaderno una breve explicación de una línea para cada uno de los siguientes términos culturales estonios.",
+        "items": [
+          "1. 'Laulupidu' -> ___________________________________________________________",
+          "2. 'Suitsusaun' -> __________________________________________________________",
+          "3. 'Digiallkiri' -> ________________________________________________________",
+          "4. 'Rukkileib' -> ___________________________________________________________"
+        ]
+      },
+      {
+        "seccion": "2. Asociación Semántica y Etiqueta",
+        "tipo": "transformacion",
+        "instruccion": "Completa las oraciones sobre costumbres y etiqueta estonia con la palabra adecuada.",
+        "items": [
+          "1. Eestis peetakse tähtsaks (la puntualidad) _________________________________.",
+          "2. Saunas visatakse kuumadele kividele vett, et saada (vapor) ________________.",
+          "3. Lepinguid allkirjastatakse mugavalt (con firma digital) ____________________.",
+          "4. Nädalavahetusel armastavad pered minna (a la ciénaga) _____________________."
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Valores Culturales",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando el vocabulario de identidad y costumbres.",
+        "items": [
+          "1. En Estonia la naturaleza y los bosques son muy queridos y protegidos.",
+          "2. El silencio en una conversación es una señal de respeto y reflexión.",
+          "3. Mi familia compra siempre pan negro tradicional en la panadería.",
+          "4. El Festival de Canto reúne a decenas de miles de cantantes en Tallinn."
+        ]
+      },
+      {
+        "seccion": "4. Mi Experiencia con las Tradiciones Estonias",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones sobre qué aspectos de la cultura estonia te atraen más (sauna, naturaleza, e-Residency, comida tradicional).",
+        "items": [
+          "Línea 1 (aspecto favorito): Mulle avaldab Eesti kultuuris suurt muljet ...",
+          "Línea 2 (loodus / saun): Minu meelest on imeline, kuidas inimesed ...",
+          "Línea 3 (digiriik): Samal ajal on Eesti väga kaasaegne digiriik, kus ...",
+          "Línea 4 (tulevik): Tulevikus tahaksin kindlasti külastada ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Laulupidu = fiesta magna del canto nacional. Saunakultuur = tradición de vapor (leil) y abedul (viht). e-Estonia = firma digital (digiallkiri) e ID-kaart. Comunicación: puntualidad, franqueza y respeto al silencio.",
+      "errores_comunes": "Confundir la palabra 'leil' (vapor de piedras calientes de sauna) con 'aur' (vapor de agua común de tetera o caldera). En la sauna siempre se dice: 'Viska leili!'.",
+      "consejo_estudio": "Cuando hables con un estonio, no temas hacer una pausa antes de contestar: demostrarás que estás pensando tus palabras con seriedad, algo muy admirado en la cultura local."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: El Antídoto: Errores Típicos de los Hispanohablantes (L092)",
+    "descripcion": "Comprendes la mentalidad, las tradiciones y las normas sociales de Estonia.",
+    "puente": "En L092 abordaremos la vacuna lingüística definitiva: los errores más frecuentes que cometemos los hispanohablantes al aprender estonio (falsos amigos, interferencias de preposiciones, confusión de 'kui/kuna' y el uso indebido de 'se')."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el término correcto para \"firewall\" en Genitivo total: \"Configuramos el firewall\".",
-      "pregunta": "Frase: `Seadistame uue ________.` Opciones: `tulemüür`, `tulemüüri`, `tulemüürit`.",
+      "pregunta": "¿Qué nombre recibe el tradicional vapor aromático que se genera al arrojar agua a las piedras ardientes en la sauna estonia?",
       "opciones": [
-        "tulemüür",
-        "tulemüüri",
-        "tulemüürit."
+        "leil",
+        "aur",
+        "suits",
+        "vesi"
       ],
-      "respuesta_correcta": "tulemüüri",
-      "feedback": "Opción `tulemüüri` es correcta. Feedback: *\"¡Perfecto! El objeto directo total del verbo seadistama exige caso Genitivo ('tulemüüri')\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "'Leil' es la palabra estonia exclusiva y tradicional para el golpe de vapor generado en la sauna ('Viska leili!')."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el término \"cifrado\" en Genitivo (*krüpteerimise*) para completar: \"La clave de cifrado\".",
-      "pregunta": "Frase: `Andmete ____________ võti on salvestatud.`",
-      "respuesta_correcta": "krüpteerimise",
-      "feedback": "Entrada esperada: `krüpteerimise`. Feedback: *\"¡Correcto! El genitivo de krüpteerimine es krüpteerimise y actúa como modificador\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige el término para la firma digital oficial de documentos en Estonia: 'Allkirjastasin lepingu _____ (con firma digital)'.",
+      "opciones": [
+        "digiallkirjaga",
+        "pastakaga",
+        "pliiatsiga",
+        "paberil"
+      ],
+      "respuesta_correcta": "digiallkirjaga",
+      "explicacion": "'Digiallkirjaga' (digiallkiri en comitativo) es el medio legal universal para rubricar contratos y documentos en Estonia."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se interpreta culturalmente una pausa de silencio durante una conversación en Estonia?",
+      "opciones": [
+        "Como respeto, atención reflexiva y cortesía",
+        "Como una ofensa grave",
+        "Como enfado o desacuerdo",
+        "Como desinterés total"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "En la cultura nórdica y báltica el silencio es un signo de cortesía, ponderación y escucha atenta."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el término técnico en estonio con la directiva de seguridad que describe en la red.",
-      "pregunta": "- `tulemüür` -> `Filtro de tráfico y paquetes de red (Firewall)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las directivas y términos de ciberseguridad en estonio C1\"*.-"
+      "pregunta": "¿El festival de canto Laulupidu se celebra cada 5 años en el auditorio al aire libre Lauluväljak de Tallinn?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. Laulupidu es una tradición que se celebra cada cinco años reuniendo a coros de todo el país."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "tulemüür [[tulemüür]]",
-      "krüpteerimine [[krüpteerimine]]",
-      "turvaauk [[turvaauk]]",
-      "pääsuõigus [[pääsuõigus]]",
-      "küberturvalisus [[küberturvalisus]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

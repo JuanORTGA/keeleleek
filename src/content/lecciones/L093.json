@@ -1,214 +1,285 @@
 {
   "id_leccion": "L093",
-  "nivel": "C1",
-  "modulo": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
-  "titulo": "Práctica de redacción: especificación de requisitos (SRS)",
+  "nivel": "B1",
+  "modulo": "B1: Rumbo a la Certificación Oficial HARNO",
+  "titulo": "Estrategias Nórdicas: Técnicas de Memoria y Aprendizaje",
   "objetivos": [
-    "Redactar una Especificación de Requisitos de Software (*Software Requirements Specification - SRS*) formal en estonio.",
-    "Redactar con un estilo corporativo profesional empleando conectores, voz pasiva y cláusulas de relativo de forma fluida."
+    "Comprender los métodos nórdicos de aprendizaje eficaz de lenguas basados en la inmersión activa y la repetición espaciada.",
+    "Dominar la técnica de las 'Tríadas de Raíces': fijar el Nominativo, Genitivo y Partitivo de cada sustantivo en bloques rítmicos.",
+    "Aprender a aprovechar el ecosistema digital estonio para la inmersión diaria: ERR Uudised (noticias sencillas), Keeleklikk y podcasts locales.",
+    "Diseñar una rutina de estudio sostenible de 20 minutos diarios enfocada en los 4 pilares de HARNO (lectura, audición, escritura y habla).",
+    "Desarrollar la mentalidad de calma y confianza nórdica para afrontar el tribunal examinador sin ansiedad."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Del Antídoto de Errores (L092) a la Mente Inmune y el Hábito Nórdico",
+    "resumen": "En L092 desactivamos las principales interferencias y trampas del español al estonio.",
+    "conexion": "¿Cómo retener cientos de palabras y las formas del Trío de Oro sin agotarte mentalmente? Los sistemas pedagógicos estonios son reconocidos mundialmente en las pruebas PISA por su eficacia práctica. En esta lección aprenderás métodos comprobados de repetición espaciada, mapas mentales de raíces y hábitos de inmersión en casa para consolidar tu estonio de forma duradera."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nRedactar una Especificación de Requisitos de Software (SRS) en estonio exige un estilo formal, estructurado y predominantemente impersonal/pasivo. \n\nEn la ingeniería de software, este proceso de redacción equivale a **escribir archivos de configuración de infraestructura o definir esquemas de interfaces (Infrastructure as Code - IaC / Interface Declaration)**: definimos los contratos, límites, restricciones y directivas técnicas que debe respetar el código ejecutable de la aplicación.\n\nPara estructurar un documento de requisitos en estonio, dividimos el archivo en los siguientes cuatro módulos estándar:\n\n1. **Eesmärk** (Objetivo / Ámbito): Define la meta del software y qué problema resuelve.\n2. **Funktsionaalsed nõuded** (Requisitos funcionales): Acciones y flujos lógicos concretos que realiza el sistema (empleando voz pasiva: *andmed salvestatakse*, *kood testitakse*).\n3. **Mittefunktsionaalsed nõuded** (Requisitos no funcionales): Atributos de calidad de servicio, rendimiento, encriptación y ciberseguridad.\n4. **Piirangud** (Restricciones): Límites tecnológicos del hardware o de la red.\n\n```\n   [ EESMÄRK ] ──► [ FUNKTSIONAALSED NÕUDED ] ──► [ MITTEFUNKTSIONAALSED NÕUDED ] ──► [ PIIRANGUD ]\n   ¡Cada requisito debe estar redactado en un estilo formal e impersonal de nivel C1!\n```\n\n#### Vocabulario nuevo\n- **nõuded** (requisitos / requerimientos): *nõue* (Nom. pl: *nõuded*, Gen. pl: *nõuete*, Part. pl: *nõudeid*) (pronunciación: [nei-det])\n- **funktsionaalne** (funcional): *funktsionaalne, funktsionaalse, funktsionaalset* (pronunciación: [funk-tsi-o-nɑːl-ne])\n- **mittefunktsionaalne** (no funcional): *mittefunktsionaalne, mittefunktsionaalse, mittefunktsionaalset* (pronunciación: [mit-te-funk-tsi-o-nɑːl-ne])\n- **piirang** (restricción / límite): *piirang, piirangu, piirangut* (pronunciación: [piː-rank])\n- **eesmärk** (objetivo / meta): *eesmärk, eesmärgi, eesmärki* (pronunciación: [eːs-mærk])\n\n#### Ejemplos\n1. **Selle tarkvara peamine eesmärk on andmete kiire ja turvaline edastamine.** (El objetivo principal de este software es la transmisión rápida y segura de datos. *eesmärk* = Sujeto).\n2. **Funktsionaalsed nõuded kirjeldavad üksikasjalikult süsteemi käitumist.** (Los requisitos funcionales describen detalladamente el comportamiento del sistema. *nõuded* = Sujeto pl.).\n3. **Mittefunktsionaalsed nõuded määravad kindlaks andmebaasi turvalisuse taseme.** (Los requisitos no funcionales determinan el nivel de seguridad de la base de datos.)\n4. **Me peame täielikult järgima kõiki tarkvara arenduse piiranguid.** (Tenemos que seguir por completo todas las restricciones del desarrollo de software. *piiranguid* = Partitivo plural).\n5. **Uued tehnilised nõuded on juba salvestatud ühises projektifailis.** (Los requisitos técnicos nuevos ya están guardados en el archivo del proyecto común.)\n6. **Kuidas sa kavatsed neid nõudeid meie uuele kliendile esitleda?** (¿Cómo tienes pensado presentar estos requisitos a nuestro nuevo cliente? *nõudeid* = Partitivo plural).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas uue pilveprojekti funktsionaalsed nõuded (requisitos funcionales) on valmis? (Laura, are the functional requirements for the new cloud project ready?)\n* **Laura:** Jah, ma kirjutasin nõuded (requisitos) ja lisasin ka uue süsteemi peamise eesmärgi (objetivo). (Yes, I wrote the requirements and also added the main objective of the new system.)\n* **Martin:** Kas meil on ka mittefunktsionaalsed nõuded (requisitos no funcionales) kirjas? (Do we also have the non-functional requirements recorded?)\n* **Laura:** Jah, andmete krüpteerimine ja võrgu piirangud (restricciones) on seal dokumenteeritud. (Yes, data encryption and network limitations are documented there.)\n\n---",
+    "texto": "### Métodos Nórdicos: Aprender con Inteligencia y Serenidad\n\nEl sistema educativo estonio lidera de forma constante las clasificaciones mundiales de educación (PISA). Su secreto no radica en estudiar diez horas al día de memoria memorizando listas muertas, sino en la **consistencia diaria, la conexión lógica de conceptos y el contacto temprano con material auténtico**.\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     EL PROTOCOLO NÓRDICO DE LOS 20 MINUTOS              │\n├─────────────────┬────────────────────────────────┬───────────────────────┤\n│  Bloque         │  Actividad Diaria              │  Beneficio para HARNO │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  5 minutos      │  Tríadas del Trío de Oro       │  Declinación instantá-│\n│                 │  en voz alta (raamat-u-ut)     │  nea sin dudar        │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  5 minutos      │  Lectura de 1 noticia en ERR   │  Vocabulario formal y │\n│                 │  (lihtsad uudised / fácil)     │  estructuras reales   │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  5 minutos      │  Escritura en el cuaderno de   │  Fijación motriz y    │\n│                 │  3 oraciones complejas         │  ortografía de comas  │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  5 minutos      │  Grabación de voz de 1 minuto  │  Fluidez oral y des-  │\n│                 │  describiendo tu día           │  bloqueo del habla    │\n└─────────────────┴────────────────────────────────┴───────────────────────┘\n```\n\n### 1. La Técnica de las Tríadas Rítmicas\nNunca aprendas una palabra aislada en estonio. Aprende siempre la canción de tres notas del sustantivo con su significado:\n- *maja — maja — maja* (casa)\n- *laud — laua — lauda* (mesa)\n- *linn — linna — linna* (ciudad)\n- *tuba — toa — tuba* (habitación)\n- *vesi — vee — vett* (agua)\n\nAl repetir la tríada en voz alta con ritmo, tu cerebro almacena la raíz de alternancia de consonantes (**astmevaheldus**) como una melodía musical. En el examen, tu boca elegirá la forma correcta antes incluso de que recuerdes la regla gramatical teórica.\n\n### 2. Los Recursos Gratuitos Oficiales del Estado Estonio\n- **ERR Lihtsad Uudised (Noticias en estonio fácil):** El canal estatal de radio y televisión pública de Estonia ofrece noticias diarias leídas más despacio y con frases sencillas: ideal para el oído de nivel B1.\n- **Sõnaveeb (El diccionario oficial del Instituto de la Lengua Estonia - EKI):** En *sonaveeb.ee* tienes todas las formas de declinación, grabaciones nativas y ejemplos de oraciones auténticas.\n- **Raamatukogude keelekohvikud (Cafés de idiomas en bibliotecas):** En toda Estonia las bibliotecas públicas organizan encuentros semanales gratuitos para conversar con voluntarios nativos.",
     "ejemplos": [
       {
-        "estonio": "nõuded",
-        "traduccion": "requisitos / requerimientos",
-        "nota_fonetica": "[nõuded]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kuulan igal hommikul tööle sõites ERR-i lihtsaid uudiseid.",
+        "traduccion": "Escucho cada mañana de camino al trabajo las noticias fáciles de ERR.",
+        "nota_fonetica": "[kuu-lan i-gal hom-mi-kul teoeoe-le seoeit-ses e-er-er-i liht-said uu-di-seid]",
+        "contexto": "Hábito auditivo diario de inmersión en transporte público",
+        "porque_cambia": "Uso de fuentes nativas pedagógicas: 'lihtsaid uudiseid' (noticias fáciles)."
       },
       {
-        "estonio": "funktsionaalne",
-        "traduccion": "funcional",
-        "nota_fonetica": "[funktsionaalne]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Igapäevane kahekümne minuti pikkune harjutamine tagab kindla edu.",
+        "traduccion": "Una práctica diaria de veinte minutos de duración garantiza un éxito seguro.",
+        "nota_fonetica": "[i-ga-pae-va-ne ka-he-kuem-ne mi-nu-ti pik-ku-ne har-yu-ta-mi-ne ta-gab kind-la e-du]",
+        "contexto": "Filosofía pedagógica de constancia y regularidad",
+        "porque_cambia": "Proceso 'harjutamine' + sustantivo derivado 'pikkune' (Genitivo numeral)."
       },
       {
-        "estonio": "mittefunktsionaalne",
-        "traduccion": "no funcional",
-        "nota_fonetica": "[mittefunktsionaalne]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Sõnaveebi sõnastikust saab alati kontrollida sõna kolme põhivormi.",
+        "traduccion": "En el diccionario Sõnaveeb siempre se pueden verificar las tres formas base de una palabra.",
+        "nota_fonetica": "[seoe-na-vee-bi seoe-nas-ti-kust saab a-la-ti kont-rol-li-da seoe-na kol-me peo-hi-vor-mi]",
+        "contexto": "Recomendación de consulta lingüística de referencia",
+        "porque_cambia": "Término técnico 'kolme põhivormi' (tres formas base del Trío de Oro)."
       },
       {
-        "estonio": "piirang",
-        "traduccion": "restricción / límite",
-        "nota_fonetica": "[piirang]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Keelekohvikus saab rääkida eesti keelt rahulikus ja toetavas õhkkonnas.",
+        "traduccion": "En el café de idiomas se puede hablar estonio en un ambiente tranquilo y de apoyo.",
+        "nota_fonetica": "[kee-le-koh-vi-kus saab raea-ki-da ees-ti keelt ra-hu-li-kus ya toe-ta-vas eohk-kon-nas]",
+        "contexto": "Oportunidades de práctica comunitaria gratuita en Estonia",
+        "porque_cambia": "Participio en progreso concordado en Inesivo: 'toetavas õhkkonnas'."
       },
       {
-        "estonio": "eesmärk",
-        "traduccion": "objetivo / meta",
-        "nota_fonetica": "[eesmärk]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Rahulik hingamine ja enesekindlus aitavad eksamil ärevust maandada.",
+        "traduccion": "Una respiración tranquila y la confianza en uno mismo ayudan a calmar la ansiedad en el examen.",
+        "nota_fonetica": "[ra-hu-lik hin-ga-mi-ne ya e-ne-se-kind-lus ai-ta-vad ek-sa-mil ae-re-vust maan-da-da]",
+        "contexto": "Consejo psicológico de preparación ante la prueba oral de HARNO",
+        "porque_cambia": "Sustantivos de proceso y cualidad: 'hingamine' y 'enesekindlus'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Práctica de redacción: especificación de requisitos (SRS)",
+        "titulo": "Los 4 Pilares del Examen HARNO y Cómo Entrenarlos en Casa",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Habilidad Evaluada",
+          "Porcentaje del Examen",
+          "Estrategia Recomendada",
+          "Recurso Clave"
         ],
         "filas": [
           [
-            "nõuded",
-            "nõue",
-            "requisitos / requerimientos"
+            "Lugemine (Lectura)",
+            "25%",
+            "Leer 1 noticia diaria en ERR Uudised",
+            "err.ee / lihtsad uudised"
           ],
           [
-            "funktsionaalne",
-            "funktsionaalne",
-            "funcional"
+            "Kuulamine (Audición)",
+            "25%",
+            "Escuchar podcasts y radio estonia",
+            "Vikerraadio / Raadio 2"
           ],
           [
-            "mittefunktsionaalne",
-            "mittefunktsionaalne",
-            "no funcional"
+            "Kirjutamine (Escritura)",
+            "25%",
+            "Redactar 4 oraciones diarias en el cuaderno",
+            "Töövihiku harjutused"
           ],
           [
-            "piirang",
-            "piirang",
-            "restricción / límite"
-          ],
-          [
-            "eesmärk",
-            "eesmärk",
-            "objetivo / meta"
+            "Rääkimine (Habla)",
+            "25%",
+            "Grabarse 1 minuto en el móvil y keelekohvik",
+            "Notas de voz y bibliotecas"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "nõuded",
-      "traduccion": "requisitos / requerimientos",
-      "pronunciacion_ipa": "[nõuded]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "nõue",
-        "genitivo": "nõue",
-        "partitivo": "nõue"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "enesekindlus",
+      "traduccion": "seguridad en uno mismo / autoconfianza",
+      "ejemplo": "Enesekindlus aitab eksamil.",
+      "audio": "enesekindlus"
     },
     {
-      "palabra": "funktsionaalne",
-      "traduccion": "funcional",
-      "pronunciacion_ipa": "[funktsionaalne]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "funktsionaalne",
-        "genitivo": "funktsionaalse",
-        "partitivo": "funktsionaalset"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "keelekohvik",
+      "traduccion": "café de idiomas",
+      "ejemplo": "Käin kord nädalas keelekohvikus.",
+      "audio": "keelekohvik"
     },
     {
-      "palabra": "mittefunktsionaalne",
-      "traduccion": "no funcional",
-      "pronunciacion_ipa": "[mittefunktsionaalne]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "mittefunktsionaalne",
-        "genitivo": "mittefunktsionaalse",
-        "partitivo": "mittefunktsionaalset"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "põhivorm",
+      "traduccion": "forma base (del Trío de Oro)",
+      "ejemplo": "Õpi selgeks sõna kolm põhivormi.",
+      "audio": "pohivorm"
     },
     {
-      "palabra": "piirang",
-      "traduccion": "restricción / límite",
-      "pronunciacion_ipa": "[piirang]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "piirang",
-        "genitivo": "piirangu",
-        "partitivo": "piirangut"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "ärevus",
+      "traduccion": "ansiedad / nerviosismo",
+      "ejemplo": "Sügav hingamine vähendab ärevust.",
+      "audio": "arevus"
     },
     {
-      "palabra": "eesmärk",
-      "traduccion": "objetivo / meta",
-      "pronunciacion_ipa": "[eesmärk]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "eesmärk",
-        "genitivo": "eesmärgi",
-        "partitivo": "eesmärki"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "järjepidevus",
+      "traduccion": "constancia / perseverancia",
+      "ejemplo": "Järjepidevus viib sihile.",
+      "audio": "jarjepidevus"
+    },
+    {
+      "palabra": "õhkkond",
+      "traduccion": "ambiente / atmósfera",
+      "ejemplo": "Tundi valitses meeldiv õhkkond.",
+      "audio": "ohkkond"
+    },
+    {
+      "palabra": "harjumus",
+      "traduccion": "hábito / costumbre",
+      "ejemplo": "Igapäevane lugemine on hea harjumus.",
+      "audio": "harjumus"
+    },
+    {
+      "palabra": "edu",
+      "traduccion": "éxito",
+      "ejemplo": "Soovin teile eksamil suurt edu!",
+      "audio": "edu"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Compartiendo Estrategias de Estudio entre Candidatos",
+      "contexto": "Dos amigos que preparan el examen B1 de HARNO intercambian sus mejores hábitos de repaso.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Kadri",
+          "texto": "Carlos, eksamini on jäänud veel vaid kaks nädalat. Kuidas sa oma aega jaotad?",
+          "traduccion": "Carlos, para el examen quedan tan solo dos semanas. ¿Cómo estás distribuyendo tu tiempo?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Carlos",
+          "texto": "Võtsin kasutusele 'kahekümne minuti reegli': hommikul kuulan uudiseid ja õhtul kordan oma töövihikus sõnade kolme põhivormi.",
+          "traduccion": "Adopté la 'regla de los veinte minutos': por la mañana escucho noticias y por la noche repaso en mi cuaderno las tres formas base de las palabras."
+        },
+        {
+          "personaje": "Kadri",
+          "texto": "See on väga tark plaan. Eriti hea on see, et sa harjutad kirjutamist käsitsi, sest eksamil tuleb kirjutada pastakaga paberile.",
+          "traduccion": "Es un plan muy sabio. En especial es genial que practiques la escritura a mano, porque en el examen hay que escribir con bolígrafo sobre el papel."
+        },
+        {
+          "personaje": "Carlos",
+          "texto": "Just nimelt! Käeline mälu aitab mul reegleid ja komasid automaatselt meeles pidada.",
+          "traduccion": "¡Exactamente! La memoria motriz me ayuda a recordar las reglas y las comas de manera automática."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Hábitos Nórdicos y Estrategia de Estudio",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios para diseñar y fijar tu rutina de éxito de cara al examen estatal.",
+    "secciones": [
+      {
+        "seccion": "1. Diseño de Tríadas de Memoria Auditiva",
+        "tipo": "analisis",
+        "instruccion": "Escribe las 3 formas canónicas en ritmo de las siguientes 4 palabras y léelas tres veces en voz alta.",
+        "items": [
+          "1. 'linn' (ciudad) -> Tríada: linn — linna — linna",
+          "2. 'pilet' (billete) -> Tríada: pilet — pileti — piletit",
+          "3. 'töö' (trabajo) -> Tríada: töö — töö — tööd",
+          "4. 'kodu' (hogar) -> Tríada: kodu — kodu — kodu"
+        ]
+      },
+      {
+        "seccion": "2. Planificación de Mi Sesión de 20 Minutos",
+        "tipo": "transformacion",
+        "instruccion": "Completa tu compromiso diario anotando a qué hora del día harás cada una de las 4 actividades clave.",
+        "items": [
+          "1. Hommikul kell ____:____ kuulan ma 5 minutit ERR-i uudiseid.",
+          "2. Pärastlõunal kell ____:____ kordan ma sõnade kolme põhivormi.",
+          "3. Õhtul kell ____:____ kirjutan ma oma töövihikusse 3 lauset.",
+          "4. Enne magamaminekut kordan ma üle päeva uued sõnad."
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Principios de Éxito y Serenidad",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando el vocabulario de constancia y confianza aprendido.",
+        "items": [
+          "1. La constancia diaria y la confianza en uno mismo llevan a un gran éxito.",
+          "2. En el café de idiomas hablo estonio con personas nativas cada semana.",
+          "3. La respiración profunda ayuda a calmar los nervios antes de la prueba oral.",
+          "4. Escribir a mano en el cuaderno refuerza la memoria ortográfica de las palabras."
+        ]
+      },
+      {
+        "seccion": "4. Mi Declaración de Compromiso y Confianza",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno un párrafo de 4 oraciones comprometiéndote con tu preparación y expresando tu confianza en tus capacidades.",
+        "items": [
+          "Línea 1 (valmistumine): Ma valmistun B1-eksamiks rahulikult ja ...",
+          "Línea 2 (harjutamine): Iga päev harjutan ma eesti keelt vähemalt ...",
+          "Línea 3 (enesekindlus): Mul on piisavalt teadmisi ja enesekindlust, et ...",
+          "Línea 4 (siht): Minu siht on selge ja ma sooritan eksami ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Protocolo nórdico: 20 minutos diarios (5 min tríadas + 5 min lectura ERR + 5 min cuaderno manuscrito + 5 min notas de voz). El examen oficial escrito es a mano con bolígrafo: entrenar la escritura manuscrita es decisivo.",
+      "errores_comunes": "Atracones de 5 horas el fin de semana sin estudiar de lunes a viernes. La memoria lingüística finougria necesita dosis diarias breves para fijar las alternancias de consonantes.",
+      "consejo_estudio": "Instala en tu teléfono la aplicación o marcador de 'ERR Lihtsad Uudised': sustituir 10 minutos de redes sociales por una noticia estonia al día multiplicará tu comprensión auditiva."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Desembarco A1: Guía y Estructura del Examen Inicial (L094)",
+    "descripcion": "Tienes las mejores técnicas de memoria y hábitos de estudio consolidados.",
+    "puente": "En L094 iniciaremos la segunda mitad del Módulo 12: los simulacros reales de certificación HARNO, comenzando por el desglose de criterios y formato del examen oficial A1."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el término correcto para \"requisitos funcionales\" en Nominativo plural.",
-      "pregunta": "Frase: `____________ nõuded on valmis.` Opciones: `Funktsionaalne`, `Funktsionaalsed`, `Funktsionaalset`.",
+      "pregunta": "¿Por qué es tan recomendable aprender los sustantivos estonios en su 'Tríada de Oro' (Nominatiiv, Genitiiv, Osastav)?",
       "opciones": [
-        "Funktsionaalne",
-        "Funktsionaalsed",
-        "Funktsionaalset."
+        "Porque con esas tres formas se deduce automáticamente la raíz de todos los demás 11 casos",
+        "Porque son los únicos tres casos que existen en el idioma",
+        "Porque solo se usan esas tres formas en el examen",
+        "Porque tienen la misma pronunciación"
       ],
-      "respuesta_correcta": "Funktsionaalsed",
-      "feedback": "Opción `Funktsionaalsed` es correcta. Feedback: *\"¡Excelente! El adjetivo plural 'Funktsionaalsed' concuerda correctamente con 'nõuded'\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "El Trío de Oro contiene toda la información fonética y morfológica de alternancia de raíz para construir cualquier caso del sustantivo."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el término \"objetivo / meta\" en Nominativo (*eesmärk*) para completar la frase.",
-      "pregunta": "Frase: `Tarkvara peamine ____________ on andmete turvalisus.`",
-      "respuesta_correcta": "eesmärk",
-      "feedback": "Entrada esperada: `eesmärk`. Feedback: *\"¡Correcto! 'eesmärk' (objetivo) funciona como el sujeto de la oración\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la palabra que significa 'confianza en uno mismo': 'Rahulik olek ja _____ (autoconfianza) aitavad eksamil'.",
+      "opciones": [
+        "enesekindlus",
+        "ärevus",
+        "väsimus",
+        "kiirustamine"
+      ],
+      "respuesta_correcta": "enesekindlus",
+      "explicacion": "'Enesekindlus' (de ise + kindel + -us) significa 'seguridad en uno mismo / autoconfianza'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la recomendación del protocolo nórdico respecto a la frecuencia de estudio para el examen de HARNO?",
+      "opciones": [
+        "20 minutos diarios y constantes todos los días",
+        "Estudiar 8 horas seguidas solo el fin de semana",
+        "No estudiar nada hasta el día antes",
+        "Memorizar solo gramática sin audición"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "La constancia diaria de 20 minutos permite consolidar la memoria motriz y auditiva de forma infinitamente más eficaz."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Conecta el bloque de la especificación técnica con su objetivo de análisis en el diseño del software.",
-      "pregunta": "- `Eesmärk` -> `Definir el propósito global del desarrollo`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas la estructura y semántica de los documentos de requisitos en estonio C1\"*.-"
+      "pregunta": "¿En la prueba escrita oficial de HARNO se permite usar ordenador o teléfono móvil para redactar los textos?",
+      "opciones": [
+        "Falso",
+        "Verdadero"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Falso. El examen estatal escrito se realiza a mano sobre papel con bolígrafo, por lo que practicar la escritura manuscrita en el cuaderno es crucial."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "nõuded [[nõuded]]",
-      "funktsionaalne [[funktsionaalne]]",
-      "mittefunktsionaalne [[mittefunktsionaalne]]",
-      "piirang [[piirang]]",
-      "eesmärk [[eesmärk]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

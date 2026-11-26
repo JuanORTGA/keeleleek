@@ -1,211 +1,243 @@
 {
   "id_leccion": "L051",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Pronombres posesivos: minu, sinu, tema (declinados)",
+  "nivel": "A2",
+  "modulo": "A2: Describiendo el Mundo",
+  "titulo": "Lo Mío es Mío: Pronombres Posesivos en Cualquier Caso",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Pronombres posesivos: minu, sinu, tema (declinados)"
+    "Comprender la función del posesivo enfático 'oma' (minu oma = el mío, sinu oma = el tuyo, meie oma = el nuestro).",
+    "Dominar la regla reflexiva de posesión: cuando el poseedor es el sujeto de la frase, se utiliza obligatoriamente 'oma' (Peeter sõitis oma autoga).",
+    "Evitar la ambigüedad entre 'tema' (de otra persona) y 'oma' (de uno mismo).",
+    "Declinar 'oma' en concordancia a través de casos locativos y comitativos (oma toas, oma sõpradega)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (Módulos 3, 4 y L050)",
+    "resumen": "En los primeros módulos aprendimos que la posesión básica se expresa con el Genitivo (minu raamat = mi libro) y la construcción 'Mul on...' (yo tengo). En L050 aprendimos a señalar con precisión (see, need).",
+    "conexion": "Hoy resolveremos un gran dilema: ¿cómo dices 'el mío' o 'es mío' sin repetir el sustantivo? Y aún más fascinante: ¿cómo resuelven los estonios la ambigüedad de 'su' (¿su propio auto o el auto de otra persona?) con una sola palabra? Descubrirás el poder de la palabra 'OMA'."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEn el idioma estonio, no existen adjetivos posesivos específicos equivalentes a *\"mi\"*, *\"tu\"* o *\"su\"* en español. Para expresar pertenencia, utilizamos simplemente la forma del **Genitivo singular** de los pronombres personales.\n\nHaciendo una analogía con el desarrollo de software, la posesión en estonio funciona como un **acceso de ámbito o propiedad de objeto (Dot Notation / Property Access)**: definimos a quién pertenece un recurso del sistema colocando el poseedor (en Genitivo) justo antes de la propiedad:\n- *Jaan* (Nominativo) -> *Jaani kood* (El código de Jaan / `jaan.kood`)\n- *Mina* (Yo) -> *Minu kood* (Mi código / `myInstance.kood`)\n\nLos pronombres posesivos de Genitivo son:\n\n| Pronombre Personal | Posesivo (Genitivo) | Forma Abreviada (Coloquial) | Traducción |\n|---|---|---|---|\n| Mina (Yo) | **`minu`** | **`mu`** | mi / mío |\n| Sina (Tú) | **`sinu`** | **`su`** | tu / tuyo |\n| Tema (Él/Ella) | **`tema`** | **`ta`** | su / suyo (de él/ella) |\n| Meie (Nosotros) | **`meie`** | **`me`** | nuestro |\n| Teie (Vosotros) | **`teie`** | **`te`** | vuestro |\n| Nemad (Ellos/as) | **`nende`** | **`nende`** (Invariable) | su / suyo (de ellos/as) |\n\n**La Regla de No Concordancia de los Posesivos:**\nA diferencia de los adjetivos calificativos ordinarios, los pronombres posesivos **no cambian de caso** para concordar con el sustantivo al que acompañan. Permanecen invariables en su estado de Genitivo singular o plural. \n\nEsta característica simplifica la sintaxis, ya que no debes declinar el pronombre:\n- *minu maja* (mi casa) -> Inesivo: **minu** *majas* (en mi casa). *¡Nunca digas \"minus majas\"!*\n- *sinu seade* (tu dispositivo) -> Alativo: **sinu** *seadmele* (a tu dispositivo).\n\n#### Vocabulario nuevo\n- **omastav asesõna** (pronombre posesivo): *omastav asesõna, omastava asesõna, omastavat asesõna* (pronunciación: [o-mas-tav a-se-se-na])\n- **minu** (mi / de mí): *minu* (Genitivo de mina) (pronunciación: [mi-nu])\n- **sinu** (tu / de ti): *sinu* (Genitivo de sina) (pronunciación: [si-nu])\n- **tema** (su / de él/ella): *tema* (Genitivo de tema) (pronunciación: [te-ma])\n- **nende** (su / de ellos/as): *nende* (Genitivo de nemad) (pronunciación: [nen-de])\n\n#### Ejemplos\n1. **See on minu uus sülearvuti, mitte sinu oma.** (Este es mi ordenador portátil nuevo, no el tuyo. *minu* = mi, *sinu oma* = el tuyo).\n2. **Kus on tema telefoni laadija?** (¿Dónde está su cargador de teléfono?)\n3. **Me töötame meie kontoris uute projektidega.** (Trabajamos en nuestra oficina con proyectos nuevos. *meie* permanece en Genitivo).\n4. **Ta elab nende suures majas Tallinnas.** (Él/Ella vive en su casa grande [de ellos] en Tallin. *nende* permanece invariable).\n5. **Pane see paber minu lauale.** (Pon este papel sobre mi mesa. *minu* no concuerda con *lauale*).\n6. **Kas sa testid minu uut koodi?** (¿Estás probando mi código nuevo? *minu* no cambia ante el partitivo *koodi*).\n\n#### Diálogo contextualizado\n* **Jaan:** Kas see on sinu (mu) sülearvuti laadija? (¿Es este el cargador de tu portátil?)\n* **Mari:** Ei, see on tema (ta) laadija. Minu laadija on minu seljakotis. (No, es el cargador de él/ella. Mi cargador está en mi mochila.)\n* **Jaan:** Kas ma võin tema laadijat kasutada? (¿Puedo usar su cargador?)\n* **Mari:** Jah, ta ei kasuta seda praegu. See on laual. (Sí, él/ella no lo está usando ahora. Está en la mesa.)\n\n---",
+    "texto": "### La Doble Personalidad de 'OMA': Posesión Pura y Reflexiva\n\nLa palabra **oma** es uno de los términos más importantes y versátiles de la lengua estonia. Cumple dos funciones maestras:\n\n#### 1. Pronombre Posesivo Sustantivo (El mío, el tuyo, el nuestro)\nCuando quieres responder '¿De quién es esto?' sin repetir el nombre, combinas el Genitivo de la persona con **`oma`**:\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         FÓRMULA DE POSESIÓN ENFÁTICA                        │\n├──────────────────────────┬──────────────────────────────────┤\n│  Singular                │  Plural (-d)                     │\n├──────────────────────────┼──────────────────────────────────┤\n│  • minu oma (el mío)     │  • minu omad (los míos)          │\n│  • sinu oma (el tuyo)    │  • sinu omad (los tuyos)         │\n│  • tema oma (el suyo)    │  • tema omad (los suyos)         │\n│  • meie oma (el nuestro) │  • meie omad (los nuestros)      │\n│  • teie oma (el vuestro) │  • teie omad (los vuestros)      │\n│  • nende oma (el de ellos│  • nende omad (los de ellos)     │\n└──────────────────────────┴──────────────────────────────────┘\n```\n*Ejemplo:* \n- *Kelle kohvitass see on? — See on **minu oma**.* (¿De quién es esta taza de café? — Es la mía).\n- *Need prillid on **sinu omad**.* (Estas gafas son las tuyas).\n\n#### 2. El Posesivo Reflexivo (Propio / De uno mismo)\nEn español decimos *'Juan fue con su auto'*, pero no sabemos si fue con su propio coche o con el de su amigo. En estonio no hay ambigüedad posible:\n\n- **Si la cosa pertenece al SUJETO de la frase -> se usa OMA:**\n  *Peeter sõitis **oma** autoga.* (Peeter viajó con su propio auto).\n  *Ma armastan **oma** tööd.* (Amo mi propio trabajo).\n  *Me kutsume **oma** sõbrad külla.* (Invitamos a nuestros propios amigos de visita).\n\n- **Si la cosa pertenece a OTRA persona distinta al sujeto -> se usa TEMA / NENDE:**\n  *Peeter sõitis **tema** autoga.* (Peeter viajó con el auto de él / de otra persona).\n\n### Declinación de 'OMA'\nAl acompañar a un sustantivo declinado en un caso locativo o comitativo, **`oma` se adapta armónicamente**:\n- *Ma puhkan **oma toas**.* (Descanso en mi propia habitación — Inesivo).\n- *Ta räägib **oma uuest tööst**.* (Él habla de su nuevo trabajo — Elativo).\n- *Me jalutame **oma koeraga**.* (Caminamos con nuestro perro — Comitativo).",
     "ejemplos": [
       {
-        "estonio": "omastav asesõna",
-        "traduccion": "pronombre posesivo",
-        "nota_fonetica": "[omastav asesõna]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas see punane vihmavari on sinu oma?",
+        "traduccion": "¿Este paraguas rojo es el tuyo?",
+        "nota_fonetica": "[kas see pu-na-ne vih-ma-va-ri on si-nu o-ma]",
+        "contexto": "Preguntando por un objeto olvidado en la oficina",
+        "porque_cambia": "Posesivo enfático de segunda persona: 'sinu oma'."
       },
       {
-        "estonio": "minu",
-        "traduccion": "mi / de mí",
-        "nota_fonetica": "[minu]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Peeter unustas oma võtmed laua peale.",
+        "traduccion": "Peeter olvidó sus propias llaves sobre la mesa.",
+        "nota_fonetica": "[pee-ter u-nus-tas o-ma veoyt-med laua pea-le]",
+        "contexto": "Buscando llaves perdidas",
+        "porque_cambia": "Uso reflexivo obligatorio de 'oma' porque las llaves son del sujeto (Peeter)."
       },
       {
-        "estonio": "sinu",
-        "traduccion": "tu / de ti",
-        "nota_fonetica": "[sinu]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Jaan võttis tema arvuti, sest oma arvuti oli katki.",
+        "traduccion": "Jaan tomó la computadora de él (de otro), porque su propia computadora estaba rota.",
+        "nota_fonetica": "[yaan veoyt-tis te-ma ar-vu-ti sest o-ma ar-vu-ti o-li kat-ki]",
+        "contexto": "Explicando un préstamo de urgencia",
+        "porque_cambia": "Contraste nítido: 'tema arvuti' (de otro) vs 'oma arvuti' (la propia de Jaan)."
       },
       {
-        "estonio": "tema",
-        "traduccion": "su / de él/ella",
-        "nota_fonetica": "[tema]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Igaüks peab oma vigadest õppima.",
+        "traduccion": "Cada uno debe aprender de sus propios errores.",
+        "nota_fonetica": "[i-ga-ueks pe-ab o-ma vi-ga-dest oep-pi-ma]",
+        "contexto": "Consejo de vida y aprendizaje",
+        "porque_cambia": "Reflexivo 'oma' concordando con Elativo plural 'vigadest'."
       },
       {
-        "estonio": "nende",
-        "traduccion": "su / de ellos/as",
-        "nota_fonetica": "[nende]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "See maja ei ole üüritud, see on täiesti meie oma.",
+        "traduccion": "Esta casa no es alquilada, es completamente nuestra.",
+        "nota_fonetica": "[see ma-ya ey o-le uue-ri-tud see on taeies-ti mei-e o-ma]",
+        "contexto": "Mostrando tu vivienda en propiedad",
+        "porque_cambia": "Posesivo de primera persona plural: 'meie oma'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Pronombres posesivos: minu, sinu, tema (declinados)",
-        "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
-        ],
+        "titulo": "Tabla de Pronombres Posesivos: Singular y Plural",
+        "encabezados": ["Persona", "Forma Normal (con sustantivo)", "Forma Enfática Singular (El mío/tuyo...)", "Forma Enfática Plural (Los míos/tuyos...)"],
         "filas": [
-          [
-            "omastav asesõna",
-            "omastav asesõna",
-            "pronombre posesivo"
-          ],
-          [
-            "minu",
-            "minu",
-            "mi / de mí"
-          ],
-          [
-            "sinu",
-            "sinu",
-            "tu / de ti"
-          ],
-          [
-            "tema",
-            "tema",
-            "su / de él/ella"
-          ],
-          [
-            "nende",
-            "nende",
-            "su / de ellos/as"
-          ]
+          ["Mina (Yo)", "minu raamat (mi libro)", "minu oma (el mío)", "minu omad (los míos)"],
+          ["Sina (Tú)", "sinu raamat (tu libro)", "sinu oma (el tuyo)", "sinu omad (los tuyos)"],
+          ["Tema (Él/Ella)", "tema raamat (su libro)", "tema oma (el suyo)", "tema omad (los suyos)"],
+          ["Meie (Nosotros)", "meie raamat (nuestro libro)", "meie oma (el nuestro)", "meie omad (los nuestros)"],
+          ["Teie (Vosotros)", "teie raamat (vuestro libro)", "teie oma (el vuestro)", "teie omad (los vuestros)"],
+          ["Nemad (Ellos)", "nende raamat (su libro)", "nende oma (el de ellos)", "nende omad (los de ellos)"],
+          ["Reflexivo (Propio)", "oma raamat (su propio libro)", "oma oma", "oma omad"]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "omastav asesõna",
-      "traduccion": "pronombre posesivo",
-      "pronunciacion_ipa": "[omastav asesõna]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "omastav asesõna",
-        "genitivo": "omastava asesõna",
-        "partitivo": "omastavat asesõna"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "oma",
+      "traduccion": "propio / posesión (el mío, suyo)",
+      "ejemplo": "See on minu oma korter.",
+      "audio": "oma"
     },
     {
-      "palabra": "minu",
-      "traduccion": "mi / de mí",
-      "pronunciacion_ipa": "[minu]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "minu",
-        "genitivo": "minu",
-        "partitivo": "minu"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "omad",
+      "traduccion": "los míos / los tuyos (plural de oma)",
+      "ejemplo": "Need võtmed on minu omad.",
+      "audio": "omad"
     },
     {
-      "palabra": "sinu",
-      "traduccion": "tu / de ti",
-      "pronunciacion_ipa": "[sinu]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "sinu",
-        "genitivo": "sinu",
-        "partitivo": "sinu"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "unustama",
+      "traduccion": "olvidar",
+      "ejemplo": "Ära unusta oma dokumente!",
+      "audio": "unustama"
     },
     {
-      "palabra": "tema",
-      "traduccion": "su / de él/ella",
-      "pronunciacion_ipa": "[tema]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "tema",
-        "genitivo": "tema",
-        "partitivo": "tema"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "katki",
+      "traduccion": "roto / averiado",
+      "ejemplo": "Minu telefon on kahjuks katki.",
+      "audio": "katki"
     },
     {
-      "palabra": "nende",
-      "traduccion": "su / de ellos/as",
-      "pronunciacion_ipa": "[nende]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "nende",
-        "genitivo": "nende",
-        "partitivo": "nende"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "vihmavari",
+      "traduccion": "paraguas",
+      "ejemplo": "Võta vihmavari kaasa, väljas sajab.",
+      "audio": "vihmavari"
+    },
+    {
+      "palabra": "igaüks",
+      "traduccion": "cada uno / cada cual",
+      "ejemplo": "Igaüks koristab oma laua.",
+      "audio": "igaüks"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Kelle asjad need on? (¿De quién son estas cosas?)",
+      "contexto": "Madis y Laura ordenan la sala de reuniones después de una larga jornada.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Madis",
+          "texto": "Laura, kelle märkmik siin laual on? Kas see on sinu oma?",
+          "traduccion": "Laura, ¿de quién es esta libreta sobre la mesa? ¿Es la tuya? (sinu oma)",
+          "audio": "Laura, kelle märkmik siin laual on? Kas see on sinu oma?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Laura",
+          "texto": "Ei, minu oma on minu kotis. See sinine märkmik on ilmselt Kristjani oma.",
+          "traduccion": "No, la mía está en mi bolso (minu oma). Esa libreta azul es probablemente de Kristjan.",
+          "audio": "Ei, minu oma on minu kotis. See sinine märkmik on ilmselt Kristjani oma."
+        },
+        {
+          "hablante": "Madis",
+          "texto": "Ja kelle kõrvaklapid need on? Need ei ole kindlasti tema omad.",
+          "traduccion": "¿Y de quién son estos auriculares? Estos seguro que no son los de él. (tema omad)",
+          "audio": "Ja kelle kõrvaklapid need on? Need ei ole kindlasti tema omad."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Need on minu omad! Ma otsisin neid terve pärastlõuna taga.",
+          "traduccion": "¡Esos son los míos! (minu omad). Los estuve buscando toda la tarde.",
+          "audio": "Need on minu omad! Ma otsisin neid terve pärastlõuna taga."
+        },
+        {
+          "hablante": "Madis",
+          "texto": "Tore, et leidsime. Igaüks peab oma asjade eest ise hoolitsema!",
+          "traduccion": "Qué bien que los encontramos. ¡Cada uno debe cuidar de sus propias cosas! (oma asjade eest)",
+          "audio": "Tore, et leidsime. Igaüks peab oma asjade eest ise hoolitsema!"
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Espejo de la Posesión (OMA)",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Dibuja dos llaves: una con la etiqueta 'MINU OMA' (Mío) y otra con 'TEMA OMA' (Suyo), y completa a mano cada sección.",
+    "secciones": [
+      {
+        "seccion": "1. Fábrica de Posesivos Enfáticos",
+        "tipo": "analisis",
+        "instruccion": "Escribe en tu cuaderno la forma enfática singular y plural para cada persona gramatical.",
+        "items": [
+          "a) Ma (yo) -> Singular: minu _______ | Plural: minu _______",
+          "b) Sa (tú) -> Singular: sinu _______ | Plural: sinu _______",
+          "c) Me (nosotros) -> Singular: meie _______ | Plural: meie _______",
+          "d) Nad (ellos) -> Singular: nende _______ | Plural: nende _______",
+          "e) ¿Por qué en estonio se usa 'oma' en vez de 'tema' cuando el sujeto posee el objeto? Explícalo en una línea."
+        ]
+      },
+      {
+        "seccion": "2. Duelo Crítico: ¿OMA o TEMA?",
+        "tipo": "transformacion",
+        "instruccion": "Completa cada oración en tu cuaderno eligiendo entre 'oma' (de uno mismo) o 'tema' (de otra persona).",
+        "items": [
+          "1. Jüri sõidab tööle (oma / tema) ___________________ autoga. (Jüri conduce su propio auto).",
+          "2. Jüri sõidab tööle (oma / tema) ___________________ autoga. (Jüri conduce el auto de su amigo Mikk).",
+          "3. Ema pani lapsele (oma / tema) ___________________ salli kaela. (Mamá le puso su propia bufanda al niño).",
+          "4. Ma unustasin eile (oma / tema) ___________________ võtmed koju. (Olvidé mis propias llaves)."
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Posesión",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando con precisión 'oma', 'minu oma' y sus declinaciones.",
+        "items": [
+          "1. ¿Esta bicicleta es la tuya o es de tu hermano?",
+          "2. Yo hablo siempre con mis propios padres los domingos.",
+          "3. Esta no es nuestra oficina, es la de ellos.",
+          "4. Ella vendió su propia casa y se mudó a Tartu."
+        ]
+      },
+      {
+        "seccion": "4. Mi Declaración de Propiedad y Hábitos",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno un párrafo de 4 oraciones detallando tus pertenencias y rutinas reflexivas usando 'oma'.",
+        "items": [
+          "Línea 1 (Hogar): Ma elan oma ... (en mi propia casa / piso).",
+          "Línea 2 (Trabajo/Herramienta): Ma töötan oma ... (con mi propia computadora).",
+          "Línea 3 (Enfático): See ... on minu oma.",
+          "Línea 4 (Tiempo libre): Vabal ajal tegelen ma oma ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Posesivo enfático = Genitivo + oma (minu oma, sinu oma, meie oma). Plural = omad (minu omad). Regla reflexiva: si el objeto pertenece al sujeto de la frase, usa SIEMPRE 'oma' (Ma armastan oma peret; Peeter võttis oma mantli).",
+      "errores_comunes": "Decir 'Ma võtsin minu koti' en vez de 'Ma võtsin oma koti'. En estonio, cuando tú eres el sujeto, nunca dices 'minu' para referirte a tus propias cosas; dices 'oma'.",
+      "consejo_estudio": "Asocia 'oma' con 'propio' (de mi propiedad). Así recordarás naturalmente usarlo siempre que el sujeto hable de lo que le pertenece."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Preguntas a Fondo (L052)",
+    "descripcion": "Ya sabes cómo señalar (L050) y cómo reclamar lo que es tuyo (L051).",
+    "puente": "En la lección L052 aprenderás a interrogar con precisión absoluta declinando 'kes' (quién) y 'mis' (qué) en los 14 casos: ¿A quién? (Kellele?), ¿De qué? (Millest?), ¿Con quién? (Kellega?)."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la frase correcta para expresar: \"En mi base de datos\".",
-      "pregunta": "Opciones:",
-      "opciones": [
-        "- a) *minus andmebaasis*"
-      ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! Los pronombres posesivos en estonio permanecen siempre en Genitivo ('minu') y no concuerdan\"*.-"
+      "pregunta": "¿Cómo se dice en estonio 'Es el mío' cuando te preguntan de quién es un objeto singular?",
+      "opciones": ["See on minu oma.", "See on mind oma.", "See on minule oma.", "See on minus oma."],
+      "respuesta_correcta": 0,
+      "explicacion": "La forma posesiva enfática singular de primera persona es 'minu oma' (el mío)."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la forma abreviada coloquial del pronombre posesivo \"tema\" (*ta*) para completar la frase: \"Su portátil está aquí\".",
-      "pregunta": "Frase: `____________ (tema) sülearvuti on siin.`",
-      "respuesta_correcta": "ta",
-      "feedback": "Entrada esperada: `ta` (o `tema`). Feedback: *\"¡Correcto! 'ta' es la forma abreviada y muy común en conversaciones cotidianas\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la palabra correcta si Peeter conduce su PROPIO coche: 'Peeter sõidab _____ (oma / tema) autoga'.",
+      "opciones": ["oma", "tema", "minu", "nende"],
+      "respuesta_correcta": "oma",
+      "explicacion": "Cuando el poseedor es el mismo sujeto de la oración, el estonio exige el reflexivo 'oma'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la forma plural de 'minu oma' para decir 'los míos'?",
+      "opciones": ["minu omad", "minud omad", "minu omasid", "meie oma"],
+      "respuesta_correcta": 0,
+      "explicacion": "En plural, 'oma' añade la terminación nominativa '-d': 'minu omad' (los míos)."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Conecta el pronombre personal con su respectiva forma de posesivo en Genitivo.",
-      "pregunta": "- `mina` -> `minu` (mi / mío)",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado el mapeo de los pronombres posesivos\"*.-"
+      "pregunta": "¿Es correcto decir 'Ma unustasin minu võtmed' en lugar de 'Ma unustasin oma võtmed'?",
+      "opciones": ["Verdadero", "Falso"],
+      "respuesta_correcta": 1,
+      "explicacion": "Es Falso. En estonio natural y correcto, cuando el poseedor es el sujeto (ma), se debe usar 'oma': 'Ma unustasin oma võtmed'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "omastav asesõna [[omastav asesõna]]",
-      "minu [[minu]]",
-      "sinu [[sinu]]",
-      "tema [[tema]]",
-      "nende [[nende]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

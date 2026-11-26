@@ -1,213 +1,290 @@
 {
   "id_leccion": "L097",
-  "nivel": "C1",
-  "modulo": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
-  "titulo": "Conversación: presentación de un proyecto (demo day)",
+  "nivel": "B1",
+  "modulo": "B1: Rumbo a la Certificación Oficial HARNO",
+  "titulo": "Simulacro en Vivo: Examen Teórico-Práctico A2",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Conversación: presentación de un proyecto (demo day)"
+    "Afrontar un simulacro completo cronometrado de nivel A2 bajo condiciones de examen real.",
+    "Resolver ejercicios de audición con anuncios de transporte público, llamadas a consultas y mensajes de voz en el trabajo.",
+    "Leer y extraer datos de folletos turísticos, normativas de vivienda y correos administrativos.",
+    "Redactar un correo electrónico formal completo de 50 palabras solicitando un cambio de horario laboral o reserva.",
+    "Evaluar la preparación real con la tabla de puntuación de HARNO (0 a 100 puntos)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De los Criterios A2 (L096) al Simulacro Oficial Cronometrado",
+    "resumen": "En L096 desglosamos las cuatro partes del examen A2 y los requisitos de residencia.",
+    "conexion": "En este simulacro pondrás a prueba tu dominio de los 14 casos gramaticales, la narración en pretérito simple y perfecto, la lectura de avisos públicos reales de Tallinna Linnatransport y la redacción de un correo formal de 50 palabras."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nLa presentación pública de un proyecto en un evento de demostraciones (**demo päev**) exige no solo precisión técnica en los datos expuestos, sino también un registro formal dinámico que sepa comunicar de forma persuasiva el valor del producto y el retorno de inversión tecnológica.\n\nEn términos de ingeniería de software, equivale a **desplegar y compilar la interfaz de usuario final (Frontend deployment / Presentation layer rendering)**: hacemos visible el diseño interactivo del producto y demostramos la robustez lógica de los servicios en segundo plano ante el cliente.\n\nEstructuramos la presentación del demo day en tres fases clave utilizando fórmulas estándar:\n\n1. **La Introducción del Proyecto:**\n   - *Fórmula:* **Tere tulemast meie uue tarkvara esitlusele!** (¡Bienvenidos a la presentación de nuestro nuevo software!).\n   - *Fórmula:* **Täna näitame me lahendust, mis lahendab probleemi...** (Hoy os mostraremos la solución que resuelve el problema...).\n2. **La Demostración Técnica:**\n   - *Fórmula:* **Meie rakenduse kasutajaliides on lihtne ja loogiline.** (La interfaz de usuario de nuestra aplicación es sencilla y lógica).\n   - *Fórmula:* **Süsteemi jõudlus on kasvanud kolmkümmend protsenti.** (El rendimiento del sistema ha crecido un 30%).\n3. **El Cierre y Rueda de Preguntas:**\n   - *Fórmula:* **Suur tänu kuulamast! Nüüd ma vastan teie küsimustele.** (¡Muchas gracias por escuchar! Ahora responderé a sus preguntas).\n\n#### Vocabulario nuevo\n- **esitlus** (presentación / demo): *esitlus, esitluse, esitlust* (pronunciación: [e-sit-lus])\n- **kasutajaliides** (interfaz de usuario): *kasutajaliides, kasutajaliidese, kasutajaliidest* (pronunciación: [ka-su-ta-ya-liː-des])\n- **jõudlus** (rendimiento / performance): *jõudlus, jõudluse, jõudlust* (pronunciación: [yeud-lus])\n- **esitlema** (presentar): *esitlema / esitleda* (presente: *esitlen*) (pronunciación: [e-sit-le-ma])\n- **demo päev** (demo day / día de demostraciones): *demo päev, demo päeva, demo päeva* (pronunciación: [de-mo pæev])\n\n#### Ejemplos\n1. **Täna esitleme me uue süsteemi kaasaegset kasutajaliidest.** (Hoy presentamos la moderna interfaz de usuario del sistema nuevo. *kasutajaliidest* = Partitivo).\n2. **Selle andmebaasi jõudlus on pärast indeksi loomist kasvanud.** (El rendimiento de esta base de datos ha crecido después de crear el índice. *jõudlus* = Sujeto).\n3. **Tere tulemast meie meeskonna uue pilveteenuse demo päevale!** (¡Bienvenidos al Demo Day del nuevo servicio en la nube de nuestro equipo! *päevale* = Alativo).\n4. **Me kasutasime uusi andmebaase, et optimeerida süsteemi jõudlust.** (Utilizamos bases de datos nuevas para optimizar el rendimiento del sistema. *jõudlust* = Partitivo).\n5. **See uus kasutajaliides on arendatud spetsiaalselt mobiilseadmete jaoks.** (Esta nueva interfaz de usuario ha sido desarrollada especialmente para dispositivos móviles.)\n6. **Kui teil on esitluse ajal küsimusi, vastan ma neile lõpus.** (Si tienen preguntas durante la presentación, las responderé al final. *esitluse* = Genitivo).\n\n#### Diálogo contextualizado\n* **Martin:** Tere tulemast meie uue tarkvara esitlusele (presentación)! Täna näitame me uut pilvelahendust. (Welcome to the presentation of our new software! Today we are showing the new cloud solution.)\n* **Laura:** Meie projekti peamine eesmärk oli parandada süsteemi andmete edastamise jõudlust (rendimiento). (The main goal of our project was to improve the system's data transmission performance.)\n* **Klient:** Kas rakenduse kasutajaliides (interfaz) on ka erinevates brauserites testitud? (Is the application's user interface also tested in different browsers?)\n* **Laura:** Jah, kasutajaliides (interfaz) töötab hästi ja on testitud. Ma esitlen (presento) seda teile kohe siin ekraanil. (Yes, the user interface works well and is tested. I will present it to you right now on the screen.)\n\n---",
+    "texto": "### Simulacro General Oficial: Nivel A2\n\nBienvenido a la prueba de fuego de nivel A2. Este simulacro mide tu capacidad para comprender textos auténticos y redactar correspondencia funcional:\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     HOJA DE EXAMEN: SIMULACRO A2                         │\n├─────────────────┬────────────────────────────────┬───────────────────────┤\n│  Sección        │  Tipo de Pregunta              │  Puntos Máximos       │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  1. Kuulamine   │  Mensajes telefónicos de salud,│  25 puntos            │\n│                 │  instrucciones de viaje en bus │                       │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  2. Lugemine    │  Normativa de edificio y folle-│  25 puntos            │\n│                 │  to de biblioteca pública      │                       │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  3. Kirjutamine │  Correo formal (50 palabras):  │  25 puntos            │\n│                 │  petición de cambio de cita    │                       │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  4. Rääkimine   │  Comparación de fotos y debate │  25 puntos            │\n│                 │  sobre actividades de ocio     │                       │\n└─────────────────┴────────────────────────────────┴───────────────────────┘\n```\n\n### Tarea de Expresión Escrita de Simulacro (Kirjutamine)\n*Situación de examen:*\nNo puedes asistir a la cita médica que tenías concertada para este jueves a las 11:00. Escribe un correo electrónico formal a la recepcionista de la clínica (*Tervisekeskus*). En tu correo debes:\n1. Saludar formalmente y presentarte.\n2. Explicar el motivo por el cual no puedes asistir el jueves.\n3. Proponer dos días y horas alternativas para la próxima semana.\n4. Despedirte con cortesía.\n\n*Texto modelo (48 palabras):*\n> **Tere!**  \n> Minu nimi on Carlos Blanco. Kirjutan teile seoses neljapäevase arstivisiidiga kell 11:00 dr Sepa juures.  \n> Kahjuks pean ma sel ajal tööl erakorralisel koosolekul viibima. Kas oleks võimalik visiit järgmiseks nädalaks edasi lükata? Mulle sobiks teisipäeval või kolmapäeval pärast kella kolme.  \n> Ette tänades, Carlos Blanco.",
     "ejemplos": [
       {
-        "estonio": "esitlus",
-        "traduccion": "presentación / demo",
-        "nota_fonetica": "[esitlus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Lgp reisijad! Teetööde tõttu peatub buss number 40 ajutiselt Pärnu maanteel.",
+        "traduccion": "¡Estimados pasajeros! Debido a obras en la calzada, el autobús número 40 se detendrá temporalmente en la carretera de Pärnu.",
+        "nota_fonetica": "[lu-gu-pee-tud rei-si-yad tee-teoeoe-de teot-tu pea-tub buss num-ber 40 a-yu-ti-selt paer-nu maan-teel]",
+        "contexto": "Audio de megafonía pública en transportes de Tallinn",
+        "porque_cambia": "Fórmula de respeto 'Lgp' (Lugupeetud) + causa 'tõttu' con Genitivo."
       },
       {
-        "estonio": "kasutajaliides",
-        "traduccion": "interfaz de usuario",
-        "nota_fonetica": "[kasutajaliides]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas oleks võimalik meie broneeringut ühe päeva võrra edasi lükata?",
+        "traduccion": "¿Sería posible aplazar nuestra reserva por un día?",
+        "nota_fonetica": "[kas o-leks veoy-ma-lik mei-e bro-nee-rin-gut ue-he pae-va veor-ra e-da-si lue-ka-ta]",
+        "contexto": "Petición formal educada de nivel A2/B1",
+        "porque_cambia": "Condicional 'oleks võimalik' + expresión de medida 'ühe päeva võrra' + verbo compuesto 'edasi lükkama'."
       },
       {
-        "estonio": "jõudlus",
-        "traduccion": "rendimiento / performance",
-        "nota_fonetica": "[jõudlus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Korteriühistu koosolek toimub järgmisel esmaspäeval kell kuus maja keldrisaalis.",
+        "traduccion": "La reunión de la comunidad de propietarios tendrá lugar el próximo lunes a las seis en la sala del sótano del edificio.",
+        "nota_fonetica": "[kor-te-ri-ue-his-tu koos-o-lek toi-mub yaerg-mi-sel es-mas-pae-val kell kuus ma-ya kel-dri-saa-lis]",
+        "contexto": "Aviso en el tablón de anuncios del portal del edificio",
+        "porque_cambia": "Adesivo temporal 'esmaspäeval' + Inesivo de lugar 'keldrisaalis'."
       },
       {
-        "estonio": "esitlema",
-        "traduccion": "presentar",
-        "nota_fonetica": "[esitlema]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ma eelistan elada rahulikus äärelinnas, sest seal on palju rohelust ja puhas õhk.",
+        "traduccion": "Prefiero vivir en una periferia tranquila porque allí hay mucha vegetación y aire puro.",
+        "nota_fonetica": "[ma ee-lis-tan e-la-da ra-hu-li-kus aeae-re-lin-nas sest seal on pal-yu ro-he-lust ya pu-has eohk]",
+        "contexto": "Intervención en la prueba oral al comparar ciudad vs. campo",
+        "porque_cambia": "Subordinada con coma ', sest' + partitivo de cantidad 'palju rohelust'."
       },
       {
-        "estonio": "demo päev",
-        "traduccion": "demo day / día de demostraciones",
-        "nota_fonetica": "[demo päev]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Palju õnne! Teie A2-simulatsiooni koondtulemus on 88 punkti sajast.",
+        "traduccion": "¡Felicidades! El resultado global de su simulacro A2 es de 88 puntos sobre cien.",
+        "nota_fonetica": "[pal-yu eon-ne tei-e aa-kaks si-mu-lat-si-oo-ni koond-tu-le-mus on 88 punk-ti sa-yast]",
+        "contexto": "Informe de notas aprobado con solvencia",
+        "porque_cambia": "Término evaluativo: 'koondtulemus' (resultado global o acumulado)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Conversación: presentación de un proyecto (demo day)",
+        "titulo": "Plantilla Maestra para el Correo Formal de Examen A2",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Paso del Correo",
+          "Estructura Modelo",
+          "Función en la Rúbrica"
         ],
         "filas": [
           [
-            "esitlus",
-            "esitlus",
-            "presentación / demo"
+            "1. Saludo",
+            "Tere! / Lugupeetud proua...",
+            "Cortesía protocolaria"
           ],
           [
-            "kasutajaliides",
-            "kasutajaliides",
-            "interfaz de usuario"
+            "2. Identificación",
+            "Minu nimi on Carlos Blanco.",
+            "Identidad del remitente"
           ],
           [
-            "jõudlus",
-            "jõudlus",
-            "rendimiento / performance"
+            "3. Causa",
+            "Kirjutan teile seoses... (visiidiga / lepinguga)",
+            "Planteamiento del asunto"
           ],
           [
-            "esitlema",
-            "esitlema / esitleda",
-            "presentar"
+            "4. Problema / Razón",
+            "Kahjuks pean ma sel ajal tööl olema...",
+            "Justificación clara"
           ],
           [
-            "demo päev",
-            "demo päev",
-            "demo day / día de demostraciones"
+            "5. Petición alternativa",
+            "Kas oleks võimalik aeg edasi lükata? Mulle sobiks...",
+            "Proactividad resolutiva"
+          ],
+          [
+            "6. Cierre cortés",
+            "Ette tänades ja heade soovidega, Carlos Blanco",
+            "Despedida formal completa"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "esitlus",
-      "traduccion": "presentación / demo",
-      "pronunciacion_ipa": "[esitlus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "esitlus",
-        "genitivo": "esitluse",
-        "partitivo": "esitlust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "korteriühistu",
+      "traduccion": "comunidad de vecinos / propietarios",
+      "ejemplo": "Korteriühistu otsustas maja renoveerida.",
+      "audio": "korteriuhistu"
     },
     {
-      "palabra": "kasutajaliides",
-      "traduccion": "interfaz de usuario",
-      "pronunciacion_ipa": "[kasutajaliides]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kasutajaliides",
-        "genitivo": "kasutajaliidese",
-        "partitivo": "kasutajaliidest"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "edasi lükkama",
+      "traduccion": "aplazar / posponer",
+      "ejemplo": "Lükkame koosoleku homsele edasi.",
+      "audio": "edasi_lukkama"
     },
     {
-      "palabra": "jõudlus",
-      "traduccion": "rendimiento / performance",
-      "pronunciacion_ipa": "[jõudlus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "jõudlus",
-        "genitivo": "jõudluse",
-        "partitivo": "jõudlust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "visiit",
+      "traduccion": "visita médica / consulta",
+      "ejemplo": "Mul on arstivisiit kell kümme.",
+      "audio": "visiit"
     },
     {
-      "palabra": "esitlema",
-      "traduccion": "presentar",
-      "pronunciacion_ipa": "[esitlema]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "esitlema / esitleda",
-        "genitivo": "esitlema / esitleda",
-        "partitivo": "esitlema / esitleda"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "broneering",
+      "traduccion": "reserva",
+      "ejemplo": "Kinnitasin hotelli broneeringu.",
+      "audio": "broneering"
     },
     {
-      "palabra": "demo päev",
-      "traduccion": "demo day / día de demostraciones",
-      "pronunciacion_ipa": "[demo päev]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "demo päev",
-        "genitivo": "demo päeva",
-        "partitivo": "demo päeva"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "eelistama",
+      "traduccion": "preferir",
+      "ejemplo": "Eelistan rongi bussile.",
+      "audio": "eelistama"
+    },
+    {
+      "palabra": "lugupeetud",
+      "traduccion": "estimado / respetado",
+      "ejemplo": "Lugupeetud kolleegid!",
+      "audio": "lugupeetud"
+    },
+    {
+      "palabra": "koondtulemus",
+      "traduccion": "resultado global / final",
+      "ejemplo": "Koondtulemus selgub nädala pärast.",
+      "audio": "koondtulemus"
+    },
+    {
+      "palabra": "teetööd",
+      "traduccion": "obras en la calzada / carretera",
+      "ejemplo": "Tänaval toimuvad teetööd.",
+      "audio": "teetood"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Debate Oral de Simulacro A2: Comparando Dos Estilos de Vida",
+      "contexto": "Dos candidatos reciben la tarea de comparar vivir en un piso en el centro vs. en una casa en el campo.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Kandidaat A",
+          "texto": "Pildil number üks näeme me kortermaja linnas ja teisel pildil eramaja looduses. Kumb sulle rohkem meeldib?",
+          "traduccion": "En la foto número uno vemos un edificio de apartamentos en la ciudad y en la segunda foto una casa unifamiliar en la naturaleza. ¿Cuál te gusta más?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Kandidaat B",
+          "texto": "Minu arvates on eramajas elada palju mõnusam, sest seal on oma aed ja vaikus.",
+          "traduccion": "En mi opinión es mucho más agradable vivir en una casa unifamiliar porque allí tienes jardín propio y silencio."
+        },
+        {
+          "personaje": "Kandidaat A",
+          "texto": "Olen nõus, aga linnakorteris on see eelis, et poed, koolid ja ühistransport on kohe lähedal.",
+          "traduccion": "Estoy de acuerdo, pero en un piso de ciudad está la ventaja de que las tiendas, colegios y transporte público están justo al lado."
+        },
+        {
+          "personaje": "Kandidaat B",
+          "texto": "See on tõsi. Seepärast elavad paljud noored pered linna lähedal äärelinnas.",
+          "traduccion": "Es verdad. Por eso muchas familias jóvenes viven en la periferia cerca de la ciudad."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Redacción Oficial del Correo A2",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios simulando las pruebas escritas y orales de nivel A2.",
+    "secciones": [
+      {
+        "seccion": "1. Redacción Manuscrita del Correo Formal (50 Palabras)",
+        "tipo": "analisis",
+        "instruccion": "Copia a mano en tu cuaderno el correo modelo de la teoría a la clínica Tervisekeskus, adaptando tu propio nombre y contando las palabras.",
+        "items": [
+          "1. Título y destinatario: ____________________________________________________",
+          "2. Cuerpo del correo (motivo y propuesta): __________________________________",
+          "3. Despedida formal: ________________________________________________________",
+          "4. Conteo total de palabras: _____ palabras (ideal: 45-50)."
+        ]
+      },
+      {
+        "seccion": "2. Creación de una Variación de Correo: Reserva de Hotel",
+        "tipo": "transformacion",
+        "instruccion": "Redacta un correo similar de 40 palabras al hotel solicitando cambiar tu fecha de llegada del viernes al sábado por motivos de trabajo.",
+        "items": [
+          "Línea 1 (saludo): Tere!",
+          "Línea 2 (motivo): Kirjutan teile seoses hotellitoa broneeringuga ...",
+          "Línea 3 (petición de cambio): Kas oleks võimalik saabuda reedel asemel laupäeval?",
+          "Línea 4 (despedida): Ette tänades, (tu nombre)"
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Comparaciones de Imágenes",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio las fórmulas de comparación para la prueba oral.",
+        "items": [
+          "1. En la primera foto la gente viaja en tranvía y en la segunda van en bicicleta.",
+          "2. Prefiero viajar en tren porque es más rápido y cómodo que el autobús.",
+          "3. En el campo hay silencio y aire limpio, pero en la ciudad hay más tiendas.",
+          "4. Estoy de acuerdo contigo: el estilo de vida saludable es lo más importante."
+        ]
+      },
+      {
+        "seccion": "4. Mi Certificado y Mis Próximos Pasos",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones sobre tu satisfacción al superar el nivel A2 y tu motivación para continuar hacia B1.",
+        "items": [
+          "Línea 1 (rõõm): Olen väga õnnelik, et A2-taseme simulatsioon läks hästi.",
+          "Línea 2 (edasiminek): Nüüd saan ma esitada avalduse pikaajalise ... jaoks.",
+          "Línea 3 (jätkamine): Kuid minu teekond ei lõpe siin: ma jätkan ...",
+          "Línea 4 (eesmärk): Minu järgmine suur siht on B1-taseme ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Correo formal A2: exactamente 40-50 palabras estructuradas con 'seoses...', 'kas oleks võimalik...' y 'ette tänades'. En la prueba oral de comparación: describir semejanzas y diferencias entre ambas fotos y justificar preferencias con 'sest'.",
+      "errores_comunes": "Olvidar estructurar el correo formal en párrafos visualmente limpios: saludo en una línea, cuerpo central separado y despedida con firma abajo.",
+      "consejo_estudio": "Guarda tu redacción de correo en el cuaderno como una 'plantilla comodín': te servirá para pedir citas médicas, trámites bancarios o escribir al administrador de tu finca."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Inmersión Real: Recursos y Canales para Hablar con Nativos (L098)",
+    "descripcion": "Has completado y superado el simulacro estatal de nivel A2.",
+    "puente": "En L098 daremos el paso definitivo hacia la vida real: cómo encontrar compañeros de conversación estonios, participar en tandems de idiomas, escuchar podcasts de actualidad y perder la timidez para hablar en la panadería o en el trabajo."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el término correcto para \"interfaz de usuario\" en Partitivo: \"El diseñador optimiza la interfaz\".",
-      "pregunta": "Frase: `Disainer optimeerib uut ________.` Opciones: `kasutajaliides`, `kasutajaliidest`, `kasutajaliidesega`.",
+      "pregunta": "¿Qué verbo compuesto significa 'aplazar o posponer una cita o evento para más adelante'?",
       "opciones": [
-        "kasutajaliides",
-        "kasutajaliidest",
-        "kasutajaliidesega."
+        "edasi lükkama",
+        "ära minema",
+        "välja lülitama",
+        "tagasi tulema"
       ],
-      "respuesta_correcta": "kasutajaliidest",
-      "feedback": "Opción `kasutajaliidest` es correcta. Feedback: *\"¡Perfecto! El objeto directo de optimizar exige caso Partitivo ('kasutajaliidest')\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "'Edasi lükkama' (literalmente 'empujar hacia adelante') es el verbo compuesto estándar para aplazar o posponer."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el término \"rendimiento\" (*jõudlus*) en Nominativo para completar: \"El rendimiento del sistema es alto\".",
-      "pregunta": "Frase: `Süsteemi ____________ on väga kõrge.`",
-      "respuesta_correcta": "jõudlus",
-      "feedback": "Entrada esperada: `jõudlus`. Feedback: *\"¡Correcto! 'jõudlus' (rendimiento/performance) funciona como el sujeto de la oración\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la fórmula de cortesía condicional para pedir un cambio: 'Kas _____ (sería) võimalik aega muuta?'.",
+      "opciones": [
+        "oleks",
+        "on",
+        "oli",
+        "olnud"
+      ],
+      "respuesta_correcta": "oleks",
+      "explicacion": "'Kas oleks võimalik...?' (¿Sería posible...?) es la expresión diplomática más recomendada en cartas y trámites."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se dice 'debido a las obras en la calzada' usando la posposición de causa 'tõttu'?",
+      "opciones": [
+        "teetööde tõttu (Genitivo plural + tõttu)",
+        "teetööd tõttu",
+        "tõttu teetööd",
+        "teetöödes tõttu"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "La posposición 'tõttu' exige obligatoriamente que el sustantivo precedente esté en caso Genitivo: 'teetööde tõttu'."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el término técnico en estonio con el área del producto que describe durante el Demo Day.",
-      "pregunta": "- `kasutajaliides` -> `Diseño gráfico e interacción del usuario (Frontend / UI)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el despliegue conversacional de tu proyecto ante la audiencia en C1\"*.-"
+      "pregunta": "¿En la prueba oral de A2 se penaliza interrumpir agresivamente al compañero de diálogo sin dejarle expresar su opinión?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. La rúbrica oficial de HARNO evalúa la cooperación comunicativa y el respeto al turno de palabra."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "esitlus [[esitlus]]",
-      "kasutajaliides [[kasutajaliides]]",
-      "jõudlus [[jõudlus]]",
-      "esitlema [[esitlema]]",
-      "demo päev [[demo päev]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

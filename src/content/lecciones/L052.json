@@ -1,213 +1,307 @@
 {
   "id_leccion": "L052",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Pronombres interrogativos: kes, mis en todos los casos",
+  "nivel": "A2",
+  "modulo": "A2: Describiendo el Mundo",
+  "titulo": "Preguntas a Fondo: Kes y Mis Declinados en Todos los Casos",
   "objetivos": [
-    "Dominar la declinación de los dos pronombres interrogativos principales: *kes* (¿quién?) y *mis* (¿qué?)."
+    "Dominar la declinación completa de los pronombres interrogativos 'kes' (quién - personas) y 'mis' (qué - cosas).",
+    "Aprender a formular preguntas precisas sin preposiciones previas: ¿De quién? (Kelle?), ¿A quién? (Kellele?), ¿De qué habláis? (Millest?), ¿Con qué viajas? (Millega?).",
+    "Dominar expresiones de alta frecuencia: 'Milles on küsimus?' (¿Cuál es la duda?), 'Milleks seda vaja on?' (¿Para qué se necesita?), 'Kellel on aeg?' (¿Quién tiene tiempo?).",
+    "Responder a preguntas complejas con concordancia exacta en el mismo caso gramatical."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (Módulo 3, 4 y L050)",
+    "resumen": "A lo largo del curso aprendiste a declinar sustantivos (majast, autoga, lapsele). En L050 vimos la declinación de 'see' (selle, seda, sellest, sellega).",
+    "conexion": "Para conversar como un nativo, no basta con dar respuestas: necesitas hacer preguntas. En español pones preposiciones delante ('¿Con quién?', '¿Para qué?'). En estonio la pregunta misma se declina: 'kes' y 'mis' adoptan las mismas terminaciones que aprendiste para los sustantivos. Al dominar esta lección, podrás interrogar sobre cualquier situación."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEn el idioma estonio, cuando realizamos preguntas relacionadas con la dirección, el origen, la posesión o el instrumento de una acción, el pronombre interrogativo mismo debe declinarse en el caso correspondiente.\n\nHaciendo una analogía con la arquitectura de bases de datos, esto equivale a realizar una **consulta parametrizada con tipos estrictos (Typed Query Parameters)**: si la función del software espera recibir un argumento en caso Elativo (origen/tema), la variable de consulta (el pronombre interrogativo) debe ser obligatoriamente de tipo Elativo.\n\nAnalizaremos la declinación completa de los dos pronombres interrogativos esenciales:\n\n**1. KES? (¿Quién? - utilizado para personas/seres vivos):**\nSu raíz de declinación se construye sobre el Genitivo **`kelle-`** y el Partitivo **`keda`**:\n- Nominativo: *kes?* (¿quién?)\n- Genitivo: *kelle?* (¿de quién?)\n- Partitivo: *keda?* (¿a quién?)\n- Inesivo: *kelles?* (¿en quién?)\n- Elativo: *kellest?* (¿de/sobre quién?)\n- Alativo: *kellele?* (¿a quién / para quién?)\n- Adesivo: *kellel?* (¿sobre quién? / ¿quién tiene?)\n- Ablativo: *kellelt?* (¿de quién? - procedencia)\n- Comitativo: *kellega?* (¿con quién?)\n\n**2. MIS? (¿Qué? - utilizado para objetos, conceptos y cosas):**\nSu raíz de declinación se construye sobre el Genitivo **`mille-`** y el Partitivo **`mida`**:\n- Nominativo: *mis?* (¿qué?)\n- Genitivo: *mille?* (¿de qué?)\n- Partitivo: *mida?* (¿qué? - objeto parcial)\n- Inesivo: *milles?* (¿en qué?)\n- Elativo: *millest?* (¿de/sobre qué?)\n- Alativo: *millele?* (¿a qué / para qué?)\n- Adesivo: *millel?* (¿en qué? / sobre qué?)\n- Ablativo: *millelt?* (¿de qué? - procedencia)\n- Comitativo: *millega?* (¿con qué?)\n\n```\nPregunta:  ¿Con qué programas?   -->  Mille + ga  =  Millega sa programmeerid?\nPregunta:  ¿De quién es esto?   -->  Kelle + ø   =  Kelle see on? (Genitivo)\n```\n\nResponder a estas preguntas requiere utilizar exactamente el mismo caso gramatical en la respuesta.\n\n#### Vocabulario nuevo\n- **küsiv asesõna** (pronombre interrogativo): *küsiv asesõna, küsiva asesõna, küsivat asesõna* (pronunciación: [ky-siv a-se-se-na])\n- **kes** (quién): *kes, kelle, keda* (pronunciación: [kes])\n- **mis** (qué): *mis, mille, mida* (pronunciación: [mis])\n- **kellega** (con quién): *kellega* (caso comitativo de kes) (pronunciación: [kel-le-ga])\n- **millega** (con qué / por qué medio): *millega* (caso comitativo de mis) (pronunciación: [mil-le-ga])\n\n#### Ejemplos\n1. **Kellega sa täna koosolekuruumis räägid?** (¿Con quién hablas hoy en la sala de reuniones? *kellega* = Comitativo).\n2. **Millega sa seda koodi kirjutad? Kirjutan klaviatuuriga.** (¿Con qué escribes este código? Lo escribo con el teclado. *millega* = Comitativo instrumental).\n3. **Kellele sa selle e-kirja ja failid saatsid?** (¿A quién le enviaste este correo y los archivos? *kellele* = Alativo).\n4. **Millest te koosolekul räägite? Me räägime uuest projektist.** (¿De qué habláis en la reunión? Hablamos del proyecto nuevo. *millest* y *projektist* = Elativos).\n5. **Kellel on andmebaasi administraatori parool?** (¿Quién tiene la contraseña del administrador de la base de datos? *kellel* = Adesivo de posesión).\n6. **Kellelt sa selle uue teabe said? Sain seda kolleegilt.** (¿De quién obtuviste esta información nueva? La obtuve de un colega. *kellelt* y *kolleegilt* = Ablativos).\n\n#### Diálogo contextualizado\n* **Martin:** Kellega (Comitativo) sa eile kontoris uut lahendust testisid? (¿Con quién probaste ayer la nueva solución en la oficina?)\n* **Laura:** Ma testisin seda koos uue spetsialistiga. (La probé junto con el nuevo especialista.)\n* **Martin:** Ja kellele (Alativo) te tulemused saatsite? (¿Y a quién le enviasteis los resultados?)\n* **Laura:** Me saatsime need otse disainerile ja projektijuhile. (Se los enviamos directamente al diseñador y al director de proyecto.)\n\n---",
+    "texto": "### La Brújula de las Preguntas en Estonio: KES y MIS\n\nEn estonio existen dos grandes caminos para interrogar:\n- **`KES`** se utiliza para **personas** (quién).\n- **`MIS`** se utiliza para **cosas, conceptos e instituciones** (qué).\n\nEn lugar de usar preposiciones sueltas como en español (*con quién, de qué, para quién*), **los pronombres interrogativos se declinan directamente en los 14 casos**:\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         DECLINACIÓN DE 'KES' (Personas) Y 'MIS' (Cosas)     │\n├─────────────────────┬──────────────────┬────────────────────┤\n│  Pregunta / Caso    │  PERSONAS (kes)  │  COSAS (mis)       │\n├─────────────────────┼──────────────────┼────────────────────┤\n│  Nominativo (¿Quién?│  Kes? (¿Quién?)  │  Mis? (¿Qué?)      │\n│  Genitivo (¿De qui?)│  Kelle? (De quié)│  Mille? (De qué)   │\n│  Partitivo (Objeto) │  Keda? (A quién) │  Mida? (Qué)       │\n├─────────────────────┼──────────────────┼────────────────────┤\n│  Inesivo (¿En dón?) │  Kelles? (En qui)│  Milles? (En qué)  │\n│  Elativo (¿De/Sob?) │  Kellest? (Sobre)│  Millest? (De qué) │\n│  Ilativo (¿Hacia?)  │  Kellesse?       │  Millesse?         │\n├─────────────────────┼──────────────────┼────────────────────┤\n│  Alativo (¿A/Para?) │  Kellele? (A qui)│  Millele? (A qué)  │\n│  Adesivo (¿Tiene?)  │  Kellel? (Quién t│  Millel? (Sobre qu)│\n│  Ablativo (¿De qu?) │  Kellelt? (De qui│  Millelt? (De enci)│\n├─────────────────────┼──────────────────┼────────────────────┤\n│  Traslativo (¿Fin?) │  Kelleks?        │  Milleks? (¿Para q)│\n│  Comitativo (¿Con?) │  Kellega? (Con qu│  Millega? (Con qué│\n│  Abesivo (¿Sin?)    │  Kelleta? (Sin qu│  Milleta? (Sin qué│\n└─────────────────────┴──────────────────┴────────────────────┘\n```\n\n### Las Preguntas Más Usadas del Día a Día\n1. **Kellele sa helistad?** (¿A quién llamas? -> Alativo personal `-le`)\n2. **Kellel on küsimusi?** (¿Quién tiene preguntas? -> Construcción de posesión con Adesivo `-l`)\n3. **Kellelt sa selle teada said?** (¿De quién te enteraste de eso? -> Ablativo de procedencia `-lt`)\n4. **Kellega sa kohtusid?** (¿Con quién te reuniste? -> Comitativo `-ga`)\n5. **Millest te räägite?** (¿De qué habláis? -> Elativo de tema `-st`)\n6. **Millega sa tööle sõidad?** (¿En qué vas al trabajo? -> Comitativo instrumental: *autoga*, *bussiga*)\n7. **Milleks seda vaja on?** (¿Para qué propósito hace falta esto? -> Traslativo `-ks`)\n8. **Milles on probleem?** (¿En qué radica el problema? -> Inesivo `-s`)",
     "ejemplos": [
       {
-        "estonio": "küsiv asesõna",
-        "traduccion": "pronombre interrogativo",
-        "nota_fonetica": "[küsiv asesõna]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kellele sa selle ilusa lillekimbu viid?",
+        "traduccion": "¿A quién le llevas este hermoso ramo de flores?",
+        "nota_fonetica": "[kel-le-le sa sel-le i-lu-sa lil-le-kim-bu viid]",
+        "contexto": "Preguntando a un amigo en la floristería",
+        "porque_cambia": "Pronombre 'kes' en caso Alativo (-le) para destinatario personal: 'Kellele'."
       },
       {
-        "estonio": "kes",
-        "traduccion": "quién",
-        "nota_fonetica": "[kes]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Millest te koosolekul nii pikalt rääkisite?",
+        "traduccion": "¿Sobre qué hablasteis tan largo rato en la reunión?",
+        "nota_fonetica": "[mil-lest te koos-o-le-kul nii pi-kalt raea-ki-si-te]",
+        "contexto": "Pregunta entre colegas al salir de una sesión",
+        "porque_cambia": "Pronombre 'mis' en caso Elativo (-st) para indicar tema: 'Millest'."
       },
       {
-        "estonio": "mis",
-        "traduccion": "qué",
-        "nota_fonetica": "[mis]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kellel on siin seltskonnas auto võtmed?",
+        "traduccion": "¿Quién de este grupo tiene las llaves del coche?",
+        "nota_fonetica": "[kel-lel on siin selt-skon-nas au-to veoyt-med]",
+        "contexto": "Buscando al conductor antes de salir",
+        "porque_cambia": "Pronombre 'kes' en caso Adesivo (-l) para posesión con 'on': 'Kellel on...?'."
       },
       {
-        "estonio": "kellega",
-        "traduccion": "con quién",
-        "nota_fonetica": "[kellega]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Millega sa tavaliselt hommikuti linna sõidad?",
+        "traduccion": "¿En qué medio de transporte viajas habitualmente por las mañanas a la ciudad?",
+        "nota_fonetica": "[mil-le-ga sa ta-va-li-selt hom-mi-ku-ti lin-na seoy-dad]",
+        "contexto": "Conversación sobre movilidad urbana en Tallinn",
+        "porque_cambia": "Pronombre 'mis' en caso Comitativo (-ga) para medio o instrumento: 'Millega'."
       },
       {
-        "estonio": "millega",
-        "traduccion": "con qué / por qué medio",
-        "nota_fonetica": "[millega]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Milleks meile see kallis litsents, kui on olemas tasuta variant?",
+        "traduccion": "¿Para qué queremos esta licencia costosa si existe una opción gratuita?",
+        "nota_fonetica": "[mil-leks mei-le see kal-lis lit-sents kui on o-le-mas ta-su-ta va-ri-ant]",
+        "contexto": "Discusión técnica sobre presupuesto de software",
+        "porque_cambia": "Pronombre 'mis' en caso Traslativo (-ks) para finalidad o propósito: 'Milleks'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Pronombres interrogativos: kes, mis en todos los casos",
+        "titulo": "Guía Rápida de Preguntas Clave y sus Respuestas Armónicas",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Pregunta en Estonio",
+          "Traducción",
+          "Caso Gramatical",
+          "Ejemplo de Respuesta"
         ],
         "filas": [
           [
-            "küsiv asesõna",
-            "küsiv asesõna",
-            "pronombre interrogativo"
+            "Kellele?",
+            "¿A/Para quién?",
+            "Alativo (-le)",
+            "Sõbrale (Para el amigo)"
           ],
           [
-            "kes",
-            "kes",
-            "quién"
+            "Kellel?",
+            "¿Quién tiene?",
+            "Adesivo (-l)",
+            "Minul on (Yo tengo)"
           ],
           [
-            "mis",
-            "mis",
-            "qué"
+            "Kellelt?",
+            "¿De quién?",
+            "Ablativo (-lt)",
+            "Õpetajalt (Del profesor)"
           ],
           [
-            "kellega",
-            "kellega",
-            "con quién"
+            "Kellega?",
+            "¿Con quién?",
+            "Comitativo (-ga)",
+            "Kolleegiga (Con el colega)"
           ],
           [
-            "millega",
-            "millega",
-            "con qué / por qué medio"
+            "Millest?",
+            "¿De/Sobre qué?",
+            "Elativo (-st)",
+            "Projektist (Del proyecto)"
+          ],
+          [
+            "Millega?",
+            "¿Con qué / En qué?",
+            "Comitativo (-ga)",
+            "Rongiga (En tren)"
+          ],
+          [
+            "Milleks?",
+            "¿Para qué fin?",
+            "Traslativo (-ks)",
+            "Õppimiseks (Para estudiar)"
+          ],
+          [
+            "Milles?",
+            "¿En qué?",
+            "Inesivo (-s)",
+            "Süsteemis (En el sistema)"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "küsiv asesõna",
-      "traduccion": "pronombre interrogativo",
-      "pronunciacion_ipa": "[küsiv asesõna]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "küsiv asesõna",
-        "genitivo": "küsiva asesõna",
-        "partitivo": "küsivat asesõna"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kellele",
+      "traduccion": "¿a quién? / ¿para quién?",
+      "ejemplo": "Kellele see kiri on mõeldud?",
+      "audio": "kellele"
     },
     {
-      "palabra": "kes",
-      "traduccion": "quién",
-      "pronunciacion_ipa": "[kes]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kes",
-        "genitivo": "kelle",
-        "partitivo": "keda"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "mis",
-      "traduccion": "qué",
-      "pronunciacion_ipa": "[mis]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "mis",
-        "genitivo": "mille",
-        "partitivo": "mida"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kellel",
+      "traduccion": "¿quién tiene?",
+      "ejemplo": "Kellel on täna sünnipäev?",
+      "audio": "kellel"
     },
     {
       "palabra": "kellega",
-      "traduccion": "con quién",
-      "pronunciacion_ipa": "[kellega]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kellega",
-        "genitivo": "kellega",
-        "partitivo": "kellega"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "¿con quién?",
+      "ejemplo": "Kellega sa eile kinos käisid?",
+      "audio": "kellega"
+    },
+    {
+      "palabra": "millest",
+      "traduccion": "¿sobre qué? / ¿de qué materia?",
+      "ejemplo": "Millest see raamat räägib?",
+      "audio": "millest"
     },
     {
       "palabra": "millega",
-      "traduccion": "con qué / por qué medio",
-      "pronunciacion_ipa": "[millega]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "millega",
-        "genitivo": "millega",
-        "partitivo": "millega"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "¿con qué? / ¿en qué transporte?",
+      "ejemplo": "Millega sa suvel reisid?",
+      "audio": "millega"
+    },
+    {
+      "palabra": "milleks",
+      "traduccion": "¿para qué?",
+      "ejemplo": "Milleks meile nii palju aega?",
+      "audio": "milleks"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Töölaual küsimusi esitamas (Haciendo preguntas en el puesto de trabajo)",
+      "contexto": "Peeter y Kadi revisan la lista de tareas antes de llamar a un cliente.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Peeter",
+          "texto": "Kadi, kellele me peame selle lepingu saatma?",
+          "traduccion": "Kadi, ¿a quién tenemos que enviarle este contrato? (kellele)",
+          "audio": "Kadi, kellele me peame selle lepingu saatma?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Kadi",
+          "texto": "Me peame saatma selle otse uuele kliendile. Kellel on tema e-posti aadress?",
+          "traduccion": "Tenemos que enviarlo directamente al nuevo cliente. ¿Quién tiene su dirección de correo electrónico? (kellel on)",
+          "audio": "Me peame saatma selle otse uuele kliendile. Kellel on tema e-posti aadress?"
+        },
+        {
+          "hablante": "Peeter",
+          "texto": "Minul on olemas. Ja millega ta eelistab suhelda — kas telefoni või meili teel?",
+          "traduccion": "Yo la tengo. ¿Y por qué medio prefiere comunicarse — por teléfono o por correo? (millega)",
+          "audio": "Minul on olemas. Ja millega ta eelistab suhelda — kas telefoni või meili teel?"
+        },
+        {
+          "hablante": "Kadi",
+          "texto": "Meili teel. Ja millest me täpselt tänasel kõnel räägime?",
+          "traduccion": "Por correo. ¿Y de qué hablaremos exactamente en la llamada de hoy? (millest)",
+          "audio": "Meili teel. Ja millest me täpselt tänasel kõnel räägime?"
+        },
+        {
+          "hablante": "Peeter",
+          "texto": "Hinnast ja tähtaegadest. Selleks me seda koosolekut vajamegi!",
+          "traduccion": "Del precio y de los plazos. ¡Para eso precisamente necesitamos esta reunión! (selleks)",
+          "audio": "Hinnast ja tähtaegadest. Selleks me seda koosolekut vajamegi!"
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Interrogatorio Declinado",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Divide la página en dos columnas: KES (Personas) y MIS (Cosas), y escribe a mano cada una de las actividades.",
+    "secciones": [
+      {
+        "seccion": "1. La Matriz de Preguntas Declinadas",
+        "tipo": "analisis",
+        "instruccion": "Completa el pronombre interrogativo exacto para cada caso solicitado en tu cuaderno.",
+        "items": [
+          "a) ¿A quién? (Alativo personas): _______ | ¿A qué? (Alativo cosas): _______",
+          "b) ¿Con quién? (Comitativo personas): _______ | ¿Con qué? (Comitativo cosas): _______",
+          "c) ¿De quién / Sobre quién? (Elativo): _______ | ¿Sobre qué? (Elativo cosas): _______",
+          "d) ¿Quién tiene? (Adesivo personas): _______ | ¿De quién recibe? (Ablativo personas): _______",
+          "e) ¿Para qué fin? (Traslativo cosas): _______"
+        ]
+      },
+      {
+        "seccion": "2. Pregunta y Respuesta Armónica",
+        "tipo": "transformacion",
+        "instruccion": "Formula la pregunta en estonio que corresponde exactamente a la respuesta dada.",
+        "items": [
+          "1. Respuesta: Ma räägin uuest filmist. -> Pregunta: _________________________________________?",
+          "2. Respuesta: Ma sõidan tööle bussiga. -> Pregunta: _________________________________________?",
+          "3. Respuesta: See kingitus on minu emale. -> Pregunta: ______________________________________?",
+          "4. Respuesta: Minu vennal on auto võtmed. -> Pregunta: ______________________________________?"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Preguntas Cruciales",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio las siguientes preguntas directas aplicando con exactitud los casos de KES y MIS.",
+        "items": [
+          "1. ¿Con quién vas a viajar a Tartu el fin de semana?",
+          "2. ¿De qué hablasteis ayer en la cafetería?",
+          "3. ¿Quién tiene tiempo para ayudarme hoy?",
+          "4. ¿Para qué necesitamos comprar una computadora nueva?"
+        ]
+      },
+      {
+        "seccion": "4. Mi Rueda de Preguntas Curiosas",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 preguntas que le harías a un amigo estonio para conocerlo mejor, utilizando al menos 4 formas distintas de KES y MIS.",
+        "items": [
+          "Pregunta 1 (Kellega): Kellega sa tavaliselt ...?",
+          "Pregunta 2 (Millega): Millega sulle meeldib ...?",
+          "Pregunta 3 (Millest): Millest sa unistad ...?",
+          "Pregunta 4 (Kellel): Kellel sinu peres on ...?"
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "kes (quién) -> kellele (a quién), kellel (quién tiene), kellelt (de quién), kellega (con quién), kellest (de/sobre quién). mis (qué) -> mida (qué/partitivo), millest (de qué/tema), millega (con qué/medio), milleks (para qué).",
+      "errores_comunes": "Confundir 'Kellel on?' (¿Quién tiene?) con 'Kellele?' (¿A quién?). Si preguntas '¿Quién tiene hambre?' dices 'Kellel on nälg?'; si dices '¿A quién le das esto?' dices 'Kellele sa annad?'.",
+      "consejo_estudio": "La respuesta siempre te 'sopla' el caso de la pregunta: Si la respuesta termina en '-ga' (bussiga), la pregunta es 'Millega?'. Si termina en '-le' (emale), la pregunta es 'Kellele?'."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Conectores Inteligentes (L053)",
+    "descripcion": "Ya dominas cómo hacer preguntas declinadas con 'kes' y 'mis'.",
+    "puente": "En la lección L053 aprenderás a usar esas mismas palabras como pronombres relativos ('el hombre que habla estonio...', 'el libro que estoy leyendo...') y a enlazar oraciones complejas con conectores inteligentes (sest, seepärast et, kuigi)."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el pronombre interrogativo correcto para la pregunta: \"¿Con qué herramienta trabajas?\" (herramienta en comitativo: *tööriistaga*).",
-      "pregunta": "Frase: `________ sa töötad? - Tööriistaga.` Opciones: `Millega`, `Millest`, `Millele`.",
+      "pregunta": "¿Cómo se pregunta en estonio '¿Con quién fuiste al cine ayer?'?",
       "opciones": [
-        "Millega",
-        "Millest",
-        "Millele."
+        "Kellega sa eile kinos käisid?",
+        "Kellele sa eile kinos käisid?",
+        "Kellelt sa eile kinos käisid?",
+        "Kelles sa eile kinos käisid?"
       ],
-      "respuesta_correcta": "Millega",
-      "feedback": "Opción `Millega` es correcta. Feedback: *\"¡Perfecto! La respuesta 'tööriistaga' está en comitativo, por lo que la pregunta debe ser 'Millega'\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "'Kellega' es el caso Comitativo (-ga) de 'kes' para preguntar '¿con quién?'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el interrogativo \"kes\" declinado en Alativo (*Kellele*) para preguntar: \"¿A quién le das soporte?\"",
-      "pregunta": "Frase: `____________ sa abi annad?`",
-      "respuesta_correcta": "Kellele",
-      "feedback": "Entrada esperada: `Kellele`. Feedback: *\"¡Correcto! El alativo 'Kellele' interroga sobre el destinatario de la acción (a quién)\"*."
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la pregunta correcta para '¿De qué habláis?': '_____ (De qué) te räägite?'.",
+      "opciones": [
+        "Millest",
+        "Millele",
+        "Millega",
+        "Milles"
+      ],
+      "respuesta_correcta": "Millest",
+      "explicacion": "'Millest' es el caso Elativo (-st) de 'mis' para preguntar '¿sobre qué?' o '¿de qué tema?'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se pregunta '¿Quién tiene tiempo hoy?' utilizando la estructura de posesión estonia?",
+      "opciones": [
+        "Kellel on täna aega?",
+        "Kes on täna aega?",
+        "Kellele on täna aega?",
+        "Keda on täna aega?"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "En la estructura de posesión 'on...', el poseedor se expresa en caso Adesivo (-l): 'Kellel on...?' (¿Quién tiene?)."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Empareja el pronombre interrogativo declinado con la relación que investiga.",
-      "pregunta": "- `kellega` -> `Compañía o Asociación (Con quién)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado con éxito la matriz de parámetros interrogativos\"*.-"
+      "pregunta": "¿Es correcto afirmar que 'Milleks' significa '¿Para qué propósito?' (caso Traslativo)?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. 'Milleks' (traslativo de mis) significa exactamente '¿para qué fin o motivo?'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "küsiv asesõna [[küsiv asesõna]]",
-      "kes [[kes]]",
-      "mis [[mis]]",
-      "kellega [[kellega]]",
-      "millega [[millega]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

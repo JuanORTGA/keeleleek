@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { supabase } from '../../lib/supabase';
+import { useLessonStore } from '../../stores/useLessonStore';
 import { Link, useNavigate } from 'react-router-dom';
 import { Search, Edit, CheckCircle, XCircle, Filter, Plus, Trash2, AlertCircle } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -63,6 +64,7 @@ export const AdminLessonsList = () => {
         
         // Refetch after delete
         fetchData();
+        useLessonStore.getState().fetchModules();
       } catch (error) {
         console.error('Error deleting lesson:', error);
         alert('Error al eliminar la lección.');
@@ -78,23 +80,28 @@ export const AdminLessonsList = () => {
   });
 
   return (
-    <div className="p-8 max-w-7xl mx-auto space-y-6">
-      {/* Header */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+    <div className="p-6 md:p-10 space-y-8 max-w-7xl mx-auto font-sans text-left">
+      {/* Header Estilo Pinterest Board */}
+      <div className="bg-white border border-[#E5E5E5] rounded-[32px] p-6 sm:p-8 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-6">
         <div>
-          <span className="font-sans text-[10px] text-[#0072CE] font-bold tracking-widest uppercase mb-1 block">
-            Gestión de Contenidos
-          </span>
-          <h1 className="text-3xl font-bold text-slate-900 mb-2 tracking-tight">Gestión de Lecciones</h1>
-          <p className="text-slate-500 text-sm font-medium">Administra y edita el contenido de las {lessons.length} lecciones.</p>
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0072CE]/10 text-[#0072CE] text-xs font-bold uppercase tracking-wider mb-2">
+            <span>Ruta Curricular • Contenido Didáctico</span>
+          </div>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+            Gestión de Lecciones
+          </h1>
+          <p className="text-slate-500 text-xs sm:text-sm mt-1 max-w-xl">
+            Administra, procesa con IA y edita las {lessons.length} lecciones curriculares de todos los niveles.
+          </p>
         </div>
+
         {!isModalOpen && (
           <button 
-            className="bg-black hover:bg-slate-800 text-white px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider flex items-center transition-all shadow-md hover:shadow-lg"
+            className="bg-[#111111] hover:bg-[#0072CE] text-white px-6 py-2.5 rounded-full text-xs font-bold flex items-center transition-all shadow-xs cursor-pointer"
             onClick={() => setIsModalOpen(true)}
           >
-            <Plus size={16} className="mr-2" />
-            Nueva Lección
+            <Plus size={16} className="mr-1.5" />
+            <span>Nueva Lección</span>
           </button>
         )}
       </div>
@@ -120,29 +127,29 @@ export const AdminLessonsList = () => {
         )}
       </AnimatePresence>
 
-      {/* Filters Bar */}
-      <div className="bg-white border border-slate-100 shadow-sm rounded-full p-4 flex flex-col sm:flex-row gap-4">
-        <div className="relative flex-1">
-          <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" size={16} />
+      {/* Filters Bar Estilo Pills de Pinterest */}
+      <div className="bg-white border border-[#E5E5E5] shadow-xs rounded-[28px] p-4 flex flex-col sm:flex-row gap-4 items-center">
+        <div className="flex items-center gap-2 bg-[#E9E9E9] rounded-full px-4 py-2 flex-1 w-full">
+          <Search className="text-slate-500" size={16} />
           <input 
             type="text" 
             placeholder="Buscar por título o slug..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            className="w-full bg-slate-50 border border-slate-200 rounded-lg py-2 pl-9 pr-4 text-sm text-slate-800 focus:outline-none focus:border-[#0072CE] focus:ring-1 focus:ring-[#0072CE] transition-all"
+            className="bg-transparent text-xs text-slate-800 placeholder-slate-500 w-full focus:outline-none font-medium"
           />
         </div>
         
-        <div className="flex items-center gap-2">
-          <Filter className="text-slate-400" size={16} />
+        <div className="flex items-center gap-2 bg-[#E9E9E9] rounded-full px-4 py-2 w-full sm:w-auto">
+          <Filter className="text-slate-500" size={15} />
           <select 
             value={filterModule}
             onChange={(e) => setFilterModule(e.target.value)}
-            className="bg-white border border-slate-200 rounded-lg py-2 px-3 text-sm text-slate-800 font-medium focus:outline-none focus:border-[#0072CE] transition-all"
+            className="bg-transparent text-xs text-slate-800 font-bold focus:outline-none cursor-pointer"
           >
-            <option value="ALL" className="bg-white text-slate-700">Todos los módulos</option>
+            <option value="ALL">Todos los módulos</option>
             {modules.map(mod => (
-              <option key={mod.id} value={mod.id} className="bg-white text-slate-800 font-medium">
+              <option key={mod.id} value={mod.id}>
                 [{mod.nivel}] {mod.nombre}
               </option>
             ))}

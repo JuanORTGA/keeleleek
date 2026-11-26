@@ -1,198 +1,308 @@
 {
   "id_leccion": "L078",
-  "nivel": "C1",
-  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
-  "titulo": "Expresiones de cantidad y partitivo avanzado",
+  "nivel": "B1",
+  "modulo": "B1: Fábrica de Palabras y Números",
+  "titulo": "¡Los Números También Declinan! Conteo y Operaciones",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Expresiones de cantidad y partitivo avanzado"
+    "Comprender que en estonio los numerales (arvsõnad) son palabras flexivas que se declinan en los 14 casos en perfecta concordancia con su sustantivo.",
+    "Dominar las formas del Trío de Oro de los números del 1 al 10 (Nominativo, Genitivo y Partitivo).",
+    "Aprender la declinación en casos interiores y exteriores: kahes toas (en 2 habitaciones), kolmele inimesele (a 3 personas), viie euroga (con 5 euros).",
+    "Dominar los números ordinales (-s / -nda) y su declinación: esimene (1º), teine (2º), kolmas (3º), kolmandal korrusel (en el 3er piso).",
+    "Aprender el vocabulario de las operaciones básicas: liitmine (suma), lahutamine (resta), korrutamine (multiplicación) y jagamine (división)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Del Lego de Palabras (L077) a la Declinación Numérica",
+    "resumen": "En L077 dominamos la mecánica de las palabras compuestas estonias (liitsõnad).",
+    "conexion": "En los niveles iniciales aprendiste a contar del 1 al 10 en nominativo (üks, kaks, kolm). Pero en el nivel B1 necesitas comprar con billetes de 50 euros (viiekümne euroga), vivir en el tercer piso (kolmandal korrusel) o hablar con tres colegas (kolme kolleegiga). En estonio, tanto los números cardinales como los ordinales se declinan en los 14 casos concordando con el sustantivo que acompañan."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEn el idioma estonio, cualquier palabra que denote una cantidad, volumen o medida exige obligatoriamente que el sustantivo calificado vaya en **caso Partitivo** (singular o plural, dependiendo del tipo de objeto).\n\nHaciendo una analogía con el desarrollo de software, esto equivale a realizar una **validación de longitud de arrays o recuento de elementos (Element Count / Quantity validation / Array Length)**: el compilador del lenguaje exige que la declaración de datos del objeto coincida estrictamente con los tipos esperados para magnitudes cuantitativas (`datatype = Partitive`).\n\nAnalizaremos la sintaxis de las expresiones de cantidad más comunes:\n\n1. **palju (mucho / muchos):** Se utiliza con Partitivo singular para no contables y Partitivo plural para contables:\n   - *palju vett* (mucha agua - Partitivo singular).\n   - *palju andmeid* (muchos datos - **andmeid** = Partitivo plural de *andmed*).\n2. **veidi / natuke (un poco de):** Exige Partitivo singular:\n   - *veidi aega* (un poco de tiempo - **aega** = Partitivo singular de *aeg*).\n3. **mitu (varios / unos cuantos):** **¡Regla de oro!** Exige obligatoriamente el sustantivo en **Partitivo singular**:\n   - *mitu serverit* (varios servidores - **serverit** = Partitivo singular de *server*).\n4. **hulk (una gran cantidad / multitud):** Se acompaña del sustantivo en Partitivo plural:\n   - *suur hulk faile* (una gran cantidad de archivos - **faile** = Partitivo plural de *fail*).\n5. **osa (una parte de):** Puede acompañarse de Partitivo plural, o de Elativo plural (`-dest`) para indicar \"de entre\":\n   - *osa andmebaase* (una parte de las bases de datos) / *osa failidest* (una parte de los archivos).\n\n#### Vocabulario nuevo\n- **hulk** (cantidad / conjunto / grupo): *hulk, hulga, hulka* (pronunciación: [hulk])\n- **palju** (mucho / muchos): *palju* (pronunciación: [pal-yu])\n- **mitu** (varios / unos cuantos - con partitivo singular): *mitu, mitme, mitut* (pronunciación: [mi-tu])\n- **natuke** (un poco / una pequeña dosis): *natuke, natukese, natukest* (pronunciación: [na-tu-ke])\n- **osa** (parte / porción): *osa, osa, osa* (pronunciación: [o-sa])\n\n#### Ejemplos\n1. **Meie uues andmebaasis on juba liiga palju andmeid.** (En nuestra base de datos nueva hay ya demasiados datos. *andmeid* = Partitivo plural).\n2. **Serveriruumis on praegu mitu serverit maas.** (En la sala de servidores hay varios servidores caídos actualmente. *mitu* + Partitivo singular *serverit*).\n3. **Palun anna mulle natuke aega selle koodi testimiseks.** (Por favor, dame un poco de tiempo para probar este código. *aega* = Partitivo singular).\n4. **Süsteemi tõrke tõttu on suur hulk faile rikutud.** (Debido al fallo del sistema, una gran cantidad de archivos están corruptos. *faile* = Partitivo plural).\n5. **Osa meie tiimi kolleegidest töötab täna Tallinna kontoris.** (Una parte de los colegas de nuestro equipo trabaja hoy en la oficina de Tallin. *kolleegidest* = Elativo plural).\n6. **Me vajame veidi professionaalset abi selle uue lahendusega.** (Necesitamos un poco de ayuda profesional con esta solución nueva. *abi* = Partitivo singular).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas meil on selles andmeserveris veel palju (mucho) vaba ruumi? (Laura, ¿nos queda aún mucho espacio libre en este servidor de datos?)\n* **Laura:** Ei, meil on ainult veidi (un poco) vaba ruumi, sest meil on seal palju suuri faile. (No, nos queda solo un poco de espacio libre porque tenemos muchos archivos grandes allí.)\n* **Martin:** Mitu (varios) faili me peame kettalt ära kustutama? (¿Cuántos archivos tenemos que borrar del disco?)\n* **Laura:** Me peame kustutama mitu (varios) vana andmebaasi ja mõned logid. (Tenemos que borrar varias bases de datos viejas y algunos registros.)\n\n---",
+    "texto": "### Los Números en Estonio: Palabras Vivas que Declinan\n\nEn la mayoría de los idiomas occidentales los números son invariables (*'con 3 amigos'*, *'en 2 casas'*). En estonio, **los números se comportan exactamente como adjetivos y se declinan en caso y número en perfecta concordancia con el sustantivo que acompañan**.\n\nSi el sustantivo pasa al caso Comitativo (*-ga*), ¡el número también toma *-ga*!\n- *üks sõber* (un amigo) -> *ühe sõbraga* (con un amigo)\n- *kaks kassi* (dos gatos) -> *kahe kassiga* (con dos gatos)\n- *kolm last* (tres niños) -> *kolme lapsega* (con tres niños)\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│            EL TRÍO DE ORO DE LOS NÚMEROS CARDINALES (1 AL 10)            │\n├─────────────┬──────────────────────────┬─────────────────────────────────┤\n│  Cifra      │  Nominativo              │  Genitivo (Raíz para los casos) │\n├─────────────┼──────────────────────────┼─────────────────────────────────┤\n│  1          │  üks                     │  ühe                            │\n│  2          │  kaks                    │  kahe                           │\n│  3          │  kolm                    │  kolme                          │\n│  4          │  neli                    │  nelja                          │\n│  5          │  viis                    │  viie                           │\n│  6          │  kuus                    │  kuue                           │\n│  7          │  seitse                  │  seitsme                        │\n│  8          │  kaheksa                 │  kaheksa                        │\n│  9          │  üheksa                  │  üheksa                         │\n│  10         │  kümme                   │  kümne                          │\n└─────────────┴──────────────────────────┴─────────────────────────────────┘\n```\n\n### 1. La Regla de Oro de la Declinación con Sustantivos\nPara declinar un número en los casos locales (*-s, -st, -sse, -l, -le, -lt*) o abstractos (*-ga, -ta*), tomas el **Genitivo del número** y le añades la desinencia correspondiente a ambas palabras:\n- **En 2 habitaciones (Inesivo -s):** *kahe-s toa-s* = **kahes toas**\n- **A 3 personas (Allativo -le):** *kolme-le inimese-le* = **kolmele inimesele**\n- **Con 5 euros (Comitativo -ga):** *viie-ga euro-ga* = **viie euroga** *(en los últimos 4 casos el número suele mantener el Genitivo simple: viie euroga)*\n- **Sin 4 ruedas (Abesivo -ta):** *nelja rattata*\n\n### 2. Números Ordinales (Järgarvsõnad: 1º, 2º, 3º...)\nLos números de orden terminan en **`-s`** o **`-ndik / -nda`**:\n- **1.º:** *esimene* (Genitivo: *esimese*) -> *esimesel korrusel* (en el 1er piso)\n- **2.º:** *teine* (Genitivo: *teise*) -> *teisel korrusel* (en el 2º piso)\n- **3.º:** *kolmas* (Genitivo: *kolmanda*) -> *kolmandal korrusel* (en el 3er piso)\n- **4.º:** *neljas* (Genitivo: *neljanda*)\n- **5.º:** *viies* (Genitivo: *viienda*)\n- **10.º:** *kümnes* (Genitivo: *kümnenda*)\n\n### 3. Operaciones Matemáticas Básicas en Estonio\n- **Liitmine (Suma):** *pluss* (+) -> *Kaks pluss kolm on viis.* (2 + 3 = 5).\n- **Lahutamine (Resta):** *miinus* (-) -> *Kümme miinus neli on kuus.* (10 - 4 = 6).\n- **Korrutamine (Multiplicación):** *korda* (x) -> *Kolm korda kolm on üheksa.* (3 x 3 = 9).\n- **Jagamine (División):** *jagatud* (÷) -> *Kaheksa jagatud kahega on neli.* (8 ÷ 2 = 4).",
     "ejemplos": [
       {
-        "estonio": "hulk",
-        "traduccion": "cantidad / conjunto / grupo",
-        "nota_fonetica": "[hulk]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Meie korter asub selle vana maja kolmandal korrusel.",
+        "traduccion": "Nuestro apartamento está en el tercer piso de este edificio antiguo.",
+        "nota_fonetica": "[mei-e kor-ter a-sub sel-le va-na ma-ya kol-man-dal kor-ru-sel]",
+        "contexto": "Indicando la dirección exacta a un repartidor",
+        "porque_cambia": "Ordinal en caso Adesivo: 'kolmandal korrusel' (kolmas -> kolmandal)."
       },
       {
-        "estonio": "palju",
-        "traduccion": "mucho / muchos",
-        "nota_fonetica": "[palju]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ma rääkisin sellest ideest oma kahe hea kolleegiga.",
+        "traduccion": "Hablé de esta idea con mis dos buenos colegas.",
+        "nota_fonetica": "[ma raea-ki-sin sel-lest i-deest o-ma ka-he hea kol-lee-gi-ga]",
+        "contexto": "Comentando un proyecto en la oficina",
+        "porque_cambia": "Numeral cardinal en concordancia de Comitativo: 'kahe ... kolleegiga'."
       },
       {
-        "estonio": "mitu",
-        "traduccion": "varios / unos cuantos - con partitivo singular",
-        "nota_fonetica": "[mitu]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Koosolek toimub suures saalis kahesaja inimese osavõtul.",
+        "traduccion": "La reunión tiene lugar en la sala grande con la participación de doscientas personas.",
+        "nota_fonetica": "[koos-o-lek toi-mub suu-res saa-lis ka-he-sa-ya i-ni-me-se o-sa-veot-tul]",
+        "contexto": "Convocatoria formal de una conferencia",
+        "porque_cambia": "Numeral compuesto en Genitivo: 'kahesaja' (kahe + saja)."
       },
       {
-        "estonio": "natuke",
-        "traduccion": "un poco / una pequeña dosis",
-        "nota_fonetica": "[natuke]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Viis korda viis on kakskümmend viis.",
+        "traduccion": "Cinco por cinco son veinticinco.",
+        "nota_fonetica": "[viis kor-da viis on kaks-kuem-mend viis]",
+        "contexto": "Operación matemática elemental de multiplicación",
+        "porque_cambia": "Uso de la palabra de multiplicación 'korda'."
       },
       {
-        "estonio": "osa",
-        "traduccion": "parte / porción",
-        "nota_fonetica": "[osa]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "See kingitus maksab veidi alla viiekümne euro.",
+        "traduccion": "Este regalo cuesta un poco por debajo de cincuenta euros.",
+        "nota_fonetica": "[see kin-gi-tus mak-sab vei-di al-la viie-kuem-ne eu-ro]",
+        "contexto": "Calculando el presupuesto para un regalo conjunto",
+        "porque_cambia": "Numeral en Genitivo tras posposición 'alla': 'viiekümne euro'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Expresiones de cantidad y partitivo avanzado",
+        "titulo": "Declinación del Numeral 'Kaks' (2) y 'Kolm' (3) en Casos Comunes",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Caso",
+          "kaks (2) + tuba (habitación)",
+          "kolm (3) + laps (niño)",
+          "Significado"
         ],
         "filas": [
           [
-            "hulk",
-            "hulk",
-            "cantidad / conjunto / grupo"
+            "Nominativo",
+            "kaks tuba",
+            "kolm last",
+            "dos habitaciones / tres niños"
           ],
           [
-            "palju",
-            "palju",
-            "mucho / muchos"
+            "Genitivo",
+            "kahe toa",
+            "kolme lapse",
+            "de dos habitaciones / de 3 niños"
           ],
           [
-            "mitu",
-            "mitu",
-            "varios / unos cuantos - con partitivo singular"
+            "Inesivo (-s)",
+            "kahes toas",
+            "kolmes lapses",
+            "en dos habitaciones / en 3 niños"
           ],
           [
-            "natuke",
-            "natuke",
-            "un poco / una pequeña dosis"
+            "Elativo (-st)",
+            "kahest toast",
+            "kolmest lapsest",
+            "de dos habitaciones / de 3 niños"
           ],
           [
-            "osa",
-            "osa",
-            "parte / porción"
+            "Allativo (-le)",
+            "kahele toale",
+            "kolmele lapsele",
+            "a dos habitaciones / a 3 niños"
+          ],
+          [
+            "Adesivo (-l)",
+            "kahel toal",
+            "kolmel lapsel",
+            "en dos habitaciones / 3 niños tienen"
+          ],
+          [
+            "Comitativo (-ga)",
+            "kahe toaga",
+            "kolme lapsega",
+            "con dos habitaciones / con 3 niños"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "hulk",
-      "traduccion": "cantidad / conjunto / grupo",
-      "pronunciacion_ipa": "[hulk]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "hulk",
-        "genitivo": "hulga",
-        "partitivo": "hulka"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "arvsõna",
+      "traduccion": "numeral / número",
+      "ejemplo": "Arvsõnad käänduvad nagu nimisõnad.",
+      "audio": "arvsona"
     },
     {
-      "palabra": "palju",
-      "traduccion": "mucho / muchos",
-      "pronunciacion_ipa": "[palju]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "palju",
-        "genitivo": "palju",
-        "partitivo": "palju"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "esimene",
+      "traduccion": "primero (1.º)",
+      "ejemplo": "See on minu esimene kord Eestis.",
+      "audio": "esimene"
     },
     {
-      "palabra": "mitu",
-      "traduccion": "varios / unos cuantos - con partitivo singular",
-      "pronunciacion_ipa": "[mitu]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "mitu",
-        "genitivo": "mitme",
-        "partitivo": "mitut"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "teine",
+      "traduccion": "segundo (2.º) / otro",
+      "ejemplo": "Elame teisel korrusel.",
+      "audio": "teine"
     },
     {
-      "palabra": "natuke",
-      "traduccion": "un poco / una pequeña dosis",
-      "pronunciacion_ipa": "[natuke]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "natuke",
-        "genitivo": "natukese",
-        "partitivo": "natukest"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kolmas",
+      "traduccion": "tercero (3.º)",
+      "ejemplo": "Kolmas kord toob õnne.",
+      "audio": "kolmas"
     },
     {
-      "palabra": "osa",
-      "traduccion": "parte / porción",
-      "pronunciacion_ipa": "[osa]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "osa",
-        "genitivo": "osa",
-        "partitivo": "osa"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "korrus",
+      "traduccion": "piso / planta (edificio)",
+      "ejemplo": "Büroo asub viiendal korrusel.",
+      "audio": "korrus"
+    },
+    {
+      "palabra": "pluss",
+      "traduccion": "más (+) / ventaja",
+      "ejemplo": "Üks pluss üks on kaks.",
+      "audio": "pluss"
+    },
+    {
+      "palabra": "miinus",
+      "traduccion": "menos (-) / bajo cero",
+      "ejemplo": "Õues on viis kraadi miinust.",
+      "audio": "miinus"
+    },
+    {
+      "palabra": "korda",
+      "traduccion": "veces / por (multiplicación)",
+      "ejemplo": "Kaks korda kaks on neli.",
+      "audio": "korda"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Buscando la Consulta Médica en el Gran Hospital",
+      "contexto": "Un paciente llega al centro de salud y le pide indicaciones al conserje de información.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Patsient",
+          "texto": "Vabandage, kus asub dr Tammese kabinet?",
+          "traduccion": "Disculpe, ¿dónde está la consulta del Dr. Tammes?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Administraator",
+          "texto": "Tema kabinet asub kolmandal korrusel, ruum number kolmsada viis.",
+          "traduccion": "Su consulta está en el tercer piso, sala número trescientos cinco."
+        },
+        {
+          "personaje": "Patsient",
+          "texto": "Kas ma peaksin minema liftiga või trepist?",
+          "traduccion": "¿Debería ir en ascensor o por las escaleras?"
+        },
+        {
+          "personaje": "Administraator",
+          "texto": "Te võite minna teise liftiga otse kolmandale korrusele. See on väga kiire.",
+          "traduccion": "Puede ir con el segundo ascensor directo al tercer piso. Es muy rápido."
+        },
+        {
+          "personaje": "Patsient",
+          "texto": "Suur aitäh teile lahke abi eest!",
+          "traduccion": "¡Muchísimas gracias por su amable ayuda!"
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Declinación Numérica y Operaciones",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios para dominar la concordancia entre números y sustantivos.",
+    "secciones": [
+      {
+        "seccion": "1. El Genitivo de los Números (La Raíz Clave)",
+        "tipo": "analisis",
+        "instruccion": "Escribe el número en cifras y a su lado su forma en Genitivo estonio (la base para todos los casos).",
+        "items": [
+          "1. Cifra 1 -> Genitivo: _______________",
+          "2. Cifra 2 -> Genitivo: _______________",
+          "3. Cifra 5 -> Genitivo: _______________",
+          "4. Cifra 10 -> Genitivo: _______________"
+        ]
+      },
+      {
+        "seccion": "2. Declinación de Sintagmas Numéricos",
+        "tipo": "transformacion",
+        "instruccion": "Declina el número y el sustantivo en el caso solicitado.",
+        "items": [
+          "1. kaks tuba -> Inesivo (-s): ________________________________________________",
+          "2. kolm sõpra -> Comitativo (-ga): ___________________________________________",
+          "3. neli inimest -> Allativo (-le): ___________________________________________",
+          "4. viies korrus -> Adesivo (-l): _____________________________________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Frases con Numerales Ordinales",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio usando números ordinales declinados.",
+        "items": [
+          "1. Vivimos en el segundo piso de una casa moderna.",
+          "2. Esta es la primera vez que viajo en tren a Viljandi.",
+          "3. Hablé de este proyecto con tres colegas de la oficina.",
+          "4. Cuatro por cuatro son dieciséis."
+        ]
+      },
+      {
+        "seccion": "4. Mis Cifras y Pisos Favoritos",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones reales con números declinados sobre tu dirección, piso, edad o presupuesto.",
+        "items": [
+          "Línea 1 (korrusel): Ma elan ... korrusel.",
+          "Línea 2 (lapsega / sõbraga): Ma suhtlen iga päev ...",
+          "Línea 3 (euroga): Ma ostsin hiljuti raamatu ...",
+          "Línea 4 (korda): Ma harjutan eesti keelt mitu korda ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Los números concuerdan en caso con el sustantivo: kahes toas (en 2 habitaciones), kolmele inimesele (a 3 personas). Ordinales terminan en -s / -nda: esimene (1º), teine (2º), kolmas (3º) -> kolmandal korrusel.",
+      "errores_comunes": "Olvidar declinar el número: decir *'kaks toas'* en lugar de 'kahes toas' (ambas palabras deben llevar -s).",
+      "consejo_estudio": "Aprende de memoria los Genitivos del 1 al 10: ühe, kahe, kolme, nelja, viie, kuue, seitsme, kaheksa, üheksa, kümne. Con esas 10 formas dominas cualquier caso que necesites."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: El Calendario y el Reloj: Fechas y Horas Exactas (L079)",
+    "descripcion": "Dominas la declinación de los números cardinales y ordinales en casos oblicuos.",
+    "puente": "En L079 aplicaremos el poder de los números para concertar citas médicas, fijar reuniones de trabajo y consultar horarios de transporte: aprenderás a decir la hora exacta ('veerand kolm', 'pool neli') y fechas de calendario con el caso Adesivo."
+  },
   "ejercicios": [
     {
+      "id": "e1",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se dice correctamente 'en dos habitaciones' con concordancia numérica en caso Inesivo?",
+      "opciones": [
+        "kahes toas",
+        "kaks toas",
+        "kahe toas",
+        "kahes tuba"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Tanto el numeral como el sustantivo deben concordar en caso Inesivo: 'kahes toas'."
+    },
+    {
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la forma ordinal correcta para 'en el tercer piso': 'Meie korter asub _____ (en el 3.º) korrusel'.",
+      "opciones": [
+        "kolmandal",
+        "kolmas",
+        "kolme",
+        "kolmel"
+      ],
+      "respuesta_correcta": "kolmandal",
+      "explicacion": "'Kolmandal' (de kolmas) es la forma ordinal en caso Adesivo para indicar 'en el tercer'."
+    },
+    {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la palabra estonia que se utiliza para expresar la multiplicación (ej. 3 x 3 = 9)?",
+      "opciones": [
+        "korda (kolm korda kolm)",
+        "pluss",
+        "miinus",
+        "jagatud"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "'Korda' (veces) es la palabra estándar para multiplicar en operaciones matemáticas estonias."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Responde si la afirmación es correcta.",
-      "pregunta": "¿La lección L078 trata sobre Expresiones de cantidad y partitivo avanzado?",
+      "pregunta": "¿En estonio los números cardinales cambian y se declinan cuando acompañan a un sustantivo con preposición o caso local?",
       "opciones": [
         "Verdadero",
         "Falso"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "¡Correcto!"
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. A diferencia del español, en estonio los numerales se declinan en concordancia con el caso del sustantivo."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "hulk [[hulk]]",
-      "palju [[palju]]",
-      "mitu [[mitu]]",
-      "natuke [[natuke]]",
-      "osa [[osa]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

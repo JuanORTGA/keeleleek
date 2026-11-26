@@ -1,212 +1,324 @@
 {
   "id_leccion": "L011",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Introducción a los 14 casos: agrupación y panorama general",
+  "nivel": "A1",
+  "modulo": "A1: El Trío de Oro (Nom, Gen, Part)",
+  "titulo": "El Gran Mapa de los 14 Casos: Visión Panorámica",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Introducción a los 14 casos: agrupación y panorama general"
+    "Comprender con total claridad qué es un caso gramatical y por qué sustituye a las preposiciones del español.",
+    "Visualizar el mapa completo de los 14 casos agrupados de forma lógica en 4 familias sencillas.",
+    "Descubrir por qué dominando solo 3 casos base (El Trío de Oro) se resuelven los otros 11 casos.",
+    "Dibujar el mapa mental de los casos en tu cuaderno de estonio a mano."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (Módulos 1 y 2: L001 - L010)",
+    "resumen": "En los módulos anteriores añadimos a la olla las vocales nórdicas, el ritmo y acento en la 1ª sílaba, los pronombres (ma, sa, ta), el verbo OLEMA, la estructura neutra SVO, el énfasis V2 y las preguntas con 'Kas'.",
+    "conexion": "Hasta ahora dijimos frases como 'Ma olen siin' o 'Ta joob kohvi'. Pero ¿cómo decimos 'en la casa', 'desde Tallin' o 'con mi amigo'? En español usamos preposiciones ('en', 'desde', 'con'). En estonio la palabra misma se fusiona con la idea al final: eso es un caso gramatical."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "¿Qué es un Caso? Adiós a las Preposiciones Sueltas",
+      "texto": "En español colocamos pequeñas palabras antes del sustantivo: *en* Tallin, *con* leche, *sin* azúcar, *hacia* casa. En estonio esas ideas se convierten en un **sufijo pegado a la palabra**:\n\n• Tallinn + **-as** = Tallinn**as** (en Tallin)\n• piim (leche) + **-ga** = piima**ga** (con leche)\n• suhkur (azúcar) + **-ta** = suhkru**ta** (sin azúcar)\n\nCada una de esas 'terminaciones con función' es lo que los lingüistas llaman un **caso gramatical** (*kääne*)."
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "Las 4 Familias de los 14 Casos Estonios",
+      "encabezados": [
+        "Familia",
+        "Casos que incluye",
+        "¿Para qué sirve en la vida real?",
+        "Ejemplo Clave"
+      ],
+      "filas": [
+        [
+          "1. El Trío de Oro (Base)",
+          "Nominativo, Genitivo, Partitivo",
+          "Definen el sujeto, la posesión ('de') y la cantidad u objeto directo.",
+          "maja (casa) / maja (de casa) / maja (a casa)"
+        ],
+        [
+          "2. Lugares Interiores (3)",
+          "Ilativo (-sse), Inesivo (-s), Elativo (-st)",
+          "¿Hacia dentro? (-sse), ¿Dentro de? (-s), ¿Saliendo de? (-st).",
+          "majasse (adentro) / majas (dentro) / majast (desde dentro)"
+        ],
+        [
+          "3. Lugares Exteriores (3)",
+          "Alativo (-le), Adesivo (-l), Ablativo (-lt)",
+          "¿Hacia la superficie? (-le), ¿Sobre ella? (-l), ¿Saliendo de ella? (-lt).",
+          "lauale (hacia la mesa) / laual (en la mesa) / laualt (de la mesa)"
+        ],
+        [
+          "4. Estados y Funciones (5)",
+          "Translativo (-ks), Terminativo (-ni), Esivo (-na), Abesivo (-ta), Comitativo (-ga)",
+          "Para/hacia (-ks), Hasta (-ni), Como (-na), Sin (-ta), Con (-ga).",
+          "sõbraga (con amigo) / autota (sin coche) / kella viieni (hasta las 5)"
+        ]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "El Secreto Maestro del Idioma: El Genitivo como Fábrica",
+      "texto": "¡No tienes que memorizar 14 palabras distintas! 11 de los 14 casos se construyen simplemente tomando la forma del **Genitivo singular** y pegándole la terminación: si sabes que el Genitivo de 'auto' es 'auto', automáticamente ya sabes decir 'autos' (en el coche), 'autost' (desde el coche), 'autole' (al coche) y 'autoga' (en coche / con el coche)."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "¿Por qué empezamos por el Trío de Oro?",
+      "texto": "Porque los 3 primeros casos (Nominativo, Genitivo y Partitivo) son el ADN de cada sustantivo. Una vez que conoces ese trío, todo el resto de la gramática estonia encaja como piezas de LEGO perfectamente pulidas."
+    }
   ],
   "explicacion": {
-    "texto": "#### Explicación teórica\nEn español, para conectar palabras y definir relaciones de lugar, tiempo o pertenencia, utilizamos **preposiciones** externas (como *en*, *de*, *con*, *hacia*). En lenguas como el estonio, este comportamiento se resuelve de manera interna mediante **casos gramaticales (käänded)**. \n\nHaciendo una analogía con el desarrollo de software, podemos pensar en el sustantivo estonio como un **objeto o clase**. En lugar de pasar este objeto como argumento a funciones preposicionales externas, el propio objeto tiene **sufijos incorporados (métodos de extensión)** que alteran su estado final para expresar su función en la oración. A esta mutación del sustantivo la llamamos **declinación (käänamine)**.\n\nEl estonio cuenta con **14 casos gramaticales**. Aunque a primera vista pueda parecer una cifra intimidante, la clave para dominarlos es entender que están organizados de forma modular. Podemos agruparlos en cuatro grandes \"paquetes de dependencias\":\n\n```mermaid\ngraph TD\n    A[Los 14 Casos del Estonio] --> B[Gramaticales Base 3]\n    A --> C[Locativos Internos 3]\n    A --> D[Locativos Externos 3]\n    A --> E[Semánticos Adicionales 5]\n    \n    B --> B1[Nominativo - Sujeto]\n    B --> B2[Genitivo - Posesión]\n    B --> B3[Partitivo - Objeto Parcial]\n    \n    C --> C1[Ilativo - sse - Hacia dentro]\n    C --> C2[Inesivo - s - Dentro de]\n    C --> C3[Elativo - st - Desde dentro]\n    \n    D --> D1[Alativo - le - Hacia la superficie]\n    D --> D2[Adesivo - l - Sobre la superficie]\n    D --> D3[Ablative - lt - Desde la superficie]\n    \n    E --> E1[Translativo - ks - Transformación]\n    E --> E2[Terminativo - ni - Límite]\n    E --> E3[Esivo - na - Estado temporal]\n    E --> E4[Abesivo - ta - Ausencia/Sin]\n    E --> E5[Comitativo - ga - Compañía/Con]\n```\n\nPara construir cualquiera de los casos locativos o semánticos, el estonio siempre hereda de una **\"clase base\"**: el **Genitivo singular**. Una vez que tienes el Genitivo, simplemente añades el sufijo correspondiente (como `-s`, `-st`, `-le` o `-ga`) al final de la palabra.\n\n#### Vocabulario nuevo\n- **kääne** (caso gramatical): *kääne, käände, käänet* (pronunciación: [cæː-ne])\n- **käändsõna** (palabra declinable): *käändsõna, käändsõna, käändsõna* (pronunciación: [cæːnt-se-na])\n- **lõpp** (sufijo / terminación): *lõpp, lõpu, lõppu* (pronunciación: [lopp])\n- **käänama** (declinar): *käänama / käänata* (presente: *käänan*) (pronunciación: [cæː-na-ma])\n- **tabel** (tabla / matriz): *tabel, tabeli, tabelit* (pronunciación: [ta-bel])\n\n#### Ejemplos\n1. **Eesti keeles on 14 käänet.** (En el idioma estonio hay 14 casos.)\n2. **Käände lõpp näitab suunda.** (La terminación del caso indica la dirección.)\n3. **Ma õpin käänete tabelit.** (Estudio la tabla de casos.)\n4. **See sõna on käändsõna.** (Esta palabra es una palabra declinable.)\n5. **Me peame eesti keeles sõnu käänama.** (Tenemos que declinar las palabras en estonio.)\n6. **Kas sa tead selle kääne lõppu?** (¿Sabes la terminación de este caso?)\n\n#### Diálogo contextualizado\n* **Martin:** Tere, Laura! Mis sul seal laual on? (¡Hola, Laura! ¿Qué tienes ahí en la mesa?)\n* **Laura:** Tere! See on eesti keele käänete tabel. (¡Hola! Es la tabla de casos del idioma estonio.)\n* **Martin:** Kas eesti keeles on tõesti 14 käänet? (¿De verdad hay 14 casos en estonio?)\n* **Laura:** Jah, aga see on loogiline süsteem. Need on nagu funktsiooni parameetrid! (Sí, pero es un sistema lógico. ¡Son como parámetros de una función!)\n* **Martin:** Ahsoo! Siis on seda lihtsam meelde jätta. (¡Ah, ya veo! Entonces es más fácil de recordar.)\n\n---",
+    "texto": "El estonio tiene 14 casos que reemplazan las preposiciones mediante sufijos. Se dividen en: 3 casos gramaticales base (El Trío de Oro: Nominativo, Genitivo, Partitivo), 6 casos locativos (3 interiores y 3 exteriores) y 5 casos semánticos de función.",
     "ejemplos": [
       {
-        "estonio": "kääne",
-        "traduccion": "caso gramatical",
-        "nota_fonetica": "[kääne]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tere! Mina elan Tallinnas.",
+        "traduccion": "¡Hola! Yo vivo en Tallin.",
+        "nota_fonetica": "[TE-re MI-na E-lan TAL-lin-nas]",
+        "porque_cambia": "Tallinn + sufijo inesivo '-as' = en Tallin. Reutiliza el pronombre 'mina' (L008) y saludo 'Tere' (L001)."
       },
       {
-        "estonio": "käändsõna",
-        "traduccion": "palabra declinable",
-        "nota_fonetica": "[käändsõna]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas sa jood kohvi piimaga?",
+        "traduccion": "¿Bebes café con leche?",
+        "nota_fonetica": "[kas sa jood KOH-vi PII-ma-ga]",
+        "porque_cambia": "Pregunta con 'Kas' (L010), verbo 'jood' y 'piimaga' (leche + sufijo comitativo '-ga' = con)."
       },
       {
-        "estonio": "lõpp",
-        "traduccion": "sufijo / terminación",
-        "nota_fonetica": "[lõpp]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Raamat on laual, mitte toas.",
+        "traduccion": "El libro está sobre la mesa, no en la habitación.",
+        "nota_fonetica": "[RAA-mat on LAU-al MIT-te TO-as]",
+        "porque_cambia": "Contraste locativo: 'laual' (sobre la mesa, exterior) vs 'toas' (dentro de la habitación, interior)."
       },
       {
-        "estonio": "käänama",
-        "traduccion": "declinar",
-        "nota_fonetica": "[käänama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
-      },
-      {
-        "estonio": "tabel",
-        "traduccion": "tabla / matriz",
-        "nota_fonetica": "[tabel]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Meie õpime eesti keelt rõõmuga, aitäh!",
+        "traduccion": "¡Nosotros estudiamos estonio con alegría, gracias!",
+        "nota_fonetica": "[MEI-e Õ-pi-me EES-ti keelt RÕÕ-mu-ga ai-tæh]",
+        "porque_cambia": "'Rõõmuga' (con alegría, terminación -ga) y agradecimiento 'aitäh' (L001)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Introducción a los 14 casos: agrupación y panorama general",
+        "titulo": "Resumen Mental: La Terminación según la Pregunta",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Pregunta en Estonio",
+          "Significado",
+          "Terminación Habitual",
+          "Ejemplo"
         ],
         "filas": [
           [
-            "kääne",
-            "kääne",
-            "caso gramatical"
+            "Kus?",
+            "¿Dónde?",
+            "-s (dentro) / -l (sobre)",
+            "Tallinnas (en Tallin) / laual (en la mesa)"
           ],
           [
-            "käändsõna",
-            "käändsõna",
-            "palabra declinable"
+            "Kuhu?",
+            "¿Hacia dónde?",
+            "-sse (adentro) / -le (a la sup.)",
+            "kooli (al cole) / tänavale (a la calle)"
           ],
           [
-            "lõpp",
-            "lõpp",
-            "sufijo / terminación"
+            "Kust?",
+            "¿De dónde?",
+            "-st (desde dentro) / -lt (de sup.)",
+            "kontorist (de oficina) / töölt (del trabajo)"
           ],
           [
-            "käänama",
-            "käänama / käänata",
-            "declinar"
+            "Kellega? Millega?",
+            "¿Con quién? ¿Con qué?",
+            "-ga (compañía o instrumento)",
+            "sõbraga (con amigo) / bussiga (en autobús)"
           ],
           [
-            "tabel",
-            "tabel",
-            "tabla / matriz"
+            "Ilma milleta?",
+            "¿Sin qué?",
+            "-ta (ausencia o carencia)",
+            "suhkruta (sin azúcar) / piletita (sin billete)"
           ]
         ]
       }
     ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    "notes_culturales": "Aprender los casos estonios es como dominar un lenguaje de programación modular: una vez que aprendes la raíz y la terminación (-ga, -ta, -s, -st), puedes ensamblar miles de expresiones exactas sin memorizar listas caóticas de preposiciones."
   },
   "vocabulario": [
     {
       "palabra": "kääne",
       "traduccion": "caso gramatical",
-      "pronunciacion_ipa": "[kääne]",
+      "pronunciacion_ipa": "[ˈkæː.ne]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kääne",
-        "genitivo": "käände",
-        "partitivo": "käänet"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "käändsõna",
-      "traduccion": "palabra declinable",
-      "pronunciacion_ipa": "[käändsõna]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "käändsõna",
-        "genitivo": "käändsõna",
-        "partitivo": "käändsõna"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "Eesti keeles on 14 käänet.",
+      "traduccion_ejemplo": "En estonio hay 14 casos."
     },
     {
       "palabra": "lõpp",
-      "traduccion": "sufijo / terminación",
-      "pronunciacion_ipa": "[lõpp]",
+      "traduccion": "terminación / sufijo / final",
+      "pronunciacion_ipa": "[lɤpː]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "lõpp",
-        "genitivo": "lõpu",
-        "partitivo": "lõppu"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "Sõna lõpp näitab käänet.",
+      "traduccion_ejemplo": "La terminación de la palabra indica el caso."
     },
     {
-      "palabra": "käänama",
-      "traduccion": "declinar",
-      "pronunciacion_ipa": "[käänama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "käänama / käänata",
-        "genitivo": "käänama / käänata",
-        "partitivo": "käänama / käänata"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kohanimi",
+      "traduccion": "nombre de lugar / topónimo",
+      "pronunciacion_ipa": "[ˈko.hɑ.ni.mi]",
+      "tipo": "sustantivo",
+      "frase_ejemplo": "Tallinn on kohanimi.",
+      "traduccion_ejemplo": "Tallin es un nombre de lugar."
     },
     {
-      "palabra": "tabel",
-      "traduccion": "tabla / matriz",
-      "pronunciacion_ipa": "[tabel]",
+      "palabra": "süsteem",
+      "traduccion": "sistema",
+      "pronunciacion_ipa": "[süsˈteːm]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tabel",
-        "genitivo": "tabeli",
-        "partitivo": "tabelit"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "See süsteem on loogiline.",
+      "traduccion_ejemplo": "Este sistema es lógico."
+    },
+    {
+      "palabra": "koos",
+      "traduccion": "juntos",
+      "pronunciacion_ipa": "[koːs]",
+      "tipo": "adverbio",
+      "frase_ejemplo": "Me õpime koos.",
+      "traduccion_ejemplo": "Estudiamos juntos."
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "En la Biblioteca Universitaria de Tartu",
+      "contexto": "Dos estudiantes revisan la tabla de los 14 casos y descubren su lógica.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Siim",
+          "estonio": "Tere! Mis tabel see sinu laual on?",
+          "traduccion": "¡Hola! ¿Qué tabla es esa en tu mesa?",
+          "audio_url": null
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Kärt",
+          "estonio": "Tere, Siim! See on eesti keele 14 käänet.",
+          "traduccion": "¡Hola, Siim! Son los 14 casos del idioma estonio.",
+          "audio_url": null
+        },
+        {
+          "personaje": "Siim",
+          "estonio": "Kas 14 käänet on väga raske?",
+          "traduccion": "¿Son 14 casos muy difíciles?",
+          "audio_url": null
+        },
+        {
+          "personaje": "Kärt",
+          "estonio": "Ei, üldse mitte! Kui sa tead kolme esimest, on ülejäänud nagu LEGO klotsid.",
+          "traduccion": "¡No, en absoluto! Si sabes los tres primeros, el resto son como bloques de LEGO.",
+          "audio_url": null
+        },
+        {
+          "personaje": "Siim",
+          "estonio": "Täpselt nii! Siis hakkame koos õppima, aitäh!",
+          "traduccion": "¡Exactamente así! Entonces empezamos a estudiar juntos, ¡gracias!",
+          "audio_url": null
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Töövihik: Tarea Escrita para el Cuaderno",
+    "instrucciones": "Toma tu cuaderno de estonio y tu bolígrafo. Hoy vas a dibujar tu mapa panorámico de los casos para tenerlo como referencia visual permanente durante todo tu aprendizaje.",
+    "secciones": [
+      {
+        "titulo": "1. Dibuja el Árbol de las 4 Familias de Casos",
+        "descripcion": "En una página completa de tu cuaderno, dibuja un diagrama o mapa conceptual con el título 'Eesti Keele Käänded (14)' y divide la página en 4 bloques limpios:",
+        "tipo": "esquema_visual",
+        "items": [
+          "Bloque 1: 'Trío de Oro' → Nimetav (Nom), Omastav (Gen), Osastav (Part). Anota: 'La base de todo'.",
+          "Bloque 2: 'Lugares Interiores' → -sse (hacia adentro), -s (adentro), -st (desde adentro).",
+          "Bloque 3: 'Lugares Exteriores' → -le (hacia la superficie), -l (en la superficie), -lt (desde la superficie).",
+          "Bloque 4: 'Funciones Clave' → -ga (con), -ta (sin), -ni (hasta), -ks (para/convertirse), -na (como)."
+        ]
+      },
+      {
+        "titulo": "2. Descifrando Terminaciones en Oraciones Reales",
+        "descripcion": "Copia las siguientes 4 frases en tu cuaderno. Encierra en un círculo la terminación del caso y anota qué preposición española representa:",
+        "tipo": "analisis_sintactico",
+        "items": [
+          "a) Mina elan Tallinnas. → [Terminación: -as] → Significado: 'En Tallin'",
+          "b) Ta joob teed sidruniga. → [Terminación: -ga] → Significado: 'Con limón'",
+          "c) Kohv on ilma suhkruta. → [Terminación: -ta] → Significado: 'Sin azúcar'",
+          "d) Nemad tulevad töölt. → [Terminación: -lt] → Significado: 'Desde el trabajo'"
+        ]
+      },
+      {
+        "titulo": "3. Traducción y Conexión de Ingredientes",
+        "descripcion": "Traduce al estonio en tu cuaderno usando los ingredientes acumulados (saludos, OLEMA, SVO y terminaciones):",
+        "tipo": "traduccion_escrita",
+        "items": [
+          "a) '¡Hola! Yo estoy en Tallin con mi buen amigo, gracias.'",
+          "b) '¿Tú bebes café con leche o sin leche?'",
+          "c) 'El libro está sobre la mesa de la habitación.'",
+          "d) 'Nosotros estudiamos estonio juntos todos los días.'"
+        ]
+      },
+      {
+        "titulo": "4. Tu Regla de Oro Personal de los Casos",
+        "descripcion": "Escribe en tu cuaderno con letra grande y recuadra con bolígrafo:",
+        "tipo": "nota_personal",
+        "items": [
+          "• 'En estonio no busco preposiciones separadas; busco la terminación al final de la palabra.'"
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "• 14 casos = terminaciones que sustituyen preposiciones.\n• Trío de Oro = Nominativo, Genitivo y Partitivo (la base de todo).\n• -s = en (interior), -l = sobre (exterior), -ga = con, -ta = sin.\n• Pronuncia siempre con acento en la 1ª sílaba.",
+      "consejo_estudio": "Guarda una página libre al inicio de tu cuaderno para ir pegando o anotando cada nueva terminación que aprendamos en este módulo."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Próximo Ingrediente: El Nominativo (L012)",
+    "resumen": "Ya tienes el mapa panorámico y sabes que los 14 casos son modulares y lógicos.",
+    "conexion": "En la lección L012 empezamos a dominar el primer miembro del Trío de Oro: el Nominativo (Nimetav), la forma base del diccionario que responde a Kes? (¿Quién?) y Mis? (¿Qué?)."
+  },
   "ejercicios": [
     {
       "tipo": "opcion_multiple",
-      "instruccion": "Clasifica los sufijos de los casos en su categoría correspondiente: \"Locativos Internos (dentro de)\" o \"Locativos Externos (sobre/superficie)\".",
-      "pregunta": "Botones con los sufijos: `-s`, `-st`, `-l`, `-lt`, `-le`, `-sse`. Contenedores: \"Internos\" y \"Externos\".",
+      "pregunta": "¿Qué función cumplen los casos gramaticales en estonio en comparación con el español?",
       "opciones": [
-        "Verdadero",
-        "Falso"
+        "Sustituyen a los adjetivos",
+        "Sustituyen a las preposiciones usando sufijos al final de la palabra",
+        "Indican el tiempo verbal pasado o futuro",
+        "Solo sirven para los nombres de personas"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Si arrastras `-s` a Internos: *\"¡Correcto! -s representa el caso Inesivo (dentro de)\"*. Si arrastras `-l` a Internos: *\"Inténtalo de nuevo. -l representa el Adesivo (sobre la superficie)\"*."
+      "respuesta_correcta": 1,
+      "explicacion": "Los casos estonios reemplazan a las preposiciones mediante terminaciones fijas añadidas a la raíz de la palabra (ej: Tallinn + -as = en Tallin)."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué terminación se añade para expresar 'con' (en compañía o instrumento), como en 'sõbraga' (con un amigo)?",
+      "opciones": [
+        "-ta",
+        "-sse",
+        "-ga",
+        "-lt"
+      ],
+      "respuesta_correcta": 2,
+      "explicacion": "La terminación '-ga' (caso comitativo) significa 'con': piimaga (con leche), sõbraga (con un amigo)."
     },
     {
       "tipo": "verdadero_falso",
-      "instruccion": "Une el caso en estonio con su traducción conceptual en español.",
-      "pregunta": "- Columna A: *Nimetav*, *Omastav*, *Osastav*, *Kaasaütlev*.",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al hacer la conexión correcta: *\"¡Excelente! Has emparejado correctamente el caso con su función base\"*."
+      "pregunta": "Para usar los 14 casos en estonio es necesario memorizar 14 palabras totalmente diferentes para cada sustantivo.",
+      "respuesta_correcta": false,
+      "explicacion": "¡Falso! El estonio es modular: 11 de los 14 casos se forman simplemente tomando el Genitivo y añadiendo el sufijo correspondiente."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Completa la frase arrastrando o escribiendo el sufijo adecuado para expresar \"con la tabla\" usando el comitativo (`-ga`).",
-      "pregunta": "Frase: `Ma õpin tabeli_____ (con la tabla).`",
-      "respuesta_correcta": "ga",
-      "feedback": "Respuesta esperada: `ga`. Feedback: *\"¡Correcto! Añadir -ga al genitivo 'tabeli' crea la forma comitativa 'tabeliga' (con la tabla)\"*."
+      "id": "l011_ex4",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cuáles son las tres formas base indispensables del 'Trío de Oro' para declinar cualquier sustantivo en estonio?",
+      "opciones": [
+        "Nimetav (Nominativo), Omastav (Genitivo) y Osastav (Partitivo).",
+        "Presente, Pasado y Futuro.",
+        "Singular, Plural y Dual.",
+        "Sujeto, Verbo y Predicado."
+      ],
+      "respuesta_correcta": "Nimetav (Nominativo), Omastav (Genitivo) y Osastav (Partitivo).",
+      "explicacion": "El Nimetav, Omastav y Osastav forman las tres columnas maestras del estonio; a partir del Genitivo se construyen los 11 casos siguientes."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "kääne [[kääne]]",
-      "käändsõna [[käändsõna]]",
-      "lõpp [[lõpp]]",
-      "käänama [[käänama]]",
-      "tabel [[tabel]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

@@ -1,239 +1,307 @@
 {
   "id_leccion": "L022",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Plural en Partitivo",
+  "nivel": "A2",
+  "modulo": "A2: Los 14 Casos al Completo",
+  "titulo": "El Gran Desafío: El Plural en Caso Partitivo (Mitmuse Osastav)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Plural en Partitivo"
+    "Desmitificar el caso más rico y temido de la lengua estonia: el Partitivo Plural (Mitmuse osastav).",
+    "Comprender las tres grandes terminaciones: la regular en -sid (autosid), la armónica en -eid (raamatuid) y la sintética en vocal corta -i/-u (keeli, maju).",
+    "Aprender cuándo es obligatorio su uso: tras palabras de cantidad (palju, vähe, mitu), como objeto de acciones continuas en plural y en oraciones negativas plurales.",
+    "Utilizar el 'truco de supervivencia' de los sufijos -sid y -eid para comunicarse sin miedo ni bloqueos."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (Módulos 3, 5 y L020)",
+    "resumen": "En el Módulo 3 aprendimos el Partitivo singular (-t, -d, vocal) para números y porciones (kaks kohvi, klaas vett). En L016 aprendimos que el Partitivo expresa procesos y negaciones.",
+    "conexion": "¿Qué sucede cuando tienes 'muchos libros', 'muchas casas' o 'no ves personas'? En español añades una 's' (muchos libros). En estonio, las cantidades indefinidas en plural y las acciones continuas exigen el Partitivo Plural. Hoy conquistarás este monte Everest con un mapa claro y estructurado."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEl caso **Partitivo plural (Mitmuse osastav kääne)** se utiliza cuando el objeto directo de la oración representa una cantidad parcial o indeterminada de elementos plurales, o cuando la acción se realiza de manera progresiva sobre varios objetos.\n\nEn términos de programación, equivale a realizar un **filtrado o selección parcial (Filter / Query con criterios)** sobre un conjunto de elementos. No estamos interactuando con la colección completa como una constante monolítica, sino operando con registros dinámicos o parciales del array.\n\nLa formación del Partitivo plural es una de las áreas más ricas e irregulares de la morfología estonia. Dependiendo de la estructura de la palabra en singular, el plural partitivo adoptará una de las siguientes terminaciones principales:\n\n1. **Terminación en `-sid`:** Se aplica a palabras de varias sílabas o terminadas en vocales largas. Es la forma más regular y fácil de reconocer.\n   - *auto* -> *autosid* (coches).\n   - *klaviatuur* -> *klaviatuure* o *klaviatuurisid* (teclados).\n2. **Terminación en vocal corta (`-e`, `-i`, `-u`):** Ocurre por sustitución de la vocal final del Genitivo singular.\n   - *kass* (Gen: *kassi*) -> *kasse* (gatos).\n   - *laps* (niño, Gen: *lapse*) -> *lapsi* (niños).\n   - *tuba* (habitación, Gen: *toa*) -> *tubasid* o *tube* (habitaciones).\n   - *arvuti* -> *arvuteid* (ordenadores).\n\n```\nSingular Partitivo:  [raamatut] (un libro)\nPlural Partitivo:    [raamatuid] (libros)\n```\n\nAl igual que con el partitivo singular, las oraciones negativas y las expresiones con palabras de cantidad plurales (ej. *palju* - muchos) exigen el uso del Partitivo plural.\n\n#### Vocabulario nuevo\n- **laps** (niño): *laps, lapse, last* (pronunciación: [laps])\n- **keeli** (idiomas - partitivo plural de *keel*): *keel, keele, keelt* (pronunciación: [keːl])\n- **faile** (archivos - partitivo plural de *fail*): *fail, faili, faili* (pronunciación: [fɑil])\n- **programme** (programas - partitivo plural de *programm*): *programm, programmi, programmi* (pronunciación: [pro-gramm])\n- **viga** (error): *viga, vea, viga* (pronunciación: [vi-ga])\n- **lugema** (leer): *lugema / lugeda* (presente: *loen*) (pronunciación: [lu-ge-ma])\n\n#### Ejemplos\n1. **Mul on vaja uusi faile.** (Necesito archivos nuevos. *uusi faile* = Partitivo plural).\n2. **Ma loen huvitavaid raamatuid.** (Estoy leyendo libros interesantes. *raamatuid* = Partitivo plural).\n3. **Koodis on palju vigu.** (En el código hay muchos errores. *vigu* = Partitivo plural de *viga*).\n4. **Me kirjutame uusi programme.** (Escribimos nuevos programas. *programme* = Partitivo plural).\n5. **Kas sa õpid võõrkeeli?** (¿Estudias idiomas extranjeros? *keeli* = Partitivo plural).\n6. **Ma näen aias väikseid kasse.** (Veo gatos pequeños en el jardín. *kasse* = Partitivo plural).\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa testid uusi rakendusi (Partitivo Plural)? (¿Estás probando aplicaciones nuevas?)\n* **Laura:** Jah, ma otsin koodist vigu (Partitivo Plural). (Sí, estoy buscando errores en el código.)\n* **Martin:** Kas sa leidsid huvitavaid lahendusi (Partitivo Plural)? (¿Encontraste soluciones interesantes?)\n* **Laura:** Jah, ma leidsin palju häid lahendusi. (Sí, encontré muchas buenas soluciones.)\n\n---",
+    "texto": "### El Monte Everest de la Gramática: Mitmuse Osastav\n\nEl Partitivo Plural (**mitmuse osastav**) es la forma que más variedad fonética presenta en estonio. Sin embargo, no necesitas aprender excepciones aisladas: todas las palabras se agrupan en **tres grandes familias de terminación**:\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         LAS 3 FAMILIAS DEL PARTITIVO PLURAL                 │\n├──────────────┬──────────────────┬───────────────────────────┤\n│  Terminación │  Regla Fonética  │  Ejemplos Reales          │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  1. -SID     │  La más regular; │  • auto -> autosid        │\n│     (Segura) │  palabras breves │  • kohv -> kohvisid       │\n│              │  o de vocal corta│  • kott -> kotte / kottisid│\n├──────────────┼──────────────────┼───────────────────────────┤\n│  2. -EID     │  Palabras de 2 o │  • raamat -> raamatuid    │\n│     (Síncope)│  3 sílabas que   │  • number -> numbreid     │\n│              │  pierden vocal   │  • kallis -> kalleid      │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  3. Vocal    │  Forma sintética │  • keel -> keeli          │\n│     corta    │  nativa muy fre- │  • linn -> linnu          │\n│     (-i / -u)│  cuente en habla │  • maja -> maju           │\n└──────────────┴──────────────────┴───────────────────────────┘\n```\n\n### ¿Cuándo es Obligatorio Usar el Partitivo Plural?\nHay tres situaciones cardinales donde el Partitivo Plural es la única opción válida:\n\n1. **Tras palabras de cantidad indefinida:**\n   - **palju** (muchos/as): *palju raamatuid* (muchos libros), *palju inimesi* (mucha gente).\n   - **vähe** (pocos/as): *vähe sõpru* (pocos amigos).\n   - **mitu** (varios/as): *mitmeid võimalusi* (varias oportunidades).\n\n2. **Objeto directo en plural de una acción en progreso (de L016):**\n   - *Ma loen huvitavaid raamatuid.* (Estoy leyendo libros interesantes — acción continua).\n   - *Poiss sööb punaseid õunu.* (El chico está comiendo manzanas rojas).\n\n3. **Oraciones negativas en plural (Regla de oro de negación):**\n   - *Meil ei ole uusi autosid.* (No tenemos coches nuevos).\n   - *Ma ei näe siin tuttavaid inimesi.* (No veo personas conocidas aquí).\n\n### Tu Regla de Supervivencia Práctica\nSi alguna vez dudas en la calle o en un examen entre una forma en vocal corta (*maju*) o en *-sid* (*majasid*), **usa siempre la forma en `-sid` o `-eid`**. Los hablantes nativos de estonio aceptan ambas y te entenderán con total claridad.",
     "ejemplos": [
       {
-        "estonio": "laps",
-        "traduccion": "niño",
-        "nota_fonetica": "[laps]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Raamatukogus on väga palju huvitavaid raamatuid.",
+        "traduccion": "En la biblioteca hay muchísimos libros interesantes.",
+        "nota_fonetica": "[raa-ma-tu-ko-gus on vae-ga pal-yu hu-vi-ta-vaid raa-ma-tuid]",
+        "contexto": "Describiendo una gran colección de lectura",
+        "porque_cambia": "Tras 'palju', el adjetivo y el sustantivo van en Partitivo plural (-id/-uid)."
       },
       {
-        "estonio": "keeli",
-        "traduccion": "idiomas - partitivo plural de *keel*",
-        "nota_fonetica": "[keeli]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tänaval jalutab palju rõõmsaid inimesi.",
+        "traduccion": "En la calle camina mucha gente alegre.",
+        "nota_fonetica": "[tae-na-val ya-lu-tab pal-yu reoeom-said i-ni-me-si]",
+        "contexto": "Ambiente festivo en el casco antiguo",
+        "porque_cambia": "Partitivo plural de inimene: 'inimesi' (forma sintética en -i)."
       },
       {
-        "estonio": "faile",
-        "traduccion": "archivos - partitivo plural de *fail*",
-        "nota_fonetica": "[faile]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Meil ei ole koosolekul uusi teemasid arutada.",
+        "traduccion": "No tenemos temas nuevos que discutir en la reunión.",
+        "nota_fonetica": "[meil ey o-le koos-o-le-kul uu-si tee-ma-sid a-ru-ta-da]",
+        "contexto": "Reunión breve de trabajo",
+        "porque_cambia": "Negación en plural: adjetivo 'uusi' + sustantivo en -sid 'teemasid'."
       },
       {
-        "estonio": "programme",
-        "traduccion": "programas - partitivo plural de *programm*",
-        "nota_fonetica": "[programme]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Vanalinnas on palju vanu puumaju.",
+        "traduccion": "En el casco antiguo hay muchas casas viejas de madera.",
+        "nota_fonetica": "[va-na-lin-nas on pal-yu va-nu puu-ma-yu]",
+        "contexto": "Descripción arquitectónica de Tallinn o Tartu",
+        "porque_cambia": "Partitivo plural vocal en -u: vanu + puumaju."
       },
       {
-        "estonio": "viga",
-        "traduccion": "error",
-        "nota_fonetica": "[viga]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
-      },
-      {
-        "estonio": "lugema",
-        "traduccion": "leer",
-        "nota_fonetica": "[lugema]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas sa õpid uusi eesti keele sõnu iga päev?",
+        "traduccion": "¿Estudias palabras nuevas de estonio todos los días?",
+        "nota_fonetica": "[kas sa oep-id uu-si ees-ti kee-le seoe-nu i-ga paev]",
+        "contexto": "Preguntando por métodos de estudio",
+        "porque_cambia": "Objeto plural en proceso: 'uusi sõnu' (vocal -i / -u)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Plural en Partitivo",
+        "titulo": "Diccionario Maestro de Partitivos Plurales de Alta Frecuencia",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Palabra Base (Singular)",
+          "Genitivo Singular",
+          "Partitivo Plural Habitual",
+          "Traducción en Contexto"
         ],
         "filas": [
           [
-            "laps",
-            "laps",
-            "niño"
+            "raamat (libro)",
+            "raamatu",
+            "raamatuid",
+            "palju raamatuid (muchos libros)"
           ],
           [
+            "inimene (persona)",
+            "inimese",
+            "inimesi",
+            "palju inimesi (mucha gente)"
+          ],
+          [
+            "maja (casa)",
+            "maja",
+            "maju / majasid",
+            "palju maju (muchas casas)"
+          ],
+          [
+            "linn (ciudad)",
+            "linna",
+            "linnu / linnasid",
+            "uusi linnu (ciudades nuevas)"
+          ],
+          [
+            "sõber (amigo)",
+            "sõbra",
+            "sõpru / sõpraid",
+            "häid sõpru (buenos amigos)"
+          ],
+          [
+            "auto (auto)",
+            "auto",
+            "autosid",
+            "kalleid autosid (autos caros)"
+          ],
+          [
+            "keel (idioma)",
+            "keele",
             "keeli",
-            "keel",
-            "idiomas - partitivo plural de *keel*"
+            "võõrkeeli (lenguas extranjeras)"
           ],
           [
-            "faile",
-            "fail",
-            "archivos - partitivo plural de *fail*"
-          ],
-          [
-            "programme",
-            "programm",
-            "programas - partitivo plural de *programm*"
-          ],
-          [
-            "viga",
-            "viga",
-            "error"
-          ],
-          [
-            "lugema",
-            "lugema / lugeda",
-            "leer"
+            "päev (día)",
+            "päeva",
+            "päevi / päevasid",
+            "päikselisi päevi (días soleados)"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "laps",
-      "traduccion": "niño",
-      "pronunciacion_ipa": "[laps]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "laps",
-        "genitivo": "lapse",
-        "partitivo": "last"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "palju",
+      "traduccion": "mucho / muchos (+ Partitivo)",
+      "ejemplo": "Mul on täna palju tööd ja palju kõnesid.",
+      "audio": "palju"
+    },
+    {
+      "palabra": "vähe",
+      "traduccion": "poco / pocos (+ Partitivo)",
+      "ejemplo": "Klassis oli täna vähe õpilasi.",
+      "audio": "vähe"
+    },
+    {
+      "palabra": "inimesi",
+      "traduccion": "personas / gente (partitivo plural de inimene)",
+      "ejemplo": "Rannas oli palju inimesi.",
+      "audio": "inimesi"
+    },
+    {
+      "palabra": "raamatuid",
+      "traduccion": "libros (partitivo plural de raamat)",
+      "ejemplo": "Mulle meeldib osta uusi raamatuid.",
+      "audio": "raamatuid"
     },
     {
       "palabra": "keeli",
-      "traduccion": "idiomas - partitivo plural de *keel*",
-      "pronunciacion_ipa": "[keeli]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "keel",
-        "genitivo": "keele",
-        "partitivo": "keelt"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "idiomas (partitivo plural de keel)",
+      "ejemplo": "Ta räägib mitut Euroopa keelt.",
+      "audio": "keeli"
     },
     {
-      "palabra": "faile",
-      "traduccion": "archivos - partitivo plural de *fail*",
-      "pronunciacion_ipa": "[faile]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "fail",
-        "genitivo": "faili",
-        "partitivo": "faili"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "programme",
-      "traduccion": "programas - partitivo plural de *programm*",
-      "pronunciacion_ipa": "[programme]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "programm",
-        "genitivo": "programmi",
-        "partitivo": "programmi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "viga",
-      "traduccion": "error",
-      "pronunciacion_ipa": "[viga]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "viga",
-        "genitivo": "vea",
-        "partitivo": "viga"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "lugema",
-      "traduccion": "leer",
-      "pronunciacion_ipa": "[lugema]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "lugema / lugeda",
-        "genitivo": "lugema / lugeda",
-        "partitivo": "lugema / lugeda"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "sõnu",
+      "traduccion": "palabras (partitivo plural de sõna)",
+      "ejemplo": "Õpime tunnis uusi sõnu.",
+      "audio": "sõnu"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Raamatupoes uusi teoseid valimas (Eligiendo obras nuevas en la librería)",
+      "contexto": "Kert y Hanna hojean novedades en la famosa librería Rahva Raamat en Tallinn.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Kert",
+          "texto": "Vaata, Hanna! Siin riiulis on nii palju põnevaid raamatuid (partitivo plural).",
+          "traduccion": "¡Mira, Hanna! En este estante hay tantos libros apasionantes.",
+          "audio": "Vaata, Hanna! Siin riiulis on nii palju põnevaid raamatuid."
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Hanna",
+          "texto": "Jah, mina armastan lugeda elulugusid ja ajaloolisi romaane.",
+          "traduccion": "Sí, a mí me encanta leer biografías (elulugusid) y novelas históricas (romaane).",
+          "audio": "Jah, mina armastan lugeda elulugusid ja ajaloolisi romaane."
+        },
+        {
+          "hablante": "Kert",
+          "texto": "Kas sa ostad ka võõrkeelseid ajakirju?",
+          "traduccion": "¿Compras también revistas en lenguas extranjeras? (ajakirju)",
+          "audio": "Kas sa ostad ka võõrkeelseid ajakirju?"
+        },
+        {
+          "hablante": "Hanna",
+          "texto": "Mõnikord, aga täna otsin ma materjale, et õppida uusi eesti keele sõnu (sõnu).",
+          "traduccion": "A veces, pero hoy busco materiales para aprender nuevas palabras en estonio.",
+          "audio": "Mõnikord, aga täna otsin ma materjale, et õppida uusi eesti keele sõnu."
+        },
+        {
+          "hablante": "Kert",
+          "texto": "Siin on suurepärane sõnaraamat, kus on palju häid näiteid!",
+          "traduccion": "¡Aquí hay un diccionario excelente donde hay muchos buenos ejemplos! (näiteid)",
+          "audio": "Siin on suurepärane sõnaraamat, kus on palju häid näiteid!"
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: La Conquista del Partitivo Plural",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Dibuja tres cajas rotuladas: '-SID', '-EID' y 'VOCAL (-i/-u)' y escribe a mano cada ejercicio.",
+    "secciones": [
+      {
+        "seccion": "1. Clasificación por Terminación",
+        "tipo": "analisis",
+        "instruccion": "Escribe en tu cuaderno el Partitivo Plural para cada palabra, ubicándola en la familia correspondiente.",
+        "items": [
+          "a) auto -> _______ (Familia: -sid)",
+          "b) raamat -> _______ (Familia: -eid)",
+          "c) inimene -> _______ (Familia: vocal -i)",
+          "d) maja -> _______ (Familia: vocal -u o -sid)",
+          "e) sõna -> _______ (Familia: vocal -u o -sid)"
+        ]
+      },
+      {
+        "seccion": "2. Aplicación tras Palabras de Cantidad",
+        "tipo": "transformacion",
+        "instruccion": "Une la palabra de cantidad con el sustantivo en Partitivo Plural en tu cuaderno.",
+        "items": [
+          "1. palju + (uus sõber) -> palju __________________________________________________",
+          "2. palju + (huvitav raamat) -> palju ____________________________________________",
+          "3. vähe + (tuttav inimene) -> vähe ______________________________________________",
+          "4. mitu + (keeruline küsimus) -> mitu ___________________________________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Cantidades y Negaciones",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando con precisión el Partitivo Plural.",
+        "items": [
+          "1. En la ciudad hay muchas casas hermosas y cafeterías acogedoras.",
+          "2. Nosotros no compramos coches caros.",
+          "3. Ella estudia palabras nuevas de estonio todas las tardes.",
+          "4. En la fiesta había poca gente conocida."
+        ]
+      },
+      {
+        "seccion": "4. El Inventario Plural de mi Vida",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno un párrafo de 4 oraciones sobre lo que tienes en abundancia y lo que no tienes en tu día a día.",
+        "items": [
+          "Línea 1 (palju): Mul on elus palju ... (amigos, libros, metas).",
+          "Línea 2 (palju): Ma loen / vaatan tihti ...",
+          "Línea 3 (negación plural): Kuid mul ei ole ... (problemas, autos caros, etc.).",
+          "Línea 4 (deseo): Tulevikus tahan ma tunda veel rohkem uusi ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Partitivo plural = -sid (autosid), -eid (raamatuid, näiteid) o vocal corta -i/-u (inimesi, maju, keeli, sõnu). Se usa tras 'palju', 'vähe', 'mitu', con acciones continuas y en negaciones plurales.",
+      "errores_comunes": "Usar el plural nominativo en -d tras 'palju' (decir 'palju raamatud' ¡ERROR!). Tras palabras de cantidad se usa SIEMPRE Partitivo: 'palju raamatuid'.",
+      "consejo_estudio": "Memoriza la frase musical: 'Palju inimesi loeb häid raamatuid' (Mucha gente lee buenos libros). En ella tienes las dos formas de partitivo plural más comunes: 'inimesi' (-i) y 'raamatuid' (-uid)."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Plurales de Casos Funcionales (L024)",
+    "descripcion": "Has conquistado el Partitivo Plural.",
+    "puente": "En la lección L024 aprenderás a llevar los 5 casos semánticos de L020 al plural: ¿cómo se dice 'con amigos' (sõpradega), 'sin errores' (vigadeta) o 'hasta las casas' (majadeni)? ¡El sistema plural completo quedará dominado!"
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la opción correcta para completar la frase: \"En la base de datos hay muchos errores\". (error: *viga*, part. plural: *vigu*).",
-      "pregunta": "Frase: `Andmebaasis on palju _______.` Opciones: `vead`, `vea`, `vigu`.",
+      "pregunta": "¿Qué caso gramatical se debe usar después de la palabra de cantidad 'palju' (mucho/muchos)?",
       "opciones": [
-        "vead",
-        "vea",
-        "vigu."
+        "Caso Partitivo",
+        "Caso Nominativo",
+        "Caso Inesivo",
+        "Caso Genitivo"
       ],
-      "respuesta_correcta": "vigu",
-      "feedback": "La opción `vigu` es correcta: *\"¡Perfecto! 'palju' exige partitivo, y al ser plural, la forma es 'vigu'\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "En estonio, las palabras de cantidad indefinida como 'palju', 'vähe' y 'mitu' exigen obligatoriamente el caso Partitivo (singular o plural)."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el partitivo plural de \"libro\" (*raamatuid*) para completar la oración: \"Leo libros\".",
-      "pregunta": "Frase: `Ma loen ____________ (raamat).`",
-      "respuesta_correcta": "raamatuid",
-      "feedback": "Entrada esperada: `raamatuid`. Feedback: *\"¡Excelente! El partitivo plural de raamat es raamatuid\"*."
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Completa con el Partitivo Plural de 'inimene' (persona): 'Tänaval oli täna väga palju _____'.",
+      "opciones": [
+        "inimesi",
+        "inimesed",
+        "inimeset",
+        "inimeseid"
+      ],
+      "respuesta_correcta": "inimesi",
+      "explicacion": "El Partitivo Plural estándar de 'inimene' es 'inimesi' (mucha gente / muchas personas)."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál de las siguientes formas es el Partitivo Plural correcto de 'raamat' (libro)?",
+      "opciones": [
+        "raamatuid",
+        "raamatud",
+        "raamatid",
+        "raamatusid"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "'Raamat' forma su Partitivo Plural con la terminación '-uid': 'raamatuid' (ej. palju raamatuid)."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une la palabra en singular con su forma correspondiente en Partitivo plural.",
-      "pregunta": "- `fail` (archivo) -> `faile`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las terminaciones del partitivo plural\"*."
+      "pregunta": "¿Es correcto decir 'Meil ei ole uusi probleeme' para 'No tenemos problemas nuevos'?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. En oraciones negativas plurales se utiliza obligatoriamente el Partitivo Plural: 'uusi probleeme'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "laps [[laps]]",
-      "keeli [[keeli]]",
-      "faile [[faile]]",
-      "programme [[programme]]",
-      "viga [[viga]]",
-      "lugema [[lugema]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

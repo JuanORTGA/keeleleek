@@ -1,10 +1,12 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Award, ShieldCheck, ShieldAlert, ArrowLeft, RefreshCw, CheckCircle2, XCircle } from 'lucide-react';
+import { Award, ShieldCheck, ShieldAlert, ArrowLeft, RefreshCw, CheckCircle2, XCircle, GraduationCap, AlertTriangle, Lightbulb } from 'lucide-react';
 import Button from '../ui/Button';
 import confetti from 'canvas-confetti';
+import { useTranslation } from '../../stores/useLanguageStore';
 
 export const ModuleExam = ({ exam, onComplete, onExit }) => {
+  const { t } = useTranslation();
   const [currentQuestionIdx, setCurrentQuestionIdx] = useState(0);
   const [selectedOption, setSelectedOption] = useState(null);
   const [typedAnswer, setTypedAnswer] = useState('');
@@ -26,7 +28,10 @@ export const ModuleExam = ({ exam, onComplete, onExit }) => {
   if (questions.length === 0) {
     return (
       <div className="p-6 rounded-lg bg-yellow-500/10 border border-yellow-500/20 text-yellow-400 font-mono text-xs text-center space-y-3">
-        <p>⚠ Este examen no tiene preguntas configuradas aún.</p>
+        <p className="flex items-center justify-center gap-1.5">
+          <AlertTriangle size={15} className="inline text-amber-500" strokeWidth={1.5} />
+          <span>Este examen no tiene preguntas configuradas aún.</span>
+        </p>
         <button
           onClick={onExit}
           className="px-4 py-2 bg-yellow-500/20 border border-yellow-500/40 rounded text-yellow-200 text-xs font-mono"
@@ -75,7 +80,7 @@ export const ModuleExam = ({ exam, onComplete, onExit }) => {
         if (uAns === q.respuesta_correcta) correctCount++;
       } else if (qType === 'rellenar_hueco' || qType === 'transformacion') {
         if (uAns && q.respuesta_correcta &&
-            uAns.trim().toLowerCase() === q.respuesta_correcta.toLowerCase()) {
+          uAns.trim().toLowerCase() === q.respuesta_correcta.toLowerCase()) {
           correctCount++;
         }
       }
@@ -120,7 +125,7 @@ export const ModuleExam = ({ exam, onComplete, onExit }) => {
           if (uAns === q.respuesta_correcta) correctCount++;
         } else if (qType === 'rellenar_hueco' || qType === 'transformacion') {
           if (uAns && q.respuesta_correcta &&
-              uAns.trim().toLowerCase() === q.respuesta_correcta.toLowerCase()) {
+            uAns.trim().toLowerCase() === q.respuesta_correcta.toLowerCase()) {
             correctCount++;
           }
         }
@@ -180,17 +185,16 @@ export const ModuleExam = ({ exam, onComplete, onExit }) => {
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between border-b border-slate-100 pb-4 gap-4">
               <div className="flex items-center gap-3">
                 <span className="font-mono text-xs font-bold text-[#0072CE] uppercase tracking-widest flex items-center gap-2">
-                  <div className="w-1.5 h-1.5 rounded-full bg-[#0072CE]"></div> EXAMEN: {exam.modulo || 'Módulo'}
+                  <GraduationCap size={15} className="text-[#0072CE] shrink-0" /> EXAMEN: {exam.modulo || 'Módulo'}
                 </span>
                 <span className="font-mono text-[11px] text-slate-500 font-bold bg-slate-50 px-3 py-1 rounded-full border border-slate-200">
                   {currentQuestionIdx + 1} / {questions.length}
                 </span>
               </div>
-              
+
               {/* Timer Display */}
-              <div className={`font-mono font-bold px-3 py-1.5 rounded-xl border flex items-center gap-2 ${
-                timeLeft <= 60 ? 'bg-red-50 border-red-200 text-red-600 animate-pulse' : 'bg-slate-50 border-slate-200 text-slate-700'
-              }`}>
+              <div className={`font-mono font-bold px-3 py-1.5 rounded-xl border flex items-center gap-2 ${timeLeft <= 60 ? 'bg-red-50 border-red-200 text-red-600 animate-pulse' : 'bg-slate-50 border-slate-200 text-slate-700'
+                }`}>
                 ⏳ {formatTime(timeLeft)}
               </div>
             </div>
@@ -205,9 +209,9 @@ export const ModuleExam = ({ exam, onComplete, onExit }) => {
 
             {/* Instruction */}
             <div>
-              <span className="font-mono text-[9px] text-slate-400 font-bold uppercase tracking-widest block mb-2">INSTRUCCIÓN</span>
+              <span className="font-mono text-[9px] text-slate-400 font-bold uppercase tracking-widest block mb-2">{t('examInstruction')}</span>
               <h3 className="text-slate-800 font-bold text-lg md:text-xl leading-snug">
-                {currentQuestion.instruccion || (effectivelyChoiceType ? 'Selecciona la opción correcta:' : 'Escribe la respuesta correcta:')}
+                {currentQuestion.instruccion || (effectivelyChoiceType ? t('examSelectCorrect') : t('examTypeCorrect'))}
               </h3>
             </div>
 
@@ -226,15 +230,13 @@ export const ModuleExam = ({ exam, onComplete, onExit }) => {
                       <button
                         key={idx}
                         onClick={() => setSelectedOption(option)}
-                        className={`w-full p-4 rounded-xl border text-left font-sans text-base transition-all duration-200 flex items-center gap-3 ${
-                          isSelected
+                        className={`w-full p-4 rounded-xl border text-left font-sans text-base transition-all duration-200 flex items-center gap-3 ${isSelected
                             ? 'border-[#0072CE] bg-[#E3F5F7]/50 text-[#0072CE] font-bold shadow-md ring-2 ring-[#0072CE]/20'
                             : 'border-slate-200 bg-white text-slate-600 hover:border-[#0072CE]/40 hover:bg-slate-50 shadow-sm'
-                        }`}
+                          }`}
                       >
-                        <div className={`w-5 h-5 rounded-full border flex flex-shrink-0 items-center justify-center transition-colors ${
-                          isSelected ? 'border-[#0072CE] bg-[#0072CE]' : 'border-slate-300'
-                        }`}>
+                        <div className={`w-5 h-5 rounded-full border flex flex-shrink-0 items-center justify-center transition-colors ${isSelected ? 'border-[#0072CE] bg-[#0072CE]' : 'border-slate-300'
+                          }`}>
                           {isSelected && <div className="w-2 h-2 rounded-full bg-white"></div>}
                         </div>
                         {option}
@@ -250,7 +252,7 @@ export const ModuleExam = ({ exam, onComplete, onExit }) => {
                   value={typedAnswer}
                   onChange={(e) => setTypedAnswer(e.target.value)}
                   onKeyDown={(e) => e.key === 'Enter' && typedAnswer.trim() && handleNext()}
-                  placeholder="Escribe la palabra exacta..."
+                  placeholder={t('examTypeWordPlaceholder')}
                   className="w-full px-5 py-4 bg-white border border-slate-300 rounded-xl font-sans text-base text-slate-800 placeholder-slate-400 outline-none focus:border-[#0072CE] focus:ring-2 focus:ring-[#0072CE]/20 hover:border-slate-400 transition-all shadow-sm"
                 />
               )}
@@ -262,14 +264,14 @@ export const ModuleExam = ({ exam, onComplete, onExit }) => {
                 onClick={onExit}
                 className="font-sans font-bold text-xs text-slate-500 hover:text-slate-800 flex items-center gap-1.5 transition-colors"
               >
-                <ArrowLeft size={14} /> Cancelar Examen
+                <ArrowLeft size={14} /> {t('examCancel')}
               </button>
               <button
                 onClick={handleNext}
                 disabled={isNextDisabled}
-                className="px-8 py-3.5 bg-[#0072CE] hover:bg-[#005ba4] text-white rounded-full font-bold transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-md hover:shadow-lg hover:-translate-y-0.5"
+                className="px-8 py-3.5 bg-[#0072CE] hover:bg-[#005ba4] text-white rounded-full font-bold transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-md hover:shadow-2xs border border-slate-200/70 hover:-translate-y-0.5"
               >
-                <span>{currentQuestionIdx < questions.length - 1 ? 'Siguiente Pregunta' : 'Finalizar Examen'}</span>
+                <span>{currentQuestionIdx < questions.length - 1 ? t('examNextQuestion') : t('examFinish')}</span>
               </button>
             </div>
           </motion.div>
@@ -286,9 +288,9 @@ export const ModuleExam = ({ exam, onComplete, onExit }) => {
                 <div className="w-20 h-20 rounded-full bg-emerald-50 border border-emerald-100 flex items-center justify-center text-emerald-600 shadow-inner">
                   <ShieldCheck size={40} />
                 </div>
-                <h3 className="text-3xl font-extrabold text-emerald-600 tracking-tight">¡APROBADO!</h3>
+                <h3 className="text-3xl font-extrabold text-emerald-600 tracking-tight">{t('examPassed')}</h3>
                 <p className="text-slate-600 font-sans text-base max-w-md leading-relaxed font-medium">
-                  Has aprobado el examen con un <strong className="text-emerald-600 font-bold">{score}%</strong> de respuestas correctas. ¡Has desbloqueado el siguiente módulo!
+                  {t('examPassedDesc').replace('{score}', score)}
                 </p>
               </div>
             ) : (
@@ -296,9 +298,9 @@ export const ModuleExam = ({ exam, onComplete, onExit }) => {
                 <div className="w-20 h-20 rounded-full bg-red-50 border border-red-100 flex items-center justify-center text-red-600 shadow-inner">
                   <ShieldAlert size={40} />
                 </div>
-                <h3 className="text-3xl font-extrabold text-red-600 tracking-tight">NO APROBADO</h3>
+                <h3 className="text-3xl font-extrabold text-red-600 tracking-tight">{t('examFailed')}</h3>
                 <p className="text-slate-600 font-sans text-base max-w-md leading-relaxed font-medium">
-                  Obtuviste <strong className="text-red-600 font-bold">{score}%</strong>. El mínimo para aprobar es <strong className="text-slate-800 font-bold">{minScore}%</strong>. Repasa las lecciones y vuelve a intentarlo.
+                  {t('examFailedDesc').replace('{score}', score).replace('{minScore}', minScore)}
                 </p>
               </div>
             )}
@@ -306,7 +308,7 @@ export const ModuleExam = ({ exam, onComplete, onExit }) => {
             {/* Detailed questions review */}
             <div className="border border-slate-200 rounded-2xl overflow-hidden text-left bg-slate-50 max-h-80 overflow-y-auto shadow-inner">
               <div className="px-5 py-3 bg-slate-100 border-b border-slate-200 font-mono text-[10px] text-slate-500 font-bold uppercase tracking-widest sticky top-0 z-10">
-                Reporte de Resultados
+                {t('examReportTitle')}
               </div>
               <div className="p-5 space-y-4">
                 {questions.map((q, idx) => {
@@ -327,12 +329,15 @@ export const ModuleExam = ({ exam, onComplete, onExit }) => {
                       </div>
                       <div className="space-y-1">
                         <p className="text-slate-800 font-bold">{q.pregunta || '(pregunta)'}</p>
-                        <p className="text-slate-500 text-xs mt-1">Tu respuesta: <span className="font-medium">{uAns || '(vacía)'}</span></p>
+                        <p className="text-slate-500 text-xs mt-1">{t('examYourAnswer')} <span className="font-medium">{uAns || t('examEmpty')}</span></p>
                         {!isQCorrect && q.respuesta_correcta && (
-                          <p className="text-emerald-600 text-xs mt-0.5 font-bold">Correcta: {q.respuesta_correcta}</p>
+                          <p className="text-emerald-600 text-xs mt-0.5 font-bold">{t('examCorrect')} {q.respuesta_correcta}</p>
                         )}
                         {q.feedback && (
-                          <p className="text-slate-600 text-[11px] mt-1.5 italic bg-slate-50 p-2 rounded-lg border border-slate-100">💡 {q.feedback}</p>
+                          <p className="text-slate-600 text-[11px] mt-1.5 italic bg-slate-50 p-2 rounded-lg border border-slate-100 flex items-start gap-1">
+                            <Lightbulb size={12} className="text-amber-500 shrink-0 mt-0.5" strokeWidth={1.5} />
+                            <span>{q.feedback}</span>
+                          </p>
                         )}
                       </div>
                     </div>
@@ -344,18 +349,18 @@ export const ModuleExam = ({ exam, onComplete, onExit }) => {
             {/* Action buttons */}
             <div className="flex gap-4 justify-center border-t border-slate-100 pt-8">
               {score < minScore && (
-                <button 
-                  onClick={handleRestart} 
+                <button
+                  onClick={handleRestart}
                   className="px-6 py-3 bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 rounded-full font-bold transition-all shadow-sm flex items-center gap-2"
                 >
-                  <RefreshCw size={16} /> Reintentar
+                  <RefreshCw size={16} /> {t('examRetake')}
                 </button>
               )}
-              <button 
-                onClick={onExit} 
-                className="px-8 py-3 bg-[#0072CE] hover:bg-[#005ba4] text-white rounded-full font-bold transition-all shadow-md hover:shadow-lg"
+              <button
+                onClick={onExit}
+                className="px-8 py-3 bg-[#0072CE] hover:bg-[#005ba4] text-white rounded-full font-bold transition-all shadow-md hover:shadow-2xs border border-slate-200/70"
               >
-                Volver al Panel
+                {t('examReturnDashboard')}
               </button>
             </div>
           </motion.div>

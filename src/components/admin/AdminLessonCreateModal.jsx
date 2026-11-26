@@ -62,7 +62,15 @@ export const AdminLessonCreateModal = ({ modules, onClose, onSuccess }) => {
             teoria: { introduccion: '', reglas: '', cultura: '' },
             dialogo: [],
             imagenes: [],
-            ejemplos: []
+            ejemplos: [],
+            tarea_cuaderno: {
+              titulo: 'Tarea para el Cuaderno: Práctica y Escritura a Mano',
+              instrucciones: 'Copia estos ejercicios a mano en tu cuaderno o libreta para afianzar la memoria ortográfica.',
+              guia_apoyo: { resumen_rapido: '', errores_comunes: '', consejo_estudio: '' },
+              secciones: []
+            },
+            ingrediente_anterior: { titulo: '', resumen: '', conexion: '' },
+            siguiente_ingrediente: { titulo: '', descripcion: '', puente: '' }
           }
         }])
         .select();
@@ -156,7 +164,7 @@ export const AdminLessonCreateModal = ({ modules, onClose, onSuccess }) => {
           <button 
             onClick={handleSave} 
             disabled={saving || !titulo.trim() || !moduleId}
-            className="px-8 py-3 rounded-xl text-xs font-bold uppercase tracking-wider bg-[#0072CE] hover:bg-[#005ba4] text-white flex items-center transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-md hover:shadow-lg"
+            className="px-8 py-3 rounded-xl text-xs font-bold uppercase tracking-wider bg-[#0072CE] hover:bg-[#005ba4] text-white flex items-center transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-md hover:shadow-2xs border border-slate-200/70"
           >
             {saving ? <Loader2 size={16} className="animate-spin mr-2" /> : <Save size={16} className="mr-2" />}
             {saving ? 'Creando...' : 'Crear y Editar'}

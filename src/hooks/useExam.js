@@ -1,8 +1,10 @@
 import { useExamStore } from '../stores/useExamStore';
-import { useProgressStore } from '../stores/useProgressStore';
+import { useAuthContext } from '../context/AuthContext';
+import { useProgress } from './useProgress';
 
 export const useExam = () => {
-  const { user } = useProgressStore();
+  const { user } = useAuthContext();
+  const { completeModuleExam } = useProgress();
   const {
     currentExam,
     activeQuestions,
@@ -18,8 +20,6 @@ export const useExam = () => {
     exitExam
   } = useExamStore();
 
-  const { completeModuleExam } = useProgressStore();
-
   const handleStartExam = async (moduleId) => {
     await startExam(moduleId);
   };
@@ -29,11 +29,10 @@ export const useExam = () => {
     
     // Once submitted, check if it's approved and save progress
     const latestState = useExamStore.getState();
-    if (latestState.currentExam) {
+    if (latestState.currentExam && user?.id) {
       const isApproved = latestState.score >= latestState.currentExam.puntuacion_minima_aprobar;
-      const userId = user ? user.id : 'demo-user-123';
       
-      // Save progress to database / localstorage
+      // Save progress directly to Supabase via progress hook mutation
       await completeModuleExam(latestState.currentExam.id_examen.replace('EXAM_', ''), latestState.score, isApproved);
     }
   };

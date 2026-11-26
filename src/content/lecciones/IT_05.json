@@ -1,0 +1,279 @@
+{
+  "id_leccion": "IT_05",
+  "nivel": "PROG (IT & Startups)",
+  "modulo": "Módulo 13: IT Tech: Estonio para Startups",
+  "titulo": "Frontend, UI/UX y Accesibilidad en Tallinn Tech",
+  "objetivos": [
+    "Aprender el vocabulario estonio para componentes de interfaz de usuario (kasutajaliides / UI) y experiencia de usuario (UX).",
+    "Discutir sobre diseño web adaptativo (kohanemisvõimeline veebidisain / responsive) y sistemas de diseño (disainisüsteemid).",
+    "Dominar las pautas de accesibilidad digital (digitaalne juurdepääsetavus / WCAG) y lectores de pantalla.",
+    "Expresar problemas de rendimiento en el renderizado del navegador, tiempos de carga y Core Web Vitals.",
+    "Colaborar fluidamente en estonio con diseñadores de producto (tootedisainerid) e investigadores de usuarios."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "IT_04: Bases de Datos, SQL y Optimización de Rendimiento",
+    "resumen": "Aprendiste a optimizar consultas relacionales, analizar planes de ejecución con EXPLAIN y prevenir bloqueos mutuos (deadlocks).",
+    "conexion": "Con el backend y las bases de datos optimizadas para una respuesta ágil en milisegundos, conectamos esos datos a la experiencia humana a través del frontend, la interfaz de usuario y la accesibilidad digital."
+  },
+  "explicacion": {
+    "texto": "Tallin y Tartu son centros neurálgicos de innovación en diseño de producto digital. En las startups estonias, la ingeniería de frontend trabaja codo a codo con diseñadores de UX para crear experiencias intuitivas, accesibles y ultrarrápidas.\n\n### 1. Elementos de la Interfaz de Usuario (*Kasutajaliidese elemendid*)\n\n* **Kasutajaliides (UI):** Interfaz de usuario.\n* **Kasutajakogemus (UX):** Experiencia de usuario.\n* **Komponent:** Componente reutilizable (nt *nupp, rippmenüü, modaalaken*).\n* **Kohanemisvõimeline disain:** Diseño adaptativo / responsive design.\n* **Disainisüsteem:** Sistema de diseño unificado con tokens y variables de estilo.\n* **Juurdepääsetavus (ligipääsetavus):** Accesibilidad digital para personas con discapacidad visual, auditiva o motora.\n\n### 2. Normas de Accesibilidad y Lectores de Pantalla\n\nEn Estonia, todas las aplicaciones públicas y bancarias deben cumplir con estándares estrictos de accesibilidad europea (WCAG 2.1 AA):\n* *Kontrastsus:* La relación de contraste entre el texto y el fondo debe ser suficiente (*vähemalt 4.5:1*).\n* *Ekraanilugeja tugi:* Compatibilidad con lectores de pantalla mediante etiquetas semánticas HTML y atributos ARIA (*semantiline HTML ja sildid*).\n* *Klaviatuuriga navigeerimine:* Capacidad de utilizar toda la aplicación únicamente con el teclado (*fookuse indikaator*).\n\n### 3. Rendimiento en el Navegador (*Brauseri jõudlus*)\n\n* *Lehe laadimisaeg:* Tiempo de carga de la página.\n* *Uuesti renderdamine (re-render):* Re-renderizado innecesario de componentes que provoca lentitud.\n* *Piltide optimeerimine:* Compresión y carga diferida (*laisk laadimine / lazy loading*) de activos multimedia.",
+    "ejemplos": [
+      {
+        "estonio": "Nupp peab olema piisavalt suur ja selge fookuse indikaatoriga klaviatuuri kasutajatele.",
+        "traduccion": "El botón debe ser suficientemente grande y con un indicador de foco claro para los usuarios de teclado.",
+        "nota_fonetica": "[nupː peɑb ˈo.le.mɑ ˈpiː.sɑ.vɑlt suːr jɑ ˈsel.ge ˈfoː.ku.se in.diˈkɑː.to.ri.gɑ klɑ.vi.ɑˈtuː.ri ˈkɑ.su.tɑ.jɑ.te.le]",
+        "contexto": "Observación de accesibilidad durante una sesión de diseño de producto.",
+        "porque_cambia": "'Peab olema' exige adjetivos en nominativo; 'kasutajatele' está en caso alativo plural."
+      },
+      {
+        "estonio": "Kohanemisvõimeline paigutus tagab sujuva kasutuskogemuse nii nutitelefonis kui ka lauaarvutis.",
+        "traduccion": "La distribución adaptativa garantiza una experiencia fluida tanto en teléfonos inteligentes como en ordenadores de sobremesa.",
+        "nota_fonetica": "[ˈko.hɑ.ne.misˌvɤi.me.line ˈpɑi.gu.tus tɑˈgɑb ˈsu.ju.vɑ ˈkɑ.su.tusˌko.ge.mu.se niː ˈnu.ti.te.le.foː.nis kui kɑ ˈlɑu.ɑˌɑr.vu.tis]",
+        "contexto": "Demostración de la nueva versión del portal web responsive.",
+        "porque_cambia": "'Nutitelefonis' y 'lauaarvutis' usan el caso inesivo (-s) para indicar ubicación de plataforma."
+      },
+      {
+        "estonio": "Vähendasime uuesti renderdamiste arvu, kasutades mälumodifikaatoreid (useMemo ja useCallback).",
+        "traduccion": "Redujimos el número de re-renderizados utilizando modificadores de memoización (useMemo y useCallback).",
+        "nota_fonetica": "[ˈvæ.hen.dɑ.si.me ˈuː.es.ti ˈren.der.dɑ.mis.te ˈɑr.vu ˈkɑ.su.tɑ.des mæːlu.mo.di.fi.kɑːˈtoː.reid]",
+        "contexto": "Explicación de una optimización de React en una reunión de frontend.",
+        "porque_cambia": "'Kasutades' es el gerundio en -des, que rige objeto directo partitivo plural ('modifikaatoreid')."
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Elementos de UI y Accesibilidad Digital",
+        "encabezados": [
+          "Componente / Concepto",
+          "Término en Estonio",
+          "Atributo Clave",
+          "Impacto en el Usuario"
+        ],
+        "filas": [
+          [
+            "Botón",
+            "Nupp",
+            "aria-label, focus outline",
+            "Permite acciones táctiles y de teclado"
+          ],
+          [
+            "Menú desplegable",
+            "Rippmenüü / Valikumenüü",
+            "Klaviatuuriga juhitav",
+            "Selección accesible de opciones"
+          ],
+          [
+            "Ventana modal",
+            "Modaalaken / Hüpikaken",
+            "Fookuse lukk (focus trap)",
+            "Diálogos que no pierden el foco"
+          ],
+          [
+            "Contraste de color",
+            "Värvikontrastsus",
+            "WCAG AA suhe 4.5:1",
+            "Lectura clara para baja visión"
+          ],
+          [
+            "Carga diferida",
+            "Laisk laadimine (lazy load)",
+            "loading='lazy'",
+            "Acelera el despliegue inicial"
+          ],
+          [
+            "Lector de pantalla",
+            "Ekraanilugeja",
+            "alt tekst piltidel",
+            "Narración audible de la interfaz"
+          ]
+        ]
+      }
+    ]
+  },
+  "vocabulario": [
+    {
+      "palabra": "kasutajaliides",
+      "traduccion": "interfaz de usuario (UI)",
+      "ejemplo": "Kasutajaliides peab olema lihtne ja selge igale kliendile.",
+      "audio": "kasutajaliides.mp3"
+    },
+    {
+      "palabra": "kasutajakogemus",
+      "traduccion": "experiencia de usuario (UX)",
+      "ejemplo": "Pidev tagasiside aitab meil kasutajakogemust parandada.",
+      "audio": "kasutajakogemus.mp3"
+    },
+    {
+      "palabra": "juurdepääsetavus",
+      "traduccion": "accesibilidad digital (a11y)",
+      "ejemplo": "Digitaalne juurdepääsetavus on seadusega nõutud kõigile avalikele teenustele.",
+      "audio": "juurdepaasetavus.mp3"
+    },
+    {
+      "palabra": "kohanemisvõimeline",
+      "traduccion": "adaptativo / responsive",
+      "ejemplo": "Veebileht on täielikult kohanemisvõimeline ja kohandub igale ekraanisuurusele.",
+      "audio": "kohanemisvoimeline.mp3"
+    },
+    {
+      "palabra": "ekraanilugeja",
+      "traduccion": "lector de pantalla (screen reader)",
+      "ejemplo": "Pimedad kasutajad kasutavad veebis liikumiseks ekraanilugejat.",
+      "audio": "ekraanilugeja.mp3"
+    },
+    {
+      "palabra": "laadimisaeg",
+      "traduccion": "tiempo de carga",
+      "ejemplo": "Kiire laadimisaeg parandab otsingumootorite tulemusi ja konversiooni.",
+      "audio": "laadimisaeg.mp3"
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Revisión de Accesibilidad y UI con la Diseñadora de Producto",
+      "contexto": "Laura (Product Designer) y Kaspar (Frontend Engineer) analizan la nueva pasarela de pago móvil.",
+      "lineas": [
+        {
+          "hablante": "Laura (Product Designer)",
+          "texto": "Tere Kaspar! Vaatasin meie uue makselehe prototüüpi. Kuidas sul läheb disainisüsteemi komponentide integreerimisega?",
+          "traduccion": "¡Hola Kaspar! Revisé el prototipo de nuestra nueva página de pago. ¿Cómo te va con la integración de los componentes del sistema de diseño?"
+        },
+        {
+          "hablante": "Kaspar (Frontend Engineer)",
+          "texto": "Tere Laura! Komponendid on paigas ja töötavad hästi. Siiski märkasin, et lisatud hall tekst nupu all ei läbi WCAG kontrastsuse kontrolli.",
+          "traduccion": "¡Hola Laura! Los componentes están en su sitio y funcionan bien. Sin embargo, noté que el texto gris añadido debajo del botón no pasa la comprobación de contraste WCAG."
+        },
+        {
+          "hablante": "Laura (Product Designer)",
+          "texto": "Hea tähelepanek! Kas me saame teksti tooni tumedamaks muuta, näiteks kasutada meie disainitokide värvi 'slate-700'?",
+          "traduccion": "¡Buena observación! ¿Podemos oscurecer el tono del texto, por ejemplo usar el color 'slate-700' de nuestros tokens de diseño?"
+        },
+        {
+          "hablante": "Kaspar (Frontend Engineer)",
+          "texto": "Jah, see annab kontrastsuseks 5.2:1, mis ületab nõutud standardi. Lisan ka ekraanilugeja jaoks vajaliku 'aria-describedby' sildi.",
+          "traduccion": "Sí, eso da un contraste de 5.2:1, lo cual supera el estándar requerido. También añadiré la etiqueta 'aria-describedby' necesaria para el lector de pantalla."
+        },
+        {
+          "hablante": "Laura (Product Designer)",
+          "texto": "Väga professionaalne lähenemine. Testime lehte kindlasti ka klaviatuuriga enne avalikustamist.",
+          "traduccion": "Un enfoque muy profesional. Definitivamente probaremos la página también con teclado antes de publicarla."
+        }
+      ]
+    }
+  ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Frontend, UX y Accesibilidad Digital",
+    "instrucciones": "Copia y resuelve los siguientes ejercicios técnicos en tu libreta. Practica el diseño y las especificaciones en estonio.",
+    "secciones": [
+      {
+        "seccion": "Sección 1: Componentes de UI y Atributos de Accesibilidad",
+        "tipo": "analisis",
+        "instruccion": "Describe en estonio los requisitos de accesibilidad para tres componentes web comunes: un botón de formulario, una imagen informativa y un campo de entrada de texto.",
+        "items": [
+          "1. 'Vorminupp (Submit button):' Especifica qué debe tener para usuarios de teclado y lectores de pantalla.",
+          "2. 'Informatiivne pilt (Informative image):' Explica la importancia de 'alternatiivtekst (alt-tekst)'.",
+          "3. 'Tekstisisestusväli (Text input):' Explica por qué todo campo debe estar enlazado a un 'silt (label)'.",
+          "4. Define el concepto de 'fookuse indikaator' (focus outline) y por qué nunca debe ocultarse."
+        ]
+      },
+      {
+        "seccion": "Sección 2: Regímenes y Casos de Métricas de Rendimiento Frontend",
+        "tipo": "transformacion",
+        "instruccion": "Transforma los siguientes datos numéricos y métricas de rendimiento en oraciones técnicas formales en estonio.",
+        "items": [
+          "1. 'Laadimisaeg langes 3.5 sekundilt 0.8 sekundile.' → Escribe una oración explicando el beneficio para el usuario.",
+          "2. 'Piltide maht vähenes 70 protsenti.' → Formula una oración usando el verbo 'optimeerima' en pasado.",
+          "3. 'Kasutajate konversioon tõusis pärast UI lihtsustamist.' → Explica la relación causa-efecto con 'tänu' (+ genitivo).",
+          "4. 'Ekraani värskendussagedus on 60 kaadrit sekundis.' → Escribe la frase técnica de animación fluida."
+        ]
+      },
+      {
+        "seccion": "Sección 3: Traducción Activa de Requisitos de Producto y Diseño",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio las siguientes peticiones reales de un equipo de diseño de producto.",
+        "items": [
+          "1. 'El diseño de la aplicación debe adaptarse automáticamente tanto a pantallas móviles como a monitores ultra-panorámicos.'",
+          "2. 'Todos los iconos interactivos deben incluir una descripción audible para los lectores de pantalla.'",
+          "3. 'Identificamos un retraso notable en el renderizado cuando la tabla supera los mil registros.'",
+          "4. 'El nuevo sistema de diseño unifica los colores, la tipografía y los márgenes en todas nuestras plataformas.'"
+        ]
+      },
+      {
+        "seccion": "Sección 4: Redacción Guiada: Auditoría de Accesibilidad de una Vista Web",
+        "tipo": "redaccion",
+        "instruccion": "Redacta un informe breve de auditoría de accesibilidad (5 oraciones) en estonio señalando hallazgos y correcciones.",
+        "items": [
+          "Oración 1 (Alcance de la prueba): 'Viisime läbi uue registreerimislehe juurdepääsetavuse auditi...'",
+          "Oración 2 (Hallazgo de contraste): 'Tuvastasime, et vigade teadete punane tekst ei vasta nõutud kontrastsusele...'",
+          "Oración 3 (Hallazgo de teclado): 'Klaviatuuriga navigeerides ei olnud fookus modaalaknas selgelt nähtav...'",
+          "Oración 4 (Soluciones implementadas): 'Muutsime värvitooni tumedamaks ja lisasime selge fookuse piirjoone...'",
+          "Oración 5 (Conclusión de cumplimiento): 'Nüüd vastab leht täielikult WCAG 2.1 AA taseme nõuetele.'"
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Frontend: kasutajaliides (UI), kasutajakogemus (UX), juurdepääsetavus (accesibilidad / a11y), kohanemisvõimeline (responsive), laadimisaeg (tiempo de carga), ekraanilugeja (lector de pantalla).",
+      "errores_comunes": "No uses anglicismos crudos como *'responsiveness'* cuando en estonio existe el término oficial 'kohanemisvõime' o 'kohanemisvõimelisus'. 'Ligipääsetavus' y 'juurdepääsetavus' son sinónimos correctos.",
+      "consejo_estudio": "Visita sitios web institucionales del gobierno estonio (e-estonia.com, eesti.ee) y observa cómo están estructuradas sus opciones de accesibilidad (teksti suurus, kontrast)."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "IT_06: Ciberseguridad y e-Residency: El Modelo e-Estonia",
+    "descripcion": "Aprenderás a hablar de identidad digital (digi-ID), firma digital criptográfica, autenticación de dos factores, el protocolo X-tee y ciberdefensa.",
+    "puente": "Una interfaz hermosa y accesible necesita conectarse a sistemas protegidos por la infraestructura de seguridad más avanzada del mundo: el modelo e-Estonia."
+  },
+  "ejercicios": [
+    {
+      "id": "it05_ex1",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cómo se dice en estonio técnico 'Diseño web adaptativo' (responsive design)?",
+      "opciones": [
+        "Kohanemisvõimeline veebidisain",
+        "Raske ja pikk veebidisain",
+        "Ainult telefonile mõeldud disain",
+        "Vaikne veebileht"
+      ],
+      "respuesta_correcta": "Kohanemisvõimeline veebidisain",
+      "explicacion": "'Kohanemisvõimeline' deriva de 'kohanema' (adaptarse): diseño capaz de adaptarse a cualquier pantalla."
+    },
+    {
+      "id": "it05_ex2",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Qué significa el concepto de 'digitaalne juurdepääsetavus' en el contexto del software?",
+      "opciones": [
+        "Accesibilidad digital para personas con diversas capacidades (WCAG).",
+        "Tener conexión a internet por fibra óptica.",
+        "Comprar un ordenador nuevo con descuento.",
+        "Tener la contraseña del administrador."
+      ],
+      "respuesta_correcta": "Accesibilidad digital para personas con diversas capacidades (WCAG).",
+      "explicacion": "'Juurdepääsetavus' (o 'ligipääsetavus') es el término oficial estonio para la accesibilidad digital."
+    },
+    {
+      "id": "it05_ex3",
+      "tipo": "fill_in",
+      "pregunta": "Completa la frase con el término adecuado: 'Klaviatuuriga navigeerimisel peab nupul olema selge _______.'",
+      "opciones": [
+        "fookuse indikaator",
+        "helivaljus",
+        "hiirekursori nool",
+        "pabertrükk"
+      ],
+      "respuesta_correcta": "fookuse indikaator",
+      "explicacion": "'Fookuse indikaator' (indicador de foco) es el contorno visual que señala el elemento activo al navegar con el tabulador."
+    },
+    {
+      "id": "it05_ex4",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cuál es la función del 'ekraanilugeja' para los usuarios con discapacidad visual?",
+      "opciones": [
+        "Muudab ekraanil oleva teksti ja komponendid kõneks.",
+        "Puhastab arvuti ekraani tolmust.",
+        "Mõõdab ekraani heledust ja säästab akut.",
+        "Kustutab vanad failid kõvakettalt."
+      ],
+      "respuesta_correcta": "Muudab ekraanil oleva teksti ja komponendid kõneks.",
+      "explicacion": "El lector de pantalla ('ekraanilugeja') convierte el texto y la estructura de los componentes en voz sintética audible."
+    }
+  ]
+}

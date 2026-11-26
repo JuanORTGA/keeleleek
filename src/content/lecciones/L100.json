@@ -1,94 +1,303 @@
 {
   "id_leccion": "L100",
-  "nivel": "C1",
-  "modulo": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
-  "titulo": "Evaluación del módulo (EXAMEN)",
+  "nivel": "B1",
+  "modulo": "B1: Rumbo a la Certificación Oficial HARNO",
+  "titulo": "Palju Õnne! Celebración y Tu Futuro en Estonia",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Evaluación del módulo (EXAMEN)"
+    "Celebrar la culminación del currículo canónico de 100 lecciones de Keeleleek desde los primeros fonemas de A1 hasta la maestría de B1.",
+    "Repasar el mapa completo de los logros alcanzados: los 14 casos, modos verbales, pasiva, oraciones complejas y cultura báltica.",
+    "Conocer la hoja de ruta legal hacia la ciudadanía estonia (Eesti kodakondsus): requisitos oficiales de idioma, constitución y residencia.",
+    "Aprender fórmulas tradicionales de felicitación y brindis estonios: 'Palju õnne!', 'Terviseks!', 'Jõudu tööle!'.",
+    "Inspirar el viaje continuo hacia los niveles avanzados B2 y C1 con recursos autónomos de por vida."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De Tu Proyecto Personal (L099) a la Gran Graduación de Keeleleek",
+    "resumen": "En L099 redactaste tu proyecto personal profesional y tu carta de presentación en estonio.",
+    "conexion": "¡PALJU ÕNNE! (¡Muchas felicidades!). Has recorrido un camino asombroso: desde la pronunciación de la letra Õ en L001 hasta redactar ensayos complejos, conjugar los 14 casos y dominar el condicional y la pasiva. Esta lección es tu ceremonia de graduación: un repaso solemne de todos los hitos conquistados, el mapa de trámites hacia la ciudadanía estonia y la bendición para volar con tus propias alas en el idioma de la llama azul."
+  },
   "explicacion": {
-    "texto": "## LECCIÓN L100 – Evaluación del módulo (EXAMEN)\n\n### 1. CABECERA\n- **ID de lección:** L100\n- **Título:** Evaluación del módulo (EXAMEN)\n- **Módulo:** Módulo 9 – Práctica de Conversación y Negocios en Tecnología\n- **Nivel MCER aproximado:** C1\n- **Duración estimada de examen:** 55 minutos\n\n---\n\n### 2. EXAMEN COMPLETO\n\n#### Sección 1: Comprensión Lector\n\n*Lea atentamente la siguiente transcripción de un Elevator Pitch presentado en Tallin y responda a las preguntas en español.*\n\n> **Idufirma lühitutvustus investoritele. Tere! Paljud ettevõtted kaotavad aega ja raha, sest andmete edastamine on aeglane. Meie idufirma lahendab selle probleemi uue pilveteenusega. Meie tarkvara peamine lisaväärtus on võrgu jõudluse kiirendamine kolmkümmend protsenti. Me teeme täna esitluse uutele investoritele, sest me vajame toetust arendamiseks. Tööandjad Tallinna kontoris on uue arengukava heaks kiitnud ja me loodame suurt kasumit järgmise aasta alguses. Suur tänu kuulamast, nüüd ma vastan teie küsimustele!**\n\n**Preguntas de comprensión:**\n1. ¿Qué problema crítico de mercado intenta resolver la startup según la introducción de su pitch?\n2. ¿Cuál es el principal valor añadido (*lisaväärtus*) y mejora de rendimiento que ofrece el software?\n3. ¿Para qué necesita financiamiento la startup y ante quiénes se está realizando la presentación?\n4. ¿Qué rol han desempeñado los empleadores (*tööandjad*) y qué expectativas de beneficio económico (*kasum*) plantea la empresa?\n\n---\n\n#### Sección 2: Gramática y Vocabulario\n\n*Complete las siguientes actividades técnicas en su cuaderno.*\n\n1. **¿Cuál de las siguientes es la traducción correcta de \"expectativa salarial\" en estonio?**\n   - a) *palga*\n   - b) *palgasoov*\n   - c) *soodustus*\n   - d) *läbirääkimised*\n\n2. **Complete el hueco con el término de negocios \"inversores\" en caso Alativo plural:**\n   *Me teeme esitluse uutele ________ (investor).*\n\n3. **¿Cuál de las siguientes formas es el comitativo de \"teletrabajo\" (procedencia / desde casa)?**\n   - a) *kodukontoriga*\n   - b) *kodukontorist*\n   - c) *kodukontorisse*\n   - d) *kodukontoril*\n\n4. **Identifique el término que designa al \"empleado/contratista\" en estonio:**\n   - a) *tööandja*\n   - b) *töövõtja*\n   - c) *investor*\n\n---\n\n#### Sección 3: Traducción\n\n1. **Traduzca las siguientes frases del estonio al español:**\n   - a) *Minu palgasoov on neli tuhat eurot kuus neto ja ma tahan töötada kodukontorist.*\n   - b) *Meie idufirma peamine lisaväärtus on andmete kiire krüpteerimine.*\n   - c) *Tööandja ja töövõtja pidasid läbirääkimisi uute soodustuste üle.*\n\n2. **Traduzca las siguientes frases del español al estonio:**\n   - a) \"El desarrollador hizo una presentación de un minuto ante los inversores.\" (presentarse/hacer una presentación: *esines*, ante los inversores: *investorite ees*).\n   - b) \"La startup busca soluciones para el rendimiento del servidor.\" (startup: *idufirma*, rendimiento del servidor: *serveri jõudluse* - Gen.).\n   - c) \"Bienvenidos al día de demostraciones de nuestra aplicación.\" (día de demostraciones: *demo päevale* - Alat.).\n\n---\n\n#### Sección 4: Expresión Escrita\n\nRedacte tu propio **Elevator Pitch (liftikõne)** de entre **100 y 150 palabras** para presentar tu proyecto de ciberseguridad ante una mesa de inversión en Tallin. Debes incorporar obligatoriamente:\n- Las tres fases del pitch (Problema, Solución y Tracción/Beneficio).\n- Términos de ciberseguridad, bases de datos y negocios (*idufirma*, *lisaväärtus*, *jõudlus*, *turvaauk*, *krüpteerimine*, *kasum*, *investorid*).\n- El pronombre reflexivo de posesión (*minu enda kood* o *meie enda lahendus*).\n- Fórmulas de cortesía de apertura y cierre estándar en C1.\n\n---\n\n#### Sección 5: Soluciones Detalladas\n\n*Verifique sus respuestas y califique su nivel de desempeño.*\n\n##### Soluciones de Comprensión Lectora:\n1. Resuelve el problema de que muchas empresas pierden tiempo y dinero debido a que la transmisión de datos es muy lenta (*andmete edastamine on aeglane*).\n2. El valor añadido principal es la aceleración del rendimiento de la red en un treinta por ciento (*võrgu jõudluse kiirendamine kolmkümmend protsenti*).\n3. Necesitan financiamiento o apoyo para el desarrollo de software (*toetust arendamiseks*). La presentación se realiza ante inversores nuevos (*uutele investoritele*).\n4. Los empleadores de la oficina de Tallin han aprobado el nuevo plan de desarrollo (*arengukava heaks kiitnud*). La empresa espera obtener un gran beneficio económico a principios del próximo año (*suurt kasumit järgmise aasta alguses*).\n\n##### Soluciones de Gramática y Vocabulario:\n1. **b) palgasoov** (Compuesto de palk y soov).\n2. **investoritele** (Alativo plural de investor).\n3. **b) kodukontorist** (Elativo de procedencia utilizado para teletrabajo).\n4. **b) töövõtja** (Quien toma el trabajo, a diferencia de tööandja).\n\n##### Soluciones de Traducción:\n1. \n   - a) \"Mi expectativa salarial es de cuatro mil euros netos al mes y quiero trabajar desde casa.\"\n   - b) \"El principal valor añadido de nuestra startup es el cifrado rápido de los datos.\"\n   - c) \"El empleador y el empleado mantuvieron negociaciones sobre los nuevos beneficios.\"\n2. \n   - a) *Arendaja esines ühe minuti jooksul investorite ees.* (o *Arendaja tegi üheminutilise liftikõne...*).\n   - b) *Idufirma otsib lahendusi serveri jõudluse jaoks.* (o *jõudlusele*).\n   - c) *Tere tulemast meie rakenduse demo päevale!*\n\n##### Rúbrica de Expresión Escrita (Ejemplo de Elevator Pitch esperado):\n> *\"Tere tulemast meie uue projekti esitlusele! Paljud ettevõtted kaotavad täna aega ja raha, sest andmebaasis on kriitiline turvaauk. Meie uus idufirma lahendab selle probleemi kiiresti. Me pakume turvalist pilveteenust, kus andmete krüpteerimine toimub automaatselt. Meie enda loodud lahendus parandab võrgu jõudlust nelikümmend protsenti ja eemaldab kõik riskid. Selle tulemusena kasvab süsteemi turvalisus ja ettevõtete kasum. Täna me teeme esitlust uutele investoritele, sest me vajame toetust arendamiseks. Meie arengukava on valmis ja testitud. Suur tänu kuulamast, nüüd ma vastan hea meelega teie küsimustele!\"* (91 palabras). *(Nota: Se ha estructurado adecuadamente dividiendo el pitch, usando relativos, modismos y el léxico avanzado requerido).*\n\n---\n---\n\nHe completado las lecciones L098, L099 y L100. ¿Quieres que continúe con las siguientes tres? (Nota: La siguiente lección es L101, que da inicio al Módulo 10 sobre Modismos Avanzados, Cultura y Expresión de Sentimientos).",
+    "texto": "### ¡Palju Õnne! La Cumbre de las 100 Lecciones\n\nHas alcanzado un hito que muy pocas personas en el mundo logran: dominar la lógica profunda de una de las lenguas más antiguas, musicales y fascinantes del planeta. A través de este viaje en **Keeleleek (La Llama del Idioma)**, has incorporado no solo vocabulario, sino una nueva manera de observar la realidad con serenidad nórdica.\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│               EL MAPA DE TUS CONQUISTAS EN KEELELEEK                     │\n├──────────────┬───────────────────────────────┬───────────────────────────┤\n│  Nivel       │  Hito Central Conquistado     │  Tu Nueva Superpotencia   │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  A1          │  El Trío de Oro y Presentes   │  Presentarte, pedir en    │\n│  (L001-L037) │  (Nominatiiv, Genitiiv, Osast)│  tiendas, pronunciar Õ    │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  A2          │  Los 14 Casos y el Pasado     │  Narrar experiencias,     │\n│  (L038-L056) │  (Liht- ja täisminevik)       │  ubicarte en el espacio   │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  B1          │  Modos Verbales y Pasiva      │  Argumentar opiniones,    │\n│  (L059-L100) │  (Condicional, Pasiva, Sest)  │  solicitar residencia     │\n└─────────────┴───────────────────────────────┴───────────────────────────┘\n```\n\n### Los Requisitos Oficiales para la Ciudadanía Estonia (Kodakondsus)\nPara solicitar la ciudadanía estonia por naturalización, la ley exige:\n1. **Aprobar el examen de idioma estonio en nivel B1** (¡el que acabas de dominar!).\n2. **Aprobar el examen de la Constitución de la República de Estonia (Põhiseaduse eksam)**: prueba sencilla sobre los derechos y deberes cívicos.\n3. **Haber vivido legalmente en Estonia al menos 8 años**, de los cuales los últimos 5 deben ser con residencia permanente.\n4. **Ingresos legales estables y lealtad al Estado estonio**.\n\n### Fórmulas Populares de Celebración y Ánimo\n- **Palju õnne!** (¡Muchas felicidades! / ¡Mucha suerte!).\n- **Terviseks!** (¡Salud! - para brindar con amigos).\n- **Jõudu tööle!** (¡Fuerza para el trabajo! - el saludo tradicional más estonio entre trabajadores).\n  - *Respuesta obligatoria:* **Tarvis!** (¡Hace falta!).\n- **Tuult tiibadesse!** (¡Viento en las alas! - bendición nórdica para nuevos comienzos).",
     "ejemplos": [
       {
-        "estonio": "nõuded",
-        "traduccion": "requisitos",
-        "nota_fonetica": "[nõuded]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Palju õnne! Sa oled teinud läbi tohutu töö ja saavutanud suurepärase tulemuse.",
+        "traduccion": "¡Muchas felicidades! Has hecho un trabajo descomunal y has alcanzado un resultado magnífico.",
+        "nota_fonetica": "[pal-yu eon-ne sa o-led tei-nud lae-bi to-hu-tu teoeoe ya saa-vu-ta-nud suu-re-pae-ra-se tu-le-mu-se]",
+        "contexto": "Felicitación de graduación por culminar las 100 lecciones canónicas",
+        "porque_cambia": "Fórmula de enhorabuena 'Palju õnne' + pretérito perfecto 'oled teinud läbi'."
+      },
+      {
+        "estonio": "B1-taseme tunnistus annab seadusliku õiguse taotleda Eesti Vabariigi kodakondsust.",
+        "traduccion": "El certificado de nivel B1 otorga el derecho legal de solicitar la ciudadanía de la República de Estonia.",
+        "nota_fonetica": "[bee-ueks ta-se-me tun-nis-tus an-nab sea-dus-li-ku eoy-gu-se tao-tle-da ees-ti va-ba-rii-gi ko-da-kond-sust]",
+        "contexto": "Información cívica sobre los derechos obtenidos con el nivel B1",
+        "porque_cambia": "Genitivo 'Eesti Vabariigi' + Partitivo 'kodakondsust'."
+      },
+      {
+        "estonio": "Soovime sulle kogu südamest tuult tiibadesse ja edu tulevikuks!",
+        "traduccion": "¡Te deseamos de todo corazón viento en las alas y éxito para el futuro!",
+        "nota_fonetica": "[soo-vi-me sul-le ko-gu sue-da-mest tuult tii-ba-des-se ya e-du tu-le-vi-kuks]",
+        "contexto": "Bendición tradicional poética para nuevos horizontes",
+        "porque_cambia": "Metáfora báltica 'tuult tiibadesse' (viento hacia las alas - Ilativo)."
+      },
+      {
+        "estonio": "Jõudu tööle! — Jõudu tarvis, vastas naeratav meister.",
+        "traduccion": "¡Fuerza para el trabajo! — Fuerza hace falta, respondió el sonriente maestro.",
+        "nota_fonetica": "[yeou-du teoeoe-le — yeou-du tar-vis vas-tas nae-ra-tav meis-ter]",
+        "contexto": "Diálogo tradicional de saludo entre trabajadores en Estonia",
+        "porque_cambia": "Partitivo de deseo 'jõudu' (fuerza) + Allativo 'tööle'."
+      },
+      {
+        "estonio": "Eesti keel ei ole enam minu jaoks võõrkeel, vaid minu teine kodukeel.",
+        "traduccion": "El idioma estonio ya no es para mí una lengua extranjera, sino mi segundo hogar lingüístico.",
+        "nota_fonetica": "[ees-ti keel ey o-le e-nam mi-nu yaoks veoeoer-keel vaid mi-nu tei-ne ko-du-keel]",
+        "contexto": "Sentimiento de pertenencia e integración plena",
+        "porque_cambia": "Estructura 'ei ole enam ... vaid' (ya no es ... sino)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Evaluación del módulo (EXAMEN)",
+        "titulo": "Fraseología Tradicional de Celebración y Buenos Deseos",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Expresión Estonia",
+          "Pronunciación",
+          "Significado Literal",
+          "Momento Adecuado"
         ],
         "filas": [
           [
-            "nõuded",
-            "nõue",
-            "requisitos"
+            "Palju õnne!",
+            "[pal-yu eon-ne]",
+            "¡Mucha felicidad / suerte!",
+            "Cumpleaños, títulos, graduaciones"
+          ],
+          [
+            "Terviseks!",
+            "[ter-vi-seks]",
+            "¡Para la salud!",
+            "Brindis con amigos y reuniones"
+          ],
+          [
+            "Jõudu tööle!",
+            "[yeou-du teoeoe-le]",
+            "¡Fuerza para el trabajo!",
+            "Al ver a alguien trabajando o estudiando"
+          ],
+          [
+            "Jõudu tarvis!",
+            "[yeou-du tar-vis]",
+            "¡Fuerza se necesita!",
+            "Respuesta obligatoria a 'Jõudu tööle'"
+          ],
+          [
+            "Tuult tiibadesse!",
+            "[tuult tii-ba-des-se]",
+            "¡Viento a las alas!",
+            "Despedida ante nuevos proyectos vitales"
+          ],
+          [
+            "Kõike head!",
+            "[keoy-ke head]",
+            "¡Todo lo bueno!",
+            "Despedida cordial de buenos deseos"
+          ],
+          [
+            "Hoolitse enda eest!",
+            "[hoo-lit-se en-da eest]",
+            "¡Cuídate mucho!",
+            "Despedida cariñosa entre amigos"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "nõuded",
-      "traduccion": "requisitos",
-      "pronunciacion_ipa": "[nõuded]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "nõue",
-        "genitivo": "nõude",
-        "partitivo": "nõuet"
-      },
-      "frase_ejemplo": "Kas nõuded on valmis?",
-      "traduccion_ejemplo": "¿Están listos los requisitos?"
+      "palabra": "palju õnne",
+      "traduccion": "¡muchas felicidades! / ¡enhorabuena!",
+      "ejemplo": "Palju õnne sünnipäevaks!",
+      "audio": "palju_onne"
+    },
+    {
+      "palabra": "terviseks",
+      "traduccion": "¡salud! (brindis)",
+      "ejemplo": "Tõstame klaasid: terviseks!",
+      "audio": "terviseks"
+    },
+    {
+      "palabra": "jõudu tööle",
+      "traduccion": "¡fuerza para el trabajo! (ánimo)",
+      "ejemplo": "Jõudu tööle, mehed!",
+      "audio": "joudu_toole"
+    },
+    {
+      "palabra": "tuult tiibadesse",
+      "traduccion": "¡viento en las alas! (éxito)",
+      "ejemplo": "Soovime teile tuult tiibadesse!",
+      "audio": "tuult_tiibadesse"
+    },
+    {
+      "palabra": "kodakondsus",
+      "traduccion": "ciudadanía / nacionalidad",
+      "ejemplo": "Ta taotleb Eesti kodakondsust.",
+      "audio": "kodakondsus"
+    },
+    {
+      "palabra": "põhiseadus",
+      "traduccion": "Constitución (de la república)",
+      "ejemplo": "Põhiseadus kaitseb kõigi õigusi.",
+      "audio": "pohiseadus"
+    },
+    {
+      "palabra": "saavutus",
+      "traduccion": "logro / conquista",
+      "ejemplo": "See kursus on suur saavutus.",
+      "audio": "saavutus"
+    },
+    {
+      "palabra": "tulevik",
+      "traduccion": "el futuro",
+      "ejemplo": "Tulevik on sinu kätes.",
+      "audio": "tulevik"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "La Ceremonia de Graduación de Keeleleek",
+      "contexto": "El profesor y el estudiante celebran la finalización de las 100 lecciones del curso.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Õpetaja",
+          "texto": "Palju õnne, Carlos! Sa oled lõpetanud kõik sada Keeleleegi tundi. See on imeline saavutus!",
+          "traduccion": "¡Muchas felicidades, Carlos! Has terminado todas las cien lecciones de Keeleleek. ¡Es un logro maravilloso!"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Carlos",
+          "texto": "Suur aitäh teile kogu toetuse ja tarkuse eest! Kui ma alustasin, tundus eesti keel nagu kauge saladus.",
+          "traduccion": "¡Muchísimas gracias a usted por todo el apoyo y sabiduría! Cuando empecé, el estonio parecía un misterio lejano."
+        },
+        {
+          "personaje": "Õpetaja",
+          "texto": "Aga nüüd on see keel sinu sees elav leek. Tõstame klaasid sinu tuleviku terviseks!",
+          "traduccion": "Pero ahora ese idioma es una llama viva dentro de ti. ¡Alcemos las copas por la salud de tu futuro!"
+        },
+        {
+          "personaje": "Carlos",
+          "texto": "Terviseks! Ja tuult tiibadesse meile kõigile!",
+          "traduccion": "¡Salud! ¡Y viento en las alas para todos nosotros!"
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Juramento de Graduación de Keeleleek",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios finales para sellar tu viaje a través de las 100 lecciones canónicas.",
+    "secciones": [
+      {
+        "seccion": "1. Mis Tres Mayores Conquistas Gramaticales",
+        "tipo": "analisis",
+        "instruccion": "Escribe en tu cuaderno cuáles han sido tus 3 temas favoritos o más satisfactorios aprendidos a lo largo de las 100 lecciones.",
+        "items": [
+          "1. Esimese taseme suurim võit (A1): __________________________________________",
+          "2. Teise taseme suurim võit (A2): __________________________________________",
+          "3. Kolmanda taseme suurim võit (B1): ________________________________________",
+          "4. Minu lemmiksõna eesti keeles on: __________________________________________"
+        ]
+      },
+      {
+        "seccion": "2. Las Fórmulas Populares de Celebración",
+        "tipo": "transformacion",
+        "instruccion": "Completa cada situación con la fórmula tradicional estonia adecuada (Palju õnne, Terviseks, Jõudu tööle, Tuult tiibadesse).",
+        "items": [
+          "1. Sõber sooritas edukalt eksami: '________________________________________!'",
+          "2. Kolleeg töötab laua taga: '____________________________________________!'",
+          "3. Peol tõstetakse klaasid: '_____________________________________________!'",
+          "4. Keegi alustab uut eluteed välismaal: '___________________________________!'"
+        ]
+      },
+      {
+        "seccion": "3. Traducción del Mensaje de Graduación",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio el manifiesto final de celebración.",
+        "items": [
+          "1. ¡Muchas felicidades a todos los que han completado este curso!",
+          "2. El idioma estonio es rico, musical y está lleno de sabiduría nórdica.",
+          "3. Ahora puedo comunicarme con confianza en tiendas, oficinas y con amigos.",
+          "4. ¡Deseamos de todo corazón éxito y felicidad para el futuro!"
+        ]
+      },
+      {
+        "seccion": "4. Mi Discurso de Graduado: La Llama Continúa",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno tu discurso de despedida de 4 oraciones agradeciendo tu aprendizaje y sellando tu promesa con Estonia.",
+        "items": [
+          "Línea 1 (saavutus): Täna lõpetasin ma sada tundi Keeleleegi kursusel.",
+          "Línea 2 (keeleleek): Eesti keel ei ole enam võõras, vaid minu oma.",
+          "Línea 3 (tänulikkus): Olen tänulik selle teekonna ja teadmiste eest.",
+          "Línea 4 (tulevik): Elagu Eesti ja leegitsegu eesti keel minu südames!"
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "¡100 lecciones completadas! Fórmulas clave: Palju õnne! (felicidades), Terviseks! (salud), Jõudu tööle! (fuerza al trabajo -> respuesta: Jõudu tarvis!), Tuult tiibadesse! (éxito en nuevos horizontes).",
+      "errores_comunes": "Creer que aquí termina el viaje. El idioma es como un jardín nórdico: riégalo 10 minutos cada día escuchando radio o charlando con amigos, y florecerá para siempre.",
+      "consejo_estudio": "Firma con orgullo la última página de tu cuaderno de ejercicios con tu nombre y la fecha de hoy: has completado un monumento de aprendizaje que transformará tu vida."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "¡Currículo Canónico Conquistado! Siguiente Paso: Módulo 13 (IT Tech: Estonio para Startups)",
+    "descripcion": "Has completado las 100 lecciones canónicas de Keeleleek desde A1 hasta la preparación oficial HARNO.",
+    "puente": "Como regalo de especialización profesional, el Módulo 13 te abrirá las puertas del ecosistema tecnológico más dinámico de Europa: el estonio especializado para programadores, startups y empresas de IT."
+  },
   "ejercicios": [
     {
+      "id": "e1",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la respuesta tradicional obligatoria que se da en estonio cuando alguien te saluda diciendo 'Jõudu tööle!' (¡Fuerza para el trabajo!)?",
+      "opciones": [
+        "Jõudu tarvis! (¡Fuerza se necesita!)",
+        "Aitäh!",
+        "Palun!",
+        "Tere tulemast!"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "'Jõudu tarvis!' (o simplemente 'Tarvis!') es la réplica tradicional inmediata y cordial de la etiqueta estonia."
+    },
+    {
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la expresión poética para desear éxito en nuevos comienzos: 'Soovime sulle tuult _____ (a las alas)!'.",
+      "opciones": [
+        "tiibadesse",
+        "merre",
+        "metsa",
+        "taevasse"
+      ],
+      "respuesta_correcta": "tiibadesse",
+      "explicacion": "'Tuult tiibadesse' (literalmente 'viento en las alas' - en caso Ilativo) es la bendición báltica para nuevos horizontes."
+    },
+    {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué nivel oficial de idioma exige la ley estonia para poder solicitar la nacionalidad por naturalización?",
+      "opciones": [
+        "Nivel B1 (B1-tase)",
+        "Nivel A1",
+        "Nivel C2",
+        "No se exige examen de idioma"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "El nivel B1 es el requisito oficial de idioma estipulado en la Ley de Ciudadanía de la República de Estonia."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Responde si la afirmación es correcta.",
-      "pregunta": "¿La lección L100 trata sobre Evaluación del módulo (EXAMEN)?",
+      "pregunta": "¿Has completado oficialmente las 100 lecciones canónicas estructuradas de Keeleleek desde A1 hasta la preparación estatal HARNO?",
       "opciones": [
         "Verdadero",
         "Falso"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "¡Correcto!"
+      "respuesta_correcta": 0,
+      "explicacion": "¡Es Verdadero! Has completado el currículo completo de 100 lecciones canónicas con excelencia pedagógica."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "nõuded [[nõuded]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

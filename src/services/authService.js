@@ -1,25 +1,19 @@
-import { supabase } from './supabaseClient';
+import { supabase, isSupabaseConfigured } from '../lib/supabase';
 import { storageService } from './storageService';
 
-export const authService = {
-  get isDemoMode() {
-    return storageService.isDemoMode;
-  },
+const checkSupabase = () => {
+  if (!isSupabaseConfigured || !supabase) {
+    throw new Error('Supabase no está configurado. Revisa tus variables VITE_SUPABASE_URL y VITE_SUPABASE_ANON_KEY en .env');
+  }
+};
 
+/**
+ * Servicio de autenticación 100% Supabase Auth.
+ * Cero bypass local, cero modo demo.
+ */
+export const authService = {
   async getCurrentUser() {
-    if (this.isDemoMode) {
-      const isLoggedIn = localStorage.getItem('keeleleek_logged_in') === 'true';
-      if (!isLoggedIn) return null;
-      
-      const profile = await storageService.getProfile('demo-user-123');
-      return {
-        id: 'demo-user-123',
-        email: profile?.email || 'demo@keeleleek.ee',
-        nombre_usuario: profile?.nombre_usuario || 'Desarrollador Demo',
-        isDemo: true
-      };
-    }
-    
+    checkSupabase();
     try {
       const { data: { user }, error } = await supabase.auth.getUser();
       if (error) throw error;
@@ -30,58 +24,46 @@ export const authService = {
   },
 
   async login(email, password) {
-    if (this.isDemoMode) {
-      localStorage.setItem('keeleleek_logged_in', 'true');
-      const profile = await storageService.getProfile('demo-user-123');
-      return { user: { id: 'demo-user-123', email }, profile };
-    }
-
-    const { data, error } = await supabase.auth.signInWithPassword({ email, password });
+    checkSupabase();
+    const { data, error } = await supabase.auth.signInWithPassword({
+      email: email.trim(),
+      password,
+    });
     if (error) throw error;
-    
-    const profile = await storageService.getProfile(data.user.id);
+
+    let profile = null;
+    if (data.user?.id) {
+      profile = await storageService.getProfile(data.user.id);
+    }
     return { user: data.user, profile };
   },
 
-  async register(email, password, nombre_usuario) {
-    if (this.isDemoMode) {
-      localStorage.setItem('keeleleek_logged_in', 'true');
-      const profile = {
-        id: 'demo-user-123',
-        email,
-        nombre_usuario,
-        nivel_actual: 'A1',
-        racha_dias: 1,
-        puntos_totales: 0
-      };
-      localStorage.setItem('keeleleek_profile', JSON.stringify(profile));
-      return { user: { id: 'demo-user-123', email }, profile };
-    }
-
+  async register(email, password, nombreUsuario) {
+    checkSupabase();
     const { data, error } = await supabase.auth.signUp({
-      email,
+      email: email.trim(),
       password,
       options: {
         data: {
-          nombre_usuario
-        }
-      }
+          nombre_usuario: nombreUsuario?.trim() || email.split('@')[0],
+        },
+      },
     });
     if (error) throw error;
-    
-    // Auth trigger handle_new_user executes database creation of profile
-    const profile = await storageService.getProfile(data.user.id);
+
+    let profile = null;
+    if (data.user?.id) {
+      profile = await storageService.getProfile(data.user.id);
+    }
     return { user: data.user, profile };
   },
 
   async logout() {
-    localStorage.removeItem('keeleleek_logged_in');
-    localStorage.removeItem('keeleleek_force_demo');
-    if (this.isDemoMode) {
-      return true;
-    }
+    if (!supabase) return true;
     const { error } = await supabase.auth.signOut();
     if (error) throw error;
     return true;
-  }
+  },
 };
+
+export default authService;

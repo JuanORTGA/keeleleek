@@ -1,211 +1,304 @@
 {
   "id_leccion": "L085",
-  "nivel": "C1",
-  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
-  "titulo": "Uso de participios avanzados: -nud, -tud como adjetivos",
+  "nivel": "B1",
+  "modulo": "B1: Rumbo a la Certificación Oficial HARNO",
+  "titulo": "Cofre de Resumen A1: Lo Esencial para No Dudar",
   "objetivos": [
-    "Redactar especificaciones de control de calidad de software basadas en estados e históricos de los componentes."
+    "Consolidar la fonética básica: longitud vocálica (lyhike, pikk, ülipikk), la vocal Õ y el acento en la 1ª sílaba.",
+    "Revisar la conjugación en presente del verbo todoterreno OLEMA (olen, oled, on, oleme, olete, on) y su negación 'ei ole / pole'.",
+    "Dominar el Trío de Oro (Kuldne kolmik): Nominatiiv (kes? mis?), Genitiiv (kelle? mille?) y Osastav (keda? mida?).",
+    "Recordar las terminaciones de presente indicativo (-n, -d, -b, -me, -te, -vad) y la negación invariable con 'ei'.",
+    "Asegurar los saludos y fórmulas de cortesía elementales para la interacción en el examen oficial."
   ],
+  "ingrediente_anterior": {
+    "titulo": "El Salto al Módulo 12: Rumbo a la Certificación Oficial HARNO",
+    "resumen": "En el Módulo 11 conquistamos la derivación (-ja, -us, -lik), las palabras compuestas (liitsõnad), la declinación de números y las expresiones del reloj y las estaciones nórdicas.",
+    "conexion": "¡Bienvenido a la fase de coronación del Nivel B1! Antes de enfrentarte al examen estatal de idiomas (Eesti keele tasemeeksam) gestionado por la agencia gubernamental HARNO, abriremos el cofre de las certezas. En esta lección consolidaremos los pilares inquebrantables del nivel A1: la pronunciación exacta de vocales largas y dobles consonantes, el verbo todoterreno OLEMA, el orden neutro SVO y el Trío de Oro (Nominatiiv, Genitiiv, Osastav)."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEn el idioma estonio, los participios verbales de pasado pueden abandonar su función de verbos auxiliares en los tiempos compuestos (pasado compuesto, pluscuamperfecto) para actuar directamente como **adjetivos calificativos puros** que modifican o describen a un sustantivo.\n\nEn el desarrollo de software, esto equivale a **consultar banderas de estado de sólo lectura en un objeto de datos (Read-only object attributes / State flags)**: el estado interno de la instancia define sus propiedades de funcionamiento actuales (`isTested = true`, `isSaved = true`).\n\nAnalizaremos la declinación de los dos tipos de participios adjetivados:\n\n**1. Participio Activo Pasado como Adjetivo (`-nud`):**\nDescribe un estado que resulta de una acción que el propio sujeto realizó de manera activa en el pasado (ej. *aeguma* -> expirar -> *aegunud* = expirado/obsoleto).\n*¡Atención a la declinación!* Al declinarse en casos oblicuos, la terminación `-nud` cambia a la raíz **`-nu-`**:\n- Nominativo: *aegunud parool* (contraseña expirada).\n- Genitivo: **`aegunud`** *parooli* (de la contraseña expirada).\n- Inesivo: **`aegunud`** *paroolis* (en la contraseña expirada).\n- Comitativo: **`aegunud`** *parooliga* (con la contraseña expirada - *¡Excepción de adjetivo en Genitivo!*).\n- *Nota:* El participio en `-nud` permanece morfológicamente invariable como **`aegunud`** en la gran mayoría de casos ya que coincide con su raíz de adjetivo compuesto.\n\n**2. Participio Pasivo Pasado como Adjetivo (`-tud`):**\nDescribe un estado que resulta de una acción pasiva completada sobre el objeto (ej. *testima* -> probar -> *testitud* = probado). Mantiene su estructura fija al declinarse:\n- Nominativo: *testitud tarkvara* (software probado).\n- Inesivo: **`testitud`** *tarkvaras* (en el software probado).\n- Comitativo: **`testitud`** *tarkvaraga* (con el software probado - *¡Excepción!*).\n\n```\n   Adjetivo Participial Activo:   [ aegunud ] + [ parool ] ──► aegunud parool\n   Adjetivo Participial Pasivo:   [ testitud ] + [ tarkvara ] ──► testitud tarkvara\n```\n\n#### Vocabulario nuevo\n- **kesksõna omadussõnana** (participio como adjetivo): *kesksõna omadussõnana* (pronunciación: [kesk-se-na o-ma-dus-se-na-na])\n- **lahkunud** (retirado / que se ha ido): *lahkunud, lahkunu, lahkunut* (pronunciación: [lah-ku-nud])\n- **aegunud** (expirado / obsoleto / caducado): *aegunud, aegunu, aegunut* (pronunciación: [ɑe-gu-nud])\n- **salvestatud** (guardado): *salvestatud, salvestatud, salvestatut* (pronunciación: [sal-ves-ta-tud])\n- **kontrollitud** (verificado / comprobado): *kontrollitud, kontrollitud, kontrollitut* (pronunciación: [kont-rol-li-tud])\n\n#### Ejemplos\n1. **Me peame kustutama kõik aegunud logifailid serverist.** (Tenemos que borrar todos los archivos de registro expirados del servidor. *aegunud* = Adjetivo).\n2. **Kas sa töötad praegu lahkunud kolleegi koodiga?** (¿Trabajas actualmente con el código del colega retirado? *lahkunud* = Genitivo invariable).\n3. **Kontrollitud andmed on meie süsteemis täiesti turvalised.** (Los datos verificados son completamente seguros en nuestro sistema. *kontrollitud* = Adjetivo).\n4. **Me salvestame tulemused uude kontrollitud andmebaasi.** (Guardamos los resultados en la nueva base de datos verificada. *kontrollitud* = Ilativo concordado).\n5. **Aegunud parooliga ei ole võimalik süsteemi sisse logida.** (Con una contraseña expirada no es posible iniciar sesión en el sistema. *aegunud* = Comitativo).\n6. **Nad eelistavad kasutada ainult testitud ja kontrollitud tarkvara.** (Ellos prefieren utilizar únicamente software probado y verificado. *testitud* = Partitivo).\n\n#### Diálogo contextualizado\n* **Martin:** Mida me teeme nende aegunud (expirados) andmetega (con los datos)? (What do we do with this expired data?)\n* **Laura:** Me peame kõik aegunud (expirados) failid pilvest kiiresti kustutama. (We must delete all expired files from the cloud quickly.)\n* **Martin:** Kas kontrollitud (verificadas) andmebaasid on juba töös? (Are the verified databases already in operation?)\n* **Laura:** Jah, kõik andmed on salvestatud kontrollitud (verificadas) andmebaasidesse. (Yes, all data is saved in verified databases.)\n\n---",
+    "texto": "### Cofre de Certezas A1: Cero Dudas en los Fundamentos\n\nEn los exámenes oficiales de idiomas de HARNO, los examinadores detectan la solidez de un candidato en los primeros dos minutos de conversación. Un candidato de B1 no puede titubear en los cimientos de A1:\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     LOS PILARES SAGRADOS DE NIVEL A1                     │\n├─────────────────┬────────────────────────────────┬───────────────────────┤\n│  Fundamento     │  Regla de Oro                  │  Ejemplo Clave        │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  Acento         │  Siempre en la 1.ª sílaba      │  TAl-linn, TE-re      │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  Vocal Õ        │  Entre 'o' y 'e' con lengua    │  õun (manzana),       │\n│                 │  retrasada y labios planos     │  õpilane (alumno)     │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  Verbo OLEMA    │  olen, oled, on,               │  Ma olen valmis.      │\n│                 │  oleme, olete, on              │  Mul on küsimus.      │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  El Trío de Oro │  1. Nominativo (sujeto)        │  raamat               │\n│                 │  2. Genitivo (posesión/raíz)   │  raamatu              │\n│                 │  3. Partitivo (objeto/número)  │  raamatut             │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  Presente       │  -n, -d, -b, -me, -te, -vad    │  ma elan, nad elavad  │\n│  Negación       │  EI + raíz pura sin desinencia │  ma ei ela, nad ei ela│\n└─────────────────┴────────────────────────────────┴───────────────────────┘\n```\n\n### 1. El Trío de Oro (Kuldne Kolmik)\nRecuerda que cada sustantivo estonio en el diccionario se aprende con tres formas indispensables:\n- **1. Nominatiiv (¿Quién? ¿Qué?):** *laud* (mesa), *maja* (casa), *kass* (gato).\n- **2. Genitiiv (¿De quién? ¿De qué?):** *laua*, *maja*, *kassi*. ¡Es la raíz para formar casi todos los demás casos!\n- **3. Osastav (¿A quién? ¿Qué? / con números):** *lauda*, *maja*, *kassi*. Se usa tras números mayores a uno (*kaks kassi*, *kolm raamatut*) y en negaciones (*mul pole aega*).\n\n### 2. Posesión en Estonio (Mul on...)\nEn estonio no existe el verbo 'tener'. La posesión se expresa con la fórmula:\n- **[Poseedor en caso Adesivo -l] + on + [Objeto en Nominativo]**:\n  - *Mul on auto.* (Tengo un coche).\n  - *Sul on ilus kodu.* (Tienes un hogar bonito).\n  - **Negativo:** *Mul ei ole / pole autot.* (¡El objeto pasa a caso Partitivo!).",
     "ejemplos": [
       {
-        "estonio": "kesksõna omadussõnana",
-        "traduccion": "participio como adjetivo",
-        "nota_fonetica": "[kesksõna omadussõnana]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tere hommikust! Minu nimi on Carlos ja ma elan Tallinnas.",
+        "traduccion": "¡Buenos días! Mi nombre es Carlos y vivo en Tallinn.",
+        "nota_fonetica": "[te-re hom-mi-kust mi-nu ni-mi on car-los ya ma e-lan tal-lin-nas]",
+        "contexto": "Presentación personal protocolaria ante el tribunal examinador",
+        "porque_cambia": "Estructuras base de A1: saludo, verbo olema y presente indicativo en Inesivo."
       },
       {
-        "estonio": "lahkunud",
-        "traduccion": "retirado / que se ha ido",
-        "nota_fonetica": "[lahkunud]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Mul on kaks last ja meil on kodus armas koer.",
+        "traduccion": "Tengo dos hijos y tenemos en casa un perro cariñoso.",
+        "nota_fonetica": "[mul on kaks last ya meil on ko-dus ar-mas koer]",
+        "contexto": "Describiendo la familia y entorno hogareño",
+        "porque_cambia": "Construcción de posesión 'Mul on' + partitivo tras número 'kaks last'."
       },
       {
-        "estonio": "aegunud",
-        "traduccion": "expirado / obsoleto / caducado",
-        "nota_fonetica": "[aegunud]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ma ei räägi veel vabalt eesti keelt, aga ma harjutan iga päev.",
+        "traduccion": "No hablo todavía con soltura estonio, pero practico todos los días.",
+        "nota_fonetica": "[ma ey raea-gi veel va-balt ees-ti keelt a-ga ma har-yu-tan i-ga paev]",
+        "contexto": "Declaración sincera y proactiva de nivel de lengua",
+        "porque_cambia": "Negación de presente 'ma ei räägi' + objeto en Partitivo 'keelt'."
       },
       {
-        "estonio": "salvestatud",
-        "traduccion": "guardado",
-        "nota_fonetica": "[salvestatud]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Palun võtke istet ja öelge oma isikukood!",
+        "traduccion": "¡Por favor tomen asiento y digan su código personal de identidad!",
+        "nota_fonetica": "[pa-lun veot-ke is-tet ya eoeel-ge o-ma i-si-ku-kood]",
+        "contexto": "Instrucción del funcionario al comenzar una prueba oficial",
+        "porque_cambia": "Imperativo formal con -ke ('võtke', 'öelge')."
       },
       {
-        "estonio": "kontrollitud",
-        "traduccion": "verificado / comprobado",
-        "nota_fonetica": "[kontrollitud]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Mul pole praegu aega kohvikusse minna, sest mul on palju tööd.",
+        "traduccion": "No tengo tiempo ahora de ir a la cafetería porque tengo mucho trabajo.",
+        "nota_fonetica": "[mul po-le prae-gu ae-ga koh-vi-kus-se min-na sest mul on pal-yu teoeoed]",
+        "contexto": "Respuesta cotidiana ante una propuesta de descanso",
+        "porque_cambia": "Posesión negativa con partitivo 'mul pole aega' + Ilativo 'kohvikusse'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Uso de participios avanzados: -nud, -tud como adjetivos",
+        "titulo": "Resumen Integral de Pronombres Personales y Verbo OLEMA",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Pronombre",
+          "Forma Corta",
+          "Presente Afirmativo",
+          "Presente Negativo",
+          "Posesión (Tener)"
         ],
         "filas": [
           [
-            "kesksõna omadussõnana",
-            "kesksõna omadussõnana",
-            "participio como adjetivo"
+            "mina (yo)",
+            "ma",
+            "olen",
+            "ei ole / pole",
+            "mul on..."
           ],
           [
-            "lahkunud",
-            "lahkunud",
-            "retirado / que se ha ido"
+            "sina (tú)",
+            "sa",
+            "oled",
+            "ei ole / pole",
+            "sul on..."
           ],
           [
-            "aegunud",
-            "aegunud",
-            "expirado / obsoleto / caducado"
+            "tema (él/ella)",
+            "ta",
+            "on",
+            "ei ole / pole",
+            "tal on..."
           ],
           [
-            "salvestatud",
-            "salvestatud",
-            "guardado"
+            "meie (nosotros)",
+            "me",
+            "oleme",
+            "ei ole / pole",
+            "meil on..."
           ],
           [
-            "kontrollitud",
-            "kontrollitud",
-            "verificado / comprobado"
+            "teie (vosotros/Ud)",
+            "te",
+            "olete",
+            "ei ole / pole",
+            "teil on..."
+          ],
+          [
+            "nemad (ellos)",
+            "nad",
+            "on",
+            "ei ole / pole",
+            "neil on..."
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "kesksõna omadussõnana",
-      "traduccion": "participio como adjetivo",
-      "pronunciacion_ipa": "[kesksõna omadussõnana]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kesksõna omadussõnana",
-        "genitivo": "kesksõna omadussõnana",
-        "partitivo": "kesksõna omadussõnana"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "tasemeeksam",
+      "traduccion": "examen oficial de nivel (HARNO)",
+      "ejemplo": "Sooritan B1-taseme eksami.",
+      "audio": "tasemeeksam"
     },
     {
-      "palabra": "lahkunud",
-      "traduccion": "retirado / que se ha ido",
-      "pronunciacion_ipa": "[lahkunud]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "lahkunud",
-        "genitivo": "lahkunu",
-        "partitivo": "lahkunut"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "tere",
+      "traduccion": "hola / buenos días",
+      "ejemplo": "Tere tulemast Eestisse!",
+      "audio": "tere"
     },
     {
-      "palabra": "aegunud",
-      "traduccion": "expirado / obsoleto / caducado",
-      "pronunciacion_ipa": "[aegunud]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "aegunud",
-        "genitivo": "aegunu",
-        "partitivo": "aegunut"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "palun",
+      "traduccion": "por favor / de nada",
+      "ejemplo": "Palun korrake veel kord.",
+      "audio": "palun"
     },
     {
-      "palabra": "salvestatud",
-      "traduccion": "guardado",
-      "pronunciacion_ipa": "[salvestatud]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "salvestatud",
-        "genitivo": "salvestatud",
-        "partitivo": "salvestatut"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "aitäh",
+      "traduccion": "gracias",
+      "ejemplo": "Suur aitäh abi eest!",
+      "audio": "aitah"
     },
     {
-      "palabra": "kontrollitud",
-      "traduccion": "verificado / comprobado",
-      "pronunciacion_ipa": "[kontrollitud]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kontrollitud",
-        "genitivo": "kontrollitud",
-        "partitivo": "kontrollitut"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "vabandust",
+      "traduccion": "disculpe / perdón",
+      "ejemplo": "Vabandust, kus asub jaam?",
+      "audio": "vabandust"
+    },
+    {
+      "palabra": "õun",
+      "traduccion": "manzana (ejemplo de Õ)",
+      "ejemplo": "Söön magusat õuna.",
+      "audio": "oun"
+    },
+    {
+      "palabra": "isikukood",
+      "traduccion": "código personal de identidad",
+      "ejemplo": "Minu isikukood on kaardil.",
+      "audio": "isikukood"
+    },
+    {
+      "palabra": "kodu",
+      "traduccion": "hogar / casa",
+      "ejemplo": "Minu kodu on soe ja hubane.",
+      "audio": "kodu"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "La Presentación Inicial ante el Examinador de HARNO",
+      "contexto": "El candidato entra a la sala de examen oral y saluda cordialmente al tribunal.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Eksamineerija",
+          "texto": "Tere päevast! Palun astuge sisse ja võtke istet. Kuidas teie nimi on?",
+          "traduccion": "¡Buenas tardes! Por favor pase adentro y tome asiento. ¿Cómo se llama usted?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Kandidaat",
+          "texto": "Tere päevast! Minu nimi on Carlos Blanco. Tulin B1-taseme eksamile.",
+          "traduccion": "¡Buenas tardes! Mi nombre es Carlos Blanco. Vine al examen de nivel B1."
+        },
+        {
+          "personaje": "Eksamineerija",
+          "texto": "Väga meeldiv! Palun näidake oma isikut tõendavat dokumenti.",
+          "traduccion": "¡Mucho gusto! Por favor muestre su documento de identidad."
+        },
+        {
+          "personaje": "Kandidaat",
+          "texto": "Palun, siin on minu pass. Olen valmis alustama.",
+          "traduccion": "Aquí tiene, este es mi pasaporte. Estoy listo para comenzar."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Cofre Inviolable de Certezas A1",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios para garantizar que tus bases de pronunciación, presentes y Trío de Oro sean 100% infalibles.",
+    "secciones": [
+      {
+        "seccion": "1. El Trío de Oro de Vocabulario Fundamental",
+        "tipo": "analisis",
+        "instruccion": "Escribe las 3 formas canónicas (Nominatiiv, Genitiiv y Osastav) de cada una de las siguientes palabras clave de nivel A1.",
+        "items": [
+          "1. 'auto' -> Genitivo: _______________ / Partitivo: _______________",
+          "2. 'raamat' -> Genitivo: _______________ / Partitivo: _______________",
+          "3. 'tuba' -> Genitivo: _______________ / Partitivo: _______________",
+          "4. 'kass' -> Genitivo: _______________ / Partitivo: _______________"
+        ]
+      },
+      {
+        "seccion": "2. Afirmación vs. Negación en Presente y Posesión",
+        "tipo": "transformacion",
+        "instruccion": "Transforma cada oración afirmativa en negativa, recordando la regla del Partitivo en la posesión negativa.",
+        "items": [
+          "1. 'Ma elan Tartus.' -> Negativo: Ma __________________________________________.",
+          "2. 'Mul on auto.' -> Negativo: Mul ___________________________________________.",
+          "3. 'Nemad teavad vastust.' -> Negativo: Nemad ________________________________.",
+          "4. 'Meil on täna aega.' -> Negativo: Meil ____________________________________."
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Fórmulas de Cortesía y Presentación",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio usando fórmulas fluidas y precisas de nivel A1.",
+        "items": [
+          "1. ¡Buenos días! Mi nombre es David y vivo en Tallinn desde hace dos años.",
+          "2. Disculpe, ¿dónde está la estación de trenes más cercana?",
+          "3. Muchísimas gracias por su amable ayuda y que tenga un buen día.",
+          "4. Por favor, hable un poco más despacio para que pueda entender."
+        ]
+      },
+      {
+        "seccion": "4. Mi Ficha de Presentación Oficial para HARNO",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno tu presentación personal en 4 oraciones exactas para abrir la prueba oral de certificación.",
+        "items": [
+          "Línea 1 (saludo y nombre): Tere! Minu nimi on ... ja ma olen pärit ...",
+          "Línea 2 (residencia y familia): Praegu elan ma ... ja minu peres on ...",
+          "Línea 3 (profesión/ocupación): Minu amet on ... ja ma töötan ...",
+          "Línea 4 (motivo de aprender estonio): Ma õpin eesti keelt, sest ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Acento siempre en la 1.ª sílaba. Trío de Oro: Nominatiiv (sujeto), Genitiiv (raíz y posesión), Osastav (objeto y tras números). Posesión: Mul on... / Mul pole [partitivo]. Negación: ei + raíz pura sin terminación.",
+      "errores_comunes": "Olvidar cambiar a partitivo el objeto en la posesión negativa: no digas *'Mul pole aeg'*, sino 'Mul pole aega'.",
+      "consejo_estudio": "Practica tu presentación personal frente al espejo cronometrando 45 segundos: clara, pausada y con excelente pronunciación en la primera sílaba."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Cofre de Resumen A2: Los 14 Casos y el Pasado (L086)",
+    "descripcion": "Tienes blindados los cimientos de A1: fonética, presentes y los 3 casos base.",
+    "puente": "En L086 consolidaremos la gran bóveda del nivel A2: la tabla maestra de los 14 casos gramaticales (interiores, exteriores y abstractos) y el dominio del pretérito simple (-sin, -sid, -s) y perfecto (-nud)."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el adjetivo participial correcto para expresar: \"La contraseña expirada\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿En qué sílaba recae siempre el acento prosódico natural de las palabras estonias?",
       "opciones": [
-        "- a) *aegunud parool* (participio activo pasado)"
+        "Siempre en la primera sílaba",
+        "En la última sílaba",
+        "En la penúltima sílaba",
+        "Depende de las vocales"
       ],
-      "respuesta_correcta": "a",
-      "feedback": "Opción a es correcta. Feedback: *\"¡Excelente! 'aegunud' (expirado/obsoleto) describe de forma exacta el estado resultante de caducidad\"*.-"
+      "respuesta_correcta": 0,
+      "explicacion": "La regla cardinal de la fonética estonia es que el acento tónico principal cae invariablemente en la primera sílaba de la palabra."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el participio pasivo \"verificado\" (*kontrollitud*) para completar: \"Los datos verificados están seguros\".",
-      "pregunta": "Frase: `____________ (kontrollima) andmed on kaitstud.`",
-      "respuesta_correcta": "kontrollitud",
-      "feedback": "Entrada esperada: `kontrollitud`. Feedback: *\"¡Correcto! 'kontrollitud' es el participio pasivo pasado que actúa como adjetivo de estado\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la forma correcta en caso Partitivo para la posesión negativa: 'Mul ei ole praegu _____ (tiempo)'.",
+      "opciones": [
+        "aega",
+        "aeg",
+        "aja",
+        "ajas"
+      ],
+      "respuesta_correcta": "aega",
+      "explicacion": "En las oraciones de posesión negativa con 'ei ole / pole', el objeto no poseído debe ir obligatoriamente en caso Partitivo: 'aega'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué caso del sustantivo se utiliza obligatoriamente después de cualquier número cardinal mayor a uno (ej. 'kaks raamatut')?",
+      "opciones": [
+        "Caso Partitivo singular",
+        "Caso Nominativo plural",
+        "Caso Genitivo singular",
+        "Caso Inesivo plural"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Tras cifras cardinales mayores a uno (kaks, kolm, neli...), el sustantivo va siempre en caso Partitivo singular: kaks raamatut."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une la bandera de estado del componente en estonio con el estado lógico de ejecución que representa.",
-      "pregunta": "- `testitud kood` -> `Estado verificado pasivo (Test coverage: 100%)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el control de estados de solo lectura de los componentes en C1\"*.-"
+      "pregunta": "¿En estonio existe un verbo idéntico a 'tener' que se conjuga con pronombres personales como 'yo tengo'?",
+      "opciones": [
+        "Falso",
+        "Verdadero"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Falso. El estonio no tiene el verbo 'tener'; utiliza la construcción con caso Adesivo: 'Mul on...' (Sobre mí está...)."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "kesksõna omadussõnana [[kesksõna omadussõnana]]",
-      "lahkunud [[lahkunud]]",
-      "aegunud [[aegunud]]",
-      "salvestatud [[salvestatud]]",
-      "kontrollitud [[kontrollitud]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

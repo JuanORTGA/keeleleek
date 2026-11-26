@@ -1,174 +1,279 @@
 {
   "id_leccion": "PROG_08",
-  "nivel": "B2-C1 (IT)",
-  "modulo": "Especialidad: IT & Software (I)",
-  "titulo": "Programación orientada a objetos",
+  "nivel": "PROG (IT & Startups)",
+  "modulo": "Módulo 13: IT Tech: Estonio para Startups",
+  "titulo": "Gestión de Incidentes Críticos y Post-Mortem sin Culpa",
   "objetivos": [
-    "Comprender los fundamentos de Programación orientada a objetos.",
-    "Aprender el vocabulario representativo relacionado con el tema.",
-    "Practicar las declinaciones gramaticales asociadas."
+    "Aprender a comunicarse con calma, precisión y autoridad durante emergencias técnicas e incidentes de producción (toodanguintsidendid).",
+    "Dominar el vocabulario del servicio de guardia (valvekord / on-call), niveles de severidad (P1/P2) y salas de crisis (kriisikoosolekud).",
+    "Redactar informes de estado en tiempo real (olekuteated) para stakeholders, dirección y clientes afectados.",
+    "Comprender y aplicar la metodología de análisis post-mortem sin culpa (vigadest õppimise analüüs ilma süüdistamiseta / blameless post-mortem).",
+    "Identificar causas raíz (juurpõhjused), medidas paliativas inmediatas y tareas preventivas a largo plazo (ennetavad tegevused)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "IT_07: Entrevistas Técnicas y Negociación de Salario en IT",
+    "resumen": "Aprendiste a preparar tu elevator pitch técnico, explicar tu experiencia previa, entender la fiscalidad estonia (bruto vs neto) y negociar beneficios.",
+    "conexion": "Como ingeniero activo y valorado en tu empresa tecnológica, el culmen de tu liderazgo profesional es saber actuar con madurez y comunicación impecable cuando ocurre lo inevitable: una caída crítica de sistemas en producción."
+  },
   "explicacion": {
-    "texto": "\n# Lección PROG_08: Programación orientada a objetos (B2-C1 (IT))\n\nBienvenido a la lección de **Programación orientada a objetos**. En esta unidad abordamos conceptos lingüísticos esenciales del estonio, estructurados para lograr un progreso óptimo y una comprensión lógica, muy similar a la estructura de un algoritmo de programación.\n\n## 1. Fundamento Teórico y Gramatical\n\nEl estonio posee un sistema de 14 casos que determinan la función del sustantivo en la oración. A diferencia del español o del inglés, las preposiciones son poco comunes; en su lugar, se utilizan declinaciones al final de la palabra.\n\nPor ejemplo, la palabra **klass** (clase) se declina de distintas formas según su caso:\n* **Nominativo (Nimetav):** Sin sufijos, representa el sujeto. Ej. *Tere!*\n* **Genitivo (Omastav):** Indica posesión. Generalmente añade una vocal al final de la raíz.\n* **Partitivo (Osastav):** Indica objetos parciales, cantidades o negaciones.\n\n## 2. Aplicación Práctica del Caso Gramatical\n\nAl interactuar con el entorno informático, usaremos expresiones como:\n* *Ma kasutan protsessorit* (Uso el procesador - Caso partitivo).\n* *Andmed on andmebaasis* (Los datos están en la base de datos - Caso inesivo).\n\nLa gradación consonántica (tugev/nõrk aste) altera las consonantes dobles o fuertes (como k, p, t) al pasar del nominativo al genitivo. Es un proceso sistemático que analizaremos detenidamente.\n\n### Resumen de Reglas Clave:\n1. **Regla de Cantidad:** La duración de vocales y consonantes se divide en tres niveles de cantidad (largo, muy largo, corto).\n2. **Gradación Consonántica:** El cambio de grado consonántico ocurre en consonantes oclusivas cuando se cierra la sílaba en el genitivo.\n3. **Casos Locativos:** Los sufijos *-s, -st, -sse* indican dentro/fuera/hacia el interior, mientras que *-l, -lt, -le* indican encima/desde la superficie/hacia la superficie.\n",
+    "texto": "En las empresas de tecnología de élite de Estonia (como Wise, que mueve miles de millones de euros diarios, o Bolt, con millones de viajes activos), los fallos ocurren. La cultura de ingeniería estonia se fundamenta en un principio inquebrantable: **süüdistusteta kultuur** (*blameless culture*). Los errores no se castigan individualmente; los sistemas se diseñan para aprender de las fallas y fortalecerse continuamente.\n\n### 1. Dinámica de un Incidente Crítico (*Toodanguintsident*)\n\n* **Valvekord (On-call):** El ingeniero de guardia recibe una alerta automática en PagerDuty cuando un indicador de servicio (SLO) se degrada.\n* **Kriisituba / Kriisikoosolek (War room):** Canal de audio o Slack exclusivo donde el coordinador del incidente (*intsidendi juht*) centraliza la toma de decisiones.\n* **Prioriteedid (P1 - Kriitiline, P2 - Kõrge):** P1 significa caída total del servicio principal; todo el equipo disponible se concentra en la mitigación.\n\n### 2. Comunicación Durante el Incidente (*Olekuteated*)\n\nDurante una emergencia no se elucubra ni se asignan culpas. Se comunican hechos observables:\n1. **Tuvastamine (Detección):** *Kell 14:15 tuvastasime maksete ebaõnnestumiste järsu tõusu* (A las 14:15 detectamos un aumento brusco en fallos de pago).\n2. **Uurimine (Investigación):** *Uurime praegu hiljutise juurutuse logisid ja andmebaasi ühendusi* (Estamos investigando los registros del despliegue reciente y las conexiones de base de datos).\n3. **Leevendamine (Mitigación / Rollback):** *Otsustasime viimase versiooni tagasi pöörata (rollback)* (Decidimos revertir a la versión anterior).\n4. **Lahendamine (Resolución):** *Teenus on taastatud ja töötab normaalselt* (El servicio se ha restablecido y funciona con normalidad).\n\n### 3. La Anatomía del Post-Mortem sin Culpa (*Süüdistusteta analüüs*)\n\nUna vez estabilizado el sistema, se elabora un documento formal con 4 partes:\n* **Ajajoon (Timeline):** Cronología minuto a minuto de qué ocurrió y qué alarmas sonaron.\n* **Juurpõhjus (Root cause):** Por qué ocurrió el fallo en la infraestructura o el software (aplicando los *5 miks?* / 5 porqués).\n* **Mõju (Impact):** Cuántos usuarios o transacciones se vieron afectados.\n* **Ennetavad tegevused (Action items):** Tareas concretas con responsables y plazos para garantizar que esta clase exacta de error no vuelva a repetirse jamás.",
     "ejemplos": [
       {
-        "estonio": "klass on siin.",
-        "traduccion": "clase está aquí.",
-        "nota_fonetica": "[ˈklɑsː]",
-        "contexto": "Uso cotidiano y conversación práctica",
-        "porque_cambia": "Declinación estándar del término 'klass'"
+        "estonio": "Kriitilise intsidendi tõttu pöörasime viimase koodiversiooni kohe tagasi eelmisele stabiilsele versioonile.",
+        "traduccion": "Debido a un incidente crítico, revertimos de inmediato la última versión de código a la versión estable anterior.",
+        "nota_fonetica": "[ˈkriː.ti.li.se int.siˈden.di ˈtɤt.tu ˈpøː.rɑ.si.me ˈviː.mɑ.se ˈkoː.diˌver.si.oː.ni ˈko.he ˈtɑ.gɑ.si ˈeːl.mi.se.le stɑˈbiːl.se.le ˈver.si.oː.ni.le]",
+        "contexto": "Decisión del Tech Lead comunicada al canal de crisis del incidente.",
+        "porque_cambia": "'Tõttu' rige genitivo ('kriitilise intsidendi tõttu'); 'pöörama tagasi' rige alativo de destino ('versioonile')."
       },
       {
-        "estonio": "objekt on siin.",
-        "traduccion": "objeto está aquí.",
-        "nota_fonetica": "[obˈjekt]",
-        "contexto": "Uso cotidiano y conversación práctica",
-        "porque_cambia": "Declinación estándar del término 'objekt'"
+        "estonio": "Meie eesmärk post-mortem analüüsis ei ole süüdlase otsimine, vaid süsteemi töökindluse parandamine.",
+        "traduccion": "Nuestro objetivo en el análisis post-mortem no es buscar un culpable, sino mejorar la fiabilidad del sistema.",
+        "nota_fonetica": "[ˈmei.e ˈeːs.mærk post-mortem ˌɑ.nɑˈlyː.sis ei ˈo.le ˈsyːd.lɑ.se ˈot.si.mi.ne vɑid ˈsys.teː.mi ˈtøːˌkind.lu.se ˈpɑ.rɑn.dɑ.mi.ne]",
+        "contexto": "Apertura de la reunión de aprendizaje post-incidente por el Engineering Manager.",
+        "porque_cambia": "Uso del inesivo en 'analüüsis' y genitivo para los complementos de 'otsimine' y 'parandamine'."
       },
       {
-        "estonio": "pärandumine on siin.",
-        "traduccion": "herencia está aquí.",
-        "nota_fonetica": "[ˈpærɑndumine]",
-        "contexto": "Uso cotidiano y conversación práctica",
-        "porque_cambia": "Declinación estándar del término 'pärandumine'"
+        "estonio": "Lisame automaatsed hoiatused, et avastada mälulekked enne, kui need toodangut mõjutavad.",
+        "traduccion": "Añadiremos alertas automáticas para detectar fugas de memoria antes de que afecten a producción.",
+        "nota_fonetica": "[ˈli.sɑ.me ˌɑu.toˈmɑːt.sed ˈhoi.ɑ.tu.sed et ˈɑ.vɑs.tɑ.dɑ ˈmæː.luˌlek.ked ˈen.ne kui neːd ˈtoː.dɑŋ.gut ˈmɤ.ju.tɑ.vɑd]",
+        "contexto": "Acción preventiva (action item) acordada en el post-mortem.",
+        "porque_cambia": "'Enne kui' introduce una cláusula temporal; 'toodangut' es el objeto directo en caso partitivo."
       }
     ],
     "tablas": [
       {
-        "titulo": "Casos básicos de la palabra 'klass'",
+        "titulo": "Fases y Protocolos de Manejo de Incidentes en Startups Estonias",
         "encabezados": [
-          "Caso",
-          "Singular",
-          "Función"
+          "Fase del Incidente",
+          "Término en Estonio",
+          "Acción Inmediata",
+          "Frase de Comunicación"
         ],
         "filas": [
           [
-            "Nominativo",
-            "klass",
-            "Sujeto / Quién"
+            "Detección / Alerta",
+            "Tuvastamine / Häire",
+            "Ingeniero de guardia reconoce alerta",
+            "Tuvastasime intsidendi #102"
           ],
           [
-            "Genitivo",
-            "klassi",
-            "Posesión / De quién"
+            "Diagnóstico / War Room",
+            "Uurimine / Kriisituba",
+            "Identificar componente degradado",
+            "Uurime serveri logisid ja võrku"
           ],
           [
-            "Partitivo",
-            "klassi",
-            "Objeto parcial / Cantidad"
+            "Mitigación / Rollback",
+            "Leevendamine / Tagasipööramine",
+            "Restablecer servicio a usuarios",
+            "Teeme kohese tagasipööramise"
+          ],
+          [
+            "Resolución",
+            "Lahendamine / Taastamine",
+            "Confirmar métricas normales",
+            "Kõik süsteemid töötavad normaalselt"
+          ],
+          [
+            "Post-Mortem sin culpa",
+            "Süüdistusteta analüüs",
+            "Identificar causa raíz y lecciones",
+            "Õpime vigadest ja täiendame teste"
+          ],
+          [
+            "Prevención futura",
+            "Ennetavad tegevused",
+            "Crear tickets prioritarios de mejora",
+            "Loome ennetavad ülesanded Jira-s"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el lenguaje formal e informal difieren sutilmente. El uso del pronombre 'Teie' es común con personas de respeto o desconocidos, mientras que 'Sina' se reserva para amigos, familiares y la vibrante comunidad tecnológica."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "klass",
-      "traduccion": "clase",
-      "pronunciacion_ipa": "[ˈklɑsː]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "klass",
-        "genitivo": "klassi",
-        "partitivo": "klassi"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "toodanguintsident",
+      "traduccion": "incidente en producción (production incident)",
+      "ejemplo": "P1-taseme toodanguintsident nõuab kohest reageerimist.",
+      "audio": "toodanguintsident.mp3"
     },
     {
-      "palabra": "objekt",
-      "traduccion": "objeto",
-      "pronunciacion_ipa": "[obˈjekt]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "objekt",
-        "genitivo": "objekti",
-        "partitivo": "objekti"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "valvekord",
+      "traduccion": "servicio de guardia / on-call",
+      "ejemplo": "Sel nädalavahetusel on Kasparil valvekord.",
+      "audio": "valvekord.mp3"
     },
     {
-      "palabra": "pärandumine",
-      "traduccion": "herencia",
-      "pronunciacion_ipa": "[ˈpærɑndumine]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "pärandumine",
-        "genitivo": "pärandumise",
-        "partitivo": "pärandumist"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "tagasipööramine",
+      "traduccion": "reversión / rollback",
+      "ejemplo": "Kiire tagasipööramine päästis ettevõtte suurest rahalisest kahjust.",
+      "audio": "tagasipooramine.mp3"
+    },
+    {
+      "palabra": "juurpõhjus",
+      "traduccion": "causa raíz (root cause)",
+      "ejemplo": "Tõrke juurpõhjuseks oli andmebaasi ühenduste ammendumine.",
+      "audio": "juurpohjus.mp3"
+    },
+    {
+      "palabra": "töökindlus",
+      "traduccion": "fiabilidad / confiabilidad de servicio",
+      "ejemplo": "Meie eesmärk on saavutada 99.99% süsteemi töökindlus.",
+      "audio": "tookindlus.mp3"
+    },
+    {
+      "palabra": "ennetav tegevus",
+      "traduccion": "acción preventiva",
+      "ejemplo": "Iga post-mortem raport peab sisaldama selgeid ennetavaid tegevusi.",
+      "audio": "ennetav_tegevus.mp3"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Discusión en el entorno de desarrollo",
-      "contexto": "Intercambio de opiniones sobre la arquitectura",
+      "titulo": "Gestión de una Emergencia en la Sala de Crisis (War Room)",
+      "contexto": "Elena (Incident Commander) y Kaspar (On-call Engineer) gestionan una caída del servicio de pagos.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kas see protsessor on uus?",
-          "traduccion": "¡Hola! ¿Este procesador es nuevo?",
-          "tiempo": "presente"
+          "hablante": "Elena (Incident Commander)",
+          "texto": "Tähelepanu kõigile kriisitoas! Meil on P1 intsident: mobiilirakenduse kasutajad ei saa makseid kinnitada. Kaspar, mis on praegune seis?",
+          "traduccion": "¡Atención a todos en la sala de crisis! Tenemos un incidente P1: los usuarios de la app móvil no pueden confirmar pagos. Kaspar, ¿cuál es el estado actual?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Jah, see töötab väga hästi.",
-          "traduccion": "Sí, funciona muy bien.",
-          "tiempo": "presente"
+          "hablante": "Kaspar (On-call Engineer)",
+          "texto": "Uurisin logisid. Pärast viimast juurutust kell 14:00 tõusis 500-vigade määr 35 protsendini. API lüüs ei saa ühendust autentimisteenusega.",
+          "traduccion": "Investigué los registros. Tras el último despliegue a las 14:00 la tasa de errores 500 subió al 35%. La pasarela de API no puede conectar con el servicio de autenticación."
         },
         {
-          "personaje": "Martin",
-          "estonio": "Suurepärane! Ma teen päringu andmebaasi.",
-          "traduccion": "¡Excelente! Haré una consulta a la base de datos.",
-          "tiempo": "futuro"
+          "hablante": "Elena (Incident Commander)",
+          "texto": "Selge. Kas meil on võimalik kohe teha tagasipööramine (rollback) eelmisele stabiilsele versioonile?",
+          "traduccion": "Entendido. ¿Es posible hacer inmediatamente una reversión (rollback) a la versión estable anterior?"
+        },
+        {
+          "hablante": "Kaspar (On-call Engineer)",
+          "texto": "Jah, torujuhe on valmis. Käivitan tagasipööramise nüüd kohe. See võtab aega umbes kaks minutit.",
+          "traduccion": "Sí, el pipeline está listo. Ejecuto la reversión ahora mismo. Tomará unos dos minutos."
+        },
+        {
+          "hablante": "Elena (Incident Commander)",
+          "texto": "Väga hea. Kirjutan avaliku olekuteate (status page update). Pärast süsteemi taastumist koguneme kell 16:00 süüdistusteta analüüsiks.",
+          "traduccion": "Muy bien. Escribiré la actualización pública de estado. Tras restablecerse el sistema nos reuniremos a las 16:00 para el análisis sin culpa."
         }
-      ],
-      "notas_gramaticales": "Obsérvese la conjugación de 'töötab' (de töötama) en tercera persona y 'andmebaasi' en caso ilativo directo."
+      ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Gestión de Crisis y Redacción de Post-Mortem",
+    "instrucciones": "Completa a mano en tu libreta técnica los ejercicios de redacción de comunicados de crisis y estructura de post-mortem.",
+    "secciones": [
+      {
+        "seccion": "Sección 1: Las Cuatro Fases de un Comunicado de Incidente (Status Page)",
+        "tipo": "analisis",
+        "instruccion": "Escribe en tu cuaderno las cuatro frases estándar en estonio que se publican en la página de estado (Status Page) durante una incidencia en vivo.",
+        "items": [
+          "1. 'Tuvastatud (Investigating):' 'Uurime probleemi maksete töötlemisel ja anname peagi uut infot.'",
+          "2. 'Identifitseeritud (Identified):' 'Tuvastasime tõrke põhjuse ja töötame paranduse kallal.'",
+          "3. 'Monitoorimisel (Monitoring):' 'Parandus on paigaldatud ja jälgime süsteemi taastumist.'",
+          "4. 'Lahendatud (Resolved):' 'Kõik teenused töötavad normaalselt ja intsident on edukalt lahendatud.'"
+        ]
+      },
+      {
+        "seccion": "Sección 2: La Técnica de los '5 Miks?' para Identificar la Causa Raíz",
+        "tipo": "transformacion",
+        "instruccion": "Aplica la cadena de razonamiento causal en estonio para un incidente de base de datos encadenando preguntas y respuestas con 'Miks?' y 'Sest...'.",
+        "items": [
+          "1. Miks rakendus ei vastanud? → Sest andmebaasi protsessor oli 100% koormatud.",
+          "2. Miks protsessor oli ülekoormatud? → Sest üks päring tegi tabeli täisskaneerimise.",
+          "3. Miks päring tegi täisskaneerimise? → Sest puudus vajalik liitindeks.",
+          "4. Miks indeks puudus? → Sest koodiülevaatuses ei kontrollitud päringuplaani enne toodangusse viimist."
+        ]
+      },
+      {
+        "seccion": "Sección 3: Traducción Activa de Principios de Cultura sin Culpa",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio las siguientes máximas de ingeniería y resiliencia organizacional.",
+        "items": [
+          "1. 'Los fallos técnicos son oportunidades de aprendizaje para hacer nuestros sistemas más robustos.'",
+          "2. 'Nunca culpamos a un individuo; rediseñamos los procesos para que el error humano no pueda derribar la producción.'",
+          "3. 'Cada post-mortem debe completarse con medidas preventivas asignadas a ingenieros específicos con fecha límite.'",
+          "4. 'Agradecemos al ingeniero de guardia su rápida intervención y calma durante la gestión de la crisis.'"
+        ]
+      },
+      {
+        "seccion": "Sección 4: Redacción Guiada: Informe Post-Mortem de Producción",
+        "tipo": "redaccion",
+        "instruccion": "Redacta en tu cuaderno un informe post-mortem estructurado de 5 oraciones en estonio.",
+        "items": [
+          "Oración 1 (Resumen del incidente): '24. mail kell 14:00 toimus 20-minutiline makseteenuse katkestus...'",
+          "Oración 2 (Impacto en usuarios): 'Katkestus mõjutas umbes viit tuhandet klienti, kes ei saanud tehinguid lõpetada...'",
+          "Oración 3 (Causa raíz identificada): 'Juurpõhjuseks oli andmebaasi migratsiooni viga, mis lukustas tehingute tabeli...'",
+          "Oración 4 (Acción de mitigación): 'Insenerid pöörasid koodi tagasi ja taastasid teenuse kell 14:20...'",
+          "Oración 5 (Acción preventiva): 'Tulevikus testime kõiki migratsioone koormustestiga enne toodangusse viimist.'"
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Incidentes: toodanguintsident, valvekord (on-call), tagasipööramine (rollback), juurpõhjus (root cause), töökindlus (fiabilidad), süüdistusteta analüüs (blameless post-mortem).",
+      "errores_comunes": "Evita el lenguaje acusatorio como *'Kaspar tegi vea'* (Kaspar cometió un error). En la cultura de startups estonias se dice *'Süsteem võimaldas vealisel konfiguratsioonil toodangusse jõuda'* (El sistema permitió que una configuración errónea llegara a producción).",
+      "consejo_estudio": "¡Felicitaciones! Has completado el currículo integral de Keeleleek. Ahora posees todas las herramientas lingüísticas, gramaticales, culturales y profesionales para vivir y trabajar como ingeniero en Estonia."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "¡Graduación y Maestría Integral del Idioma Estonio!",
+    "descripcion": "Has culminado exitosamente todo el recorrido curricular: desde los primeros saludos en A1 hasta el dominio técnico y profesional en el ecosistema de startups e-Estonia.",
+    "puente": "Con tus 13 módulos completados, tu libreta técnica llena de notas y tus habilidades comunicativas forjadas, estás preparado para comunicarte, trabajar y liderar en cualquier empresa y entorno estonio."
+  },
   "ejercicios": [
     {
-      "tipo": "opcion_multiple",
-      "instruccion": "Elige la traducción correcta de 'klass'",
-      "pregunta": "¿Qué significa 'klass'?",
+      "id": "it08_ex1",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Qué significa el principio de 'süüdistusteta kultuur' (blameless culture) en las empresas de software de Estonia?",
       "opciones": [
-        "clase",
-        "libro",
-        "estudiante",
-        "servidor"
+        "No se busca culpables individuales tras un fallo, sino que se analiza el sistema para aprender y prevenir futuros errores.",
+        "Nadie tiene la culpa porque las computadoras hacen todo solas.",
+        "Se prohíbe hablar sobre los problemas técnicos a los jefes.",
+        "Se despide al desarrollador más joven sin hacer preguntas."
       ],
-      "respuesta_correcta": "clase",
-      "feedback": "¡Excelente! 'klass' significa 'clase'."
+      "respuesta_correcta": "No se busca culpables individuales tras un fallo, sino que se analiza el sistema para aprender y prevenir futuros errores.",
+      "explicacion": "'Süüdistusteta kultuur' se centra en fortalecer los procesos, pruebas y arquitectura sin generar miedo ni culpar a las personas."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Completa la frase con la forma correcta del verbo olema (olen/oled/on)",
-      "pregunta": "Mina _____ arendaja. (Yo soy desarrollador/a)",
-      "respuesta_correcta": "olen",
-      "feedback": "Para la primera persona del singular (mina/ma), la forma conjugada de 'olema' es 'olen'."
+      "id": "it08_ex2",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cuál es la acción más rápida y segura ante un fallo grave introducido por un despliegue reciente?",
+      "opciones": [
+        "Tagasipööramine (Rollback) eelmisele stabiilsele versioonile.",
+        "Serverite väljalülitamine ja kontorist lahkumine.",
+        "Uute funktsioonide lisamine tootmiskeskkonda.",
+        "Ootamine, kuni kasutajad ise vea parandavad."
+      ],
+      "respuesta_correcta": "Tagasipööramine (Rollback) eelmisele stabiilsele versioonile.",
+      "explicacion": "'Tagasipööramine' (rollback) devuelve el sistema de forma inmediata a la versión que se encontraba funcionando de manera probada y estable."
     },
     {
-      "tipo": "verdadero_falso",
-      "instruccion": "Responde si la siguiente afirmación es correcta",
-      "pregunta": "En estonio, el caso genitivo (omastav) indica posesión y sirve como base para construir los demás casos de la declinación.",
+      "id": "it08_ex3",
+      "tipo": "fill_in",
+      "pregunta": "Completa la frase técnica: 'Pärast intsidendi lahendamist koostasime põhjaliku analüüsi, et selgitada välja tõrke _______.'",
       "opciones": [
-        "Verdadero",
-        "Falso"
+        "juurpõhjus",
+        "värvivalik",
+        "lauluviis",
+        "kinganumber"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "¡Exacto! El genitivo es crucial porque a partir de su raíz se forman 11 de los 14 casos del idioma."
+      "respuesta_correcta": "juurpõhjus",
+      "explicacion": "'Juurpõhjus' se compone de 'juur' (raíz) y 'põhjus' (causa): la causa raíz del fallo en un análisis post-mortem."
+    },
+    {
+      "id": "it08_ex4",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cómo se dice en estonio técnico 'Todas las incidencias deben resolverse con acciones preventivas claras y medibles'?",
+      "opciones": [
+        "Iga intsident peab lõppema selgete ja mõõdetavate ennetavate tegevustega.",
+        "Kõik intsidendid unustatakse kohe pärast kohvipausi.",
+        "Insenerid ei pea kunagi midagi dokumenteerima.",
+        "Probleemid kaovad iseenesest, kui me neid ei vaata."
+      ],
+      "respuesta_correcta": "Iga intsident peab lõppema selgete ja mõõdetavate ennetavate tegevustega.",
+      "explicacion": "Esta frase recoge a la perfección el estándar de oro de Site Reliability Engineering (SRE): 'ennetavad tegevused' (acciones preventivas)."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La letra Ä representa una vocal abierta anterior no redondeada. La letra Õ es una vocal posterior alta no redondeada propia del estonio.",
-    "ejemplos_audio": [
-      "klass [[ˈklɑsː]]",
-      "eesti keel [ˈeːsti ˈkeːl]"
-    ]
-  },
-  "referencias": "Diccionario Sõnaveeb / Keeletee - Ministerio de Educación de Estonia"
+  ]
 }

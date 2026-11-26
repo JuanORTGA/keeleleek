@@ -1,242 +1,321 @@
 {
   "id_leccion": "L012",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Nominativo: sujeto, forma de diccionario",
+  "nivel": "A1",
+  "modulo": "A1: El Trío de Oro (Nom, Gen, Part)",
+  "titulo": "El Caso del Diccionario: Nominativo (¿Quién o Qué?)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Nominativo: sujeto, forma de diccionario"
+    "Dominar el Nominativo (Nimetav kääne): el primer miembro del Trío de Oro y forma base del diccionario.",
+    "Aprender a responder a las preguntas 'Kes?' (¿Quién?) y 'Mis?' (¿Qué?) identificando el sujeto de la frase.",
+    "Aprender la regla universal del plural en Nominativo añadiendo la letra '-d'.",
+    "Practicar la escritura a mano en el cuaderno pasando palabras de singular a plural."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L001 - L011)",
+    "resumen": "En la lección anterior (L011) conocimos el gran mapa de los 14 casos y vimos que los 3 primeros forman 'El Trío de Oro': la base que da vida a todo el idioma.",
+    "conexion": "Hoy entramos al primer peldaño del trío: el Nominativo (*Nimetav*). Es la palabra en su estado más puro, exactamente como la encuentras al buscarla en cualquier diccionario estonio."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "La Forma Base: ¿Quién hace la acción?",
+      "texto": "El **Nominativo** (*Nimetav kääne*) es el caso del Sujeto. Responde a dos preguntas esenciales:\n• **Kes?** = ¿Quién? (para personas y seres vivos)\n• **Mis?** = ¿Qué? (para objetos, conceptos y cosas inanimadas)\n\nEn singular, el Nominativo no lleva ningún sufijo gramatical añadido. Es la palabra limpia: *kass* (gato), *maja* (casa), *raamat* (libro), *inimene* (persona)."
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "Del Singular al Plural con la Letra '-d'",
+      "encabezados": [
+        "Nominativo Singular",
+        "Pregunta",
+        "Nominativo Plural (-d)",
+        "Significado en Español"
+      ],
+      "filas": [
+        [
+          "maja",
+          "Mis? (¿Qué?)",
+          "majad",
+          "casa → casas"
+        ],
+        [
+          "kass",
+          "Kes? (¿Quién?)",
+          "kassid",
+          "gato → gatos"
+        ],
+        [
+          "raamat",
+          "Mis? (¿Qué?)",
+          "raamatud",
+          "libro → libros"
+        ],
+        [
+          "õpilane",
+          "Kes? (¿Quién?)",
+          "õpilased",
+          "estudiante → estudiantes"
+        ],
+        [
+          "arvuti",
+          "Mis? (¿Qué?)",
+          "arvutid",
+          "ordenador → ordenadores"
+        ]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "Regla de Oro del Plural: Sujeto Plural = Verbo Plural",
+      "texto": "Cuando el sujeto está en plural (-d), el verbo concuerda en tercera persona del plural (-vad o on):\n• *Kass magab.* (El gato duerme.) → *Kassid magavad.* (Los gatos duermen.)\n• *Raamat on uus.* (El libro es nuevo.) → *Raamatud on uued.* (Los libros son nuevos.)"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "¿Por qué se llama 'Nimetav'?",
+      "texto": "Viene del verbo *nimetama* (nombrar). Su función es simplemente nombrar las cosas del mundo tal como son: sin preposiciones, sin modificaciones y sin movimientos."
+    }
   ],
   "explicacion": {
-    "texto": "#### Explicación teórica\nEl caso **Nominativo (Nimetav kääne)** es el punto de partida de toda palabra en estonio. Responde a las preguntas **kes?** (¿quién? para personas/seres vivos) y **mis?** (¿qué? para objetos/conceptos).\n\nEn programación, el Nominativo equivale al **estado inicial o valor por defecto (default state/value)** de una variable de tipo String en una base de datos. No tiene mutaciones, decoradores ni sufijos adicionales en su forma singular; es la raíz pura. Por esta razón, es la forma en la que siempre encontrarás las palabras al buscarlas en el **diccionario (sõnaraamat)**.\n\n| Caso | Singular (Sin sufijo) | Plural (Sufijo -d) |\n|---|---|---|\n| **Nominativo** | *kass* (gato) | *kassid* (gatos) |\n| **Nominativo** | *arvuti* (ordenador) | *arvutid* (ordenadores) |\n\nPara construir el plural en Nominativo, seguimos una regla muy sencilla: tomamos la **segunda forma** de la palabra (el Genitivo singular, que estudiaremos en la siguiente lección) y le añadimos la letra **`-d`**. En muchas palabras sencillas, esto equivale simplemente a añadir `-d` o cambiar la vocal final, pero la estructura base siempre se apoya en el Genitivo.\n\n*Ejemplo:* \n- Nominativo Singular: *maja* (casa)\n- Genitivo Singular: *maja* (de la casa)\n- Nominativo Plural: Genitivo *maja* + **`-d`** = *majad* (casas).\n\n#### Vocabulario nuevo\n- **nimetav** (nominativo): *nimetav, nimetava, nimetavat* (pronunciación: [ni-me-tav])\n- **alus** (sujeto): *alus, aluse, alust* (pronunciación: [a-lus])\n- **sõnaraamat** (diccionario): *sõnaraamat, sõnaraamatu, sõnaraamatut* (pronunciación: [se-na-ra-mat])\n- **algvorm** (forma básica/raíz): *algvorm, algvormi, algvormi* (pronunciación: [alg-vorm])\n- **kass** (gato): *kass, kassi, kassi* (pronunciación: [kass])\n- **inimene** (persona): *inimene, inimese, inimest* (pronunciación: [i-ni-me-ne])\n\n#### Ejemplos\n1. **Kass on tooli peal.** (El gato está sobre la silla.)\n2. **Arvuti töötab kiiresti.** (El ordenador funciona rápido.)\n3. **See sõnaraamat on väga kasulik.** (Este diccionario es muy útil.)\n4. **Kes see inimene on?** (¿Quién es esa persona?)\n5. **Mis see on? See on emakaart.** (¿Qué es esto? Esto es una placa base.)\n6. **Programmeerijad kirjutavad koodi.** (Los programadores escriben código.)\n\n#### Diálogo contextualizado\n* **Mari:** Vabandust, mis sõna see sõnaraamatus on? (Perdón, ¿qué palabra es esta en el diccionario?)\n* **Jaan:** See on \"inimene\". See on algvormis ehk nimetavas käändes. (Es \"inimene\". Está en la forma básica, es decir, en caso nominativo.)\n* **Mari:** Ahah, ja kuidas on mitmus? (Ah, ¿y cómo es el plural?)\n* **Jaan:** Mitmus on \"inimesed\". Me lihtsalt lisame -d lõpu. (El plural es \"inimesed\". Simplemente añadimos la terminación -d.)\n\n---",
+    "texto": "El Nominativo (Nimetav) es la forma básica de los sustantivos y adjetivos en el diccionario. Funciona como sujeto de la oración y responde a 'Kes?' (¿Quién?) o 'Mis?' (¿Qué?). El plural se forma añadiendo la terminación '-d' a la raíz vocal.",
     "ejemplos": [
       {
-        "estonio": "nimetav",
-        "traduccion": "nominativo",
-        "nota_fonetica": "[nimetav]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kes see inimene on? — Tema on uus õpetaja.",
+        "traduccion": "¿Quién es esa persona? — Él/Ella es el nuevo profesor.",
+        "nota_fonetica": "[kes see I-ni-me-ne on — TE-ma on uus Õ-pe-ta-ja]",
+        "porque_cambia": "Pregunta de sujeto con 'Kes' (L010) y 'inimene' en nominativo singular."
       },
       {
-        "estonio": "alus",
-        "traduccion": "sujeto",
-        "nota_fonetica": "[alus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Mis see on? — See on väga hea sõnaraamat.",
+        "traduccion": "¿Qué es esto? — Este es un muy buen diccionario.",
+        "nota_fonetica": "[mis see on — see on VÆ-ga hea SÕ-na-raa-mat]",
+        "porque_cambia": "Pregunta con 'Mis' (¿Qué?) y respuesta con adjetivo y sustantivo en nominativo ('hea sõnaraamat')."
       },
       {
-        "estonio": "sõnaraamat",
-        "traduccion": "diccionario",
-        "nota_fonetica": "[sõnaraamat]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kassid ja koerad on toredad sõbrad, aitäh!",
+        "traduccion": "Los gatos y los perros son amigos estupendos, ¡gracias!",
+        "nota_fonetica": "[KAS-sid ja KOE-rad on TO-re-dad SÕB-rad ai-tæh]",
+        "porque_cambia": "Tres plurales en -d: kassid, koerad, sõbrad concordando con 'on' (L009)."
       },
       {
-        "estonio": "algvorm",
-        "traduccion": "forma básica/raíz",
-        "nota_fonetica": "[algvorm]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
-      },
-      {
-        "estonio": "kass",
-        "traduccion": "gato",
-        "nota_fonetica": "[kass]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
-      },
-      {
-        "estonio": "inimene",
-        "traduccion": "persona",
-        "nota_fonetica": "[inimene]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tallinna majad on väga ilusad ja vanad.",
+        "traduccion": "Las casas de Tallin son muy hermosas y antiguas.",
+        "nota_fonetica": "[TAL-lin-na MA-jad on VÆ-ga I-lu-sad ja VA-nad]",
+        "porque_cambia": "Sujeto plural 'majad' con adjetivos plurales 'ilusad' y 'vanad'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Nominativo: sujeto, forma de diccionario",
+        "titulo": "Concordancia Singular vs Plural en Nominativo",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Elemento",
+          "Forma Singular",
+          "Forma Plural",
+          "Regla"
         ],
         "filas": [
           [
-            "nimetav",
-            "nimetav",
-            "nominativo"
+            "Sustantivo",
+            "maja (casa)",
+            "majad (casas)",
+            "Añade terminación -d"
           ],
           [
-            "alus",
-            "alus",
-            "sujeto"
+            "Adjetivo",
+            "ilus (bonito/a)",
+            "ilusad (bonitos/as)",
+            "Añade terminación -d"
           ],
           [
-            "sõnaraamat",
-            "sõnaraamat",
-            "diccionario"
+            "Verbo (3ª persona)",
+            "on (es/está)",
+            "on (son/están)",
+            "'On' sirve para singular y plural"
           ],
           [
-            "algvorm",
-            "algvorm",
-            "forma básica/raíz"
-          ],
-          [
-            "kass",
-            "kass",
-            "gato"
-          ],
-          [
-            "inimene",
-            "inimene",
-            "persona"
+            "Pronombre 3ª pers.",
+            "tema / ta (él/ella)",
+            "nemad / nad (ellos/ellas)",
+            "Pronombre plural de L008"
           ]
         ]
       }
     ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    "notes_culturales": "En las librerías de Estonia (*Rahva Raamat* o *Apollo*), los diccionarios (*sõnaraamatud*) siguen teniendo un papel estelar en el aprendizaje escolar. Buscar una palabra en su forma de nominativo puro es el primer hábito que adquiere cualquier habitante del país."
   },
   "vocabulario": [
     {
-      "palabra": "nimetav",
-      "traduccion": "nominativo",
-      "pronunciacion_ipa": "[nimetav]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "nimetav",
-        "genitivo": "nimetava",
-        "partitivo": "nimetavat"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "alus",
-      "traduccion": "sujeto",
-      "pronunciacion_ipa": "[alus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "alus",
-        "genitivo": "aluse",
-        "partitivo": "alust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
       "palabra": "sõnaraamat",
       "traduccion": "diccionario",
-      "pronunciacion_ipa": "[sõnaraamat]",
+      "pronunciacion_ipa": "[ˈsɤ.nɑ.rɑː.mɑt]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "sõnaraamat",
-        "genitivo": "sõnaraamatu",
-        "partitivo": "sõnaraamatut"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "See sõnaraamat aitab mind.",
+      "traduccion_ejemplo": "Este diccionario me ayuda."
     },
     {
-      "palabra": "algvorm",
-      "traduccion": "forma básica/raíz",
-      "pronunciacion_ipa": "[algvorm]",
+      "palabra": "inimene",
+      "traduccion": "persona / ser humano",
+      "pronunciacion_ipa": "[ˈi.ni.me.ne]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "algvorm",
-        "genitivo": "algvormi",
-        "partitivo": "algvormi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "Ta on hea inimene.",
+      "traduccion_ejemplo": "Él/Ella es una buena persona."
     },
     {
       "palabra": "kass",
       "traduccion": "gato",
-      "pronunciacion_ipa": "[kass]",
+      "pronunciacion_ipa": "[kɑsː]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kass",
-        "genitivo": "kassi",
-        "partitivo": "kassi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "Kass magab toas.",
+      "traduccion_ejemplo": "El gato duerme en la habitación."
     },
     {
-      "palabra": "inimene",
-      "traduccion": "persona",
-      "pronunciacion_ipa": "[inimene]",
+      "palabra": "maja",
+      "traduccion": "casa / edificio",
+      "pronunciacion_ipa": "[ˈmɑ.jɑ]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "inimene",
-        "genitivo": "inimese",
-        "partitivo": "inimest"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "See maja on vana.",
+      "traduccion_ejemplo": "Esta casa es antigua."
+    },
+    {
+      "palabra": "ilus",
+      "traduccion": "bonito / hermoso",
+      "pronunciacion_ipa": "[ˈi.lus]",
+      "tipo": "adjetivo",
+      "frase_ejemplo": "Ilm on ilus.",
+      "traduccion_ejemplo": "El tiempo está bonito."
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "En la Librería de la Plaza del Ayuntamiento",
+      "contexto": "Un estudiante busca un buen diccionario para aprender las formas base.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Marek",
+          "estonio": "Tere! Kas teil on hea eesti keele sõnaraamat?",
+          "traduccion": "¡Hola! ¿Tienen un buen diccionario de estonio?",
+          "audio_url": null
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Müüja",
+          "estonio": "Tere! Jah, muidugi. Siin riiulil on uued sõnaraamatud.",
+          "traduccion": "¡Hola! Sí, por supuesto. Aquí en la estantería están los nuevos diccionarios.",
+          "audio_url": null
+        },
+        {
+          "personaje": "Marek",
+          "estonio": "Aitäh! Kas need raamatud on väga kallid?",
+          "traduccion": "¡Gracias! ¿Estos libros son muy caros?",
+          "audio_url": null
+        },
+        {
+          "personaje": "Müüja",
+          "estonio": "Ei ole, need on hea hinnaga ja väga selged.",
+          "traduccion": "No lo son, tienen buen precio y son muy claros.",
+          "audio_url": null
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Töövihik: Tarea Escrita para el Cuaderno",
+    "instrucciones": "Abre tu libreta de estonio. En esta lección entrenaremos a mano la creación de plurales en Nominativo con la letra '-d' y la identificación del sujeto.",
+    "secciones": [
+      {
+        "titulo": "1. Fábrica de Plurales con '-d'",
+        "descripcion": "Copia las siguientes 5 palabras en su forma singular y escribe al lado su plural en Nominativo añadiendo '-d':",
+        "tipo": "completar",
+        "items": [
+          "a) maja (casa) → Plural: _______________________________________________",
+          "b) kass (gato) → Plural: _______________________________________________",
+          "c) raamat (libro) → Plural: ____________________________________________",
+          "d) auto (coche) → Plural: ______________________________________________",
+          "e) õpilane (estudiante) → Plural: ______________________________________"
+        ]
+      },
+      {
+        "titulo": "2. Detective de Sujetos: ¿Kes o Mis?",
+        "descripcion": "Escribe en tu cuaderno con qué pregunta indagarías por cada una de estas palabras (escribe 'Kes?' para personas/animales o 'Mis?' para cosas):",
+        "tipo": "clasificacion",
+        "items": [
+          "a) õpetaja (profesor) → Pregunta: _____________________________________",
+          "b) arvuti (ordenador) → Pregunta: _____________________________________",
+          "c) koer (perro) → Pregunta: ___________________________________________",
+          "d) leib (pan) → Pregunta: _____________________________________________"
+        ]
+      },
+      {
+        "titulo": "3. Traducción y Concordancia Sujeto-Verbo",
+        "descripcion": "Traduce al estonio en tu cuaderno asegurando la concordancia en plural:",
+        "tipo": "traduccion_escrita",
+        "items": [
+          "a) 'Los estudiantes están en la clase, ¡gracias!'",
+          "b) '¿Quién es este hombre? — Él es mi amigo Kaspar.'",
+          "c) 'Las casas son muy hermosas en esta ciudad.'",
+          "d) '¿Qué es esto? — Estos son buenos libros.'"
+        ]
+      },
+      {
+        "titulo": "4. Crea tu Lista de 3 Objetos Favoritos",
+        "descripcion": "Escribe en tu cuaderno 3 oraciones usando 'See on [objeto]' (singular) y al lado 'Need on [objetos]d' (plural):",
+        "tipo": "redaccion_personal",
+        "items": [
+          "Ejemplo: See on raamat. → Need on raamatud.",
+          "Línea 1: See on ... → Need on ...",
+          "Línea 2: See on ... → Need on ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "• Nominativo (Nimetav) = forma pura del diccionario, sujeto de la oración.\n• Kes? = ¿Quién? (seres vivos) / Mis? = ¿Qué? (cosas).\n• Plural nominativo: siempre termina en '-d' (majad, raamatud, kassid).\n• Recuerda: acento en la 1ª sílaba siempre.",
+      "consejo_estudio": "Al decir palabras en plural, asegúrate de pronunciar la '-d' final con claridad suave al final del golpe de voz."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Próximo Ingrediente: El Genitivo y la Posesión (L013)",
+    "resumen": "Ya dominas el primer miembro del Trío de Oro: el Nominativo y su plural en '-d'.",
+    "conexion": "En la lección L013 entra en escena el segundo miembro y el rey indiscutible de la gramática: el Genitivo (*Omastav*). Responde a Kelle? (¿De quién?) y es la raíz mágica que desbloqueará todos los demás casos."
+  },
   "ejercicios": [
     {
       "tipo": "opcion_multiple",
-      "instruccion": "Haz clic sobre la palabra que funciona como el sujeto (Nominativo) de la oración.",
-      "pregunta": "Frase interactiva: `Uus [sülearvuti] käivitub kiiresti.` (El nuevo portátil arranca rápido).",
+      "pregunta": "¿Qué pregunta se utiliza en Nominativo para indagar por personas o seres vivos?",
       "opciones": [
-        "Verdadero",
-        "Falso"
+        "Kus?",
+        "Kes?",
+        "Kuidas?",
+        "Miks?"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Si pulsas *sülearvuti*: *\"¡Correcto! 'sülearvuti' es el sujeto en nominativo de la oración\"*."
-    },
-    {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Convierte la palabra singular en plural añadiendo la terminación correspondiente del caso Nominativo Plural.",
-      "pregunta": "Palabra base (Genitivo): `muutuja` (variable). Campo de texto.",
-      "respuesta_correcta": "muutujad",
-      "feedback": "Entrada esperada: `muutujad`. Feedback: *\"¡Perfecto! El plural de muutuja es muutujad (variables)\"*."
+      "respuesta_correcta": 1,
+      "explicacion": "'Kes?' significa '¿Quién?' y se usa para personas y animales en caso nominativo."
     },
     {
       "tipo": "opcion_multiple",
-      "instruccion": "Determina si la palabra presentada está en su forma Nominativa Singular (forma en la que se busca en el diccionario).",
-      "pregunta": "Palabra: `klaviatuurid`.",
+      "pregunta": "¿Cuál es el plural en caso Nominativo de la palabra 'maja' (casa)?",
       "opciones": [
-        "Verdadero",
-        "Falso"
+        "Majas",
+        "Majad",
+        "Majaga",
+        "Majast"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Respuesta correcta: *Falso*. Feedback: *\"¡Correcto! 'klaviatuurid' está en plural. La forma de diccionario es 'klaviatuur'\"*."
+      "respuesta_correcta": 1,
+      "explicacion": "El plural del Nominativo siempre se forma añadiendo la terminación '-d': 'majad' (casas)."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "pregunta": "En un diccionario estonio, las palabras aparecen por defecto listadas en su forma de Nominativo singular.",
+      "respuesta_correcta": true,
+      "explicacion": "¡Verdadero! El Nominativo singular es la entrada estándar o forma de diccionario de cualquier sustantivo o adjetivo."
+    },
+    {
+      "id": "l012_ex4",
+      "tipo": "fill_in",
+      "pregunta": "Completa con la forma de genitivo de posesión: 'See on minu _______ (sõber) auto.'",
+      "opciones": [
+        "sõbra",
+        "sõber",
+        "sõpra",
+        "sõbras"
+      ],
+      "respuesta_correcta": "sõbra",
+      "explicacion": "El genitivo de 'sõber' experimenta gradación consonántica (b en grado débil) y vocal de enlace: 'sõbra auto' (el coche de mi amigo)."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "nimetav [[nimetav]]",
-      "alus [[alus]]",
-      "sõnaraamat [[sõnaraamat]]",
-      "algvorm [[algvorm]]",
-      "kass [[kass]]",
-      "inimene [[inimene]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

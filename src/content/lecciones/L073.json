@@ -1,213 +1,309 @@
 {
   "id_leccion": "L073",
-  "nivel": "C1",
-  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
-  "titulo": "Oraciones de relativo: kes, mis",
+  "nivel": "B1",
+  "modulo": "B1: Estructuras Complejas y Posposiciones",
+  "titulo": "Retratando Personas y Cosas: Oraciones de Relativo Avanzadas",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Oraciones de relativo: kes, mis"
+    "Comprender la distinción estricta del estonio entre pronombres relativos de personas ('kes' = quien/que) y de cosas ('mis' = el cual/que).",
+    "Dominar la declinación completa del pronombre 'kes': kelle (genitivo), keda (partitivo), kelles (inesivo), kellega (comitativo), etc.",
+    "Dominar la declinación completa del pronombre 'mis': mille (genitivo), mida (partitivo), milles (inesivo), millega (comitativo), etc.",
+    "Aprender las oraciones de relativo restrictivas y explicativas y su obligatoria puntuación con comas.",
+    "Construir descripciones complejas de personas ('inimene, kellega ma eile rääkisin') y de lugares u objetos ('linn, milles ma elan')."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De la Causalidad y Condición (L072) a la Identificación de Relativo",
+    "resumen": "En L072 dominamos las cláusulas subordinadas de causa, meta y condición con 'sest', 'et' y 'kui'.",
+    "conexion": "En muchas conversaciones cotidianas necesitas especificar exactamente de quién o de qué estás hablando: 'el colega con quien hablé ayer', 'el libro que compré en Tartu', 'la casa en la que vivimos'. En estonio las oraciones de relativo (relatiivlaused) dividen estrictamente el mundo en personas con 'kes' (quien) y cosas con 'mis' (el cual/que), declinándose en los 14 casos gramaticales."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nLas oraciones de relativo (**relatiivlaused**) se utilizan para aportar una definición, explicación o propiedad específica sobre un antecedente (un sustantivo mencionado anteriormente).\n\nEn el ámbito del diseño de software, equivalen a realizar una **consulta de combinación con filtrado explícito (SQL JOIN on foreign key)**: extraemos un subconjunto de propiedades relacionadas asociando el ID del objeto principal con la clave correspondiente en la tabla de soporte.\n\n**1. Pautas de Puntuación (Aislamiento por Comas):**\nEn estonio, las oraciones de relativo **siempre** deben estar aisladas por comas. Si la cláusula de relativo se inserta interrumpiendo la oración principal, se debe colocar una coma al principio y otra al final de la cláusula:\n- *Programmeerija, **kes** räägib eesti keelt, töötab siin.* (El programador que habla estonio trabaja aquí).\n\n**2. Declinación Avanzada de Relativos C1:**\nDependiendo del papel del relativo en la oración subordinada, los pronombres *kes* y *mis* deben declinarse en el caso correspondiente:\n- **Genitivo de Pertenencia:**\n  - *Kolleeg, **kelle** koodi ma testin, on puhkusel.* (El colega cuyo código pruebo está de vacaciones. *kelle* = Genitivo de kes).\n- **Caso Oblicuo de Asociación (Comitativo):**\n  - *See on projekt, **millega** me töötame.* (Este es el proyecto con el que trabajamos. *millega* = Comitativo de mis).\n- **Caso Locativo (Adesivo de plataforma):**\n  - *Server, **millel** tarkvara töötab, on maas.* (El servidor en el que funciona el software está caído. *millel* = Adesivo).\n\n#### Vocabulario nuevo\n- **relatiivlause** (oración de relativo): *relatiivlause, relatiivlause, relatiivlauset* (pronunciación: [re-la-tiːv-lɑu-se])\n- **asemel** (en lugar de - posposición con genitivo): *asemel* (pronunciación: [a-se-mel])\n- **kes** (quien / que - personas): *kes, kelle, keda* (pronunciación: [kes])\n- **mis** (que / el cual - objetos): *mis, mille, mida* (pronunciación: [mis])\n- **arendus** (desarrollo): *arendus, arenduse, arendust* (pronunciación: [a-ren-dus])\n\n#### Ejemplos\n1. **Fail, mille ma eile serverist alla laadisin, on rikutud.** (El archivo que descargué ayer del servidor está corrupto. *mille* = Genitivo objeto total).\n2. **Spetsialistid, kellega me koostööd teeme, elavad Tallinnas.** (Los especialistas con quienes cooperamos viven en Tallin. *kellega* = Comitativo).\n3. **Kood, mida me eelmisel nädalal refaktoreerisime, on kiirem.** (El código que refactorizamos la semana pasada es más rápido. *mida* = Partitivo).\n4. **See on see uue seadme andmebaas, millest ma rääkisin.** (Esta es la base de datos del dispositivo nuevo de la que hablé. *millest* = Elativo).\n5. **Arendajad, kes ei õpi uusi tehnoloogiaid, kaotavad palju aega.** (Los desarrolladores que no estudian tecnologías nuevas pierden mucho tiempo. *kes* = Nominativo plural).\n6. **Kuvar, millel on viga ekraanil, viidi täna parandusse.** (El monitor que tiene un error en la pantalla fue llevado hoy a reparación. *millel* = Adesivo).\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa nägid uut koodi, mille (Relativo) ma eile serverisse laadisin? (¿Viste el código nuevo que subí al servidor ayer?)\n* **Laura:** Jah, ma nägin faili, mis (Relativo) sisaldab kõiki uusi andmeid. (Sí, vi el archivo que contiene todos los datos nuevos.)\n* **Martin:** Ja kas arendaja, kellega (Relativo) me koosolekul rääkisime, on selle heaks kiitnud? (¿Y lo ha aprobado el desarrollador con el que hablamos en la reunión?)\n* **Laura:** Jah, ta väitis, et lahendus, mida (Relativo) me kasutasime, töötab hästi. (Sí, él afirmó que la solución que usamos funciona bien.)\n\n---",
+    "texto": "### La Gran División del Estonio: KES vs. MIS\n\nEn español usamos la palabra comodín **'que'** para todo: *'la persona **que** vino'*, *'el libro **que** leí'*. En estonio esto es un error grave. El idioma estonio mantiene una frontera sagrada e inquebrantable:\n\n1. **KES:** Se utiliza **exclusivamente para seres humanos** (y en ocasiones mascotas queridas con nombre propio): *'inimene, **kes** teab'* (la persona que sabe).\n2. **MIS:** Se utiliza para **cosas inanimadas, lugares, conceptos abstractos y animales en general**: *'raamat, **mis** asub laual'* (el libro que está sobre la mesa).\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│            DECLINACIÓN COMPARADA DE LOS RELATIVOS: KES Y MIS             │\n├─────────────┬───────────────────────────────┬────────────────────────────┤\n│  Caso       │  Seres Humanos (KES)          │  Cosas y Lugares (MIS)     │\n├─────────────┼───────────────────────────────┼────────────────────────────┤\n│  Nominativo │  kes (quien / que)            │  mis (que / el cual)       │\n│  Genitivo   │  kelle (de quien / cuyo)      │  mille (del cual)          │\n│  Partitivo  │  keda (a quien)               │  mida (lo que / que)       │\n│  Inesivo    │  kelles (en quien)            │  milles (en el cual/donde) │\n│  Elativo    │  kellest (de/sobre quien)     │  millest (de/sobre lo cual)│\n│  Allativo   │  kellele (a/para quien)       │  millele (al cual)         │\n│  Adesivo    │  kellel (quien tiene)         │  millel (en el cual)       │\n│  Comitativo │  kellega (con quien)          │  millega (con lo cual/que) │\n└─────────────┴───────────────────────────────┴────────────────────────────┘\n```\n\n### Ejemplos Prácticos de Relativos con Personas (KES)\n- *See on arst, **kes** mind aitas.* (Este es el médico que me ayudó).\n- *See on sõber, **kellega** me käisime kontserdil.* (Este es el amigo **con quien** fuimos al concierto).\n- *Siin on kolleeg, **kellele** ma saatsin faili.* (Aquí está el colega **al que** envié el archivo).\n- *Tüdruk, **keda** sa peol nägid, on minu õde.* (La chica **a quien** viste en la fiesta es mi hermana).\n- *Mees, **kelle** auto seisab maja ees, on meie naaber.* (El hombre **cuyo** coche está delante de la casa es nuestro vecino).\n\n### Ejemplos Prácticos de Relativos con Cosas y Lugares (MIS)\n- *See on film, **mida** ma vaatasin eile õhtul.* (Esta es la película **que** vi anoche - *mida* partitivo de objeto directo).\n- *Maja, **milles** me elame, on väga vana.* (La casa **en la que** vivimos es muy antigua).\n- *Probleem, **millest** me rääkisime, on lahendatud.* (El problema **del que** hablamos está resuelto).\n- *Arvuti, **millega** ma töötan, on väga kiire.* (El ordenador **con el que** trabajo es muy rápido).\n\n### Regla de Oro de Puntuación con Oraciones de Relativo\nEn estonio, **toda oración de relativo se encierra entre comas** de forma obligatoria:\n- *Inimene**, kes teeb palju tööd,** vajab ka head puhkust.*  \n  *(La persona que trabaja mucho, necesita también un buen descanso).*  \n¡Fíjate en las dos comas que aíslan a la cláusula de relativo!",
     "ejemplos": [
       {
-        "estonio": "relatiivlause",
-        "traduccion": "oración de relativo",
-        "nota_fonetica": "[relatiivlause]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "See ongi see kuulus kirjanik, kellest kõik räägivad.",
+        "traduccion": "Este es precisamente aquel famoso escritor del que todo el mundo habla.",
+        "nota_fonetica": "[see on-gi see kuu-lus kir-ya-nik kel-lest keoyk raea-gi-vad]",
+        "contexto": "Presentación de una figura célebre en un evento cultural",
+        "porque_cambia": "Relativo de persona en caso Elativo: 'kellest' (de quien / sobre quien)."
       },
       {
-        "estonio": "asemel",
-        "traduccion": "en lugar de - posposición con genitivo",
-        "nota_fonetica": "[asemel]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Raamat, mida ma praegu loen, räägib Eesti ajaloost.",
+        "traduccion": "El libro que estoy leyendo ahora habla de la historia de Estonia.",
+        "nota_fonetica": "[raa-mat mi-da ma prae-gu loen raea-gib ees-ti a-ya-loost]",
+        "contexto": "Comentando lecturas actuales con un amigo",
+        "porque_cambia": "Relativo de cosa en Partitivo: 'mida' (objeto directo de lugema), encerrado entre comas."
       },
       {
-        "estonio": "kes",
-        "traduccion": "quien / que - personas",
-        "nota_fonetica": "[kes]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Mul on uus kolleeg, kellega me töötame ühise projekti kallal.",
+        "traduccion": "Tengo un nuevo colega con quien trabajamos juntos en un proyecto común.",
+        "nota_fonetica": "[mul on uus kol-leeg kel-le-ga me teoeoe-ta-me ue-hi-se pro-yek-ti kal-lal]",
+        "contexto": "Presentación del equipo de trabajo en la oficina",
+        "porque_cambia": "Relativo de persona en Comitativo: 'kellega' (con quien)."
       },
       {
-        "estonio": "mis",
-        "traduccion": "que / el cual - objetos",
-        "nota_fonetica": "[mis]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "See linn, milles ma sündisin, asub Lõuna-Eestis.",
+        "traduccion": "Aquella ciudad en la que nací se encuentra en el sur de Estonia.",
+        "nota_fonetica": "[see linn mil-les ma suen-di-sin a-sub leou-na-ees-tis]",
+        "contexto": "Conversación sobre el lugar de origen y raíces familiares",
+        "porque_cambia": "Relativo de lugar/cosa en Inesivo: 'milles' (en la cual / donde)."
       },
       {
-        "estonio": "arendus",
-        "traduccion": "desarrollo",
-        "nota_fonetica": "[arendus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Need üliõpilased, kellel on head hinded, saavad stipendiumi.",
+        "traduccion": "Aquellos estudiantes que tienen buenas notas recibirán una beca.",
+        "nota_fonetica": "[need ue-li-eop-pi-la-sed kel-lel on head hin-ded saa-vad sti-pen-di-u-mi]",
+        "contexto": "Aviso académico sobre becas de mérito",
+        "porque_cambia": "Relativo de posesión personal con caso Adesivo: 'kellel on' (quienes tienen)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Oraciones de relativo: kes, mis",
+        "titulo": "Casos más Frecuentes de KES (Personas) y MIS (Cosas)",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Función Sintáctica",
+          "Caso",
+          "Persona (KES)",
+          "Cosa / Lugar (MIS)"
         ],
         "filas": [
           [
-            "relatiivlause",
-            "relatiivlause",
-            "oración de relativo"
-          ],
-          [
-            "asemel",
-            "asemel",
-            "en lugar de - posposición con genitivo"
-          ],
-          [
+            "Sujeto (el que / la que)",
+            "Nominativo",
             "kes",
-            "kes",
-            "quien / que - personas"
+            "mis"
           ],
           [
-            "mis",
-            "mis",
-            "que / el cual - objetos"
+            "Posesión (cuyo / del cual)",
+            "Genitivo",
+            "kelle",
+            "mille"
           ],
           [
-            "arendus",
-            "arendus",
-            "desarrollo"
+            "Objeto Directo",
+            "Partitivo",
+            "keda",
+            "mida"
+          ],
+          [
+            "Lugar interior (en el cual)",
+            "Inesivo",
+            "kelles",
+            "milles"
+          ],
+          [
+            "Tema o procedencia (de/sobre)",
+            "Elativo",
+            "kellest",
+            "millest"
+          ],
+          [
+            "Destinatario (a quien)",
+            "Allativo",
+            "kellele",
+            "millele"
+          ],
+          [
+            "Posesión / Lugar (quien tiene)",
+            "Adesivo",
+            "kellel",
+            "millel"
+          ],
+          [
+            "Compañía / Instrumento (con)",
+            "Comitativo",
+            "kellega",
+            "millega"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
       "palabra": "relatiivlause",
       "traduccion": "oración de relativo",
-      "pronunciacion_ipa": "[relatiivlause]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "relatiivlause",
-        "genitivo": "relatiivlause",
-        "partitivo": "relatiivlauset"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "asemel",
-      "traduccion": "en lugar de - posposición con genitivo",
-      "pronunciacion_ipa": "[asemel]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "asemel",
-        "genitivo": "asemel",
-        "partitivo": "asemel"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "ejemplo": "Relatiivlause täpsustab nimisõna.",
+      "audio": "relatiivlause"
     },
     {
       "palabra": "kes",
-      "traduccion": "quien / que - personas",
-      "pronunciacion_ipa": "[kes]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kes",
-        "genitivo": "kelle",
-        "partitivo": "keda"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "quien / que (para personas)",
+      "ejemplo": "Mees, kes seal seisab, on mu vend.",
+      "audio": "kes"
     },
     {
       "palabra": "mis",
-      "traduccion": "que / el cual - objetos",
-      "pronunciacion_ipa": "[mis]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "mis",
-        "genitivo": "mille",
-        "partitivo": "mida"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "que / el cual (para cosas)",
+      "ejemplo": "Maja, mis asub nurgal.",
+      "audio": "mis"
     },
     {
-      "palabra": "arendus",
-      "traduccion": "desarrollo",
-      "pronunciacion_ipa": "[arendus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "arendus",
-        "genitivo": "arenduse",
-        "partitivo": "arendust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kellega",
+      "traduccion": "con quien",
+      "ejemplo": "Sõber, kellega ma rääkisin.",
+      "audio": "kellega"
+    },
+    {
+      "palabra": "millega",
+      "traduccion": "con lo cual / con qué",
+      "ejemplo": "Pliiats, millega ma kirjutan.",
+      "audio": "millega"
+    },
+    {
+      "palabra": "kellest",
+      "traduccion": "de quien / sobre quien",
+      "ejemplo": "Inimene, kellest me räägime.",
+      "audio": "kellest"
+    },
+    {
+      "palabra": "milles",
+      "traduccion": "en el cual / en la que",
+      "ejemplo": "Korter, milles me elame.",
+      "audio": "milles"
+    },
+    {
+      "palabra": "kellel",
+      "traduccion": "quien tiene / en quien",
+      "ejemplo": "Õpilane, kellel on küsimus.",
+      "audio": "kellel"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Encontrando la Foto del Viaje",
+      "contexto": "Dos amigos miran un álbum de fotos digital buscando a una persona y un lugar especial.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Annika",
+          "texto": "Vaata seda pilti! Kas sa mäletad seda giidi, kes meile Saaremaal ekskursiooni tegi?",
+          "traduccion": "¡Mira esta foto! ¿Te acuerdas de aquel guía que nos hizo la excursión en Saaremaa?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Mihkel",
+          "texto": "Jah, muidugi! See oli Jaan, kellel oli nii palju põnevaid lugusid rääkida.",
+          "traduccion": "¡Sí, por supuesto! Era Jaan, el que tenía tantas historias fascinantes que contar."
+        },
+        {
+          "personaje": "Annika",
+          "texto": "Ja näe, siin on see hubane kohvik, milles me jõime maitsvat taimeteed.",
+          "traduccion": "Y mira, aquí está aquella acogedora cafetería en la que tomamos un delicioso té de hierbas."
+        },
+        {
+          "personaje": "Mihkel",
+          "texto": "See oli tõesti reis, mida tasub alati suure soojusega meenutada.",
+          "traduccion": "Aquel fue realmente un viaje que vale la pena recordar siempre con gran cariño."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Oraciones de Relativo con KES y MIS",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios para dominar la diferencia fundamental entre personas (kes) y cosas (mis) y sus casos gramaticales.",
+    "secciones": [
+      {
+        "seccion": "1. Discriminación Fundamental: KES vs. MIS",
+        "tipo": "analisis",
+        "instruccion": "Completa el espacio con la forma nominativa 'kes' (personas) o 'mis' (cosas/lugares/animales).",
+        "items": [
+          "1. Mees, (___) elab meie kõrval, on arst. -> Pronombre: ___________",
+          "2. Auto, (___) seisab maja ees, on punane. -> Pronombre: ___________",
+          "3. Õpetaja, (___) meid õpetab, on väga lahke. -> Pronombre: ___________",
+          "4. Ülikool, (___) asub Tartus, on väga vana. -> Pronombre: ___________"
+        ]
+      },
+      {
+        "seccion": "2. Declinación de Relativos en Casos Oblicuos",
+        "tipo": "transformacion",
+        "instruccion": "Completa cada oración con la forma declinada correcta de 'kes' o 'mis' indicada entre paréntesis.",
+        "items": [
+          "1. See on tüdruk, (con quien: ___________) ma eile kinos käisin.",
+          "2. Film, (que vi [partitivo]: ___________) ma eile vaatasin, oli põnev.",
+          "3. Linnaosa, (en el que: ___________) me elame, on väga roheline.",
+          "4. Kolleeg, (a quien [allativo]: ___________) ma helistasin, ei vastanud."
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Cláusulas de Relativo",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio recordando colocar las dos comas obligatorias que aíslan a la cláusula de relativo.",
+        "items": [
+          "1. La persona con quien hablé ayer era muy amable.",
+          "2. El trabajo que hicimos la semana pasada fue muy difícil.",
+          "3. Aquel médico de quien te hablé trabaja en este hospital.",
+          "4. La ciudad en la que vivimos ahora es limpia y tranquila."
+        ]
+      },
+      {
+        "seccion": "4. Mis Personas y Cosas Indispensables",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones sobre tu vida utilizando oraciones de relativo con 'kes', 'kellega', 'mida' y 'milles'.",
+        "items": [
+          "Línea 1 (kes): Mul on hea sõber, kes ...",
+          "Línea 2 (kellega): Minu parim sõber on inimene, kellega ma ...",
+          "Línea 3 (mida): See on raamat / keel, mida ma ...",
+          "Línea 4 (milles): Mulle meeldib see koht, milles ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Seres humanos: KES (kelle, keda, kellega, kellest, kellele, kellel). Cosas/lugares: MIS (mille, mida, millega, millest, millele, milles). Toda oración de relativo va entre comas obligatoriamente.",
+      "errores_comunes": "Usar 'mis' para referirse a personas: *'Inimene, mis räägib'* (¡gravísimo error!). Para seres humanos es estrictamente: 'Inimene, kes räägib'.",
+      "consejo_estudio": "Asocia la raíz K- (kes, kellega, keda) con la palabra persona (K-eegi = alguien), y la raíz M- (mis, mida, milles) con la palabra cosa (M-idagi = algo)."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Pensando al Revés con Posposiciones (Tagasõnad) (L074)",
+    "descripcion": "Sabes describir personas y objetos con pronombres relativos ('kellega', 'mille kohta', 'milles').",
+    "puente": "En L074 exploraremos uno de los rasgos estructurales más apasionantes y característicos del estonio: las posposiciones (tagasõnad), donde las palabras de lugar y relación se colocan DESPUÉS del sustantivo en caso Genitivo ('maja ees', 'laua all', 'akna taga')."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el relativo correcto para la frase: \"La herramienta con la que trabajo...\". (trabajar con: comitativo).",
-      "pregunta": "Frase: `Tööriist, ________ ma töötan, on laual.` Opciones: `millega`, `millele`, `millelt`.",
+      "pregunta": "¿Qué pronombre relativo se debe usar para referirse a un ser humano en la oración: 'See on arst, _____ mind aitas'?",
       "opciones": [
-        "millega",
-        "millele",
-        "millelt."
+        "kes",
+        "mis",
+        "mida",
+        "mille"
       ],
-      "respuesta_correcta": "millega",
-      "feedback": "Opción `millega` es correcta. Feedback: *\"¡Excelente! El comitativo instrumental del relativo mis es 'millega'\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "Para seres humanos se utiliza estrictamente el pronombre relativo 'kes' (quien / que)."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el relativo \"que\" para personas junto con su coma previa (*, kes*) para conectar la frase.",
-      "pregunta": "Frase: `See on spetsialist ____________ teeb uue disaini.`",
-      "respuesta_correcta": ", kes",
-      "feedback": "Entrada esperada: `, kes`. Feedback: *\"¡Perfecto! Los relativos para personas exigen ', kes' con coma de separación obligatoria\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la forma en comitativo para 'con quien': 'See on kolleeg, _____ (con quien) ma töötan'.",
+      "opciones": [
+        "kellega",
+        "millega",
+        "kellele",
+        "kelles"
+      ],
+      "respuesta_correcta": "kellega",
+      "explicacion": "'Kellega' es la forma comitativa de 'kes' utilizada para personas ('con quien')."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se dice 'el libro que leí' usando el partitivo de objeto directo correcto?",
+      "opciones": [
+        "raamat, mida ma lugesin",
+        "raamat, keda ma lugesin",
+        "raamat, mis ma lugesin",
+        "raamat, kelle ma lugesin"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Los libros son cosas inanimadas y funcionan como objeto directo en caso partitivo: 'mida' (de mis)."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Conecta el relativo declinado con la función sintáctica que realiza en la cláusula.",
-      "pregunta": "- `kellega` -> `Asociación personal (Con quien)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las uniones relativas en estonio C1\"*.-"
+      "pregunta": "¿En estonio es obligatorio colocar comas antes y después de una oración de relativo que se encuentra dentro de la oración principal?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. La normativa estonia exige aislar completamente las cláusulas de relativo mediante comas."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "relatiivlause [[relatiivlause]]",
-      "asemel [[asemel]]",
-      "kes [[kes]]",
-      "mis [[mis]]",
-      "arendus [[arendus]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

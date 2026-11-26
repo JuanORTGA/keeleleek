@@ -1,213 +1,285 @@
 {
   "id_leccion": "L096",
-  "nivel": "C1",
-  "modulo": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
-  "titulo": "Conversación: negociación de salario y condiciones",
+  "nivel": "B1",
+  "modulo": "B1: Rumbo a la Certificación Oficial HARNO",
+  "titulo": "El Gran Salto: Guía y Estructura del Examen A2",
   "objetivos": [
-    "Negociar el salario (*palk*), condiciones de teletrabajo (*kodukontor*) y beneficios en estonio formal."
+    "Comprender la importancia legal y cívica del examen de nivel A2: requisito indispensable para el permiso de residencia de larga duración (pikaajaline elamisluba).",
+    "Analizar las diferencias entre el examen A1 y A2: mayor velocidad en audición, textos narrativos más extensos y redacción de 50 palabras.",
+    "Dominar las pautas de expresión escrita de A2: redacción de un correo electrónico formal (petición de información o reclamación cortés).",
+    "Conocer los criterios de evaluación de la prueba oral de A2: comparar dos fotografías y conversar con un compañero candidato.",
+    "Aprender a gestionar los tiempos de la prueba para no quedarse atascado en ningún ejercicio."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Del Simulacro A1 (L095) al Desafío Oficial A2",
+    "resumen": "En L095 completamos el simulacro inicial de A1 con preguntas de selección y redacción básica.",
+    "conexion": "El nivel A2 marca un antes y un después legal en Estonia: es el nivel oficialmente exigido por la Policía y Guardia Fronteriza (Politsei- ja Piirivalveamet) para la residencia de larga duración. En esta lección aprenderás los requisitos específicos de HARNO para A2: comprensión de conversaciones en tiendas, transportes y centros de salud, narración de hechos pasados y redacción de correos formales."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nLa negociación de compensaciones y condiciones laborales en el mercado tecnológico estonio se caracteriza por ser directa, fundamentada en datos objetivos de rendimiento y altamente cortés.\n\nEn términos de ingeniería de software, la negociación equivale a **acordar las condiciones de nivel de servicio (Service Level Agreement - SLA)**: establecemos el ancho de banda del desarrollador (salario, horas disponibles) y la calidad y rendimiento esperados por la empresa o cliente (código funcional, disponibilidad en sprints).\n\nAnalizaremos las fórmulas de negociación avanzadas principales:\n\n- **Minu palgasoov on [suma] eurot neto.** (Mi expectativa salarial es de [suma] euros netos).\n- **Kas teie ettevõttes on võimalik töötada kodukontorist?** (¿Es posible en su empresa trabajar desde casa?).\n- **Kas see pakkumine sisaldab ka lisatasusid või soodustusi?** (¿Esta oferta incluye también bonificaciones o beneficios adicionales?).\n- **Ma soovin läbi rääkida uue projekti tähtaegade üle.** (Deseo negociar sobre los plazos de entrega del nuevo proyecto. *tähtaegade üle* = posposición con Genitivo plural).\n\n#### Vocabulario nuevo\n- **palk** (salario / sueldo): *palk, palga, palka* (pronunciación: [palk])\n- **palgasoov** (expectativa salarial): *palgasoov, palgasoovi, palgasoovi* (pronunciación: [pal-ka-soːv])\n- **kodukontor** (teletrabajo / home office): *kodukontor, kodukontori, kodukontorit* (pronunciación: [ko-du-kon-tor])\n- **soodustus** (beneficio / bonificación): *soodustus, soodustuse, soodustust* (pronunciación: [soː-dus-tus])\n- **läbirääkimised** (negociaciones): *läbirääkimised* (Nom. pl. únicamente) (pronunciación: [læ-pi-ræː-ki-mi-set])\n\n#### Ejemplos\n1. **Minu palgasoov on kolm tuhat viissada eurot kuus neto.** (Mi expectativa salarial es de tres mil quinientos euros netos al mes. *palgasoov* = Sujeto).\n2. **Meie ettevõte pakub arendajatele täielikku kodukontori võimalust.** (Nuestra empresa ofrece a los desarrolladores la posibilidad total de teletrabajo. *kodukontori* = Genitivo modificador).\n3. **Kas teie pakutavad soodustused sisaldavad ka tervisekindlustust?** (¿Los beneficios que ofrecen incluyen también seguro de salud? *soodustused* = Sujeto pl.).\n4. **Meie läbirääkimised uue lepingu üle olid väga edukad.** (Nuestras negociaciones sobre el nuevo contrato fueron muy exitosas. *lepingu üle* = Posposición).\n5. **Ma tahan läbi rääkida paindliku tööaja ja puhkuse pikkuse üle.** (Quiero negociar sobre el horario de trabajo flexible y la duración de las vacaciones.)\n6. **Kas see tööpakkumine on teie poolt lõplik otsus?** (¿Es esta oferta de trabajo una decisión definitiva por su parte? *lõplik* = Definitiva).\n\n#### Diálogo contextualizado\n* **Intervjueerija:** Räägime nüüd lepingutingimustest. Mis on sinu oodatav palgasoov (expectativa salarial)? (Let's talk about the contract conditions now. What is your expected salary?)\n* **Kandidaat:** Minu palgasoov (expectativa) on neli tuhat eurot neto. Samuti on minu jaoks oluline töötada kodukontorist (teletrabajo). (My salary expectation is four thousand euros net. Also, working from home is important for me.)\n* **Intervjueerija:** See sobib. Me pakume paindlikku tööaega ja kolm päeva kodukontorit. Millised soodustused (beneficios) teile veel huvi pakuvad? (That works. We offer flexible working hours and three days of home office. What other benefits interest you?)\n* **Kandidaat:** Tervise ja sporditoetus oleksid väga head soodustused (beneficios) minu jaoks. (Health and sports compensation would be very good benefits for me.)\n\n---",
+    "texto": "### El Examen Estatal A2: La Llave de la Residencia Permanente\n\nEl examen oficial de nivel A2 (**A2-taseme eksam**) es el examen con mayor número de aspirantes de toda Estonia. Superarlo demuestra que eres capaz de desenvolverte de forma autónoma en situaciones cotidianas de la vida ciudadana, laboral y médica.\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│               ESTRUCTURA DEL EXAMEN OFICIAL HARNO (A2)                   │\n├──────────────┬─────────────┬───────────┬─────────────────────────────────┤\n│  Parte       │  Duración   │  Puntos   │  Contenido Principal            │\n├──────────────┼─────────────┼───────────┼─────────────────────────────────┤\n│  1. Kuulamine│  ~25 min    │  25 p.    │  Diálogos reales, noticias de   │\n│  (Audición)  │             │           │  radio, mensajes en el trabajo  │\n├─────────────┼─────────────┼───────────┼─────────────────────────────────┤\n│  2. Lugemine │  ~35 min    │  25 p.    │  Artículos de periódicos fáciles│\n│  (Lectura)   │             │           │  folletos turísticos y correos  │\n├─────────────┼─────────────┼───────────┼─────────────────────────────────┤\n│  3. Kirjutam.│  ~35 min    │  25 p.    │  Redacción de correo formal     │\n│  (Escritura) │             │           │  (40-50 palabras)               │\n├─────────────┼─────────────┼───────────┼─────────────────────────────────┤\n│  4. Rääkimine│  ~15 min    │  25 p.    │  1. Presentación personal       │\n│  (Habla)     │             │           │  2. Diálogo por parejas         │\n│              │             │           │  3. Comparación de imágenes     │\n├─────────────┼─────────────┼───────────┼─────────────────────────────────┤\n│  TOTAL       │  ~110 min   │  100 p.   │  Aprobado: Mínimo 60 puntos     │\n└─────────────┴─────────────┴───────────┴─────────────────────────────────┘\n```\n\n### 1. La Gran Novedad de A2: El Diálogo en Parejas (Paaristöö)\nA diferencia del nivel A1 (donde solo hablas con el examinador), en la prueba oral de A2 **entras a la sala con otro candidato**. El examinador les entrega una tarjeta con una situación (por ejemplo: organizar una fiesta de oficina o planear un viaje de fin de semana) y deben dialogar entre ustedes durante 3 minutos proponiendo ideas, haciendo preguntas y llegando a un acuerdo común.\n\n### 2. Estructura del Correo Formal de Nivel A2 (40-50 Palabras)\n- **Saludo formal:** *Austatud härra/proua Tamm!* (Estimado señor/señora Tamm) o *Tere!*  \n- **Motivo de la carta:** *Kirjutan teile seoses...* (Le escribo en relación con...)  \n- **Preguntas o peticiones:** *Sooviksin teada, kas...* (Quisiera saber si...)  \n- **Agradecimiento y despedida:** *Ette tänades ja heade soovidega, Carlos Blanco* (Agradeciendo de antemano y con buenos deseos, Carlos Blanco).",
     "ejemplos": [
       {
-        "estonio": "palk",
-        "traduccion": "salario / sueldo",
-        "nota_fonetica": "[palk]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "A2-taseme tunnistus on vajalik pikaajalise elamisloa taotlemiseks Eestis.",
+        "traduccion": "El certificado de nivel A2 es necesario para solicitar el permiso de residencia de larga duración en Estonia.",
+        "nota_fonetica": "[aa-kaks ta-se-me tun-nis-tus on va-ya-lik pi-kaa-ya-li-se e-la-mis-loa tao-tle-mi-seks ees-tis]",
+        "contexto": "Requisito legal oficial de la Policía y Guardia Fronteriza",
+        "porque_cambia": "Translatiivo de finalidad 'taotlemiseks' + término legal 'pikaajalise elamisloa'."
       },
       {
-        "estonio": "palgasoov",
-        "traduccion": "expectativa salarial",
-        "nota_fonetica": "[palgasoov]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kirjutan teile seoses teie kuulutusega ajalehes ja sooviksin täpsemat infot.",
+        "traduccion": "Le escribo en relación con su anuncio en el periódico y quisiera información más precisa.",
+        "nota_fonetica": "[kir-yu-tan tei-le se-o-ses tei-e kuu-lu-tu-se-ga a-ya-le-hes ya soo-vik-sin taep-se-mat in-fot]",
+        "contexto": "Frase de apertura modélica para la redacción de correo formal en A2",
+        "porque_cambia": "Fórmula epistolar 'seoses' con comitativo + condicional 'sooviksin' + comparativo 'täpsemat'."
       },
       {
-        "estonio": "kodukontor",
-        "traduccion": "teletrabajo / home office",
-        "nota_fonetica": "[kodukontor]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Suulises osas vestlevad kaks kandidaati omavahel ja võrdlevad kahte pilti.",
+        "traduccion": "En la parte oral dos candidatos conversan entre sí y comparan dos imágenes.",
+        "nota_fonetica": "[suu-li-ses o-sas vest-le-vad kaks kan-di-daa-ti o-ma-va-hel ya veord-le-vad kaeh-te pil-ti]",
+        "contexto": "Instrucciones metodológicas de la prueba oral de A2",
+        "porque_cambia": "Verbo recíproco 'vestlevad omavahel' + partitivo 'kahte pilti'."
       },
       {
-        "estonio": "soodustus",
-        "traduccion": "beneficio / bonificación",
-        "nota_fonetica": "[soodustus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas te saaksite palun teatada, millal see koolitus täpselt algab?",
+        "traduccion": "¿Podría usted por favor informar cuándo comienza exactamente esta formación?",
+        "nota_fonetica": "[kas te saak-si-te pa-lun tea-ta-da mil-lal see koo-li-tus taep-selt al-gab]",
+        "contexto": "Petición educada en el cuerpo del correo de examen",
+        "porque_cambia": "Condicional cortés 'saaksite' + infinitivo -da 'teatada'."
       },
       {
-        "estonio": "läbirääkimised",
-        "traduccion": "negociaciones",
-        "nota_fonetica": "[läbirääkimised]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tänan teid juba ette vastuse eest ja soovin ilusat päeva!",
+        "traduccion": "¡Le agradezco ya de antemano por la respuesta y le deseo un buen día!",
+        "nota_fonetica": "[tae-nan teid yu-ba et-te vas-tu-se eest ya soo-vin i-lu-sat pae-va]",
+        "contexto": "Fórmula de cierre cordial y profesional en la prueba escrita",
+        "porque_cambia": "Objeto en partitivo 'teid' + posposición 'vastuse eest'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Conversación: negociación de salario y condiciones",
+        "titulo": "Diferencias Clave entre el Examen A1 y el Examen A2 de HARNO",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Criterio",
+          "Nivel A1",
+          "Nivel A2 (El Gran Salto)"
         ],
         "filas": [
           [
-            "palk",
-            "palk",
-            "salario / sueldo"
+            "Duración total",
+            "~85 minutos",
+            "~110 minutos"
           ],
           [
-            "palgasoov",
-            "palgasoov",
-            "expectativa salarial"
+            "Extensión de escritura",
+            "20-30 palabras (nota informal)",
+            "40-50 palabras (correo formal/semiformal)"
           ],
           [
-            "kodukontor",
-            "kodukontor",
-            "teletrabajo / home office"
+            "Prueba oral",
+            "Solo con examinador (monólogo guiado)",
+            "Por parejas de candidatos + debate guiado"
           ],
           [
-            "soodustus",
-            "soodustus",
-            "beneficio / bonificación"
+            "Gramática clave",
+            "Presente, OLEMA, Trío de Oro",
+            "14 casos, pasado simple y perfecto, posposiciones"
           ],
           [
-            "läbirääkimised",
-            "läbirääkimised",
-            "negociaciones"
+            "Finalidad legal típica",
+            "Conocimiento inicial",
+            "Permiso de residencia de larga duración en Estonia"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "palk",
-      "traduccion": "salario / sueldo",
-      "pronunciacion_ipa": "[palk]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "palk",
-        "genitivo": "palga",
-        "partitivo": "palka"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "elamisluba",
+      "traduccion": "permiso de residencia",
+      "ejemplo": "Taotlen pikaajalist elamisluba.",
+      "audio": "elamisluba"
     },
     {
-      "palabra": "palgasoov",
-      "traduccion": "expectativa salarial",
-      "pronunciacion_ipa": "[palgasoov]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "palgasoov",
-        "genitivo": "palgasoovi",
-        "partitivo": "palgasoovi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "tunnistus",
+      "traduccion": "certificado / diploma oficial",
+      "ejemplo": "Sain kätte A2-taseme tunnistuse.",
+      "audio": "tunnistus"
     },
     {
-      "palabra": "kodukontor",
-      "traduccion": "teletrabajo / home office",
-      "pronunciacion_ipa": "[kodukontor]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kodukontor",
-        "genitivo": "kodukontori",
-        "partitivo": "kodukontorit"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kuulutus",
+      "traduccion": "anuncio / aviso clasificado",
+      "ejemplo": "Lugesin kuulutust lehest.",
+      "audio": "kuulutus"
     },
     {
-      "palabra": "soodustus",
-      "traduccion": "beneficio / bonificación",
-      "pronunciacion_ipa": "[soodustus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "soodustus",
-        "genitivo": "soodustuse",
-        "partitivo": "soodustust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "seoses",
+      "traduccion": "en relación con / respecto a",
+      "ejemplo": "Kirjutan teile seoses tööga.",
+      "audio": "seoses"
     },
     {
-      "palabra": "läbirääkimised",
-      "traduccion": "negociaciones",
-      "pronunciacion_ipa": "[läbirääkimised]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "läbirääkimised",
-        "genitivo": "läbirääkimised",
-        "partitivo": "läbirääkimised"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "võrdlema",
+      "traduccion": "comparar",
+      "ejemplo": "Võrdleme kahte erinevat fotot.",
+      "audio": "vordlema"
+    },
+    {
+      "palabra": "ette tänades",
+      "traduccion": "agradeciendo de antemano",
+      "ejemplo": "Ette tänades, Carlos Blanco.",
+      "audio": "ette_tanades"
+    },
+    {
+      "palabra": "taotlema",
+      "traduccion": "solicitar formalmente",
+      "ejemplo": "Taotlen uut dokumenti.",
+      "audio": "taotlema"
+    },
+    {
+      "palabra": "omavahel",
+      "traduccion": "entre sí / mutuamente",
+      "ejemplo": "Kandidaadid räägivad omavahel.",
+      "audio": "omavahel"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Preparando la Interacción Oral en Parejas de A2",
+      "contexto": "Dos estudiantes ensayan la conversación guiada simulando planear un evento de equipo.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Kandidaat A",
+          "texto": "Tere! Meie ülesanne on korraldada osakonna suvepäevad. Kuhu sa soovitaksid minna?",
+          "traduccion": "¡Hola! Nuestra tarea es organizar las jornadas de verano del departamento. ¿A dónde sugerirías ir?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Kandidaat B",
+          "texto": "Mina arvan, et me võiksime sõita Saaremaale. Seal saab mererannas puhata ja jalgratastega sõita.",
+          "traduccion": "Yo opino que podríamos viajar a Saaremaa. Allí se puede descansar en la playa y pasear en bicicleta."
+        },
+        {
+          "personaje": "Kandidaat A",
+          "texto": "Väga hea mõte! Aga kuidas me sinna sõidame? Kas võtame bussi või rendime autod?",
+          "traduccion": "¡Muy buena idea! ¿Pero cómo viajamos hasta allí? ¿Tomamos un autobús o alquilamos coches?"
+        },
+        {
+          "personaje": "Kandidaat B",
+          "texto": "Ühine buss oleks palju soodsam ja mugavam. Ma võin bussifirmast hinnapakkumise küsida.",
+          "traduccion": "Un autobús compartido sería mucho más económico y cómodo. Yo puedo pedir un presupuesto a la empresa de autobuses."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Correo Formal de Nivel A2",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios para dominar la estructura epistolar de nivel A2 exigida por HARNO.",
+    "secciones": [
+      {
+        "seccion": "1. Estructura Anatómica del Correo Formal",
+        "tipo": "analisis",
+        "instruccion": "Copia las 4 partes fundamentales de un correo formal estonio y asocia cada una con su fórmula correspondiente.",
+        "items": [
+          "1. Saludo formal: ___________________________________________________________",
+          "2. Motivo del correo (seoses...): ___________________________________________",
+          "3. Pregunta cortés con condicional (sooviksin teada...): ___________________",
+          "4. Cierre y despedida (ette tänades...): ____________________________________"
+        ]
+      },
+      {
+        "seccion": "2. Redacción Guiada de Correo Formal (50 Palabras)",
+        "tipo": "transformacion",
+        "instruccion": "Redacta a mano en tu cuaderno un correo de 45-50 palabras al director de un centro deportivo solicitando información sobre los horarios y precios de la piscina municipal.",
+        "items": [
+          "Línea 1 (saludo): Tere!",
+          "Línea 2 (motivo): Kirjutan teile seoses ujula külastamisega.",
+          "Línea 3 (preguntas sobre horarios y precios): Sooviksin teada, mis kell ... ja kui palju maksab ...",
+          "Línea 4 (despedida formal): Ette tänades ja heade soovidega, (tu nombre)"
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Expresiones de Diálogo en Parejas",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio las fórmulas para proponer y acordar en la prueba oral de parejas.",
+        "items": [
+          "1. En mi opinión podríamos organizar la reunión el viernes por la tarde.",
+          "2. ¿Qué te parece esta idea? ¿Tienes alguna otra propuesta?",
+          "3. Es una excelente propuesta, estoy completamente de acuerdo contigo.",
+          "4. Entonces decidimos que nos vemos mañana a las diez en la oficina."
+        ]
+      },
+      {
+        "seccion": "4. Mi Plan de Conquista del Nivel A2",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones sobre por qué necesitas el certificado A2 y cómo te sientes ante el examen.",
+        "items": [
+          "Línea 1 (eesmärk): A2-taseme eksam on minu jaoks väga tähtis, sest ...",
+          "Línea 2 (elamisluba): Ma vajan tunnistust pikaajalise ... taotlemiseks.",
+          "Línea 3 (harjutamine): Ma harjutan iga päev kuulamist ja ...",
+          "Línea 4 (lootus): Ma loodan, et sooritan eksami edukalt ja ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "A2: 110 min de examen. Escritura: correo formal de 40-50 palabras (saludo, seoses..., sooviksin teada, ette tänades). Prueba oral por parejas: dialogar, proponer y llegar a un acuerdo común.",
+      "errores_comunes": "Monopolizar la conversación en la prueba oral por parejas. Los examinadores evalúan la interacción: debes hablar, pero también escuchar a tu compañero y preguntarle: 'Mida sina arvad?' (¿Qué opinas tú?).",
+      "consejo_estudio": "Memoriza la fórmula 'Kirjutan teile seoses...' [kir-yu-tan tei-le se-o-ses] (Le escribo en relación con...): es el inicio perfecto que demuestra dominio formal inmediato."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Simulacro en Vivo: Examen Teórico-Práctico A2 (L097)",
+    "descripcion": "Conoces los criterios oficiales y el formato del examen estatal A2.",
+    "puente": "En L097 te enfrentarás al simulacro integral cronometrado de nivel A2 para medir tu puntuación real sobre los 100 puntos del examen estatal."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el término adecuado para \"beneficios\" en Nominativo plural en la frase: \"Los beneficios son excelentes\".",
-      "pregunta": "Frase: `Meie ________ on väga head.` Opciones: `soodustus`, `soodustused`, `soodustust`.",
+      "pregunta": "¿Qué novedad metodológica fundamental introduce la prueba oral de nivel A2 en comparación con A1?",
       "opciones": [
-        "soodustus",
-        "soodustused",
-        "soodustust."
+        "La interacción en parejas entre dos candidatos para planear una actividad juntos",
+        "Un monólogo en solitario de 30 minutos",
+        "Un examen de gramática escrita",
+        "No hay prueba oral en A2"
       ],
-      "respuesta_correcta": "soodustused",
-      "feedback": "Opción `soodustused` es correcta. Feedback: *\"¡Perfecto! El sujeto plural exige el Nominativo plural 'soodustused'\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "En el nivel A2 los candidatos entran por parejas y deben interactuar y negociar una solución común guiada por una tarjeta de situación."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el término \"expectativa salarial\" (*palgasoov*) en Nominativo para completar.",
-      "pregunta": "Frase: `Minu ____________ on kolm tuhat eurot neto.`",
-      "respuesta_correcta": "palgasoov",
-      "feedback": "Entrada esperada: `palgasoov`. Feedback: *\"¡Correcto! 'palgasoov' expresa la meta económica propuesta por el candidato\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la expresión formal para abrir un correo en el examen A2: 'Kirjutan teile _____ (en relación con) teie kuulutusega'.",
+      "opciones": [
+        "seoses",
+        "jaoks",
+        "kohta",
+        "pärast"
+      ],
+      "respuesta_correcta": "seoses",
+      "explicacion": "'Seoses' (en relación con / con motivo de) es la fórmula estándar de correspondencia formal en estonio."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la extensión recomendada para el texto formal en la prueba de escritura de nivel A2 de HARNO?",
+      "opciones": [
+        "Entre 40 y 50 palabras",
+        "Exactamente 10 palabras",
+        "Más de 300 palabras",
+        "No hay límite mínimo ni máximo"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "En el nivel A2 se exige un correo formal o semiformal de entre 40 y 50 palabras estructurado en párrafos claros."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el término en estonio con la condición laboral que describe en el acuerdo de contratación.",
-      "pregunta": "- `palk` -> `Compensación monetaria básica (Salario / Sueldo)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has asimilado la terminología del acuerdo de nivel de servicio (SLA) laboral en C1\"*.-"
+      "pregunta": "¿El certificado oficial de nivel A2 de HARNO es el requisito legal para solicitar el permiso de residencia de larga duración en Estonia?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. La Ley de Extranjería de Estonia estipula el nivel A2 como requisito de competencia lingüística para la residencia de larga duración."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "palk [[palk]]",
-      "palgasoov [[palgasoov]]",
-      "kodukontor [[kodukontor]]",
-      "soodustus [[soodustus]]",
-      "läbirääkimised [[läbirääkimised]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

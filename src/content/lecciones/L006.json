@@ -1,183 +1,301 @@
 {
   "id_leccion": "L006",
   "nivel": "A1",
-  "modulo": "La Estructura de la Oración",
-  "titulo": "Los artículos",
+  "modulo": "A1: La Oración Básica",
+  "titulo": "¡Sin Artículos! Menos Cosas por Memorizar",
   "objetivos": [
-    "Estudiar los fundamentos de la clase: Los artículos.",
-    "Aprender el vocabulario y términos específicos relacionados.",
-    "Completar la práctica escrita para el cuaderno y las pruebas interactivas."
+    "Descubrir con alivio que en estonio NO existen los artículos ('el, la, los, las, un, una').",
+    "Aprender cómo el orden de las palabras indica si algo es específico o indefinido.",
+    "Aprender a usar la palabra 'see' (este/ese) cuando quieras apuntar a algo concreto.",
+    "Completar la práctica escrita para el cuaderno traduciendo y comparando con el español."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L001 - L005)",
+    "resumen": "En las lecciones anteriores cocinamos los pronombres (ma, sa, ta), el verbo OLEMA, el orden neutro SVO ('Ma söön leiba') y la regla de énfasis V2 ('Täna õpin ma').",
+    "conexion": "Ahora que construyes oraciones completas, te preguntarás: ¿dónde pongo 'el', 'la', 'un' o 'una'? ¡En ningún sitio! En estonio esa capa desaparece por completo, simplificando tu aprendizaje."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "Una Gran Noticia para Hispanohablantes",
+      "texto": "En español tenemos 8 formas de artículos obligatorios: *el, la, los, las, un, una, unos, unas*. En estonio no existe **NINGUNO**. La palabra desnuda lleva consigo todo el significado.\n\n• **raamat** = libro / un libro / el libro\n• **kohv** = café / un café / el café\n• **sõber** = amigo / un amigo / el amigo"
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "¿Cómo sabemos si es 'el' o 'un'? El Secreto del Orden",
+      "encabezados": [
+        "Oración Estonia",
+        "Elemento Inicial",
+        "Traducción Natural",
+        "Matiz de Definitud"
+      ],
+      "filas": [
+        [
+          "Raamat on laual.",
+          "Raamat (Sujeto al inicio)",
+          "El libro está en la mesa.",
+          "Específico / Ya conocido (Definido)"
+        ],
+        [
+          "Laual on raamat.",
+          "Laual (Lugar al inicio)",
+          "En la mesa hay un libro.",
+          "Nuevo / Presentación de algo (Indefinido)"
+        ],
+        [
+          "Auto on maja ees.",
+          "Auto (Sujeto al inicio)",
+          "El coche está delante de la casa.",
+          "El coche del que ya hablábamos."
+        ],
+        [
+          "Maja ees on auto.",
+          "Maja ees (Lugar al inicio)",
+          "Delante de la casa hay un coche.",
+          "Un coche cualquiera no identificado."
+        ]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "El Comodín 'See' (Este / Ese)",
+      "texto": "Si necesitas dejar 100% claro que hablas de algo específico ('el libro este en concreto'), los estonios usan el pronombre demostrativo **see**:\n• *See raamat on väga põnev.* (Este libro / El libro este es muy emocionante)."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Economía del Lenguaje Nórdico",
+      "texto": "Este rasgo hace que el estonio sea sumamente directo y conciso. No hay espacio para adornos gramaticales innecesarios: cada palabra aporta significado real."
+    }
   ],
   "explicacion": {
-    "texto": "# Clase L006: La Ausencia Total de Artículos en Estonio\n\nEl estonio **no tiene artículos** (ni definidos como \"el/la\", ni indefinidos como \"un/una\").\n\n## 1. ¿Cómo se expresa la definitud?\nEl contexto, el orden de las palabras y la declinación de los casos indican si nos referimos a algo específico o general.\n* *Raamat on laual.* -> El libro está en la mesa (se entiende por el orden).\n* *Laual on raamat.* -> En la mesa hay un libro.\n\nTambién se puede usar el pronombre demostrativo *see* (este/ese) para enfatizar que es un objeto determinado.\n\n---\n\n### Ejercicios para el Cuaderno\n1. Traduce al español las oraciones y explica la diferencia basada en el orden:\n   a) *Koer on aias.*\n   b) *Aias on koer.*\n2. Escribe una regla en tu cuaderno sobre cómo sustituir el artículo \"el/la\" usando el demostrativo *see*.\n",
+    "texto": "En estonio no existen los artículos definidos ni indefinidos. La definitud se transmite por el contexto o el orden de los elementos. Cuando se coloca el sustantivo primero se asume que es conocido; cuando se coloca al final se asume indefinido. Para enfatizar 'este', se usa 'see'.",
     "ejemplos": [
       {
-        "estonio": "Tere hommikust!",
-        "traduccion": "¡Buenos días!",
-        "nota_fonetica": "[ˈtere]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'tere'"
+        "estonio": "Tere! Raamat on siin laual.",
+        "traduccion": "¡Hola! El libro está aquí en la mesa.",
+        "nota_fonetica": "[TE-re RAA-mat on siin LAU-al]",
+        "porque_cambia": "Reutiliza 'Tere' (L001) y 'siin' (L005). 'Raamat' al inicio funciona como 'el libro'."
       },
       {
-        "estonio": "Ma õpin eesti keelt.",
-        "traduccion": "Estudio estonio.",
-        "nota_fonetica": "[ˈøppimɑ]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'õppima'"
+        "estonio": "Laual on üks uus raamat.",
+        "traduccion": "En la mesa hay un nuevo libro.",
+        "nota_fonetica": "[LAU-al on üks uus RAA-mat]",
+        "porque_cambia": "Lugar primero ('Laual') y uso opcional de 'üks' (uno) para reforzar que es 'un'."
       },
       {
-        "estonio": "Eesti keel on ilus.",
-        "traduccion": "El estonio es hermoso.",
-        "nota_fonetica": "[keːl]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'keel'"
+        "estonio": "See kohv on väga kuum, aitäh!",
+        "traduccion": "Este café está muy caliente, ¡gracias!",
+        "nota_fonetica": "[see kohv on VÆ-ga kuum ai-tæh]",
+        "porque_cambia": "Uso de 'see' para señalar el café en concreto, combinado con 'aitäh' (L001)."
+      },
+      {
+        "estonio": "Kass on aias, aga koer on toas.",
+        "traduccion": "El gato está en el jardín, pero el perro está en la habitación.",
+        "nota_fonetica": "[kass on AI-as A-ga koer on TO-as]",
+        "porque_cambia": "Dos sustantivos definidos ('kass' = el gato, 'koer' = el perro) sin ningún artículo."
       }
     ],
     "tablas": [
       {
-        "titulo": "Muestrario de Casos: 'tere'",
+        "titulo": "Comparativa de Ahorro Gramatical: Español vs Estonio",
         "encabezados": [
-          "Caso",
-          "Singular",
-          "Significado"
+          "Español (Con Artículos)",
+          "Estonio (Directo y Limpio)"
         ],
         "filas": [
           [
-            "Nominativo (Nimetav)",
-            "tere",
-            "hola"
+            "El estudiante lee un libro.",
+            "Üliõpilane loeb raamatut."
           ],
           [
-            "Genitivo (Omastav)",
-            "tere",
-            "de hola"
+            "Un café, por favor.",
+            "Üks kohv, palun."
           ],
           [
-            "Partitivo (Osastav)",
-            "teret",
-            "a/con/de hola"
+            "El pan está sobre la mesa.",
+            "Leib on laual."
+          ],
+          [
+            "La amiga está aquí.",
+            "Sõber on siin."
           ]
         ]
       }
     ],
-    "notes_culturales": "En Estonia, el lenguaje técnico e informático convive de forma cotidiana debido a la completa digitalización de la administración pública y su fuerte ecosistema de startups tecnológicas."
+    "notes_culturales": "Los estonios valoran la precisión y la concisión. Al principio te resultará extraño no decir 'el' o 'la', pero en pocas semanas apreciarás la velocidad y claridad con la que se forman los pensamientos en este idioma."
   },
   "vocabulario": [
     {
-      "palabra": "tere",
-      "traduccion": "hola",
-      "pronunciacion_ipa": "[ˈtere]",
-      "tipo": "interjección",
-      "casos_relevantes": {
-        "nominativo": "tere",
-        "genitivo": "tere",
-        "partitivo": "teret"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "see",
+      "traduccion": "este / esta / esto / ese / esa",
+      "pronunciacion_ipa": "[seː]",
+      "tipo": "pronombre demostrativo",
+      "frase_ejemplo": "See on minu sõber.",
+      "traduccion_ejemplo": "Este es mi amigo."
     },
     {
-      "palabra": "õppima",
-      "traduccion": "aprender / estudiar",
-      "pronunciacion_ipa": "[ˈøppimɑ]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "õppida",
-        "genitivo": "õpin",
-        "partitivo": "õpib"
-      },
-      "frase_ejemplo": "Ma õpin eesti keelt.",
-      "traduccion_ejemplo": "Estudio estonio."
+      "palabra": "üks",
+      "traduccion": "uno / un (numeral)",
+      "pronunciacion_ipa": "[üks]",
+      "tipo": "numeral",
+      "frase_ejemplo": "Üks kohv, palun!",
+      "traduccion_ejemplo": "Un café, por favor."
     },
     {
-      "palabra": "keel",
-      "traduccion": "idioma / lengua",
-      "pronunciacion_ipa": "[keːl]",
+      "palabra": "kass",
+      "traduccion": "gato",
+      "pronunciacion_ipa": "[kɑsː]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "keel",
-        "genitivo": "keele",
-        "partitivo": "keelt"
-      },
-      "frase_ejemplo": "Eesti keel on ilus.",
-      "traduccion_ejemplo": "El estonio es hermoso."
+      "frase_ejemplo": "Kass magab diivanil.",
+      "traduccion_ejemplo": "El gato duerme en el sofá."
     },
     {
-      "palabra": "raamat",
-      "traduccion": "libro",
-      "pronunciacion_ipa": "[ˈrɑːmɑt]",
+      "palabra": "koer",
+      "traduccion": "perro",
+      "pronunciacion_ipa": "[koer]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "raamat",
-        "genitivo": "raamatu",
-        "partitivo": "raamatut"
-      },
-      "frase_ejemplo": "Mul on uus raamat.",
-      "traduccion_ejemplo": "Tengo un libro nuevo."
+      "frase_ejemplo": "Koer jookseb aias.",
+      "traduccion_ejemplo": "El perro corre en el jardín."
+    },
+    {
+      "palabra": "tuba",
+      "traduccion": "habitación / cuarto",
+      "pronunciacion_ipa": "[ˈtu.bɑ]",
+      "tipo": "sustantivo",
+      "frase_ejemplo": "Tuba on soe.",
+      "traduccion_ejemplo": "La habitación está tibia."
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación práctica sobre Los artículos",
-      "contexto": "Dos profesionales hablan en su oficina en Tallin",
+      "titulo": "Buscando las Cosas en la Oficina",
+      "contexto": "Dos compañeros de trabajo organizan sus materiales en el escritorio.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas see kood töötab?",
-          "traduccion": "¡Hola! ¿Cómo funciona este código?",
-          "tiempo": "presente"
+          "personaje": "Kristjan",
+          "estonio": "Tere! Kus minu sülearvuti on?",
+          "traduccion": "¡Hola! ¿Dónde está mi portátil?",
+          "audio_url": null
         },
         {
-          "personaje": "Laura",
-          "estonio": "See töötab hästi. Kontrollime koos.",
-          "traduccion": "Funciona bien. Revisemos juntos.",
-          "tiempo": "presente"
+          "personaje": "Eliise",
+          "estonio": "Tere! Arvuti on laual ja märkmik on seal.",
+          "traduccion": "¡Hola! El ordenador está en la mesa y el cuaderno está allí.",
+          "audio_url": null
+        },
+        {
+          "personaje": "Kristjan",
+          "estonio": "Aitäh! Kas see kohv on sinu oma?",
+          "traduccion": "¡Gracias! ¿Este café es el tuyo?",
+          "audio_url": null
+        },
+        {
+          "personaje": "Eliise",
+          "estonio": "Jah, see on minu kohv. Suur tänu!",
+          "traduccion": "Sí, este es mi café. ¡Muchas gracias!",
+          "audio_url": null
         }
-      ],
-      "notes_gramaticales": "El verbo 'töötama' (trabajar/funcionar) se conjuga en tercera persona singular como 'töötab'."
+      ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Töövihik: Tarea Escrita para el Cuaderno",
+    "instrucciones": "Abre tu cuaderno. En esta lección aprenderemos a pensar en estonio sin la 'muleta' de los artículos.",
+    "secciones": [
+      {
+        "titulo": "1. El Efecto del Orden: Definido vs Indefinido",
+        "descripcion": "Copia las siguientes dos parejas de oraciones en tu cuaderno y anota al lado su traducción exacta al español explicando la diferencia:",
+        "tipo": "analisis_comparativo",
+        "items": [
+          "Pareja 1A: Koer on aias. → Traducción: _________________________________",
+          "Pareja 1B: Aias on koer. → Traducción: _________________________________",
+          "Pareja 2A: Kohv on laual. → Traducción: ________________________________",
+          "Pareja 2B: Laual on kohv. → Traducción: ________________________________"
+        ]
+      },
+      {
+        "titulo": "2. Elimina los Artículos Fantasma",
+        "descripcion": "Traduce al estonio las siguientes frases escribiendo directamente el sustantivo sin inventar artículos:",
+        "tipo": "traduccion_escrita",
+        "items": [
+          "a) 'El café está caliente.' → __________________________________________",
+          "b) 'La amiga come pan.' → ____________________________________________",
+          "c) 'Un libro está en la habitación.' → _________________________________",
+          "d) 'Este gato es muy bonito.' → ________________________________________"
+        ]
+      },
+      {
+        "titulo": "3. Integración de Ingredientes Anteriores",
+        "descripcion": "Traduce uniendo tus ingredientes de L001 a L006 (saludos, pronombres, OLEMA, SVO, V2):",
+        "tipo": "redaccion_guiada",
+        "items": [
+          "a) '¡Buenos días! Hoy el café está muy sabroso, gracias.'",
+          "b) 'Aquí hay un libro interesante y yo estoy feliz.'",
+          "c) 'Este estudiante no está en casa hoy.'"
+        ]
+      },
+      {
+        "titulo": "4. Regla de Oro en tu Cuaderno",
+        "descripcion": "Escribe en tu cuaderno con letra grande y recuadrada tu propia regla de oro sobre los artículos para no olvidarla jamás:",
+        "tipo": "nota_personal",
+        "items": [
+          "• '¡En estonio no existen los artículos! La palabra sola dice todo.'"
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "• Cero artículos: no busques 'el' ni 'la'.\n• Sustantivo al inicio = conocido (El gato...).\n• Lugar al inicio = nuevo (En el jardín hay un gato...).\n• Para decir 'este/ese' usa 'see'.",
+      "consejo_estudio": "Cuando leas en estonio, no intentes traducir palabra por palabra con artículos mentales. Visualiza el concepto directamente."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Próximo Ingrediente: Paz Mental sin Género Gramatical (L007)",
+    "resumen": "Ya no tienes que preocuparte nunca más por los artículos 'el' y 'la'.",
+    "conexion": "En la lección L007 llega el siguiente gran alivio del idioma estonio: tampoco existe el género gramatical (masculino o femenino) en los sustantivos ni en los adjetivos. ¡Una sola palabra sirve para todos!"
+  },
   "ejercicios": [
     {
       "tipo": "opcion_multiple",
-      "instruccion": "Elige la traducción correcta para la palabra de esta lección: 'tere'",
-      "pregunta": "¿Cuál es el significado de 'tere'?",
+      "pregunta": "¿Cómo se dice el artículo definido 'la' (como en 'la mesa') en estonio?",
       "opciones": [
-        "hola",
-        "computadora",
-        "perro",
-        "libro"
+        "Se usa la partícula 'la'",
+        "Se usa 'see' obligatoriamente",
+        "No existe ningún artículo en estonio",
+        "Depende de si termina en vocal"
       ],
-      "respuesta_correcta": "hola",
-      "feedback": "¡Excelente! 'tere' significa 'hola'."
+      "respuesta_correcta": 2,
+      "explicacion": "En estonio no existe ningún tipo de artículo (ni definido ni indefinido)."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la palabra 'tere' en el espacio en blanco.",
-      "pregunta": "En estonio se escribe: ________ (tere).",
-      "respuesta_correcta": "tere",
-      "feedback": "¡Muy bien escrito! La palabra es 'tere'."
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué diferencia hay entre 'Kass on toas' y 'Toas on kass'?",
+      "opciones": [
+        "Significan exactamente lo mismo sin matiz alguno",
+        "'Kass on toas' habla del gato conocido; 'Toas on kass' presenta a un gato por primera vez (hay un gato en la habitación)",
+        "'Toas on kass' es incorrecta gramaticalmente",
+        "Una está en pasado y la otra en presente"
+      ],
+      "respuesta_correcta": 1,
+      "explicacion": "Colocar el sustantivo al inicio ('Kass on toas') equivale a 'El gato está en la habitación'. Empezar por el lugar ('Toas on kass') equivale a 'En la habitación hay un gato'."
     },
     {
       "tipo": "verdadero_falso",
-      "instruccion": "Responde si la afirmación es correcta.",
-      "pregunta": "¿La traducción de 'tere' es 'hola'?",
+      "pregunta": "La palabra 'see' puede usarse como demostrativo para apuntar a un objeto concreto ('este/ese').",
+      "respuesta_correcta": true,
+      "explicacion": "¡Verdadero! 'See' equivale a 'este / esta / ese / esa' y se usa cuando quieres especificar un objeto determinado."
+    },
+    {
+      "id": "l006_ex4",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cómo se pregunta de forma educada '¿Hablas tú inglés o estonio?'?",
       "opciones": [
-        "Verdadero",
-        "Falso"
+        "Kas sa räägid inglise või eesti keelt?",
+        "Sa räägid keel?",
+        "Miks räägime?",
+        "Kuidas rääkida?"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "¡Correcto! 'tere' se traduce exactamente como 'hola'."
+      "respuesta_correcta": "Kas sa räägid inglise või eesti keelt?",
+      "explicacion": "Las preguntas de sí/no o disyuntivas se inician con la partícula interrogativa 'Kas', y el idioma como objeto de 'rääkima' va en caso partitivo ('keelt')."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "Recuerda que en estonio la primera sílaba siempre lleva el acento tónico principal y la duración de las letras cambia el significado de la palabra.",
-    "examples_audio": [
-      "tere [[ˈtere]]",
-      "õppima [[ˈøppimɑ]]",
-      "keel [[keːl]]",
-      "raamat [[ˈrɑːmɑt]]"
-    ]
-  },
-  "referencias": "EIS / Keeleleek Educational Guide for IT Professionals"
+  ]
 }

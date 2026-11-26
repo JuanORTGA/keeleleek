@@ -1,6 +1,23 @@
 import { useState, useCallback } from 'react';
 import { supabase } from '../lib/supabase';
 
+const CUSTOM_WORDS_KEY = 'keeleleek_vocabulary_words_v1';
+
+const getLocalWords = () => {
+  try {
+    const raw = localStorage.getItem(CUSTOM_WORDS_KEY);
+    return raw ? JSON.parse(raw) : [];
+  } catch {
+    return [];
+  }
+};
+
+const saveLocalWords = (words) => {
+  try {
+    localStorage.setItem(CUSTOM_WORDS_KEY, JSON.stringify(words));
+  } catch {}
+};
+
 export const useAdminVocabulary = () => {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
@@ -9,6 +26,9 @@ export const useAdminVocabulary = () => {
   const searchWords = useCallback(async ({ query = '', limit = 50, offset = 0 }) => {
     setLoading(true);
     setError(null);
+    let dbWords = [];
+    let dbCount = 0;
+
     try {
       let supabaseQuery = supabase
         .from('palabras')
@@ -22,15 +42,29 @@ export const useAdminVocabulary = () => {
         .order('palabra', { ascending: true })
         .range(offset, offset + limit - 1);
 
-      if (fetchError) throw fetchError;
-      return { data, count };
+      if (!fetchError && data) {
+        dbWords = data;
+        dbCount = count || data.length;
+      }
     } catch (err) {
-      console.error('Error fetching words:', err);
-      setError(err);
-      return { data: [], count: 0 };
+      console.warn('Error fetching words from Supabase, using local cache:', err);
     } finally {
       setLoading(false);
     }
+
+    const localWords = getLocalWords().filter(w => {
+      if (!query) return true;
+      const q = query.toLowerCase();
+      return (w.palabra || '').toLowerCase().includes(q) || (w.traduccion || '').toLowerCase().includes(q);
+    });
+
+    const mergedMap = new Map();
+    [...dbWords, ...localWords].forEach(w => {
+      if (w) mergedMap.set(w.id || w.palabra, w);
+    });
+    const combined = Array.from(mergedMap.values());
+
+    return { data: combined, count: Math.max(dbCount, combined.length) };
   }, []);
 
   // Fetch all cases for a specific word
@@ -74,6 +108,7 @@ export const useAdminVocabulary = () => {
 
   // Update the word itself (e.g. adding audio_url)
   const updateWord = useCallback(async (palabraId, updates) => {
+    let updatedData = null;
     try {
       const { data, error: updateError } = await supabase
         .from('palabras')
@@ -81,44 +116,56 @@ export const useAdminVocabulary = () => {
         .eq('id', palabraId)
         .select();
 
-      if (updateError) throw updateError;
-      return data[0];
+      if (!updateError && data && data[0]) updatedData = data[0];
     } catch (err) {
-      console.error('Error updating word:', err);
-      throw err;
+      console.warn('Error updating word in Supabase, updating localStorage:', err);
     }
+
+    const currentLocal = getLocalWords();
+    const idx = currentLocal.findIndex(w => w.id === palabraId || w.palabra === palabraId);
+    if (idx >= 0) {
+      currentLocal[idx] = { ...currentLocal[idx], ...updates };
+      saveLocalWords(currentLocal);
+      return currentLocal[idx];
+    }
+    return updatedData || { id: palabraId, ...updates };
   }, []);
 
   // Delete a word completely
   const deleteWord = useCallback(async (palabraId) => {
     try {
-      const { error: deleteError } = await supabase
+      await supabase
         .from('palabras')
         .delete()
         .eq('id', palabraId);
-
-      if (deleteError) throw deleteError;
-      return true;
     } catch (err) {
-      console.error('Error deleting word:', err);
-      throw err;
+      console.warn('Error deleting word in Supabase:', err);
     }
+
+    const currentLocal = getLocalWords().filter(w => w.id !== palabraId && w.palabra !== palabraId);
+    saveLocalWords(currentLocal);
+    return true;
   }, []);
   
   // Create a new word
   const createWord = useCallback(async (wordData) => {
+    let created = null;
     try {
       const { data, error: createError } = await supabase
         .from('palabras')
         .insert([wordData])
         .select();
 
-      if (createError) throw createError;
-      return data[0];
+      if (!createError && data && data[0]) created = data[0];
     } catch (err) {
-      console.error('Error creating word:', err);
-      throw err;
+      console.warn('Error creating word in Supabase, saving to localStorage:', err);
     }
+
+    const record = created || { id: `word-${Date.now()}`, ...wordData };
+    const currentLocal = getLocalWords();
+    currentLocal.unshift(record);
+    saveLocalWords(currentLocal);
+    return record;
   }, []);
   
   // Add a new case for a word if it doesn't exist

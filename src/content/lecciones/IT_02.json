@@ -1,0 +1,277 @@
+{
+  "id_leccion": "IT_02",
+  "nivel": "PROG (IT & Startups)",
+  "modulo": "Módulo 13: IT Tech: Estonio para Startups",
+  "titulo": "Code Review y Pull Requests sin Fricción",
+  "objetivos": [
+    "Aprender a redactar títulos y resúmenes descriptivos de Pull Requests y Merge Requests en estonio técnico.",
+    "Dominar las fórmulas de cortesía y asertividad para sugerir cambios sin sonar imperativo ni confrontativo.",
+    "Expresar aprobación de código (koodi heakskiitmine / LGTM) y solicitar correcciones específicas.",
+    "Emplear el modo condicional (-ks) para formular recomendaciones de arquitectura elegantes (nt 'Võiks kaaluda...').",
+    "Responder constructivamente a las revisiones de colegas y documentar las soluciones aplicadas."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "IT_01: Daily Stand-up & Sprints en Skype, Wise y Bolt",
+    "resumen": "Aprendiste a estructurar tu reporte diario de trabajo con las 3 preguntas clave del stand-up, usando pretérito, presente y gestión de bloqueos.",
+    "conexion": "Cuando terminas tu ticket del sprint, creas una rama y envías un Pull Request. En esta lección aprenderás a comunicarte fluidamente durante la revisión de código."
+  },
+  "explicacion": {
+    "texto": "En los equipos de desarrollo de software estonios, la revisión de código (*koodiülevaatus* o comúnmente *code review*) se rige por una cultura de comunicación directa, constructiva y respetuosa (*viisakas ja konstruktiivne tagasiside*).\n\n### 1. El Modo Condicional en la Revisión de Código\n\nPara evitar órdenes directas que puedan sonar rudas o tajantes, los ingenieros estonios utilizan sistemáticamente el condicional (*tingiv kõneviis*, sufijo **-ks**):\n\n* En vez de decir: *Muuda see funktsioon!* (¡Cambia esta función! - Imperativo brusco),\n* Se dice: *Võiksime siin funktsiooni lihtsustada* (Podríamos simplificar la función aquí) o *Kas oleks mõistlik see muutuja ümber nimetada?* (¿Sería razonable renombrar esta variable?).\n\n### 2. Estructura de un Comentario de Code Review Eficaz\n\nUn buen comentario técnico en GitHub o GitLab sigue tres pasos:\n1. **Apreciación / Contexto:** *Hea lahendus!* (¡Buena solución!) o *Loogika on arusaadav* (La lógica se entiende bien).\n2. **Observación técnica con condicional:** *Aga siin võiks tekkida mäluleke, kui massiiv on tühi* (Pero aquí podría producirse una fuga de memoria si el arreglo está vacío).\n3. **Propuesta concreta:** *Soovitan kasutada valikulist aheldamist (optional chaining).* (Recomiendo usar encadenamiento opcional).\n\n### 3. Vocabulario de Decisiones en Pull Requests\n\n* **Heaks kiitma / Kiidan heaks:** Aprobar el PR (equivalente a *Approve* en GitHub).\n* **Muudatusi nõudma:** Solicitar cambios (*Request changes*).\n* **Haru liitma:** Fusionar la rama (*Merge branch*).\n* **Konflikte lahendama:** Resolver conflictos de fusión (*Resolve merge conflicts*).",
+    "ejemplos": [
+      {
+        "estonio": "Kas sa saaksid mu viimase pull requesti üle vaadata, kui sul aega tekib?",
+        "traduccion": "¿Podrías revisar mi último pull request cuando tengas tiempo?",
+        "nota_fonetica": "[kɑs sɑ ˈsɑːk.sid mu ˈviː.mɑs.te pull reˈkwes.ti ˈy.le ˈvɑː.dɑ.tɑ kui sul ˈɑe.gɑ ˈte.kib]",
+        "contexto": "Mensaje cordial enviado por Slack a un compañero de equipo.",
+        "porque_cambia": "Uso de 'saaksid' (condicional de segunda persona) para pedir favores con cortesía."
+      },
+      {
+        "estonio": "Kood näeb väga puhas välja, aga see päring võiks vajada indeksit.",
+        "traduccion": "El código se ve muy limpio, pero esta consulta podría requerir un índice.",
+        "nota_fonetica": "[koːd nææb ˈvæ.gɑ ˈpu.hɑs ˈvæl.jɑ ˈɑ.gɑ seː ˈpæ.riŋ vɤiks ˈvɑ.jɑ.dɑ ˈin.dek.sit]",
+        "contexto": "Comentario de revisión en un pull request de base de datos.",
+        "porque_cambia": "'Võiks vajada' combina el condicional con el infinitivo en -da para atenuar la crítica."
+      },
+      {
+        "estonio": "Parandasin kõik märkused ja uuendasin automaattestid.",
+        "traduccion": "Corregí todas las observaciones y actualicé las pruebas automáticas.",
+        "nota_fonetica": "[ˈpɑ.rɑn.dɑ.sin kɤik ˈmær.ku.sed jɑ ˈuː.en.dɑ.sin ˌɑu.to.mɑːtˈtes.tid]",
+        "contexto": "Respuesta al revisor tras implementar los cambios sugeridos.",
+        "porque_cambia": "Plural nominativo/acusativo de 'märkus' ('märkused') como objeto directo total."
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Frases Clave para Code Review en Estonio",
+        "encabezados": [
+          "Intención",
+          "Frase en Estonio",
+          "Traducción al Español",
+          "Tono / Nivel"
+        ],
+        "filas": [
+          [
+            "Solicitar revisión",
+            "Kas keegi saaks koodiülevaatuse teha?",
+            "¿Alguien podría hacer una revisión de código?",
+            "Cordial / Colaborativo"
+          ],
+          [
+            "Elogio técnico",
+            "Väga elegantne lahendus!",
+            "¡Solución muy elegante!",
+            "Positivo / Reforzador"
+          ],
+          [
+            "Sugerencia suave",
+            "Võiks kaaluda selle koodiploki eraldamist funktsiooniks",
+            "Se podría considerar separar este bloque en una función",
+            "Constructivo con condicional"
+          ],
+          [
+            "Duda de rendimiento",
+            "Kuidas see kood käitub suure andmemahu korral?",
+            "¿Cómo se comporta este código con gran volumen de datos?",
+            "Analítico / Arquitectónico"
+          ],
+          [
+            "Aprobación final",
+            "Minu poolt heaks kiidetud (LGTM)!",
+            "¡Aprobado por mi parte (LGTM)!",
+            "Formal de cierre"
+          ],
+          [
+            "Respuesta a cambios",
+            "Tänud tagasiside eest! Viisin muudatused sisse.",
+            "¡Gracias por el feedback! Apliqué los cambios.",
+            "Profesional y receptivo"
+          ]
+        ]
+      }
+    ]
+  },
+  "vocabulario": [
+    {
+      "palabra": "koodiülevaatus",
+      "traduccion": "revisión de código (code review)",
+      "ejemplo": "Põhjalik koodiülevaatus aitab vigu varakult avastada.",
+      "audio": "koodiulevaatus.mp3"
+    },
+    {
+      "palabra": "tõmbepäring",
+      "traduccion": "pull request (en contextos técnicos formales)",
+      "ejemplo": "Avasin uue tõmbepäringu põhiharusse (main branch).",
+      "audio": "tombeparing.mp3"
+    },
+    {
+      "palabra": "heaks kiitma",
+      "traduccion": "aprobar (un PR o cambio)",
+      "ejemplo": "Vanemarendaja kiitis koodi heaks.",
+      "audio": "heaks_kiitma.mp3"
+    },
+    {
+      "palabra": "muudatus",
+      "traduccion": "cambio / modificación",
+      "ejemplo": "Tegin vajalikud muudatused vastavalt sinu kommentaaridele.",
+      "audio": "muudatus.mp3"
+    },
+    {
+      "palabra": "liitma",
+      "traduccion": "fusionar / mergear",
+      "ejemplo": "Pärast testide õnnestumist liidame haru põhikoodiga.",
+      "audio": "liitma.mp3"
+    },
+    {
+      "palabra": "tagasiside",
+      "traduccion": "retroalimentación / feedback",
+      "ejemplo": "Aitäh asjaliku tagasiside eest!",
+      "audio": "tagasiside.mp3"
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Discusión Técnica en un Pull Request",
+      "contexto": "Marko (Senior Dev) comenta el PR de Kaspar (Junior Dev) sobre la autenticación de usuarios.",
+      "lineas": [
+        {
+          "hablante": "Marko (Senior Dev)",
+          "texto": "Tere Kaspar! Vaatasin su koodi läbi. Üldiselt on struktuur väga hea ja loogiline. Mul on ainult üks tähelepanek rea 45 juures.",
+          "traduccion": "¡Hola Kaspar! Revisé tu código. En general la estructura es muy buena y lógica. Solo tengo una observación en la línea 45."
+        },
+        {
+          "hablante": "Kaspar (Junior Dev)",
+          "texto": "Tere Marko! Suur tänu, et leidsid aega vaadata. Mis seal silma jäi?",
+          "traduccion": "¡Hola Marko! Muchas gracias por encontrar tiempo para revisar. ¿Qué llamó tu atención allí?"
+        },
+        {
+          "hablante": "Marko (Senior Dev)",
+          "texto": "Seal võiks tekkida probleem, kui kasutaja sisestab tühja parooli. Kas me peaksime lisama valideerimise enne andmebaasi päringut?",
+          "traduccion": "Allí podría surgir un problema si el usuario ingresa una contraseña vacía. ¿Deberíamos añadir una validación antes de la consulta a la base de datos?"
+        },
+        {
+          "hablante": "Kaspar (Junior Dev)",
+          "texto": "Sul on täiesti õigus. See jäi mul kahe silma vahele. Lisan sinna kontrolli ja kirjutan ka ühe uue ühikutesti (unit test).",
+          "traduccion": "Tienes toda la razón. Se me pasó por alto. Añadiré una comprobación allí y también escribiré una nueva prueba unitaria."
+        },
+        {
+          "hablante": "Marko (Senior Dev)",
+          "texto": "Suurepärane! Kui oled valmis, anna märku, siis kiidan PR-i heaks.",
+          "traduccion": "¡Excelente! Cuando estés listo, avísame y aprobaré el PR."
+        }
+      ]
+    }
+  ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Redacción Técnica en Code Review",
+    "instrucciones": "Realiza a mano los siguientes ejercicios en tu cuaderno de ingeniería de software. Usa letra clara y subraya los términos técnicos estonios.",
+    "secciones": [
+      {
+        "seccion": "Sección 1: Transformación al Modo Condicional de Cortesía",
+        "tipo": "analisis",
+        "instruccion": "Convierte estas órdenes bruscas en comentarios constructivos y respetuosos de code review utilizando el modo condicional (-ks) y verbos modales (võima, saama, pidama).",
+        "items": [
+          "1. 'Kustuta see koodiplokk!' → Transforma a sugerencia con condicional: 'Siin võiks...' (Aquí se podría...)",
+          "2. 'Muuda muutuja nimi ära!' → Transforma a pregunta cortés: 'Kas oleks mõistlik...?' (¿Sería razonable...?)",
+          "3. 'Kirjuta rohkem teste!' → Transforma a recomendación técnica: 'Hea oleks lisada...' (Sería bueno añadir...)",
+          "4. 'Ära kasuta siin globaalset muutujat!' → Transforma a observación elegante: 'Siin võiks vältida...' (Aquí se podría evitar...)"
+        ]
+      },
+      {
+        "seccion": "Sección 2: Vocabulario de Git y Ciclo de Pull Request",
+        "tipo": "transformacion",
+        "instruccion": "Empareja y escribe en tu libreta el término técnico estonio junto a su equivalente en inglés y su definición operativa.",
+        "items": [
+          "1. 'Tõmbepäring / PR' → Inglés: Pull Request. Escribe un ejemplo de uso: 'Loon uue tõmbepäringu...'",
+          "2. 'Heaks kiitma' → Inglés: Approve. Escribe la frase: 'Kood on üle vaadatud ja heaks kiidetud.'",
+          "3. 'Liitma haru' → Inglés: Merge branch. Escribe la frase: 'Liidame funktsiooniharu põhiharuga.'",
+          "4. 'Konflikti lahendama' → Inglés: Resolve conflict. Escribe la frase: 'Lahendasin Git-i konfliktid käsitsi.'"
+        ]
+      },
+      {
+        "seccion": "Sección 3: Traducción Activa de Comentarios de Revisión",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio estos comentarios reales de revisión de código respetando las normas de cordialidad en ingeniería.",
+        "items": [
+          "1. '¡Excelente trabajo! La cobertura de pruebas (test coverage) aumentó un 15%.'",
+          "2. '¿Podríamos dividir esta función en dos métodos más pequeños para mejorar la legibilidad?'",
+          "3. 'Por favor revisa el manejo de excepciones cuando el servidor no responde.'",
+          "4. 'Aprobado. Ya puedes hacer merge a la rama principal cuando terminen los pipelines.'"
+        ]
+      },
+      {
+        "seccion": "Sección 4: Redacción Guiada: Descripción Completa de un Pull Request",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno una descripción formal de Pull Request en estonio estructurada con los encabezados Markdown típicos de GitHub: ### Mida see PR teeb?, ### Miks see muudatus on vajalik?, y ### Kuidas testida?.",
+        "items": [
+          "### Mida see PR teeb? (Describe en 2 líneas qué componentes creaste o modificaste).",
+          "### Miks see muudatus on vajalik? (Explica el problema que resuelve o el ticket de Jira correspondiente).",
+          "### Kuidas testida? (Indica los comandos para correr las pruebas unitarias y de integración)."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Usa condicional (-ks) para suavizar comentarios: 'Võiks teha', 'Tasuks kaaluda', 'Kas saaksid'. Para responder usa agradecimientos: 'Tänud tähelepanu juhtimise eest!' (¡Gracias por señalarlo!).",
+      "errores_comunes": "Evita el imperativo directo ('tee seda', 'muuda ära') en revisiones escritas: en texto puede interpretarse como hostil o mandón. Tampoco olvides declinar 'tagasiside' (elativo: 'tagasiside eest').",
+      "consejo_estudio": "Revisa repositorios de código abierto estonios o configura la interfaz de tus herramientas de desarrollo para habituarte al léxico técnico natural."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "IT_03: Arquitectura en la Nube y Microservicios en Estonio",
+    "descripcion": "Aprenderás a discutir sobre despliegues continuos (CI/CD), contenedores, balanceo de carga y disponibilidad de servidores en la nube.",
+    "puente": "Una vez que el código ha sido revisado, probado y aprobado en el Pull Request, entra al pipeline automatizado para ser desplegado en la infraestructura en la nube."
+  },
+  "ejercicios": [
+    {
+      "id": "it02_ex1",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cuál es la forma más diplomática y constructiva de sugerir un cambio en un Code Review?",
+      "opciones": [
+        "Võiks kaaluda selle funktsiooni lihtsustamist.",
+        "Sa pead selle funktsiooni kohe kustutama!",
+        "Sinu kood on liiga keeruline ja halb.",
+        "Ära kunagi kirjuta koodi niimoodi!"
+      ],
+      "respuesta_correcta": "Võiks kaaluda selle funktsiooni lihtsustamist.",
+      "explicacion": "'Võiks kaaluda...' utiliza el modo condicional, sonando respetuoso, profesional y colaborativo."
+    },
+    {
+      "id": "it02_ex2",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Qué significa la expresión técnica 'See jäi mul kahe silma vahele' en el contexto de una revisión?",
+      "opciones": [
+        "Se me pasó por alto / Se me escapó.",
+        "Tengo problemas de visión.",
+        "Vi dos errores idénticos en la pantalla.",
+        "Cerré los ojos durante la reunión."
+      ],
+      "respuesta_correcta": "Se me pasó por alto / Se me escapó.",
+      "explicacion": "Es una expresión idiomática estonia muy frecuente que reconoce humildemente que un detalle no fue visto."
+    },
+    {
+      "id": "it02_ex3",
+      "tipo": "fill_in",
+      "pregunta": "Completa la frase de aprobación formal: 'Minu poolt heaks _______!'",
+      "opciones": [
+        "kiidetud",
+        "tehtud",
+        "kirjutatud",
+        "vaadatud"
+      ],
+      "respuesta_correcta": "kiidetud",
+      "explicacion": "El participio pasivo de 'heaks kiitma' es 'heaks kiidetud' (aprobado)."
+    },
+    {
+      "id": "it02_ex4",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cómo se dice en estonio técnico 'Agradezco los comentarios constructivos'?",
+      "opciones": [
+        "Aitäh asjaliku tagasiside eest!",
+        "Ma tänan sinu pikka rääkimist.",
+        "Kõik kommentaarid on mulle head.",
+        "Tagasiside on minu lemmikasi."
+      ],
+      "respuesta_correcta": "Aitäh asjaliku tagasiside eest!",
+      "explicacion": "'Tagasiside eest' utiliza el caso genitivo con la preposición/posposición 'eest' para expresar gratitud formal."
+    }
+  ]
+}

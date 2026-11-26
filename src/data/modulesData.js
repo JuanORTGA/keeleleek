@@ -1,2031 +1,1092 @@
-// Curated and structured modules catalog for Keeleleek
+// ============================================================================
+// KEELELEEK CURRICULAR CATALOG — 13 MÓDULOS CANÓNICOS & 100 LECCIONES
+// Estructura pedagógica reestructurada para máxima interactividad y claridad
+// ============================================================================
+
 export const courseModules = [
+  // ──────────────────────────────────────────────────────────────────────────
+  // MÓDULO 1: A1: Primeros Pasos
+  // ──────────────────────────────────────────────────────────────────────────
   {
-    "id": "mod-a1-fundamentos-esenciales",
-    "nombre": "Fundamentos Esenciales",
-    "nivel": "A1",
-    "lessons": [
+    id: "mod-01-a1-primeros-pasos",
+    nombre: "A1: ¡Tere! Primeros Pasos",
+    nivel: "A1",
+    orden: 1,
+    color: "#0072CE",
+    bgImage: "https://images.unsplash.com/photo-1517840901100-8179e982acb7?q=80&w=1200&auto=format&fit=crop",
+    descripcion: "Descifra los misterios del alfabeto nórdico, la famosa vocal Õ, los pronombres para presentarte y el verbo todoterreno OLEMA (ser/estar).",
+    lessons: [
       {
-        "id": "L001",
-        "id_leccion": "L001",
-        "title": "El alfabeto y la pronunciación",
-        "subtitulo": "",
-        "orden": 0
+        id: "L001",
+        id_leccion: "L001",
+        title: "El Alfabeto Mágico y la Famosa Letra Õ",
+        subtitulo: "Lección 1",
+        descripcion: "Las 9 vocales estonias, sonidos únicos y la diferencia vital de longitud vocálica.",
+        orden: 1,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "L002",
-        "id_leccion": "L002",
-        "title": "Más pronunciación y el acento",
-        "subtitulo": "",
-        "orden": 0
+        id: "L002",
+        id_leccion: "L002",
+        title: "La Melodía del Báltico: Ritmo y Acento",
+        subtitulo: "Lección 2",
+        descripcion: "Pronunciación de consonantes, el valor de la 'j' y la regla del acento en la primera sílaba.",
+        orden: 2,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "L003",
-        "id_leccion": "L003",
-        "title": "El alfabeto y el uso de mayúsculas",
-        "subtitulo": "",
-        "orden": 0
+        id: "L003",
+        id_leccion: "L003",
+        title: "Letras Viajeras y Reglas de Mayúsculas",
+        subtitulo: "Lección 3",
+        descripcion: "Letras extranjeras de préstamos (Š, Ž) y por qué los meses y nacionalidades van en minúscula.",
+        orden: 3,
+        duracion_minutos: 15,
+        puntos_xp: 40
+      },
+      {
+        id: "L008",
+        id_leccion: "L008",
+        title: "¿Quién es Quién? Pronombres Personales en Acción",
+        subtitulo: "Lección 8",
+        descripcion: "Mina/Ma (yo), Sina/Sa (tú), Tema/Ta (él/ella) y sus formas cortas coloquiales.",
+        orden: 4,
+        duracion_minutos: 20,
+        puntos_xp: 50
+      },
+      {
+        id: "L009",
+        id_leccion: "L009",
+        title: "El Camaleón del Idioma: Verbo OLEMA (Ser o Estar)",
+        subtitulo: "Lección 9",
+        descripcion: "El verbo más importante y su conjugación presente. ¡En estonio ser y estar son lo mismo!",
+        orden: 5,
+        duracion_minutos: 25,
+        puntos_xp: 60
       }
-    ],
-    "bgImage": "/src/assets/images/fundamentos-esenciales.jpg"
+    ]
   },
+
+  // ──────────────────────────────────────────────────────────────────────────
+  // MÓDULO 2: A1: La Oración Básica
+  // ──────────────────────────────────────────────────────────────────────────
   {
-    "id": "mod-a1-introducci-n-y-fundamentos",
-    "nombre": "Introducción y Fundamentos",
-    "nivel": "A1",
-    "lessons": [
+    id: "mod-02-a1-oracion-basica",
+    nombre: "A1: La Oración Básica",
+    nivel: "A1",
+    orden: 2,
+    color: "#262D35",
+    bgImage: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1200&auto=format&fit=crop",
+    descripcion: "Arma tus primeras ideas completas: estructura SVO, flexibilidad de énfasis, formulación de preguntas y la maravilla de no tener géneros ni artículos.",
+    lessons: [
       {
-        "id": "A1_01",
-        "id_leccion": "A1_01",
-        "title": "El Alfabeto y la Pronunciación",
-        "subtitulo": "",
-        "orden": 0
+        id: "L004",
+        id_leccion: "L004",
+        title: "El Esqueleto de la Frase: Sujeto, Verbo y Acción",
+        subtitulo: "Lección 4",
+        descripcion: "El orden neutro SVO (Sujeto - Verbo - Objeto) con ejemplos cotidianos como 'Ma söön õuna'.",
+        orden: 1,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "A1_02",
-        "id_leccion": "A1_02",
-        "title": "Saludos y presentaciones",
-        "subtitulo": "",
-        "orden": 0
+        id: "L005",
+        id_leccion: "L005",
+        title: "El Arte de la Flexibilidad: Énfasis a tu Manera",
+        subtitulo: "Lección 5",
+        descripcion: "Cómo alterar el orden a OVS para destacar el objeto y la regla del verbo en segunda posición.",
+        orden: 2,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "A1_03",
-        "id_leccion": "A1_03",
-        "title": "Preguntar y decir el nombre",
-        "subtitulo": "",
-        "orden": 0
+        id: "L006",
+        id_leccion: "L006",
+        title: "¡Sin Artículos! Menos Cosas por Memorizar",
+        subtitulo: "Lección 6",
+        descripcion: "Por qué 'raamat' significa a la vez un libro, el libro o libro según el contexto.",
+        orden: 3,
+        duracion_minutos: 15,
+        puntos_xp: 40
       },
       {
-        "id": "A1_04",
-        "id_leccion": "A1_04",
-        "title": "Números del 0 al 20 y edad",
-        "subtitulo": "",
-        "orden": 0
+        id: "L007",
+        id_leccion: "L007",
+        title: "Paz Mental: Un Idioma Libre de Géneros",
+        subtitulo: "Lección 7",
+        descripcion: "La gran ventaja del estonio: no existe masculino ni femenino gramatical en las cosas.",
+        orden: 4,
+        duracion_minutos: 15,
+        puntos_xp: 40
       },
       {
-        "id": "A1_05",
-        "id_leccion": "A1_05",
-        "title": "Países y nacionalidades",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "A1_06",
-        "id_leccion": "A1_06",
-        "title": "Repaso de la Unidad 1",
-        "subtitulo": "",
-        "orden": 0
+        id: "L010",
+        id_leccion: "L010",
+        title: "El Detective Curioso: Preguntas Básicas y Respuestas",
+        subtitulo: "Lección 10",
+        descripcion: "Cómo formular preguntas invirtiendo sujeto/verbo y usando Kes? (¿quién?), Mis? (¿qué?).",
+        orden: 5,
+        duracion_minutos: 25,
+        puntos_xp: 60
       }
-    ],
-    "bgImage": "/src/assets/images/saludos-y-presentaciones.jpg"
+    ]
   },
+
+  // ──────────────────────────────────────────────────────────────────────────
+  // MÓDULO 3: A1: El Trío Base
+  // ──────────────────────────────────────────────────────────────────────────
   {
-    "id": "mod-a1-la-estructura-de-la-oraci-n",
-    "nombre": "La Estructura de la Oración",
-    "nivel": "A1",
-    "lessons": [
+    id: "mod-03-a1-trio-base",
+    nombre: "A1: El Trío de Oro (Nom, Gen, Part)",
+    nivel: "A1",
+    orden: 3,
+    color: "#3B71CA",
+    bgImage: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop",
+    descripcion: "La llave maestra de toda la lengua estonia: dominando el Nominativo, Genitivo y Partitivo podrás derivar los 14 casos sin esfuerzo.",
+    lessons: [
       {
-        "id": "L004",
-        "id_leccion": "L004",
-        "title": "Orden básico SVO",
-        "subtitulo": "",
-        "orden": 0
+        id: "L011",
+        id_leccion: "L011",
+        title: "El Gran Mapa de los 14 Casos: Visión Panorámica",
+        subtitulo: "Lección 11",
+        descripcion: "Qué son los casos, por qué sustituyen a las preposiciones y cómo se dividen lógicamente.",
+        orden: 1,
+        duracion_minutos: 25,
+        puntos_xp: 60
       },
       {
-        "id": "L005",
-        "id_leccion": "L005",
-        "title": "Flexibilidad del orden",
-        "subtitulo": "",
-        "orden": 0
+        id: "L012",
+        id_leccion: "L012",
+        title: "El Caso del Diccionario: Nominativo (¿Quién o Qué?)",
+        subtitulo: "Lección 12",
+        descripcion: "Nimetav kääne: la forma base de las palabras, sujeto de la oración.",
+        orden: 2,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "L006",
-        "id_leccion": "L006",
-        "title": "Los artículos",
-        "subtitulo": "",
-        "orden": 0
+        id: "L013",
+        id_leccion: "L013",
+        title: "¿De Quién es Esto? Genitivo y Posesión",
+        subtitulo: "Lección 13",
+        descripcion: "Omastav kääne: responde a kelle? (¿de quién?) y funciona como la preposición 'de'.",
+        orden: 3,
+        duracion_minutos: 25,
+        puntos_xp: 60
       },
       {
-        "id": "L007",
-        "id_leccion": "L007",
-        "title": "Género gramatical",
-        "subtitulo": "",
-        "orden": 0
+        id: "L014",
+        id_leccion: "L014",
+        title: "La Famosa Porción: Partitivo para Medir el Mundo",
+        subtitulo: "Lección 14",
+        descripcion: "Osastav kääne: cantidades indefinidas, números y el objeto parcial de las acciones.",
+        orden: 4,
+        duracion_minutos: 30,
+        puntos_xp: 70
       },
       {
-        "id": "L008",
-        "id_leccion": "L008",
-        "title": "Pronombres personales",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L009",
-        "id_leccion": "L009",
-        "title": "El verbo olema",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L010",
-        "id_leccion": "L010",
-        "title": "Cómo formular preguntas",
-        "subtitulo": "",
-        "orden": 0
+        id: "L015",
+        id_leccion: "L015",
+        title: "El Triángulo Mágico: La Fórmula para Declinarlas Todas",
+        subtitulo: "Lección 15",
+        descripcion: "Aprende a memorizar las 3 formas clave (Nom - Gen - Part) para deducir cualquier caso.",
+        orden: 5,
+        duracion_minutos: 30,
+        puntos_xp: 75
       }
-    ],
-    "bgImage": "/src/assets/images/la-estructura-de-la-oracion.jpg"
+    ]
   },
+
+  // ──────────────────────────────────────────────────────────────────────────
+  // MÓDULO 4: A1: Ubicación y Posesión
+  // ──────────────────────────────────────────────────────────────────────────
   {
-    "id": "mod-a1-la-vida-cotidiana",
-    "nombre": "La Vida Cotidiana",
-    "nivel": "A1",
-    "lessons": [
+    id: "mod-04-a1-ubicacion-posesion",
+    nombre: "A1: Ubicación y Posesión",
+    nivel: "A1",
+    orden: 4,
+    color: "#0F172A",
+    bgImage: "https://images.unsplash.com/photo-1511497584788-87676104235f?q=80&w=1200&auto=format&fit=crop",
+    descripcion: "¿Dentro o encima? Domina los 6 casos de ubicación espacial, la fórmula de tener ('Mul on...') y cómo formar los plurales.",
+    lessons: [
       {
-        "id": "A1_13",
-        "id_leccion": "A1_13",
-        "title": "La casa, habitaciones y preposiciones de lugar",
-        "subtitulo": "",
-        "orden": 0
+        id: "L017",
+        id_leccion: "L017",
+        title: "En la Caja, de la Caja y Hacia la Caja: Locativos Internos",
+        subtitulo: "Lección 17",
+        descripcion: "Seesütlev (-s), Seestütlev (-st) y Sisseütlev (-sse): moverse dentro de espacios cerrados.",
+        orden: 1,
+        duracion_minutos: 25,
+        puntos_xp: 60
       },
       {
-        "id": "A1_14",
-        "id_leccion": "A1_14",
-        "title": "El caso ilativo y movimiento",
-        "subtitulo": "",
-        "orden": 0
+        id: "L018",
+        id_leccion: "L018",
+        title: "Sobre la Mesa, de la Mesa y a la Mesa: Locativos Externos",
+        subtitulo: "Lección 18",
+        descripcion: "Alalütlev (-l), Alaltütlev (-lt) y Alaleütlev (-le): superficies y la estructura 'Mul on' (Yo tengo).",
+        orden: 2,
+        duracion_minutos: 25,
+        puntos_xp: 60
       },
       {
-        "id": "A1_15",
-        "id_leccion": "A1_15",
-        "title": "La comida, bebida y compras",
-        "subtitulo": "",
-        "orden": 0
+        id: "L019",
+        id_leccion: "L019",
+        title: "El Duelo Espacial: ¿Dentro o Sobre la Superficie?",
+        subtitulo: "Lección 19",
+        descripcion: "Comparativa práctica: 'kass on laual' (gato en la mesa) vs 'kass on kastis' (gato en la caja).",
+        orden: 3,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "A1_16",
-        "id_leccion": "A1_16",
-        "title": "El caso partitivo y objetos parciales",
-        "subtitulo": "",
-        "orden": 0
+        id: "L021",
+        id_leccion: "L021",
+        title: "Multiplicando Palabras: Plurales en Nominativo y Genitivo",
+        subtitulo: "Lección 21",
+        descripcion: "Formación del plural regular con la terminación -d y raíz genitiva.",
+        orden: 4,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "A1_17",
-        "id_leccion": "A1_17",
-        "title": "El tiempo atmosférico",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "A1_18",
-        "id_leccion": "A1_18",
-        "title": "Repaso y prueba de la Unidad 3",
-        "subtitulo": "",
-        "orden": 0
+        id: "L023",
+        id_leccion: "L023",
+        title: "Ubicaciones Colectivas: Plurales en los Casos Locativos",
+        subtitulo: "Lección 23",
+        descripcion: "Estar en varios lugares a la vez: -des, -dest, -desse.",
+        orden: 5,
+        duracion_minutos: 25,
+        puntos_xp: 60
       }
-    ],
-    "bgImage": "/src/assets/images/la-vida-cotidiana.jpg"
+    ]
   },
+
+  // ──────────────────────────────────────────────────────────────────────────
+  // MÓDULO 5: A1: Verbos en Presente
+  // ──────────────────────────────────────────────────────────────────────────
   {
-    "id": "mod-a1-mi-mundo",
-    "nombre": "Mi Mundo",
-    "nivel": "A1",
-    "lessons": [
+    id: "mod-05-a1-verbos-presente",
+    nombre: "A1: Verbos en Presente (-ma / -da)",
+    nivel: "A1",
+    orden: 5,
+    color: "#C5D3E8",
+    bgImage: "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?q=80&w=1200&auto=format&fit=crop",
+    descripcion: "Pasa a la acción: conjuga tus hábitos en presente y descubre la genial diferencia entre ir a hacer algo (-ma) y querer hacerlo (-da).",
+    lessons: [
       {
-        "id": "A1_07",
-        "id_leccion": "A1_07",
-        "title": "La familia y verbos elama/töötama",
-        "subtitulo": "",
-        "orden": 0
+        id: "L016",
+        id_leccion: "L016",
+        title: "El Objeto en la Mira: Cuándo Usar Genitivo vs. Partitivo",
+        subtitulo: "Lección 16",
+        descripcion: "Acción terminada vs incompleta: cómo el caso del objeto define el significado del verbo.",
+        orden: 1,
+        duracion_minutos: 25,
+        puntos_xp: 60
       },
       {
-        "id": "A1_08",
-        "id_leccion": "A1_08",
-        "title": "El caso genitivo y posesión",
-        "subtitulo": "",
-        "orden": 0
+        id: "L033",
+        id_leccion: "L033",
+        title: "Los Motores del Idioma: Cómo Funcionan los Verbos",
+        subtitulo: "Lección 33",
+        descripcion: "Personas gramaticales y terminaciones estándar de presente: -n, -d, -b, -me, -te, -vad.",
+        orden: 2,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "A1_09",
-        "id_leccion": "A1_09",
-        "title": "Profesiones y ocupaciones",
-        "subtitulo": "",
-        "orden": 0
+        id: "L034",
+        id_leccion: "L034",
+        title: "El Aquí y Ahora: Conjugación en Presente (Olevik)",
+        subtitulo: "Lección 34",
+        descripcion: "Práctica de oraciones en tiempo presente para hablar de tu rutina y trabajo.",
+        orden: 3,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "A1_10",
-        "id_leccion": "A1_10",
-        "title": "Números hasta el 100 y la hora",
-        "subtitulo": "",
-        "orden": 0
+        id: "L035",
+        id_leccion: "L035",
+        title: "La Gran Batalla: El Doble Infinitivo (-MA vs. -DA)",
+        subtitulo: "Lección 35",
+        descripcion: "La marca distintiva del estonio: cuándo usar -ma (movimiento/propósito) y -da (deseo/capacidad).",
+        orden: 4,
+        duracion_minutos: 30,
+        puntos_xp: 75
       },
       {
-        "id": "A1_11",
-        "id_leccion": "A1_11",
-        "title": "La rutina diaria y comidas",
-        "subtitulo": "",
-        "orden": 0
+        id: "L036",
+        id_leccion: "L036",
+        title: "Ruta -MA: Verbos con Infinitivo en -ma (Rääkima, Minema)",
+        subtitulo: "Lección 36",
+        descripcion: "Verbos de movimiento y actividades con ejemplos claros.",
+        orden: 5,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "A1_12",
-        "id_leccion": "A1_12",
-        "title": "Repaso y prueba de la Unidad 2",
-        "subtitulo": "",
-        "orden": 0
+        id: "L037",
+        id_leccion: "L037",
+        title: "Ruta -DA: Verbos con Infinitivo en -da (Tegema, Süüa)",
+        subtitulo: "Lección 37",
+        descripcion: "Verbos modales 'tahan magada' (quiero dormir) y construcciones con adjetivos.",
+        orden: 6,
+        duracion_minutos: 25,
+        puntos_xp: 60
       }
-    ],
-    "bgImage": "/src/assets/images/familia-y-personas.jpg"
+    ]
   },
+
+  // ──────────────────────────────────────────────────────────────────────────
+  // MÓDULO 6: A2: El Mundo del Pasado
+  // ──────────────────────────────────────────────────────────────────────────
   {
-    "id": "mod-a1-presente-y-pasado",
-    "nombre": "Presente y Pasado",
-    "nivel": "A1",
-    "lessons": [
+    id: "mod-06-a2-mundo-pasado",
+    nombre: "A2: El Mundo del Pasado",
+    nivel: "A2",
+    orden: 6,
+    color: "#E07A5F",
+    bgImage: "https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=1200&auto=format&fit=crop",
+    descripcion: "Cuenta anécdotas, experiencias y viajes: domina el pasado simple (lihtminevik), el compuesto (-nud) y cómo hablar del futuro sin tiempo futuro.",
+    lessons: [
       {
-        "id": "A1_19",
-        "id_leccion": "A1_19",
-        "title": "El presente continuo vs presente simple",
-        "subtitulo": "",
-        "orden": 0
+        id: "L038",
+        id_leccion: "L038",
+        title: "Lo que Pasó, Pasó: Pretérito Simple en Acción (Lihtminevik)",
+        subtitulo: "Lección 38",
+        descripcion: "Terminación -sin, -sid, -s, -sime, -site, -sid para contar historias pasadas.",
+        orden: 1,
+        duracion_minutos: 25,
+        puntos_xp: 60
       },
       {
-        "id": "A1_20",
-        "id_leccion": "A1_20",
-        "title": "El pasado simple regular",
-        "subtitulo": "",
-        "orden": 0
+        id: "L039",
+        id_leccion: "L039",
+        title: "Experiencias de Vida: Pasado Compuesto con -NUD (Täisminevik)",
+        subtitulo: "Lección 39",
+        descripcion: "Equivalente al pretérito perfecto: verbo 'olema' + participio -nud (Ma olen olnud).",
+        orden: 2,
+        duracion_minutos: 25,
+        puntos_xp: 60
       },
       {
-        "id": "A1_21",
-        "id_leccion": "A1_21",
-        "title": "El pasado de verbos irregulares",
-        "subtitulo": "",
-        "orden": 0
+        id: "L040",
+        id_leccion: "L040",
+        title: "Un Pasado antes del Pasado: El Pluscuamperfecto (Enneminevik)",
+        subtitulo: "Lección 40",
+        descripcion: "Hablar de eventos anteriores a otro evento pasado (Ma olin teinud).",
+        orden: 3,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "A1_22",
-        "id_leccion": "A1_22",
-        "title": "El caso adesivo y posesión (Mul on)",
-        "subtitulo": "",
-        "orden": 0
+        id: "L041",
+        id_leccion: "L041",
+        title: "Viajeros del Tiempo: Cómo Expresar el Futuro sin Tiempo Futuro",
+        subtitulo: "Lección 41",
+        descripcion: "El estonio no tiene tiempo futuro específico: usa presente + objeto o el verbo 'saama'.",
+        orden: 4,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "A1_23",
-        "id_leccion": "A1_23",
-        "title": "El caso alativo y ablativo",
-        "subtitulo": "",
-        "orden": 0
+        id: "L042",
+        id_leccion: "L042",
+        title: "Gimnasia Vocálica: Verbos con Cambio de Raíz (Sööma / Sõin)",
+        subtitulo: "Lección 42",
+        descripcion: "Comprende la alternancia vocálica que transforma verbos frecuentes en el pasado.",
+        orden: 5,
+        duracion_minutos: 25,
+        puntos_xp: 60
       },
       {
-        "id": "A1_24",
-        "id_leccion": "A1_24",
-        "title": "Repaso general y prueba de nivel A1",
-        "subtitulo": "",
-        "orden": 0
+        id: "L043",
+        id_leccion: "L043",
+        title: "Los Tres Rebeldes: Verbos Irregulares que Debes Conocer",
+        subtitulo: "Lección 43",
+        descripcion: "Minema (ir), tooma (traer), nägema (ver) y sus formas especiales.",
+        orden: 6,
+        duracion_minutos: 25,
+        puntos_xp: 65
       }
-    ],
-    "bgImage": "/src/assets/images/presente-y-pasado.jpg"
+    ]
   },
+
+  // ──────────────────────────────────────────────────────────────────────────
+  // MÓDULO 7: A2: Describiendo el Mundo
+  // ──────────────────────────────────────────────────────────────────────────
   {
-    "id": "mod-a2-comunicaci-n-y-cultura",
-    "nombre": "Comunicación y Cultura",
-    "nivel": "A2",
-    "lessons": [
+    id: "mod-07-a2-describiendo-mundo",
+    nombre: "A2: Describiendo el Mundo",
+    nivel: "A2",
+    orden: 7,
+    color: "#A3B899",
+    bgImage: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop",
+    descripcion: "Pinta con palabras: concuerda adjetivos con sustantivos, usa comparativos, superlativos y domina la gradación consonántica (astmevaheldus).",
+    lessons: [
       {
-        "id": "A2_43",
-        "id_leccion": "A2_43",
-        "title": "Salud y cuerpo humano",
-        "subtitulo": "",
-        "orden": 0
+        id: "L025",
+        id_leccion: "L025",
+        title: "Adjetivos en Armonía: Cómo Acompañan al Nombre",
+        subtitulo: "Lección 25",
+        descripcion: "Concordancia estricta de caso y número entre adjetivo y sustantivo (ilus maja -> ilusas majas).",
+        orden: 1,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "A2_44",
-        "id_leccion": "A2_44",
-        "title": "Ropa y colores",
-        "subtitulo": "",
-        "orden": 0
+        id: "L026",
+        id_leccion: "L026",
+        title: "El Baile de las Consonantes: Gradación Fuerte y Débil (Astmevaheldus)",
+        subtitulo: "Lección 26",
+        descripcion: "El fenómeno fonético estonio: k/p/t que cambian o desaparecen al declinar.",
+        orden: 2,
+        duracion_minutos: 30,
+        puntos_xp: 75
       },
       {
-        "id": "A2_45",
-        "id_leccion": "A2_45",
-        "title": "Sistema educativo y laboral",
-        "subtitulo": "",
-        "orden": 0
+        id: "L047",
+        id_leccion: "L047",
+        title: "Poniendo Cualidades: Adjetivos Calificativos",
+        subtitulo: "Lección 47",
+        descripcion: "Vocabulario de adjetivos de personalidad, aspecto, temperatura y textura.",
+        orden: 3,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "A2_46",
-        "id_leccion": "A2_46",
-        "title": "Fiestas y tradiciones estonias",
-        "subtitulo": "",
-        "orden": 0
+        id: "L048",
+        id_leccion: "L048",
+        title: "Más Alto, Más Rápido: Comparativos con el Sufijo -M",
+        subtitulo: "Lección 48",
+        descripcion: "Formación de comparativos sobre la raíz genitiva (suur -> suurem).",
+        orden: 4,
+        duracion_minutos: 25,
+        puntos_xp: 60
       },
       {
-        "id": "A2_47",
-        "id_leccion": "A2_47",
-        "title": "Medios de comunicación",
-        "subtitulo": "",
-        "orden": 0
+        id: "L049",
+        id_leccion: "L049",
+        title: "El Número Uno: El Superlativo Absoluto con Kõige",
+        subtitulo: "Lección 49",
+        descripcion: "Kõige ilusam (el más bonito), kõige kiirem (el más rápido).",
+        orden: 5,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "A2_48",
-        "id_leccion": "A2_48",
-        "title": "Repaso general y prueba de nivel A2",
-        "subtitulo": "",
-        "orden": 0
+        id: "L050",
+        id_leccion: "L050",
+        title: "Señalando con Precisión: Pronombres Demostrativos (See, Need)",
+        subtitulo: "Lección 50",
+        descripcion: "Cómo decir 'este', 'ese', 'aquel' y sus plurales en las oraciones.",
+        orden: 6,
+        duracion_minutos: 20,
+        puntos_xp: 50
+      },
+      {
+        id: "L051",
+        id_leccion: "L051",
+        title: "Lo Mío es Mío: Pronombres Posesivos en Cualquier Caso",
+        subtitulo: "Lección 51",
+        descripcion: "Minu oma, sinu oma y su declinación para expresar propiedad enfática.",
+        orden: 7,
+        duracion_minutos: 20,
+        puntos_xp: 50
+      },
+      {
+        id: "L052",
+        id_leccion: "L052",
+        title: "Preguntas a Fondo: Kes y Mis Declinados en Todos los Casos",
+        subtitulo: "Lección 52",
+        descripcion: "¿A quién? (Kellele?), ¿De qué? (Millest?), ¿Con quién? (Kellega?).",
+        orden: 8,
+        duracion_minutos: 25,
+        puntos_xp: 60
+      },
+      {
+        id: "L053",
+        id_leccion: "L053",
+        title: "Conectores Inteligentes: Pronombres y Adverbios Relativos",
+        subtitulo: "Lección 53",
+        descripcion: "Unir ideas con kes (quien), mis (que, cual), kus (donde).",
+        orden: 9,
+        duracion_minutos: 20,
+        puntos_xp: 50
+      },
+      {
+        id: "L054",
+        id_leccion: "L054",
+        title: "Alguien, Algo y Nadie: Pronombres Indefinidos",
+        subtitulo: "Lección 54",
+        descripcion: "Keegi (alguien), miski (algo), mitte keegi (nadie), mitte miski (nada).",
+        orden: 10,
+        duracion_minutos: 20,
+        puntos_xp: 50
       }
-    ],
-    "bgImage": "/src/assets/images/comunicacion-y-cultura.jpg"
+    ]
   },
+
+  // ──────────────────────────────────────────────────────────────────────────
+  // MÓDULO 8: A2: Los 14 Casos Completos
+  // ──────────────────────────────────────────────────────────────────────────
   {
-    "id": "mod-a2-descripciones-y-comparaciones",
-    "nombre": "Descripciones y Comparaciones",
-    "nivel": "A2",
-    "lessons": [
+    id: "mod-08-a2-casos-completos",
+    nombre: "A2: Los 14 Casos al Completo",
+    nivel: "A2",
+    orden: 8,
+    color: "#D9E3D8",
+    bgImage: "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&w=1200&auto=format&fit=crop",
+    descripcion: "El tablero de ajedrez completo: casos semánticos de compañía (-ga), ausencia (-ta), destino (-ks), límite (-ni) y estado (-na).",
+    lessons: [
       {
-        "id": "A2_31",
-        "id_leccion": "A2_31",
-        "title": "Adjetivos y su declinación",
-        "subtitulo": "",
-        "orden": 0
+        id: "L020",
+        id_leccion: "L020",
+        title: "Compañía, Transformación y Límites: -ks, -ni, -na, -ta, -ga",
+        subtitulo: "Lección 20",
+        descripcion: "Los 5 casos funcionales: Translatiiv, Terminatiiv, Essiiv, Abessiiv y Komitatiiv.",
+        orden: 1,
+        duracion_minutos: 30,
+        puntos_xp: 75
       },
       {
-        "id": "A2_32",
-        "id_leccion": "A2_32",
-        "title": "Grados del adjetivo: comparativo y superlativo",
-        "subtitulo": "",
-        "orden": 0
+        id: "L022",
+        id_leccion: "L022",
+        title: "El Gran Desafío: El Plural en Caso Partitivo (Mitmuse Osastav)",
+        subtitulo: "Lección 22",
+        descripcion: "Terminaciones -sid, -eid, -i en plural partitivo y cuándo usar cada una.",
+        orden: 2,
+        duracion_minutos: 30,
+        puntos_xp: 75
       },
       {
-        "id": "A2_33",
-        "id_leccion": "A2_33",
-        "title": "El caso comitativo",
-        "subtitulo": "",
-        "orden": 0
+        id: "L024",
+        id_leccion: "L024",
+        title: "El Mapa Completo: Plurales de los Casos Funcionales",
+        subtitulo: "Lección 24",
+        descripcion: "Con los amigos (sõpradega), sin problemas (probleemideta), hasta las casas (majadeni).",
+        orden: 3,
+        duracion_minutos: 25,
+        puntos_xp: 65
       },
       {
-        "id": "A2_34",
-        "id_leccion": "A2_34",
-        "title": "El caso abesivo",
-        "subtitulo": "",
-        "orden": 0
+        id: "L055",
+        id_leccion: "L055",
+        title: "Dónde y Cómo: Adverbios de Modo y Ubicación",
+        subtitulo: "Lección 55",
+        descripcion: "Hästi (bien), kiiresti (rápido), siin (aquí), seal (allí), kodus (en casa).",
+        orden: 4,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "A2_35",
-        "id_leccion": "A2_35",
-        "title": "Describir la ciudad y turismo",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "A2_36",
-        "id_leccion": "A2_36",
-        "title": "Repaso y prueba de la Unidad 6",
-        "subtitulo": "",
-        "orden": 0
+        id: "L056",
+        id_leccion: "L056",
+        title: "El Tic-Tac del Reloj: Adverbios de Tiempo y Frecuencia",
+        subtitulo: "Lección 56",
+        descripcion: "Täna (hoy), homme (mañana), eile (ayer), alati (siempre), vahel (a veces).",
+        orden: 5,
+        duracion_minutos: 20,
+        puntos_xp: 50
       }
-    ],
-    "bgImage": "/src/assets/images/descripciones-y-comparaciones.jpg"
+    ]
   },
+
+  // ──────────────────────────────────────────────────────────────────────────
+  // MÓDULO 9: B1: Modos Verbales
+  // ──────────────────────────────────────────────────────────────────────────
   {
-    "id": "mod-a2-gustos-y-preferencias",
-    "nombre": "Gustos y Preferencias",
-    "nivel": "A2",
-    "lessons": [
+    id: "mod-09-b1-modos-verbales",
+    nombre: "B1: Modos Verbales y Pasiva",
+    nivel: "B1",
+    orden: 9,
+    color: "#F6BD60",
+    bgImage: "https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1200&auto=format&fit=crop",
+    descripcion: "Elegancia y matices de un hablante avanzado: da órdenes corteses con el imperativo, formula hipótesis con el condicional (-ks) y usa la voz pasiva.",
+    lessons: [
       {
-        "id": "A2_37",
-        "id_leccion": "A2_37",
-        "title": "Verbos modales",
-        "subtitulo": "",
-        "orden": 0
+        id: "L059",
+        id_leccion: "L059",
+        title: "Dando Instrucciones: El Modo Imperativo (Käskiv kõneviis)",
+        subtitulo: "Lección 59",
+        descripcion: "Cómo pedir favores, dar órdenes y consejos de forma educada en estonio.",
+        orden: 1,
+        duracion_minutos: 25,
+        puntos_xp: 60
       },
       {
-        "id": "A2_38",
-        "id_leccion": "A2_38",
-        "title": "Verbos de opinión y creencia",
-        "subtitulo": "",
-        "orden": 0
+        id: "L060",
+        id_leccion: "L060",
+        title: "Soñando con Hipótesis: El Modo Condicional con -KS (Tingiv kõneviis)",
+        subtitulo: "Lección 60",
+        descripcion: "Equivalente al condicional español: 'Ma teeksin' (yo haría), 'Kui mul oleks aega' (si tuviera tiempo).",
+        orden: 2,
+        duracion_minutos: 30,
+        puntos_xp: 75
       },
       {
-        "id": "A2_39",
-        "id_leccion": "A2_39",
-        "title": "Deportes y tiempo libre",
-        "subtitulo": "",
-        "orden": 0
+        id: "L061",
+        id_leccion: "L061",
+        title: "Posibilidades en el Aire: El Modo Potencial (-ne)",
+        subtitulo: "Lección 61",
+        descripcion: "Expresar duda o probabilidad: 'Ta teadnev' (quizás él sabe).",
+        orden: 3,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "A2_40",
-        "id_leccion": "A2_40",
-        "title": "La expresión me meeldib",
-        "subtitulo": "",
-        "orden": 0
+        id: "L062",
+        id_leccion: "L062",
+        title: "Dicen por Ahí: El Curioso Modo Citativo (Kaudne kõneviis)",
+        subtitulo: "Lección 62",
+        descripcion: "Transmitir información dicha por terceros sin comprometer tu afirmación.",
+        orden: 4,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "A2_41",
-        "id_leccion": "A2_41",
-        "title": "Negación en presente, pasado y futuro",
-        "subtitulo": "",
-        "orden": 0
+        id: "L063",
+        id_leccion: "L063",
+        title: "El Famoso 'Se Dice': La Voz Pasiva Impersonal (-takse / -dakse)",
+        subtitulo: "Lección 63",
+        descripcion: "Umbisikuline tegumood: 'Eestis räägitakse eesti keelt' (En Estonia se habla estonio).",
+        orden: 5,
+        duracion_minutos: 30,
+        puntos_xp: 75
       },
       {
-        "id": "A2_42",
-        "id_leccion": "A2_42",
-        "title": "Repaso y prueba de la Unidad 7",
-        "subtitulo": "",
-        "orden": 0
+        id: "L064",
+        id_leccion: "L064",
+        title: "Acciones en Progreso: Participio Activo Presente (-v)",
+        subtitulo: "Lección 64",
+        descripcion: "Formar adjetivos verbales: 'töötav inimene' (persona que trabaja).",
+        orden: 6,
+        duracion_minutos: 20,
+        puntos_xp: 50
+      },
+      {
+        id: "L065",
+        id_leccion: "L065",
+        title: "Cosas Hechas: Participio Pasivo Pasado (-tud / -dud)",
+        subtitulo: "Lección 65",
+        descripcion: "Palabras indispensables: 'tehtud' (hecho), 'lõpetatud' (terminado).",
+        orden: 7,
+        duracion_minutos: 25,
+        puntos_xp: 60
+      },
+      {
+        id: "L066",
+        id_leccion: "L066",
+        title: "La Naturaleza Habla: Verbos Impersonales (Sajab vihma)",
+        subtitulo: "Lección 66",
+        descripcion: "Fenómenos meteorológicos y sensaciones físicas que se expresan en 3ª persona.",
+        orden: 8,
+        duracion_minutos: 15,
+        puntos_xp: 40
+      },
+      {
+        id: "L067",
+        id_leccion: "L067",
+        title: "El Secreto del 'EI': La Negación Invariable (Eitus)",
+        subtitulo: "Lección 67",
+        descripcion: "Cómo funciona la partícula 'ei' más la raíz pura del verbo en todos los tiempos.",
+        orden: 9,
+        duracion_minutos: 20,
+        puntos_xp: 50
       }
-    ],
-    "bgImage": "/src/assets/images/gustos-y-preferencias.jpg"
+    ]
   },
+
+  // ──────────────────────────────────────────────────────────────────────────
+  // MÓDULO 10: B1: Estructuras Complejas
+  // ──────────────────────────────────────────────────────────────────────────
   {
-    "id": "mod-a2-pasado-y-futuro",
-    "nombre": "Pasado y Futuro",
-    "nivel": "A2",
-    "lessons": [
+    id: "mod-10-b1-estructuras-complejas",
+    nombre: "B1: Estructuras Complejas y Posposiciones",
+    nivel: "B1",
+    orden: 10,
+    color: "#BEE1E6",
+    bgImage: "https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200&auto=format&fit=crop",
+    descripcion: "Hablante fluido: conecta oraciones complejas con conjunciones coordinantes/subordinadas y domina las posposiciones estonias (peal, all, taga).",
+    lessons: [
       {
-        "id": "A2_25",
-        "id_leccion": "A2_25",
-        "title": "El pasado compuesto (täisminevik)",
-        "subtitulo": "",
-        "orden": 0
+        id: "L071",
+        id_leccion: "L071",
+        title: "Los Puentes del Lenguaje: Conjunciones Coordinantes (Ja, Aga, Või)",
+        subtitulo: "Lección 71",
+        descripcion: "Unir pensamientos de manera natural en conversaciones cotidianas.",
+        orden: 1,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "A2_26",
-        "id_leccion": "A2_26",
-        "title": "El futuro y el verbo hakkama",
-        "subtitulo": "",
-        "orden": 0
+        id: "L072",
+        id_leccion: "L072",
+        title: "Pensamiento Complejo: Subordinadas con Sest, Et y Kui",
+        subtitulo: "Lección 72",
+        descripcion: "Explicar causas, condiciones y objetivos con sintaxis correcta.",
+        orden: 2,
+        duracion_minutos: 25,
+        puntos_xp: 60
       },
       {
-        "id": "A2_27",
-        "id_leccion": "A2_27",
-        "title": "El caso elativo",
-        "subtitulo": "",
-        "orden": 0
+        id: "L073",
+        id_leccion: "L073",
+        title: "Retratando Personas y Cosas: Oraciones de Relativo Avanzadas",
+        subtitulo: "Lección 73",
+        descripcion: "Construcciones con 'inimene, kellega ma eile rääkisin' (la persona con quien hablé ayer).",
+        orden: 3,
+        duracion_minutos: 25,
+        puntos_xp: 65
       },
       {
-        "id": "A2_28",
-        "id_leccion": "A2_28",
-        "title": "El caso translativo",
-        "subtitulo": "",
-        "orden": 0
+        id: "L074",
+        id_leccion: "L074",
+        title: "Pensando al Revés: Posposiciones en Vez de Preposiciones (Tagasõnad)",
+        subtitulo: "Lección 74",
+        descripcion: "Por qué el estonio pone las palabras después del nombre: maja taga (detrás de la casa), laua all (debajo de la mesa).",
+        orden: 4,
+        duracion_minutos: 30,
+        puntos_xp: 75
       },
       {
-        "id": "A2_29",
-        "id_leccion": "A2_29",
-        "title": "Experiencias de viaje",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "A2_30",
-        "id_leccion": "A2_30",
-        "title": "Repaso y prueba de la Unidad 5",
-        "subtitulo": "",
-        "orden": 0
+        id: "L075",
+        id_leccion: "L075",
+        title: "Pequeños Gigantes: Prefijos Verbales que lo Cambian Todo",
+        subtitulo: "Lección 75",
+        descripcion: "Verbos compuestos: minema -> välja minema (salir), sisse minema (entrar), üle minema (cruzar).",
+        orden: 5,
+        duracion_minutos: 25,
+        puntos_xp: 60
       }
-    ],
-    "bgImage": "/src/assets/images/pasado-y-futuro.jpg"
+    ]
   },
+
+  // ──────────────────────────────────────────────────────────────────────────
+  // MÓDULO 11: B1: Léxico Avanzado
+  // ──────────────────────────────────────────────────────────────────────────
   {
-    "id": "mod-b1-gram-tica-y-estructura",
-    "nombre": "Gramática y Estructura",
-    "nivel": "B1",
-    "lessons": [
+    id: "mod-11-b1-lexico-avanzado",
+    nombre: "B1: Fábrica de Palabras y Números",
+    nivel: "B1",
+    orden: 11,
+    color: "#262D35",
+    bgImage: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1200&auto=format&fit=crop",
+    descripcion: "Deduce el significado de palabras que nunca habías visto uniendo raíces, y domina las fechas, horas y declinaciones numéricas.",
+    lessons: [
       {
-        "id": "B1_49",
-        "id_leccion": "B1_49",
-        "title": "Voz pasiva en presente",
-        "subtitulo": "",
-        "orden": 0
+        id: "L076",
+        id_leccion: "L076",
+        title: "Crea Tus Propias Palabras: Sufijos de Derivación (-ja, -us, -lik)",
+        subtitulo: "Lección 76",
+        descripcion: "De verbos a profesiones y adjetivos: õpetama -> õpetaja; ilus -> iludus.",
+        orden: 1,
+        duracion_minutos: 25,
+        puntos_xp: 65
       },
       {
-        "id": "B1_50",
-        "id_leccion": "B1_50",
-        "title": "Voz pasiva en pasado",
-        "subtitulo": "",
-        "orden": 0
+        id: "L077",
+        id_leccion: "L077",
+        title: "Lego Lingüístico: Palabras Compuestas Bálticas (Liitsõnad)",
+        subtitulo: "Lección 77",
+        descripcion: "Descifra palabras largas estonias separándolas en sus componentes base.",
+        orden: 2,
+        duracion_minutos: 25,
+        puntos_xp: 60
       },
       {
-        "id": "B1_51",
-        "id_leccion": "B1_51",
-        "title": "Verbos impersonales y uso",
-        "subtitulo": "",
-        "orden": 0
+        id: "L078",
+        id_leccion: "L078",
+        title: "¡Los Números También Declinan! Conteo y Operaciones",
+        subtitulo: "Lección 78",
+        descripcion: "Números cardinales y ordinales, y cómo cambian después de preposiciones.",
+        orden: 3,
+        duracion_minutos: 25,
+        puntos_xp: 60
       },
       {
-        "id": "B1_52",
-        "id_leccion": "B1_52",
-        "title": "Modo condicional",
-        "subtitulo": "",
-        "orden": 0
+        id: "L079",
+        id_leccion: "L079",
+        title: "El Calendario y el Reloj: Diciendo Fechas y Horas Exactas",
+        subtitulo: "Lección 79",
+        descripcion: "Pedir citas, horarios de trenes y reuniones en estonio.",
+        orden: 4,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "B1_53",
-        "id_leccion": "B1_53",
-        "title": "Modo imperativo",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B1_54",
-        "id_leccion": "B1_54",
-        "title": "Repaso y prueba de la Unidad 9",
-        "subtitulo": "",
-        "orden": 0
+        id: "L080",
+        id_leccion: "L080",
+        title: "Las Estaciones, Días y el Clima en el Báltico",
+        subtitulo: "Lección 80",
+        descripcion: "Vocabulario de invierno, noche blanca y expresiones estacionales.",
+        orden: 5,
+        duracion_minutos: 20,
+        puntos_xp: 50
       }
-    ],
-    "bgImage": "/src/assets/images/gramatica-y-estructura.jpg"
+    ]
   },
+
+  // ──────────────────────────────────────────────────────────────────────────
+  // MÓDULO 12: B1: Preparación HARNO
+  // ──────────────────────────────────────────────────────────────────────────
   {
-    "id": "mod-b1-m-dulo-4-adjetivos-adverbios-y-pronombres",
-    "nombre": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-    "nivel": "B1",
-    "lessons": [
+    id: "mod-12-b1-preparacion-harno",
+    nombre: "B1: Rumbo a la Certificación Oficial HARNO",
+    nivel: "B1",
+    orden: 12,
+    color: "#0072CE",
+    bgImage: "https://images.unsplash.com/photo-1517840901100-8179e982acb7?q=80&w=1200&auto=format&fit=crop",
+    descripcion: "Estrategias definitivas para aprobar el examen oficial estatal Tasemeeksam: resúmenes sintácticos, simulacros cronometrados, cultura y tu proyecto final.",
+    lessons: [
       {
-        "id": "L011",
-        "id_leccion": "L011",
-        "title": "Introducción a los 14 casos: agrupación y panorama general",
-        "subtitulo": "",
-        "orden": 0
+        id: "L085",
+        id_leccion: "L085",
+        title: "Cofre de Resumen A1: Lo Esencial para No Dudar",
+        subtitulo: "Lección 85",
+        descripcion: "Síntesis compacta de pronunciación, presentes y los 3 casos base.",
+        orden: 1,
+        duracion_minutos: 30,
+        puntos_xp: 75
       },
       {
-        "id": "L012",
-        "id_leccion": "L012",
-        "title": "Nominativo: sujeto, forma de diccionario",
-        "subtitulo": "",
-        "orden": 0
+        id: "L086",
+        id_leccion: "L086",
+        title: "Cofre de Resumen A2: Consolidando los Casos y el Pasado",
+        subtitulo: "Lección 86",
+        descripcion: "Repaso estratégico de los 14 casos y tiempos verbales de pretérito.",
+        orden: 2,
+        duracion_minutos: 30,
+        puntos_xp: 75
       },
       {
-        "id": "L013",
-        "id_leccion": "L013",
-        "title": "Genitivo: posesión, complemento del nombre",
-        "subtitulo": "",
-        "orden": 0
+        id: "L087",
+        id_leccion: "L087",
+        title: "Cofre de Resumen B1: Fluidez y Precisión Profesional",
+        subtitulo: "Lección 87",
+        descripcion: "Estructuras complejas, condicionales y conectores formales.",
+        orden: 3,
+        duracion_minutos: 30,
+        puntos_xp: 75
       },
       {
-        "id": "L014",
-        "id_leccion": "L014",
-        "title": "Partitivo: objeto parcial, cantidades, negaciones",
-        "subtitulo": "",
-        "orden": 0
+        id: "L091",
+        id_leccion: "L091",
+        title: "Estonia por Dentro: Cultura, Historia y Mentalidad",
+        subtitulo: "Lección 91",
+        descripcion: "Tradición del festival de canto (Laulupidu), sauna y mentalidad digital.",
+        orden: 4,
+        duracion_minutos: 25,
+        puntos_xp: 60
       },
       {
-        "id": "L015",
-        "id_leccion": "L015",
-        "title": "Triángulo base: NOM-GEN-PART y cómo generan toda la declinación",
-        "subtitulo": "",
-        "orden": 0
+        id: "L092",
+        id_leccion: "L092",
+        title: "El Antídoto: Errores Típicos de los Hispanohablantes",
+        subtitulo: "Lección 92",
+        descripcion: "Cómo evitar la interferencia del español en los casos y el orden de palabras.",
+        orden: 5,
+        duracion_minutos: 25,
+        puntos_xp: 60
       },
       {
-        "id": "L016",
-        "id_leccion": "L016",
-        "title": "Uso avanzado Partitivo vs Genitivo como objeto: aspecto verbal",
-        "subtitulo": "",
-        "orden": 0
+        id: "L093",
+        id_leccion: "L093",
+        title: "Estrategias Nórdicas: Técnicas de Memoria y Aprendizaje",
+        subtitulo: "Lección 93",
+        descripcion: "Hábitos comprobados para retener declinaciones de forma natural.",
+        orden: 6,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "L017",
-        "id_leccion": "L017",
-        "title": "Casos locativos internos: Inesivo, Elativo, Ilativo (en/de/a dentro)",
-        "subtitulo": "",
-        "orden": 0
+        id: "L094",
+        id_leccion: "L094",
+        title: "Desembarco A1: Guía y Estructura del Examen Inicial",
+        subtitulo: "Lección 94",
+        descripcion: "Qué evalúan los examinadores oficiales de HARNO en el nivel inicial.",
+        orden: 7,
+        duracion_minutos: 25,
+        puntos_xp: 65
       },
       {
-        "id": "L018",
-        "id_leccion": "L018",
-        "title": "Casos locativos externos: Adesivo, Ablativo, Alativo (sobre/de sobre/a sobre)",
-        "subtitulo": "",
-        "orden": 0
+        id: "L095",
+        id_leccion: "L095",
+        title: "Simulacro en Vivo: Examen Teórico-Práctico A1",
+        subtitulo: "Lección 95",
+        descripcion: "Evaluación cronometrada con ejercicios de selección y redacción corta.",
+        orden: 8,
+        duracion_minutos: 35,
+        puntos_xp: 100
       },
       {
-        "id": "L019",
-        "id_leccion": "L019",
-        "title": "Comparativa de casos locativos: ejercicios de contraste",
-        "subtitulo": "",
-        "orden": 0
+        id: "L096",
+        id_leccion: "L096",
+        title: "El Gran Salto: Guía y Estructura del Examen A2",
+        subtitulo: "Lección 96",
+        descripcion: "Requisitos de residencia y comprensión auditiva de nivel A2.",
+        orden: 9,
+        duracion_minutos: 25,
+        puntos_xp: 65
       },
       {
-        "id": "L020",
-        "id_leccion": "L020",
-        "title": "Casos semánticos adicionales: Translativo, Terminativo, Esivo, Abesivo, Comitativo",
-        "subtitulo": "",
-        "orden": 0
+        id: "L097",
+        id_leccion: "L097",
+        title: "Simulacro en Vivo: Examen Teórico-Práctico A2",
+        subtitulo: "Lección 97",
+        descripcion: "Evaluación integral de nivel A2 para medir tu preparación real.",
+        orden: 10,
+        duracion_minutos: 40,
+        puntos_xp: 100
       },
       {
-        "id": "L021",
-        "id_leccion": "L021",
-        "title": "Plural en Nominativo y Genitivo",
-        "subtitulo": "",
-        "orden": 0
+        id: "L098",
+        id_leccion: "L098",
+        title: "Inmersión Real: Recursos y Canales para Hablar con Nativos",
+        subtitulo: "Lección 98",
+        descripcion: "Plataformas, tandems de idiomas, radios estonias (ERR) y podcasts recomendados.",
+        orden: 11,
+        duracion_minutos: 20,
+        puntos_xp: 50
       },
       {
-        "id": "L022",
-        "id_leccion": "L022",
-        "title": "Plural en Partitivo",
-        "subtitulo": "",
-        "orden": 0
+        id: "L099",
+        id_leccion: "L099",
+        title: "Tu Carta de Presentación: Mi Proyecto Personal en Estonio",
+        subtitulo: "Lección 99",
+        descripcion: "Redacta y graba tu propia presentación profesional en estonio.",
+        orden: 12,
+        duracion_minutos: 35,
+        puntos_xp: 90
       },
       {
-        "id": "L023",
-        "id_leccion": "L023",
-        "title": "Plural en casos locativos",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L024",
-        "id_leccion": "L024",
-        "title": "Plural en casos adicionales",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L025",
-        "id_leccion": "L025",
-        "title": "Declinación de adjetivos: concordancia en caso y número",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L026",
-        "id_leccion": "L026",
-        "title": "Gradación consonántica: fuerte/débil, cambios al declinar",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L027",
-        "id_leccion": "L027",
-        "title": "Repaso de casos I: ejercicios de refuerzo",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L028",
-        "id_leccion": "L028",
-        "title": "Repaso de casos II: producción escrita y oral",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L029",
-        "id_leccion": "L029",
-        "title": "Repaso de casos III: dictados y traducción",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L030",
-        "id_leccion": "L030",
-        "title": "Práctica integral con declinaciones: textos con huecos",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L031",
-        "id_leccion": "L031",
-        "title": "Práctica con textos cortos: lectura y análisis de casos",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L032",
-        "id_leccion": "L032",
-        "title": "Evaluación del módulo de casos (EXAMEN)",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L033",
-        "id_leccion": "L033",
-        "title": "Introducción a los verbos: persona, terminaciones del presente (-n, -d, -b...)",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L034",
-        "id_leccion": "L034",
-        "title": "El presente: formación y usos",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L035",
-        "id_leccion": "L035",
-        "title": "Los dos infinitivos -ma y -da: cuándo usar cada uno",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L036",
-        "id_leccion": "L036",
-        "title": "Verbos con infinitivo en -ma: rääkima, elama, õppima",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L037",
-        "id_leccion": "L037",
-        "title": "Verbos con infinitivo en -da: tegema, nägema, tulema",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L038",
-        "id_leccion": "L038",
-        "title": "Pretérito imperfecto (lihtminevik): formación con -si-",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L039",
-        "id_leccion": "L039",
-        "title": "Pasado compuesto (täisminevik): olema + -nud",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L040",
-        "id_leccion": "L040",
-        "title": "Pretérito anterior (enneminevik): oli + -nud",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L041",
-        "id_leccion": "L041",
-        "title": "El futuro: presente como futuro, uso de saama",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L042",
-        "id_leccion": "L042",
-        "title": "Verbos con cambio de raíz (vokaalivaheldus): sööma/söön/sõi",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L043",
-        "id_leccion": "L043",
-        "title": "Verbos irregulares comunes: minema, tooma, viima",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L044",
-        "id_leccion": "L044",
-        "title": "Repaso de conjugaciones: tablas y ejercicios",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L045",
-        "id_leccion": "L045",
-        "title": "Práctica integral de verbos: narraciones",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L046",
-        "id_leccion": "L046",
-        "title": "Evaluación del módulo de verbos (EXAMEN)",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L047",
-        "id_leccion": "L047",
-        "title": "Adjetivos calificativos: concordancia y declinación",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L048",
-        "id_leccion": "L048",
-        "title": "Comparativo: -m, kui + comparativo",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L049",
-        "id_leccion": "L049",
-        "title": "Superlativo: kõige + comparativo, estructura de frase",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L050",
-        "id_leccion": "L050",
-        "title": "Pronombres demostrativos: see, too, need",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L051",
-        "id_leccion": "L051",
-        "title": "Pronombres posesivos: minu, sinu, tema (declinados)",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L052",
-        "id_leccion": "L052",
-        "title": "Pronombres interrogativos: kes, mis en todos los casos",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L053",
-        "id_leccion": "L053",
-        "title": "Pronombres y adverbios relativos: kes, mis, kus",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L054",
-        "id_leccion": "L054",
-        "title": "Pronombres indefinidos: keegi, miski, ükski",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L055",
-        "id_leccion": "L055",
-        "title": "Adverbios de modo y lugar: hästi, kiiresti, siin, seal",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L056",
-        "id_leccion": "L056",
-        "title": "Adverbios de tiempo y frecuencia: täna, homme, alati, mõnikord",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L057",
-        "id_leccion": "L057",
-        "title": "Repaso de adjetivos y adverbios",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L058",
-        "id_leccion": "L058",
-        "title": "Evaluación del módulo (EXAMEN)",
-        "subtitulo": "",
-        "orden": 0
+        id: "L100",
+        id_leccion: "L100",
+        title: "Palju Õnne! Celebración y Tu Futuro en Estonia",
+        subtitulo: "Lección 100",
+        descripcion: "¡Felicitaciones! Has completado el currículo oficial. Próximos pasos hacia la ciudadanía.",
+        orden: 13,
+        duracion_minutos: 30,
+        puntos_xp: 150
       }
-    ],
-    "bgImage": "/src/assets/images/modulo-4-adjetivos-adverbios-pronombres.jpg"
+    ]
   },
+
+  // ──────────────────────────────────────────────────────────────────────────
+  // MÓDULO 13: IT Tech: Estonio para Startups
+  // ──────────────────────────────────────────────────────────────────────────
   {
-    "id": "mod-b1-opini-n-y-debate",
-    "nombre": "Opinión y Debate",
-    "nivel": "B1",
-    "lessons": [
+    id: "mod-13-prog-it-tech-startups",
+    nombre: "IT Tech: Estonio para Startups",
+    nivel: "PROG",
+    orden: 13,
+    color: "#0EA5E9",
+    bgImage: "https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200&auto=format&fit=crop",
+    descripcion: "Currículo transversal para ingenieros de software, product managers y fundadores: sprints, code review, arquitectura cloud, salarios y trabajo remoto en Tallin.",
+    lessons: [
       {
-        "id": "B1_67",
-        "id_leccion": "B1_67",
-        "title": "Expresar acuerdo y desacuerdo",
-        "subtitulo": "",
-        "orden": 0
+        id: "IT_01",
+        id_leccion: "IT_01",
+        title: "Daily Stand-up & Sprints en Skype, Wise y Bolt",
+        subtitulo: "Módulo IT • Lección 1",
+        descripcion: "¿Qué hiciste ayer? ¿Qué harás hoy? Reportar bloqueos técnicos (takistused).",
+        orden: 1,
+        duracion_minutos: 25,
+        puntos_xp: 65
       },
       {
-        "id": "B1_68",
-        "id_leccion": "B1_68",
-        "title": "Expresar probabilidad y duda",
-        "subtitulo": "",
-        "orden": 0
+        id: "IT_02",
+        id_leccion: "IT_02",
+        title: "Code Review y Pull Requests sin Fricción",
+        subtitulo: "Módulo IT • Lección 2",
+        descripcion: "Pedir y dar feedback en GitHub/GitLab con expresiones cordiales.",
+        orden: 2,
+        duracion_minutos: 25,
+        puntos_xp: 65
       },
       {
-        "id": "B1_69",
-        "id_leccion": "B1_69",
-        "title": "Consejos y recomendaciones",
-        "subtitulo": "",
-        "orden": 0
+        id: "IT_03",
+        id_leccion: "IT_03",
+        title: "Arquitectura en la Nube y Microservicios en Estonio",
+        subtitulo: "Módulo IT • Lección 3",
+        descripcion: "Terminología de despliegues, servidores, latencia y escalabilidad.",
+        orden: 3,
+        duracion_minutos: 25,
+        puntos_xp: 65
       },
       {
-        "id": "B1_70",
-        "id_leccion": "B1_70",
-        "title": "Narrar historias y anécdotas",
-        "subtitulo": "",
-        "orden": 0
+        id: "IT_04",
+        id_leccion: "IT_04",
+        title: "Bases de Datos, SQL y Optimización de Rendimiento",
+        subtitulo: "Módulo IT • Lección 4",
+        descripcion: "Consultas, índices, consistencia y comunicación con DBAs.",
+        orden: 4,
+        duracion_minutos: 25,
+        puntos_xp: 65
       },
       {
-        "id": "B1_71",
-        "id_leccion": "B1_71",
-        "title": "Debate interactivo básico",
-        "subtitulo": "",
-        "orden": 0
+        id: "IT_05",
+        id_leccion: "IT_05",
+        title: "Frontend, UI/UX y Accesibilidad en Tallinn Tech",
+        subtitulo: "Módulo IT • Lección 5",
+        descripcion: "Hablar de componentes, diseño adaptativo y experiencia de usuario.",
+        orden: 5,
+        duracion_minutos: 25,
+        puntos_xp: 65
       },
       {
-        "id": "B1_72",
-        "id_leccion": "B1_72",
-        "title": "Repaso general y prueba de nivel B1",
-        "subtitulo": "",
-        "orden": 0
+        id: "IT_06",
+        id_leccion: "IT_06",
+        title: "Ciberseguridad y e-Residency: El Modelo e-Estonia",
+        subtitulo: "Módulo IT • Lección 6",
+        descripcion: "Firma digital (digiallkiri), autenticación y soberanía de datos.",
+        orden: 6,
+        duracion_minutos: 25,
+        puntos_xp: 70
+      },
+      {
+        id: "IT_07",
+        id_leccion: "IT_07",
+        title: "Entrevistas Técnicas y Negociación de Salario en IT",
+        subtitulo: "Módulo IT • Lección 7",
+        descripcion: "Preguntas habituales en entrevistas de trabajo en startups de Tallin y Tartu.",
+        orden: 7,
+        duracion_minutos: 30,
+        puntos_xp: 80
+      },
+      {
+        id: "IT_08",
+        id_leccion: "IT_08",
+        title: "Gestión de Incidentes Críticos y Post-Mortem sin Culpa",
+        subtitulo: "Módulo IT • Lección 8",
+        descripcion: "Comunicación clara en emergencias de producción y análisis post-incidente.",
+        orden: 8,
+        duracion_minutos: 30,
+        puntos_xp: 80
       }
-    ],
-    "bgImage": "/src/assets/images/opinion-y-debate.jpg"
-  },
-  {
-    "id": "mod-b1-oraciones-y-conexiones",
-    "nombre": "Oraciones y Conexiones",
-    "nivel": "B1",
-    "lessons": [
-      {
-        "id": "B1_55",
-        "id_leccion": "B1_55",
-        "title": "Oraciones subordinadas con et",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B1_56",
-        "id_leccion": "B1_56",
-        "title": "Oraciones de relativo",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B1_57",
-        "id_leccion": "B1_57",
-        "title": "Conjunciones complejas",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B1_58",
-        "id_leccion": "B1_58",
-        "title": "Oraciones de tiempo",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B1_59",
-        "id_leccion": "B1_59",
-        "title": "Oraciones finales",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B1_60",
-        "id_leccion": "B1_60",
-        "title": "Repaso y prueba de la Unidad 10",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/oraciones-y-conexiones.jpg"
-  },
-  {
-    "id": "mod-b1-temas-actuales",
-    "nombre": "Temas Actuales",
-    "nivel": "B1",
-    "lessons": [
-      {
-        "id": "B1_61",
-        "id_leccion": "B1_61",
-        "title": "Medio ambiente y ecología",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B1_62",
-        "id_leccion": "B1_62",
-        "title": "Tecnología y redes sociales",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B1_63",
-        "id_leccion": "B1_63",
-        "title": "Vivienda y alquiler",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B1_64",
-        "id_leccion": "B1_64",
-        "title": "Gastronomía estonia moderna",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B1_65",
-        "id_leccion": "B1_65",
-        "title": "Arte y literatura estonia",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B1_66",
-        "id_leccion": "B1_66",
-        "title": "Repaso y prueba de la Unidad 11",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/temas-actuales.jpg"
-  },
-  {
-    "id": "mod-b2-estilo-y-registro",
-    "nombre": "Estilo y Registro",
-    "nivel": "B2",
-    "lessons": [
-      {
-        "id": "B2_79",
-        "id_leccion": "B2_79",
-        "title": "Lenguaje formal e informal",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_80",
-        "id_leccion": "B2_80",
-        "title": "Cartas y correos formales",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_81",
-        "id_leccion": "B2_81",
-        "title": "Informes y ensayos breves",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_82",
-        "id_leccion": "B2_82",
-        "title": "Estilo periodístico",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_83",
-        "id_leccion": "B2_83",
-        "title": "Lenguaje literario",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_84",
-        "id_leccion": "B2_84",
-        "title": "Repaso y prueba de la Unidad 14",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/estilo-y-registro.jpg"
-  },
-  {
-    "id": "mod-b2-gram-tica-avanzada",
-    "nombre": "Gramática Avanzada",
-    "nivel": "B2",
-    "lessons": [
-      {
-        "id": "B2_73",
-        "id_leccion": "B2_73",
-        "title": "Los participios y su uso",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_74",
-        "id_leccion": "B2_74",
-        "title": "Oraciones de infinitivo",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_75",
-        "id_leccion": "B2_75",
-        "title": "El gerundio estonio",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_76",
-        "id_leccion": "B2_76",
-        "title": "Verbos reflexivos y recíprocos",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_77",
-        "id_leccion": "B2_77",
-        "title": "Frases hechas y modismos",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_78",
-        "id_leccion": "B2_78",
-        "title": "Repaso y prueba de la Unidad 13",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/gramatica-avanzada.jpg"
-  },
-  {
-    "id": "mod-b2-m-dulo-5-modos-voz-pasiva-y-otros-temas",
-    "nombre": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
-    "nivel": "B2",
-    "lessons": [
-      {
-        "id": "L059",
-        "id_leccion": "L059",
-        "title": "Modo imperativo: formación y usos",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L060",
-        "id_leccion": "L060",
-        "title": "Modo condicional: -ksin, -ksid, etc.",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L061",
-        "id_leccion": "L061",
-        "title": "Modo potencial (kaheldav): -ne, probabilidad",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L062",
-        "id_leccion": "L062",
-        "title": "Modo citativo (kvotatiiv): -vat, discurso referido indirecto",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L063",
-        "id_leccion": "L063",
-        "title": "Voz pasiva (umbisikuline tegumood): -takse/-dakse",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L064",
-        "id_leccion": "L064",
-        "title": "Participio activo presente: -v (huvitav)",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L065",
-        "id_leccion": "L065",
-        "title": "Participio pasivo pasado: -tud/-dud",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L066",
-        "id_leccion": "L066",
-        "title": "Verbos impersonales: vihma sadama, etc.",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L067",
-        "id_leccion": "L067",
-        "title": "Negación: ei + forma negativa del verbo",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L068",
-        "id_leccion": "L068",
-        "title": "Repaso de modos verbales",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L069",
-        "id_leccion": "L069",
-        "title": "Práctica de voz pasiva",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L070",
-        "id_leccion": "L070",
-        "title": "Evaluación del módulo (EXAMEN)",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/modulo-5-modos-voz-pasiva.jpg"
-  },
-  {
-    "id": "mod-b2-sociedad-y-pol-tica",
-    "nombre": "Sociedad y Política",
-    "nivel": "B2",
-    "lessons": [
-      {
-        "id": "B2_85",
-        "id_leccion": "B2_85",
-        "title": "Sistema político de Estonia",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_86",
-        "id_leccion": "B2_86",
-        "title": "Historia del siglo XX",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_87",
-        "id_leccion": "B2_87",
-        "title": "Economía y mercado de trabajo",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_88",
-        "id_leccion": "B2_88",
-        "title": "Inmigración e integración",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_89",
-        "id_leccion": "B2_89",
-        "title": "Educación superior en Estonia",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_90",
-        "id_leccion": "B2_90",
-        "title": "Repaso y prueba de la Unidad 15",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/sociedad-y-politica.jpg"
-  },
-  {
-    "id": "mod-b2-temas-especializados",
-    "nombre": "Temas Especializados",
-    "nivel": "B2",
-    "lessons": [
-      {
-        "id": "B2_91",
-        "id_leccion": "B2_91",
-        "title": "Psicología y comportamiento",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_92",
-        "id_leccion": "B2_92",
-        "title": "Ciencia y tecnología",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_93",
-        "id_leccion": "B2_93",
-        "title": "Arte contemporáneo estonio",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_94",
-        "id_leccion": "B2_94",
-        "title": "Música y cine estonio",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_95",
-        "id_leccion": "B2_95",
-        "title": "Temas de actualidad global",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "B2_96",
-        "id_leccion": "B2_96",
-        "title": "Repaso general y prueba de nivel B2",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/temas-especializados.jpg"
-  },
-  {
-    "id": "mod-c1-consolidaci-n-y-fluidez",
-    "nombre": "Consolidación y Fluidez",
-    "nivel": "C1",
-    "lessons": [
-      {
-        "id": "C1_115",
-        "id_leccion": "C1_115",
-        "title": "Preparación examen C1",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_116",
-        "id_leccion": "C1_116",
-        "title": "Escritura avanzada de ensayos",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_117",
-        "id_leccion": "C1_117",
-        "title": "Técnicas de expresión oral",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_118",
-        "id_leccion": "C1_118",
-        "title": "Comprensión auditiva avanzada",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_119",
-        "id_leccion": "C1_119",
-        "title": "Lectura crítica de textos",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_120",
-        "id_leccion": "C1_120",
-        "title": "Repaso final y simulación C1",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/consolidacion-y-fluidez.jpg"
-  },
-  {
-    "id": "mod-c1-maestr-a-gramatical",
-    "nombre": "Maestría Gramatical",
-    "nivel": "C1",
-    "lessons": [
-      {
-        "id": "C1_97",
-        "id_leccion": "C1_97",
-        "title": "Oraciones condicionales complejas",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_98",
-        "id_leccion": "C1_98",
-        "title": "Oraciones concesivas y causales",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_99",
-        "id_leccion": "C1_99",
-        "title": "Pasiva con matices modales",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_100",
-        "id_leccion": "C1_100",
-        "title": "Verbos compuestos (ühendverbid)",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_101",
-        "id_leccion": "C1_101",
-        "title": "Estilo indirecto",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_102",
-        "id_leccion": "C1_102",
-        "title": "Repaso y prueba de la Unidad 17",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/maestria-gramatical.jpg"
-  },
-  {
-    "id": "mod-c1-matices-y-estilo",
-    "nombre": "Matices y Estilo",
-    "nivel": "C1",
-    "lessons": [
-      {
-        "id": "C1_103",
-        "id_leccion": "C1_103",
-        "title": "Sinónimos y antónimos contextuales",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_104",
-        "id_leccion": "C1_104",
-        "title": "Lenguaje figurado y metáforas",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_105",
-        "id_leccion": "C1_105",
-        "title": "Ironía y humor en estonio",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_106",
-        "id_leccion": "C1_106",
-        "title": "Dialectos del estonio",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_107",
-        "id_leccion": "C1_107",
-        "title": "Estonio formal vs coloquial",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_108",
-        "id_leccion": "C1_108",
-        "title": "Repaso y prueba de la Unidad 18",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/matices-y-estilo.jpg"
-  },
-  {
-    "id": "mod-c1-m-dulo-10-cultura-modismos-y-expresi-n-avanzada",
-    "nombre": "Módulo 10 – Cultura, Modismos y Expresión Avanzada",
-    "nivel": "C1",
-    "lessons": [
-      {
-        "id": "L101",
-        "id_leccion": "L101",
-        "title": "Expresiones de sentimientos y estados de ánimo en la oficina",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L102",
-        "id_leccion": "L102",
-        "title": "Fórmulas de cortesía avanzadas en la correspondencia por correo",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L103",
-        "id_leccion": "L103",
-        "title": "Modismos culturales y lenguaje figurado II",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L104",
-        "id_leccion": "L104",
-        "title": "Repaso de modismos y cultura",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L105",
-        "id_leccion": "L105",
-        "title": "Práctica de redacción: memoria de incidencias (incident report)",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L106",
-        "id_leccion": "L106",
-        "title": "Evaluación del módulo (EXAMEN)",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/modulo-10-cultura-modismos.jpg"
-  },
-  {
-    "id": "mod-c1-m-dulo-11-consolidaci-n-y-certificaci-n-final-c1",
-    "nombre": "Módulo 11 – Consolidación y Certificación Final C1",
-    "nivel": "C1",
-    "lessons": [
-      {
-        "id": "L107",
-        "id_leccion": "L107",
-        "title": "Glosario de términos informáticos estonio-español",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L108",
-        "id_leccion": "L108",
-        "title": "Consejos y preparación para el examen oficial de nivel C1",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L109",
-        "id_leccion": "L109",
-        "title": "Repaso general del curso",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L110",
-        "id_leccion": "L110",
-        "title": "Evaluación Final del Curso (EXAMEN FINAL C1)",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/modulo-11-certificacion-final-c1.jpg"
-  },
-  {
-    "id": "mod-c1-m-dulo-6-palabras-avanzadas-y-cultura",
-    "nombre": "Módulo 6 – Palabras Avanzadas y Cultura",
-    "nivel": "C1",
-    "lessons": [
-      {
-        "id": "L071",
-        "id_leccion": "L071",
-        "title": "Conjunciones: ja, aga, või, sest, et",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L072",
-        "id_leccion": "L072",
-        "title": "Oraciones subordinadas: et, kui, sest",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L073",
-        "id_leccion": "L073",
-        "title": "Oraciones de relativo: kes, mis",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L074",
-        "id_leccion": "L074",
-        "title": "Posposiciones: üle, alla, taga, ees (con genitivo)",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L075",
-        "id_leccion": "L075",
-        "title": "Prefijos verbales: ära, välja, sisse, etc.",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L076",
-        "id_leccion": "L076",
-        "title": "Derivación (tuletamine): sufijos -ja, -mine, -us",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L077",
-        "id_leccion": "L077",
-        "title": "Números ordinales avanzados y fechas",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L078",
-        "id_leccion": "L078",
-        "title": "Expresiones de cantidad y partitivo avanzado",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L079",
-        "id_leccion": "L079",
-        "title": "Modismos y frases hechas estonias en tecnología",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L080",
-        "id_leccion": "L080",
-        "title": "Repaso de palabras avanzadas",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L081",
-        "id_leccion": "L081",
-        "title": "Práctica de redacción de textos largos",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L082",
-        "id_leccion": "L082",
-        "title": "Evaluación del módulo (EXAMEN)",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L083",
-        "id_leccion": "L083",
-        "title": "Declinación de pronombres reflexivos e indefinidos avanzados",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L084",
-        "id_leccion": "L084",
-        "title": "Conjugación de verbos con doble objeto",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L085",
-        "id_leccion": "L085",
-        "title": "Uso de participios avanzados: -nud, -tud como adjetivos",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L086",
-        "id_leccion": "L086",
-        "title": "Voz pasiva impersonal avanzada (pretérito compuesto y pluscuamperfecto pasivos)",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L087",
-        "id_leccion": "L087",
-        "title": "Repaso de declinaciones y conjugaciones avanzadas",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L088",
-        "id_leccion": "L088",
-        "title": "Evaluación del módulo (EXAMEN)",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L089",
-        "id_leccion": "L089",
-        "title": "Vocabulario técnico: desarrollo de software y lenguajes",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L090",
-        "id_leccion": "L090",
-        "title": "Vocabulario técnico: bases de datos y SQL",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L091",
-        "id_leccion": "L091",
-        "title": "Vocabulario técnico: redes y ciberseguridad",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/modulo-6-palabras-avanzadas-cultura.jpg"
-  },
-  {
-    "id": "mod-c1-m-dulo-9-pr-ctica-de-conversaci-n-y-negocios-en-tecnolog-a",
-    "nombre": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
-    "nivel": "C1",
-    "lessons": [
-      {
-        "id": "L092",
-        "id_leccion": "L092",
-        "title": "Vocabulario técnico: infraestructura y servidores",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L093",
-        "id_leccion": "L093",
-        "title": "Práctica de redacción: especificación de requisitos (SRS)",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L094",
-        "id_leccion": "L094",
-        "title": "Evaluación del módulo (EXAMEN)",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L095",
-        "id_leccion": "L095",
-        "title": "Conversación: entrevista de trabajo para desarrollador",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L096",
-        "id_leccion": "L096",
-        "title": "Conversación: negociación de salario y condiciones",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L097",
-        "id_leccion": "L097",
-        "title": "Conversación: presentación de un proyecto (demo day)",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L098",
-        "id_leccion": "L098",
-        "title": "Repaso de comunicación de negocios",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L099",
-        "id_leccion": "L099",
-        "title": "Práctica de elevator pitch en estonio",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "L100",
-        "id_leccion": "L100",
-        "title": "Evaluación del módulo (EXAMEN)",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/modulo-9-conversacion-negocios-tech.jpg"
-  },
-  {
-    "id": "mod-c1-temas-avanzados",
-    "nombre": "Temas Avanzados",
-    "nivel": "C1",
-    "lessons": [
-      {
-        "id": "C1_109",
-        "id_leccion": "C1_109",
-        "title": "Filosofía y ética moderna",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_110",
-        "id_leccion": "C1_110",
-        "title": "Globalización y su impacto",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_111",
-        "id_leccion": "C1_111",
-        "title": "Literatura estonia contemporánea",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_112",
-        "id_leccion": "C1_112",
-        "title": "Cine y teatro avanzado",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_113",
-        "id_leccion": "C1_113",
-        "title": "Actualidad y debate avanzado",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "C1_114",
-        "id_leccion": "C1_114",
-        "title": "Repaso y prueba de la Unidad 19",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/temas-avanzados.jpg"
-  },
-  {
-    "id": "mod-prog-especialidad-it-software-i-",
-    "nombre": "Especialidad: IT & Software (I)",
-    "nivel": "PROG",
-    "lessons": [
-      {
-        "id": "PROG_01",
-        "id_leccion": "PROG_01",
-        "title": "El ordenador y sus componentes",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_02",
-        "id_leccion": "PROG_02",
-        "title": "El sistema operativo y el software",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_03",
-        "id_leccion": "PROG_03",
-        "title": "Redes e Internet",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_04",
-        "id_leccion": "PROG_04",
-        "title": "Seguridad informática y protección",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_05",
-        "id_leccion": "PROG_05",
-        "title": "Algoritmos y lógica de programación",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_06",
-        "id_leccion": "PROG_06",
-        "title": "Estructuras de control y bucles",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_07",
-        "id_leccion": "PROG_07",
-        "title": "Funciones y procedimientos",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_08",
-        "id_leccion": "PROG_08",
-        "title": "Programación orientada a objetos",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/especialidad-it-software-1.jpg"
-  },
-  {
-    "id": "mod-prog-especialidad-it-software-ii-",
-    "nombre": "Especialidad: IT & Software (II)",
-    "nivel": "PROG",
-    "lessons": [
-      {
-        "id": "PROG_09",
-        "id_leccion": "PROG_09",
-        "title": "Fundamentos de bases de datos y SQL",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_10",
-        "id_leccion": "PROG_10",
-        "title": "Desarrollo web frontend (HTML/CSS/JS)",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_11",
-        "id_leccion": "PROG_11",
-        "title": "Desarrollo web backend y APIs",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_12",
-        "id_leccion": "PROG_12",
-        "title": "Frameworks y dependencias",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_13",
-        "id_leccion": "PROG_13",
-        "title": "Control de versiones con Git",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_14",
-        "id_leccion": "PROG_14",
-        "title": "Pruebas y depuración de código",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_15",
-        "id_leccion": "PROG_15",
-        "title": "Metodologías ágiles (Scrum/Kanban)",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_16",
-        "id_leccion": "PROG_16",
-        "title": "Documentación y comentarios en código",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/especialidad-it-software-2.jpg"
-  },
-  {
-    "id": "mod-prog-especialidad-it-software-iii-",
-    "nombre": "Especialidad: IT & Software (III)",
-    "nivel": "PROG",
-    "lessons": [
-      {
-        "id": "PROG_17",
-        "id_leccion": "PROG_17",
-        "title": "Inteligencia Artificial y Machine Learning",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_18",
-        "id_leccion": "PROG_18",
-        "title": "Ciberseguridad y hacking ético",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_19",
-        "id_leccion": "PROG_19",
-        "title": "Computación en la nube y DevOps",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_20",
-        "id_leccion": "PROG_20",
-        "title": "Ética y legislación tecnológica",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_21",
-        "id_leccion": "PROG_21",
-        "title": "La entrevista técnica en estonio",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_22",
-        "id_leccion": "PROG_22",
-        "title": "Reuniones y presentaciones técnicas",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_23",
-        "id_leccion": "PROG_23",
-        "title": "Gestión de proyectos y equipos",
-        "subtitulo": "",
-        "orden": 0
-      },
-      {
-        "id": "PROG_24",
-        "id_leccion": "PROG_24",
-        "title": "Proyecto final: Desarrollo de una app",
-        "subtitulo": "",
-        "orden": 0
-      }
-    ],
-    "bgImage": "/src/assets/images/especialidad-it-software-3.jpg"
+    ]
   }
 ];
 
-export default courseModules;
+// Mapeo canónico de las lecciones de repaso enviadas a cuadernos de gramática (Töövihik)
+export const REPASO_A_CUADERNO_MAP = [
+  { leccion_original: 27, cuaderno_slug: "repaso-casos-1", titulo: "Töövihik: Repaso de Casos I (Nom, Gen, Part)" },
+  { leccion_original: 28, cuaderno_slug: "repaso-casos-2", titulo: "Töövihik: Repaso de Casos II (Locativos)" },
+  { leccion_original: 29, cuaderno_slug: "repaso-casos-3", titulo: "Töövihik: Repaso de Casos III (Semánticos)" },
+  { leccion_original: 30, cuaderno_slug: "practica-declinaciones", titulo: "Töövihik: Práctica Integral con Declinaciones" },
+  { leccion_original: 31, cuaderno_slug: "textos-cortos", titulo: "Töövihik: Comprensión con Textos Cortos" },
+  { leccion_original: 44, cuaderno_slug: "repaso-conjugaciones", titulo: "Töövihik: Repaso de Conjugaciones Verbales" },
+  { leccion_original: 45, cuaderno_slug: "practica-verbos", titulo: "Töövihik: Práctica Integral de Verbos" },
+  { leccion_original: 57, cuaderno_slug: "repaso-adjetivos", titulo: "Töövihik: Repaso de Adjetivos y Adverbios" },
+  { leccion_original: 68, cuaderno_slug: "repaso-modos", titulo: "Töövihik: Repaso de Modos Verbales" },
+  { leccion_original: 69, cuaderno_slug: "practica-pasiva", titulo: "Töövihik: Práctica de Voz Pasiva" },
+  { leccion_original: 81, cuaderno_slug: "repaso-conjunciones", titulo: "Töövihik: Repaso de Conjunciones y Oraciones" },
+  { leccion_original: 82, cuaderno_slug: "lectura-b1", titulo: "Töövihik: Práctica de Comprensión Lectora B1" },
+  { leccion_original: 83, cuaderno_slug: "redaccion-b1", titulo: "Töövihik: Práctica de Expresión Escrita B1" },
+  { leccion_original: 84, cuaderno_slug: "escucha-b1", titulo: "Töövihik: Práctica de Escucha y Pronunciación B1" },
+  { leccion_original: 88, cuaderno_slug: "practica-general-b1", titulo: "Töövihik: Práctica General Integral B1" },
+  { leccion_original: 89, cuaderno_slug: "analisis-texto-corto", titulo: "Töövihik: Análisis de Texto Corto" },
+  { leccion_original: 90, cuaderno_slug: "analisis-texto-largo", titulo: "Töövihik: Análisis de Texto Largo" }
+];

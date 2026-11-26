@@ -1,183 +1,286 @@
 {
   "id_leccion": "L008",
   "nivel": "A1",
-  "modulo": "La Estructura de la Oración",
-  "titulo": "Pronombres personales",
+  "modulo": "A1: ¡Tere! Primeros Pasos",
+  "titulo": "¿Quién es Quién? Pronombres Personales en Acción",
   "objetivos": [
-    "Estudiar los fundamentos de la clase: Pronombres personales.",
-    "Aprender el vocabulario y términos específicos relacionados.",
-    "Completar la práctica escrita para el cuaderno y las pruebas interactivas."
+    "Diferenciar las formas largas y cortas de los pronombres personales estonios.",
+    "Aprender cuándo usar la forma enfática (Mina, Sina) y cuándo la forma coloquial (Ma, Sa).",
+    "Comprender la ausencia de género gramatical en 'tema / ta' (él / ella).",
+    "Practicar la escritura y reconocimiento de los 6 pronombres personales a mano."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L001 - L003)",
+    "resumen": "En las lecciones previas preparamos la base: las 9 vocales nórdicas (Õ, Ä, Ö, Ü), el ritmo y acento en la primera sílaba, y los saludos y respuestas básicas ('Tere!', 'Aitäh!', 'Jah', 'Ei').",
+    "conexion": "Hoy le echamos a la olla los pronombres personales: las palabras que usaremos para indicar de quién hablamos en cada oración estonia."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "Dos Juegos de Pronombres: Largos y Cortos",
+      "texto": "Una de las características más prácticas del estonio es que cada pronombre personal tiene dos formas: una forma larga (completa) y una forma corta (coloquial). En la conversación cotidiana el 90% del tiempo se usan las formas cortas, mientras que las formas largas se reservan para enfatizar o contrastar."
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "Tabla Maestra de Pronombres Personales Estonios",
+      "encabezados": [
+        "Persona Gramatical",
+        "Forma Larga (Énfasis)",
+        "Forma Corta (Cotidiana)",
+        "Significado en Español"
+      ],
+      "filas": [
+        [
+          "1ª Singular",
+          "mina",
+          "ma",
+          "yo"
+        ],
+        [
+          "2ª Singular",
+          "sina",
+          "sa",
+          "tú"
+        ],
+        [
+          "3ª Singular",
+          "tema",
+          "ta",
+          "él / ella"
+        ],
+        [
+          "1ª Plural",
+          "meie",
+          "me",
+          "nosotros / nosotras"
+        ],
+        [
+          "2ª Plural",
+          "teie",
+          "te",
+          "ustedes / vosotros (o Usted formal)"
+        ],
+        [
+          "3ª Plural",
+          "nemad",
+          "nad",
+          "ellos / ellas"
+        ]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "Regla de Oro: ¿Cuándo usar cada forma?",
+      "texto": "• Usa la forma CORTA ('ma, sa, ta, me, te, nad') en tus oraciones cotidianas normales: 'Ma õpin eesti keelt' (Estudio estonio).\n• Usa la forma LARGA ('mina, sina...') cuando la palabra responde sola a una pregunta o cuando quieres contrastar: 'Kes õpib? — Mina!' (¿Quién estudia? — ¡Yo!)."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Cero Género: Una Sola Palabra para 'Él' y 'Ella'",
+      "texto": "En estonio no tienes que preocuparte por si el sujeto es masculino o femenino. 'Tema' (o su forma corta 'ta') significa tanto 'él' como 'ella'. El contexto de la conversación te dirá a quién se refieren."
+    }
   ],
   "explicacion": {
-    "texto": "# Clase L008: Pronombres Personales (Formas Largas vs Cortas)\n\nEl estonio tiene dos conjuntos de pronombres personales.\n\n## 1. Pronombres Personales\n| Persona | Forma Larga | Forma Corta |\n|---|---|---|\n| 1a Sing | mina | ma |\n| 2a Sing | sina | sa |\n| 3a Sing | tema | ta |\n| 1a Plur | meie | me |\n| 2a Plur | teie | te |\n| 3a Plur | nemad | nad |\n\n## 2. Cuándo usar cada una\n* **Forma corta:** Se usa en la comunicación diaria neutral.\n* **Forma larga:** Se usa para dar énfasis, contraste o responder preguntas directamente (ej. *Kes õpib? Mina.* - ¿Quién estudia? Yo).\n\n---\n\n### Ejercicios para el Cuaderno\n1. Copia la tabla de pronombres en tu cuaderno.\n2. Escribe 3 oraciones usando formas cortas y luego reescríbelas con formas largas explicando el cambio de énfasis.\n",
+    "texto": "El estonio tiene pronombres largos (mina, sina, tema...) para énfasis y pronombres cortos (ma, sa, ta...) para el uso diario neutral. No existe distinción de género.",
     "ejemplos": [
       {
-        "estonio": "Tere hommikust!",
-        "traduccion": "¡Buenos días!",
-        "nota_fonetica": "[ˈtere]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'tere'"
+        "estonio": "Tere! Ma olen siin.",
+        "traduccion": "¡Hola! Yo estoy aquí.",
+        "nota_fonetica": "[TE-re ma O-len siin]",
+        "porque_cambia": "Uso neutro y natural del pronombre corto 'ma'."
       },
       {
-        "estonio": "Ma õpin eesti keelt.",
-        "traduccion": "Estudio estonio.",
-        "nota_fonetica": "[ˈøppimɑ]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'õppima'"
+        "estonio": "Kes see on? — Tema on Kaspar.",
+        "traduccion": "¿Quién es este/esta? — Él es Kaspar.",
+        "nota_fonetica": "[kes see on — TE-ma on KAS-par]",
+        "porque_cambia": "Uso de la forma larga 'tema' para dar énfasis a la identidad."
       },
       {
-        "estonio": "Eesti keel on ilus.",
-        "traduccion": "El estonio es hermoso.",
-        "nota_fonetica": "[keːl]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'keel'"
-      }
-    ],
-    "tablas": [
+        "estonio": "Sa oled väga hea sõber, aitäh!",
+        "traduccion": "Tú eres un muy buen amigo, ¡gracias!",
+        "nota_fonetica": "[sa O-led VÆ-ga hea SÕ-ber ai-tæh]",
+        "porque_cambia": "Reutiliza vocabulario de L001 (aitäh, sõber) con el pronombre 'sa'."
+      },
       {
-        "titulo": "Muestrario de Casos: 'tere'",
-        "encabezados": [
-          "Caso",
-          "Singular",
-          "Significado"
-        ],
-        "filas": [
-          [
-            "Nominativo (Nimetav)",
-            "tere",
-            "hola"
-          ],
-          [
-            "Genitivo (Omastav)",
-            "tere",
-            "de hola"
-          ],
-          [
-            "Partitivo (Osastav)",
-            "teret",
-            "a/con/de hola"
-          ]
-        ]
+        "estonio": "Nemad ei ole kodus.",
+        "traduccion": "Ellos/Ellas no están en casa.",
+        "nota_fonetica": "[NE-mad ei O-le KO-dus]",
+        "porque_cambia": "Forma larga 'nemad' combinada con la negación 'ei ole' de L003."
       }
-    ],
-    "notes_culturales": "En Estonia, el lenguaje técnico e informático convive de forma cotidiana debido a la completa digitalización de la administración pública y su fuerte ecosistema de startups tecnológicas."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "tere",
-      "traduccion": "hola",
-      "pronunciacion_ipa": "[ˈtere]",
-      "tipo": "interjección",
-      "casos_relevantes": {
-        "nominativo": "tere",
-        "genitivo": "tere",
-        "partitivo": "teret"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "mina / ma",
+      "traduccion": "yo",
+      "pronunciacion_ipa": "[mi-na] / [ma]",
+      "tipo": "pronombre",
+      "ejemplo": "Ma õpin eesti keelt. (Estudio estonio.)"
     },
     {
-      "palabra": "õppima",
-      "traduccion": "aprender / estudiar",
-      "pronunciacion_ipa": "[ˈøppimɑ]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "õppida",
-        "genitivo": "õpin",
-        "partitivo": "õpib"
-      },
-      "frase_ejemplo": "Ma õpin eesti keelt.",
-      "traduccion_ejemplo": "Estudio estonio."
+      "palabra": "sina / sa",
+      "traduccion": "tú",
+      "pronunciacion_ipa": "[si-na] / [sa]",
+      "tipo": "pronombre",
+      "ejemplo": "Sa oled tore. (Eres agradable.)"
     },
     {
-      "palabra": "keel",
-      "traduccion": "idioma / lengua",
-      "pronunciacion_ipa": "[keːl]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "keel",
-        "genitivo": "keele",
-        "partitivo": "keelt"
-      },
-      "frase_ejemplo": "Eesti keel on ilus.",
-      "traduccion_ejemplo": "El estonio es hermoso."
+      "palabra": "tema / ta",
+      "traduccion": "él / ella",
+      "pronunciacion_ipa": "[te-ma] / [ta]",
+      "tipo": "pronombre",
+      "ejemplo": "Ta töötab siin. (Él/Ella trabaja aquí.)"
     },
     {
-      "palabra": "raamat",
-      "traduccion": "libro",
-      "pronunciacion_ipa": "[ˈrɑːmɑt]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "raamat",
-        "genitivo": "raamatu",
-        "partitivo": "raamatut"
-      },
-      "frase_ejemplo": "Mul on uus raamat.",
-      "traduccion_ejemplo": "Tengo un libro nuevo."
+      "palabra": "meie / me",
+      "traduccion": "nosotros / nosotras",
+      "pronunciacion_ipa": "[mei-e] / [me]",
+      "tipo": "pronombre",
+      "ejemplo": "Me oleme valmis. (Estamos listos.)"
+    },
+    {
+      "palabra": "teie / te",
+      "traduccion": "ustedes / vosotros / Usted",
+      "pronunciacion_ipa": "[tei-e] / [te]",
+      "tipo": "pronombre",
+      "ejemplo": "Kuidas te elate? (¿Cómo viven ustedes?)"
+    },
+    {
+      "palabra": "nemad / nad",
+      "traduccion": "ellos / ellas",
+      "pronunciacion_ipa": "[ne-mad] / [nad]",
+      "tipo": "pronombre",
+      "ejemplo": "Nad on sõbrad. (Ellos son amigos.)"
+    },
+    {
+      "palabra": "kes",
+      "traduccion": "¿quién?",
+      "pronunciacion_ipa": "[kes]",
+      "tipo": "interrogativo",
+      "ejemplo": "Kes seal on? (¿Quién está allí?)"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación práctica sobre Pronombres personales",
-      "contexto": "Dos profesionales hablan en su oficina en Tallin",
+      "contexto": "Preguntando por las personas del equipo en una oficina",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas see kood töötab?",
-          "traduccion": "¡Hola! ¿Cómo funciona este código?",
-          "tiempo": "presente"
+          "personaje": "Kaspar",
+          "estonio": "Tere! Kes see on seal?",
+          "espanol": "¡Hola! ¿Quién es esa persona allí?",
+          "nota": "Pregunta con 'kes' (quién)."
         },
         {
           "personaje": "Laura",
-          "estonio": "See töötab hästi. Kontrollime koos.",
-          "traduccion": "Funciona bien. Revisemos juntos.",
-          "tiempo": "presente"
+          "estonio": "Tema on Liis. Ta on meie uus programmeerija.",
+          "espanol": "Ella es Liis. Ella es nuestra nueva programadora.",
+          "nota": "Contraste: 'Tema' para presentar, 'Ta' para continuar hablando de ella."
+        },
+        {
+          "personaje": "Kaspar",
+          "estonio": "Väga tore! Kas nad on koos Marteniga?",
+          "espanol": "¡Muy bien! ¿Están ellos junto con Marten?",
+          "nota": "Pronombre plural 'nad'."
         }
-      ],
-      "notes_gramaticales": "El verbo 'töötama' (trabajar/funcionar) se conjuga en tercera persona singular como 'töötab'."
+      ]
     }
   ],
-  "ejercicios": [
-    {
-      "tipo": "opcion_multiple",
-      "instruccion": "Elige la traducción correcta para la palabra de esta lección: 'tere'",
-      "pregunta": "¿Cuál es el significado de 'tere'?",
-      "opciones": [
-        "hola",
-        "computadora",
-        "perro",
-        "libro"
-      ],
-      "respuesta_correcta": "hola",
-      "feedback": "¡Excelente! 'tere' significa 'hola'."
-    },
-    {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la palabra 'tere' en el espacio en blanco.",
-      "pregunta": "En estonio se escribe: ________ (tere).",
-      "respuesta_correcta": "tere",
-      "feedback": "¡Muy bien escrito! La palabra es 'tere'."
-    },
-    {
-      "tipo": "verdadero_falso",
-      "instruccion": "Responde si la afirmación es correcta.",
-      "pregunta": "¿La traducción de 'tere' es 'hola'?",
-      "opciones": [
-        "Verdadero",
-        "Falso"
-      ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "¡Correcto! 'tere' se traduce exactamente como 'hola'."
-    }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "Recuerda que en estonio la primera sílaba siempre lleva el acento tónico principal y la duración de las letras cambia el significado de la palabra.",
-    "examples_audio": [
-      "tere [[ˈtere]]",
-      "õppima [[ˈøppimɑ]]",
-      "keel [[keːl]]",
-      "raamat [[ˈrɑːmɑt]]"
+  "tarea_cuaderno": {
+    "titulo": "Töövihik L008 · Ficha Práctica de Cuaderno",
+    "instrucciones": "Escribe las respuestas a mano en tu libreta. Escribir las parejas de pronombres largos y cortos asienta la distinción de énfasis.",
+    "secciones": [
+      {
+        "titulo": "Ejercicio 1: Cuadro de Equivalencias Largo / Corto",
+        "descripcion": "Copia en tu cuaderno la lista y completa la forma corta correspondiente a cada pronombre largo:",
+        "ejercicios": [
+          "a) mina -> (forma corta: _____)",
+          "b) sina -> (forma corta: _____)",
+          "c) tema -> (forma corta: _____)",
+          "d) meie -> (forma corta: _____)",
+          "e) teie -> (forma corta: _____)",
+          "f) nemad -> (forma corta: _____)"
+        ]
+      },
+      {
+        "titulo": "Ejercicio 2: Selección de Énfasis",
+        "descripcion": "Decide si en cada oración conviene usar la forma corta neutra o la forma larga enfática:",
+        "ejercicios": [
+          "a) '¿Quién quiere café? — ¡Yo!' -> (Kes tahab kohvi? — [Mina / Ma]!)",
+          "b) 'Yo estoy aquí en Tallin.' (oración neutral) -> ([Mina / Ma] olen siin Tallinnas.)",
+          "c) 'Ella es Liis y ella trabaja aquí.' -> ([Tema / Ta] on Liis ja [tema / ta] töötab siin.)"
+        ]
+      },
+      {
+        "titulo": "Ejercicio 3: Mini Diálogo de Reconocimiento a Mano",
+        "descripcion": "Escribe a mano en tu cuaderno un mini diálogo de 3 líneas donde preguntes quién es alguien y respondas usando pronombres:",
+        "ejercicios": [
+          "Línea 1: 'Tere! Kes see on?' (¡Hola! ¿Quién es ese/a?)",
+          "Línea 2: 'Tema on [nombre]. Ta on minu sõber.' (Él/Ella es... Él/Ella es mi amigo/a.)",
+          "Línea 3: 'Aitäh!' (¡Gracias!)"
+        ]
+      },
+      {
+        "seccion": "Sección 4: Redacción Guiada: Presentación de tu Ocupación y Rutina",
+        "tipo": "redaccion",
+        "instruccion": "Redacta un párrafo continuo de 4 oraciones en estonio describiendo tu profesión o estudio en tu libreta.",
+        "items": [
+          "Oración 1: 'Mina olen elukutselt...' (Mi profesión es...).",
+          "Oración 2: 'Ma töötan...' o 'Ma õpin...' (Trabajo o estudio en...).",
+          "Oración 3: 'Mulle meeldib minu töö, sest...' (Me gusta mi trabajo porque...).",
+          "Oración 4: 'Vabal ajal ma puhkan ja õpin eesti keelt.' (En mi tiempo libre descanso y aprendo estonio)."
+        ]
+      }
     ]
   },
-  "referencias": "EIS / Keeleleek Educational Guide for IT Professionals"
+  "siguiente_ingrediente": {
+    "titulo": "Lección L009: El Verbo Todoterreno OLEMA en Presente",
+    "descripcion": "En la siguiente clase tomaremos estos 6 pronombres personales que dominaste hoy y los pondremos a trabajar con la conjugación completa de OLEMA en afirmativo y negativo, cerrando el Módulo 1 de Primeros Pasos."
+  },
+  "ejercicios": [
+    {
+      "id": "e1",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la forma corta coloquial del pronombre 'mina' (yo)?",
+      "opciones": [
+        "ma",
+        "sa",
+        "ta",
+        "me"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "'Ma' es la forma corta neutral y cotidiana del pronombre 'mina'."
+    },
+    {
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Para preguntar '¿Quién es este/a?' en estonio decimos: '_____ see on?'",
+      "respuesta_correcta": "Kes",
+      "pista": "Palabra interrogativa estonia que significa 'quién'."
+    },
+    {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué pronombre se usa para referirse a 'él' y a 'ella' en estonio?",
+      "opciones": [
+        "tema / ta (sirve indistintamente para ambos)",
+        "on / oma",
+        "hän / se",
+        "meie / me"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "En estonio no hay género gramatical: 'tema' o 'ta' se usa tanto para él como para ella."
+    },
+    {
+      "id": "l008_ex4",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cómo se dice 'Yo trabajo como programador / de programador' en estonio con el caso esivo?",
+      "opciones": [
+        "Ma töötan programmeerijana.",
+        "Ma töötan programmeerija.",
+        "Ma töötan programmeerijat.",
+        "Ma töötan programmeerijas."
+      ],
+      "respuesta_correcta": "Ma töötan programmeerijana.",
+      "explicacion": "El verbo 'töötama' exige el caso esivo (-na) para indicar la función o profesión desempeñada: 'töötan insenerina / arstina'."
+    }
+  ]
 }

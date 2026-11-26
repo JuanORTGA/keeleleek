@@ -1,211 +1,314 @@
 {
   "id_leccion": "L071",
-  "nivel": "C1",
-  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
-  "titulo": "Conjunciones: ja, aga, või, sest, et",
+  "nivel": "B1",
+  "modulo": "B1: Estructuras Complejas y Posposiciones",
+  "titulo": "Los Puentes del Lenguaje: Conjunciones Coordinantes (Ja, Aga, Või)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Conjunciones: ja, aga, või, sest, et"
+    "Comprender la función de las conjunciones coordinantes (rinnastavad sidesõnad): unir elementos u oraciones equivalentes sin relación de dependencia.",
+    "Dominar las conjunciones copulativas 'ja' (y) y su variante estilística formal 'ning' (y además / asimismo).",
+    "Dominar las conjunciones adversativas 'aga' (pero) y 'kuid' (sin embargo / empero) y sus normas de puntuación obligatoria.",
+    "Aprender las conjunciones disyuntivas 'või' (o) y 'ega' (ni / tampoco en oraciones negativas).",
+    "Comprender las parejas correlativas: 'nii... kui ka...' (tanto... como...) y 'ei... ega...' (ni... ni...)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "El Salto al Módulo 10: De la Arquitectura Verbal a la Cohesión Oracional",
+    "resumen": "En el Módulo 9 conquistamos todos los modos verbales (imperativo, condicional con -ks, potencial con -ne, citativo con -vat, pasiva en -takse/-dakse y el secreto de la negación con EI en L067).",
+    "conexion": "Ahora que dominas la conjugación y los matices del verbo estonio, es el momento de aprender a entrelazar ideas con fluidez como un nativo. Para ello, necesitamos los puentes lógicos del idioma: las conjunciones coordinantes (rinnastavad sidesõnad) como 'ja', 'ning', 'aga', 'kuid' y 'või'. Aprenderás a sumar, contraponer y ofrecer alternativas sin tropezar en el orden de las palabras ni en la puntuación."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nLas conjunciones (**sidesõnad**) tienen la función de conectar palabras, sintagmas u oraciones enteras para establecer relaciones lógicas de adición, contraposición, opción, causa o subordinación completiva.\n\nEn la programación y el diseño de algoritmos, las conjunciones equivalen directamente a los **operadores lógicos de control de flujo (`&&`, `||`, `if / else`)**: conectan diferentes expresiones y determinan el camino de ejecución del script.\n\nAnalizaremos la sintaxis de las conjunciones esenciales de uso diario:\n\n1. **ja (y):** Conexión copulativa de adición. Por regla general, no lleva coma antes cuando une elementos de una enumeración simple.\n   - *Mul on arvuti **ja** kuvar.* (Tengo un ordenador y un monitor).\n2. **aga (pero / sin embargo):** Conexión adversativa de contraposición. Exige el uso de coma previa cuando introduce una oración coordinada.\n   - *Süsteem on kiire, **aga** see on ka kallis.* (El sistema es rápido, pero también es caro).\n3. **või (o):** Conexión disyuntiva de opción.\n   - *Kas sa kirjutad koodi **või** testid andmeid?* (¿Escribes código o pruebas los datos?)\n4. **sest (porque / ya que):** Conexión causal. **¡Regla de oro de puntuación!** En estonio, **siempre** debe colocarse una coma antes de *sest*.\n   - *Ma õpin keelt, **sest** ma elan Eestis.* (Estudio el idioma porque vivo en Estonia).\n5. **et (que / para que):** Conexión completiva o de finalidad. **¡Regla de oro de puntuación!** En estonio, **siempre** debe colocarse una coma antes de *et*.\n   - *Ta teab, **et** kood on valmis.* (Él sabe que el código está listo).\n\n```\n   [ ORACIÓN PRINCIPAL ] ──► ( , et / , sest ) ──► [ ORACIÓN SUBORDINADA ]\n   ¡El uso de la coma antes de \"et\" y \"sest\" es una regla de compilación sintáctica obligatoria!\n```\n\n#### Vocabulario nuevo\n- **sidesõna** (conjunción): *sidesõna, sidesõna, sidesõna* (pronunciación: [side-se-na])\n- **koma** (coma - signo de puntuación): *koma, koma, koma* (pronunciación: [ko-ma])\n- **lauseehitus** (estructura de la oración / sintaxis): *lauseehitus, lauseehituse, lauseehitust* (pronunciación: [lɑu-se-e-hi-tus])\n- **sest** (porque / ya que): *sest* (pronunciación: [sest])\n- **et** (que / para que): *et* (pronunciación: [et])\n\n#### Ejemplos\n1. **Ma õpin eesti keelt iga päev, sest ma tahan Tallinnas töötada.** (Estudio estonio todos los días porque quiero trabajar en Tallin. *sest* con coma previa).\n2. **Projektijuht teab, et meie kood on valmis.** (El director de proyecto sabe que nuestro código está listo. *et* con coma previa).\n3. **Kas sa kirjutad uut funktsiooni või sa testid andmebaasi?** (¿Escribes una función nueva o pruebas la base de datos?)\n4. **Uus server on kiirem, aga see on ka palju kallim kui vana.** (El servidor nuevo es más rápido, pero también es mucho más caro que el viejo.)\n5. **Meil on vaja osta uus klaviatuur ja juhtmeta hiir.** (Necesitamos comprar un teclado nuevo y un ratón inalámbrico.)\n6. **Ma tahan, et sa kontrolliksid andmeid enne koosolekut.** (Quiero que compruebes los datos antes de la reunión. *et* con condicional de cortesía).\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa tead, et (et) meil on täna koosolek kell kümme? (¿Sabes que hoy tenemos una reunión a las diez?)\n* **Laura:** Jah, ma tean, aga (pero) mul on veel palju tööd teha. (Sí, lo sé, pero aún tengo mucho trabajo que hacer.)\n* **Martin:** Kiirusta palun, sest (porque) klient ootab meie esitlust. (Date prisa, por favor, porque el cliente está esperando nuestra presentación.)\n* **Laura:** Olgu, ma võtan sülearvuti ja (y) tulen kohe koosolekuruumi. (Está bien, tomo el portátil y voy de inmediato a la sala de reuniones.)\n\n---",
+    "texto": "### Los Puentes Lógicos del Estonio: Conjunciones Coordinantes\n\nLas conjunciones coordinantes (**rinnastavad sidesõnad**) conectan palabras individuales, sintagmas u oraciones principales completas que tienen el mismo valor jerárquico. Permiten pasar de frases aisladas y telegráficas (*'Ma loen. Ma kirjutan.'*) a un discurso natural, fluido y maduro (*'Ma loen raamatut ja kirjutan märkmeid.'*).\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│               LAS CONJUNCIONES COORDINANTES EN ESTONIO                   │\n├──────────────┬──────────────────┬──────────────────┬─────────────────────┤\n│  Tipo        │  Conjunción      │  Español         │  Uso de Coma        │\n├──────────────┼──────────────────┼──────────────────┼─────────────────────┤\n│  Copulativa  │  ja              │  y               │  NO entre palabras  │\n│              │  ning            │  y (estilístico) │  SÍ si hay verbos   │\n├──────────────┼──────────────────┼──────────────────┼─────────────────────┤\n│  Adversativa │  aga             │  pero            │  SIEMPRE lleva coma │\n│              │  kuid            │  sin embargo     │  antes de la conj.  │\n│              │  vaid            │  sino (tras neg.)│                     │\n├──────────────┼──────────────────┼──────────────────┼─────────────────────┤\n│  Disyuntiva  │  või             │  o               │  NO en opciones     │\n│              │  ehk             │  o bien / alias  │  simples            │\n├──────────────┼──────────────────┼──────────────────┼─────────────────────┤\n│  Negativa    │  ega             │  ni / tampoco    │  SIEMPRE lleva coma │\n│              │  (ei... ega...)  │  (ni... ni...)   │  entre oraciones    │\n└──────────────┴──────────────────┴──────────────────┴─────────────────────┘\n```\n\n### 1. La Diferencia entre JA y NING\nEn estonio existen dos palabras para decir 'y':\n- **ja:** Es la conjunción estándar de uso universal: *kohv ja tee* (café y té), *me õpime ja töötame* (estudiamos y trabajamos).\n- **ning:** Se utiliza en registros más formales o literarios, y sobre todo para **evitar repetir 'ja'** cuando ya hay otro 'ja' en la misma oración:\n  - *Isa ja ema **ning** lapsed läksid parki.* (El padre y la madre, y también los niños, fueron al parque).\n\n### 2. Contraste y Oposición: AGA, KUID y VAID\n- **aga** (pero): Es la palabra más común para contrastar ideas. **Siempre exige coma delante** cuando introduce una nueva oración:\n  - *Ilm on külm, **aga** päike paistab.* (El tiempo está frío, pero el sol brilla).\n- **kuid** (sin embargo / no obstante): Variante más elegante y culta de *aga*:\n  - *Ta tahtis tulla, **kuid** ei jõudnud õigeks ajaks.* (Él quería venir, sin embargo no llegó a tiempo).\n- **vaid** (sino): Se utiliza **exclusivamente tras una oración negativa previa** para rectificar la información:\n  - *See ei ole minu auto, **vaid** minu venna oma.* (Este no es mi coche, sino el de mi hermano).\n\n### 3. La Pareja de Doble Afinidad: NII ... KUI KA ...\nPara decir *'tanto... como...'*, el estonio utiliza esta elegante estructura gemela:\n- *Ta räägib **nii** eesti **kui ka** inglise keelt.* (Habla tanto estonio como inglés).\n- *Me külastasime **nii** muuseume **kui ka** vanalinna kirikuid.* (Visitamos tanto museos como iglesias del casco antiguo).\n\n### 4. La Pareja Negativa: EI ... EGA ...\nPara decir *'ni... ni...'*, se emplea **ei** en la primera parte y **ega** en la segunda:\n- *Ta **ei** söö liha **ega** joo piima.* (Él no come carne ni bebe leche).",
     "ejemplos": [
       {
-        "estonio": "sidesõna",
-        "traduccion": "conjunción",
-        "nota_fonetica": "[sidesõna]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ta õpib hoolega ülikoolis, aga tal on aega ka spordi jaoks.",
+        "traduccion": "Él estudia con esmero en la universidad, pero también tiene tiempo para el deporte.",
+        "nota_fonetica": "[ta eop-pib hoo-le-ga ue-li-koo-lis a-ga tal on ae-ga ka spor-di yaoks]",
+        "contexto": "Describiendo la rutina equilibrada de un estudiante",
+        "porque_cambia": "Conjunción adversativa 'aga' precedida de coma obligatoria."
       },
       {
-        "estonio": "koma",
-        "traduccion": "coma - signo de puntuación",
-        "nota_fonetica": "[koma]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "See hotellituba pole mitte kallis, vaid hoopis väga soodne.",
+        "traduccion": "Esta habitación de hotel no es cara, sino muy conveniente.",
+        "nota_fonetica": "[see ho-tel-li-tu-ba po-le mit-te kal-lis vaid hoo-pis vae-ga sood-ne]",
+        "contexto": "Comentando un hallazgo de alojamiento para un viaje",
+        "porque_cambia": "Uso de 'vaid' (sino) precedido de negación ('pole mitte')."
       },
       {
-        "estonio": "lauseehitus",
-        "traduccion": "estructura de la oración / sintaxis",
-        "nota_fonetica": "[lauseehitus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Eesti looduses leidub nii sügavaid metsi kui ka puhtaid rabasid.",
+        "traduccion": "En la naturaleza estonia se encuentran tanto bosques profundos como ciénagas vírgenes.",
+        "nota_fonetica": "[ees-ti loo-du-ses lei-dub nii sue-ga-vaid met-si kui ka puh-taid ra-ba-sid]",
+        "contexto": "Folleto sobre los paisajes naturales del país",
+        "porque_cambia": "Estructura correlativa copulativa 'nii ... kui ka ...'."
       },
       {
-        "estonio": "sest",
-        "traduccion": "porque / ya que",
-        "nota_fonetica": "[sest]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas te soovite juua kuuma kohvi või eelistate jahedat vett?",
+        "traduccion": "¿Desean beber café caliente o prefieren agua fresca?",
+        "nota_fonetica": "[kas te soo-vi-te yuu-a kuu-ma koh-vi veoy ee-lis-ta-te ya-he-dat vet-te]",
+        "contexto": "Ofreciendo bebidas en una recepción formal",
+        "porque_cambia": "Conjunción disyuntiva de opción 'või' (o)."
       },
       {
-        "estonio": "et",
-        "traduccion": "que / para que",
-        "nota_fonetica": "[et]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ta ei helistanud mulle eile ega saatnud ühtegi sõnumit.",
+        "traduccion": "Él no me llamó ayer ni envió ningún mensaje.",
+        "nota_fonetica": "[ta ey he-lis-ta-nud mul-le ei-le e-ga saat-nud ueh-te-gi seoe-nu-mit]",
+        "contexto": "Comentario sobre la falta de noticias de un contacto",
+        "porque_cambia": "Coordinación negativa con 'ei ... ega ...'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Conjunciones: ja, aga, või, sest, et",
+        "titulo": "Cuadro Maestro de Conjunciones Coordinantes",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Conjunción",
+          "Equivalente en Español",
+          "Tipo de Conexión",
+          "Regla de Coma"
         ],
         "filas": [
           [
-            "sidesõna",
-            "sidesõna",
-            "conjunción"
+            "ja",
+            "y",
+            "Copulativa universal",
+            "Sin coma en listas simples"
           ],
           [
-            "koma",
-            "koma",
-            "coma - signo de puntuación"
+            "ning",
+            "y / asimismo",
+            "Copulativa formal (evita repetir ja)",
+            "Sin coma en listas simples"
           ],
           [
-            "lauseehitus",
-            "lauseehitus",
-            "estructura de la oración / sintaxis"
+            "aga",
+            "pero",
+            "Adversativa cotidiana",
+            "Coma obligatoria antes de aga"
           ],
           [
-            "sest",
-            "sest",
-            "porque / ya que"
+            "kuid",
+            "sin embargo / empero",
+            "Adversativa formal/literaria",
+            "Coma obligatoria antes de kuid"
           ],
           [
-            "et",
-            "et",
-            "que / para que"
+            "vaid",
+            "sino",
+            "Adversativa rectificativa tras 'ei'",
+            "Coma obligatoria antes de vaid"
+          ],
+          [
+            "või",
+            "o",
+            "Disyuntiva (opciones)",
+            "Sin coma en opciones directas"
+          ],
+          [
+            "ega",
+            "ni / tampoco",
+            "Copulativa negativa tras 'ei'",
+            "Coma antes si une oraciones"
+          ],
+          [
+            "nii... kui ka...",
+            "tanto... como...",
+            "Correlativa distributiva",
+            "Sin coma entre los miembros"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
       "palabra": "sidesõna",
       "traduccion": "conjunción",
-      "pronunciacion_ipa": "[sidesõna]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "sidesõna",
-        "genitivo": "sidesõna",
-        "partitivo": "sidesõna"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "ejemplo": "Sidesõnad ühendavad lauseid.",
+      "audio": "sidesona"
     },
     {
-      "palabra": "koma",
-      "traduccion": "coma - signo de puntuación",
-      "pronunciacion_ipa": "[koma]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "koma",
-        "genitivo": "koma",
-        "partitivo": "koma"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "ning",
+      "traduccion": "y / asimismo (formal)",
+      "ejemplo": "Tulid Peeter ja Anna ning nende sõbrad.",
+      "audio": "ning"
     },
     {
-      "palabra": "lauseehitus",
-      "traduccion": "estructura de la oración / sintaxis",
-      "pronunciacion_ipa": "[lauseehitus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "lauseehitus",
-        "genitivo": "lauseehituse",
-        "partitivo": "lauseehitust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "aga",
+      "traduccion": "pero",
+      "ejemplo": "Ma tahan, aga ma ei saa.",
+      "audio": "aga"
     },
     {
-      "palabra": "sest",
-      "traduccion": "porque / ya que",
-      "pronunciacion_ipa": "[sest]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "sest",
-        "genitivo": "sest",
-        "partitivo": "sest"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kuid",
+      "traduccion": "sin embargo / pero (culto)",
+      "ejemplo": "Ta püüdis, kuid ei õnnestunud.",
+      "audio": "kuid"
     },
     {
-      "palabra": "et",
-      "traduccion": "que / para que",
-      "pronunciacion_ipa": "[et]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "et",
-        "genitivo": "et",
-        "partitivo": "et"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "vaid",
+      "traduccion": "sino (tras negación) / sólo",
+      "ejemplo": "Mitte täna, vaid homme.",
+      "audio": "vaid"
+    },
+    {
+      "palabra": "või",
+      "traduccion": "o (disyuntiva) / mantequilla",
+      "ejemplo": "Tee või kohv?",
+      "audio": "voi"
+    },
+    {
+      "palabra": "ega",
+      "traduccion": "ni / tampoco (con ei)",
+      "ejemplo": "Ta ei söö ega joo.",
+      "audio": "ega"
+    },
+    {
+      "palabra": "nii ... kui ka",
+      "traduccion": "tanto ... como ...",
+      "ejemplo": "Nii suvel kui ka talvel.",
+      "audio": "nii_kui_ka"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Organizando el Fin de Semana Perfecto",
+      "contexto": "Dos amigos debaten planes de viaje entre la naturaleza y la ciudad.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Mari",
+          "texto": "Kas me sõidame nädalavahetusel Tartusse või jääme Tallinna?",
+          "traduccion": "¿Viajamos a Tartu el fin de semana o nos quedamos en Tallinn?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Tanel",
+          "texto": "Mina tahaksin väga Tartusse minna, aga laupäeval lubatakse vihma.",
+          "traduccion": "A mí me gustaría mucho ir a Tartu, pero el sábado pronostican lluvia."
+        },
+        {
+          "personaje": "Mari",
+          "texto": "See pole mingi takistus, vaid suurepärane võimalus külastada ERM-i muuseumi ja Ahhaa keskust!",
+          "traduccion": "¡Eso no es ningún obstáculo, sino una excelente oportunidad para visitar el museo ERM y el centro Ahhaa!"
+        },
+        {
+          "personaje": "Tanel",
+          "texto": "Tõsi küll! Seal on huvitavat tegevust nii lastele kui ka täiskasvanutele.",
+          "traduccion": "¡Es verdad! Allí hay actividades interesantes tanto para niños como para adultos."
+        },
+        {
+          "personaje": "Mari",
+          "texto": "Hästi, ostame rongipiletid ära ning broneerime hotellitoa kohe praegu.",
+          "traduccion": "Bien, compremos los billetes de tren y reservemos la habitación de hotel ahora mismo."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Conjunciones Coordinantes (Ja, Aga, Või)",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios para asimilar la unión lógica de ideas y la puntuación de conjunciones.",
+    "secciones": [
+      {
+        "seccion": "1. Identificación y Clasificación de Conjunciones",
+        "tipo": "analisis",
+        "instruccion": "Copia las oraciones, subraya la conjunción coordinante e indica si es copulativa, adversativa o disyuntiva, y si requiere coma.",
+        "items": [
+          "1. 'Ma tahtsin teatrisse minna, aga kõik piletid olid müüdud.' -> Conjunción: _______, Tipo: _______",
+          "2. 'Me vajame nii aega kui ka kannatlikkust.' -> Estructura: _______, Tipo: _______",
+          "3. 'See ei ole minu süü, vaid tehniline viga.' -> Conjunción: _______, Tipo: _______",
+          "4. 'Kas me võtame takso või läheme jalgsi?' -> Conjunción: _______, Tipo: _______"
+        ]
+      },
+      {
+        "seccion": "2. Elección Precisa: AGA vs. VAID",
+        "tipo": "transformacion",
+        "instruccion": "Completa los espacios con 'aga' (pero) o 'vaid' (sino tras negación), recordando incluir la coma.",
+        "items": [
+          "1. Ilm oli külm (___) päike paistis soojalt. -> _________________________________",
+          "2. Me ei sõida Pärnusse (___) hoopis Viljandisse. -> ____________________________",
+          "3. Ta lubas tulla (___) unustas kellaaja. -> ___________________________________",
+          "4. Ma ei osta seda arvutit (___) ootan uut mudelit. -> __________________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Estructuras Correlativas",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio usando 'nii... kui ka...' y 'ei... ega...'.",
+        "items": [
+          "1. En verano me gusta tanto nadar en el mar como caminar por el bosque.",
+          "2. Él no habla estonio ni entiende las instrucciones.",
+          "3. En nuestra empresa trabajan tanto jóvenes como especialistas con experiencia.",
+          "4. Nosotros no tenemos tiempo ni queremos ir a esa fiesta."
+        ]
+      },
+      {
+        "seccion": "4. Mis Preferencias y Contrastes Personales",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones sobre tus gustos contrastando ideas con 'ja', 'aga', 'vaid' y 'nii... kui ka...'.",
+        "items": [
+          "Línea 1 (aga): Mulle meeldib eesti keel, aga ...",
+          "Línea 2 (vaid): Ma ei õpi seda kohustusest, vaid ...",
+          "Línea 3 (nii... kui ka): Ma harjutan nii ... kui ka ...",
+          "Línea 4 (ning): Tulevikus tahan ma reisida ning ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "ja = y (cotidiano), ning = y (formal/evita repetición). aga = pero (lleva coma siempre), vaid = sino (solo tras negación). või = o. ega = ni/tampoco. nii... kui ka... = tanto... como...",
+      "errores_comunes": "Usar 'aga' en lugar de 'vaid' después de una negación: 'See pole minu, aga tema' (incorrecto). Lo correcto es: 'See pole minu, vaid tema' (sino de él).",
+      "consejo_estudio": "Al escribir en estonio, recuerda la regla de oro: ¡siempre que escribas 'aga', pon una coma antes! Es un hábito ortográfico que mejorará tu puntuación al instante."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Subordinadas Complejas con Sest, Et y Kui (L072)",
+    "descripcion": "Dominas la coordinación simétrica entre frases independientes ('ja', 'aga', 'või', 'vaid').",
+    "puente": "En L072 entraremos en el pensamiento jerárquico y subordinado: cómo justificar causas ('sest' = porque), expresar objetivos y complementos ('et' = que/para que) y establecer condiciones ('kui' = si/cuando), con la obligatoria regla de la coma estonia."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la opción que tenga la puntuación correcta para: \"Uso el portátil porque es rápido\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Qué conjunción se debe utilizar obligatoriamente para decir 'sino' después de una oración negativa?",
       "opciones": [
-        "- a) *Ma kasutan sülearvutit sest see on kiire.*"
+        "vaid",
+        "aga",
+        "kuid",
+        "ja"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! En estonio la coma siempre antecede a la conjunción causal 'sest'\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "'Vaid' es la conjunción adversativa exclusiva que rectifica una afirmación previa negativa (ej. 'Mitte mina, vaid tema')."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la conjunción completiva \"que\" con su respectiva coma (*, et*) para conectar las oraciones.",
-      "pregunta": "Frase: `Ma arvan ____________ see lahendus on turvaline.`",
-      "respuesta_correcta": ", et",
-      "feedback": "Entrada esperada: `, et`. Feedback: *\"¡Perfecto! El verbo de pensamiento 'arvan' (pienso) introduce la cláusula con ', et'\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la pareja de palabras para 'tanto... como...': 'Ta oskab _____ (tanto) klaverit _____ (como) kitarri mängida'.",
+      "opciones": [
+        "nii / kui ka",
+        "ei / ega",
+        "kas / või",
+        "mitte / vaid"
+      ],
+      "respuesta_correcta": "nii / kui ka",
+      "explicacion": "'Nii ... kui ka ...' es la estructura correlativa estándar para indicar 'tanto ... como ...'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la función estilística de la conjunción copulativa 'ning'?",
+      "opciones": [
+        "Aporta un registro más formal y evita la repetición excesiva de 'ja'",
+        "Significa 'pero' en pasado",
+        "Es una negación enfática",
+        "Se usa solo para hacer preguntas"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "'Ning' es una variante culta de 'ja' indispensable para estructurar oraciones complejas sin reiterar el sonido 'ja'."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une la conjunción en estonio con la relación de control que establece en la frase.",
-      "pregunta": "- `ja` -> `Adición Copulativa (&& / AND)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado con éxito la matriz de control de flujo sidesõnad\"*.-"
+      "pregunta": "¿En estonio la conjunción adversativa 'aga' (pero) exige siempre llevar una coma antes cuando une oraciones?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. La normativa de puntuación del estonio exige coma antes de 'aga' al coordinar cláusulas."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "sidesõna [[sidesõna]]",
-      "koma [[koma]]",
-      "lauseehitus [[lauseehitus]]",
-      "sest [[sest]]",
-      "et [[et]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

@@ -1,183 +1,324 @@
 {
   "id_leccion": "L010",
   "nivel": "A1",
-  "modulo": "La Estructura de la Oración",
-  "titulo": "Cómo formular preguntas",
+  "modulo": "A1: La Oración Básica",
+  "titulo": "El Detective Curioso: Preguntas Básicas y Respuestas",
   "objetivos": [
-    "Estudiar los fundamentos de la clase: Cómo formular preguntas.",
-    "Aprender el vocabulario y términos específicos relacionados.",
-    "Completar la práctica escrita para el cuaderno y las pruebas interactivas."
+    "Formular preguntas de confirmación (Sí/No) usando la palabra mágica 'Kas'.",
+    "Aprender las 4 palabras interrogativas esenciales del estonio: Kes? (¿Quién?), Mis? (¿Qué?), Kus? (¿Dónde?), Kuidas? (¿Cómo?).",
+    "Responder de forma rápida y natural con respuestas cortas (Jah, Ei, Muidugi, Ei tea).",
+    "Practicar la escritura y formulación de preguntas a mano en el cuaderno."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (Módulo 1 y Módulo 2)",
+    "resumen": "A lo largo de las lecciones L001 a L007 hemos aprendido a saludar, pronunciar vocales nórdicas, usar pronombres (ma, sa, ta), conjugar OLEMA, estructurar con SVO, aplicar el énfasis V2 y expresarnos sin artículos ni géneros.",
+    "conexion": "Para mantener una conversación real no basta con afirmar: necesitas preguntar. En esta lección le añadimos a la sopa los ingredientes del 'detective curioso' para que puedas averiguar quién, qué, dónde y cómo en cualquier situación cotidiana."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "La Llave Maestra: La Partícula 'Kas'",
+      "texto": "Hacer una pregunta de Sí o No en estonio es extraordinariamente fácil. Tomas cualquier oración afirmativa y simplemente le colocas la palabra **Kas** al principio, sin cambiar absolutamente nada del orden de las palabras:\n\n• Afirmación: *Sa oled valmis.* (Estás listo.)\n• Pregunta: ***Kas** sa oled valmis?* (¿Estás listo?)\n• Afirmación: *Ta joob kohvi.* (Él/Ella bebe café.)\n• Pregunta: ***Kas** ta joob kohvi?* (¿Bebe café?)"
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "Las 4 Palabras del Detective Estonio",
+      "encabezados": [
+        "Interrogativo",
+        "Pronunciación",
+        "Significado",
+        "Pregunta de Ejemplo",
+        "Respuesta Típica"
+      ],
+      "filas": [
+        [
+          "Kes?",
+          "[kes]",
+          "¿Quién?",
+          "Kes see on?",
+          "See on minu sõber Laura."
+        ],
+        [
+          "Mis?",
+          "[mis]",
+          "¿Qué?",
+          "Mis see on?",
+          "See on must leib."
+        ],
+        [
+          "Kus?",
+          "[kus]",
+          "¿Dónde?",
+          "Kus sa oled?",
+          "Ma olen praegu kodus."
+        ],
+        [
+          "Kuidas?",
+          "[KUI-das]",
+          "¿Cómo?",
+          "Kuidas läheb?",
+          "Väga hästi, aitäh!"
+        ]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "El Secreto de la Entonación Estonia",
+      "texto": "A diferencia del español o el inglés, las preguntas en estonio **no suben de tono al final**. La entonación permanece plana o incluso desciende ligeramente. La palabra 'Kas' o los interrogativos 'Kes / Mis / Kus' ya le indican con total claridad al oyente que se trata de una pregunta."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Respuestas Cortas para la Vida Cotidiana",
+      "texto": "Cuando te hagan una pregunta con 'Kas', puedes responder con rapidez y elegancia:\n• **Jah** = Sí\n• **Ei** = No\n• **Muidugi** = Por supuesto / Claro\n• **Täpselt nii** = Exactamente así\n• **Ei tea** = No lo sé"
+    }
   ],
   "explicacion": {
-    "texto": "# Clase L010: Formulación de Preguntas en Estonio\n\nAprenderemos a formular preguntas usando entonación, inversión y partículas.\n\n## 1. Preguntas Sí/No (partícula Kas)\nSe antepone la palabra **Kas** al inicio de la oración sin cambiar el orden:\n* *Sa oled arendaja.* (Eres desarrollador) -> *Kas sa oled arendaja?* (¿Eres desarrollador?)\n\n## 2. Pronombres Interrogativos\n* **kes?** – ¿quién?\n* **mis?** – ¿qué?\n* **milline?** – ¿cuál? / ¿cómo es?\n\n---\n\n### Ejercicios para el Cuaderno\n1. Escribe 3 preguntas de tipo Sí/No usando la partícula *Kas*.\n2. Traduce al estonio: \"¿Quién es él?\" y \"¿Qué es esto?\"\n",
+    "texto": "Las preguntas de Sí/No se forman anteponiendo 'Kas' a la oración sin modificar su estructura. Las preguntas de información usan palabras interrogativas (Kes, Mis, Kus, Kuidas) en la primera posición seguidas del verbo (regla V2). La entonación interrogativa suele ser plana.",
     "ejemplos": [
       {
-        "estonio": "Tere hommikust!",
-        "traduccion": "¡Buenos días!",
-        "nota_fonetica": "[ˈtere]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'tere'"
+        "estonio": "Kas sa räägid eesti keelt? — Jah, natuke.",
+        "traduccion": "¿Hablas estonio? — Sí, un poco.",
+        "nota_fonetica": "[kas sa RÆÆ-gid EES-ti keelt — jah NA-tu-ke]",
+        "porque_cambia": "Pregunta de confirmación con 'Kas' y respuesta modesta cotidiana con 'natuke'."
       },
       {
-        "estonio": "Ma õpin eesti keelt.",
-        "traduccion": "Estudio estonio.",
-        "nota_fonetica": "[ˈøppimɑ]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'õppima'"
+        "estonio": "Kes see mees on? — Tema on meie uus õpetaja.",
+        "traduccion": "¿Quién es este hombre? — Él es nuestro nuevo profesor.",
+        "nota_fonetica": "[kes see mees on — TE-ma on MEI-e uus Õ-pe-ta-ja]",
+        "porque_cambia": "Uso de 'Kes' (¿Quién?), demostrativo 'see' (L006) y pronombre 'tema' (L008)."
       },
       {
-        "estonio": "Eesti keel on ilus.",
-        "traduccion": "El estonio es hermoso.",
-        "nota_fonetica": "[keːl]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'keel'"
+        "estonio": "Mis see on? — See on väga maitsev leib, aitäh!",
+        "traduccion": "¿Qué es esto? — Es un pan muy sabroso, ¡gracias!",
+        "nota_fonetica": "[mis see on — see on VÆ-ga MAIT-sev leib ai-tæh]",
+        "porque_cambia": "Pregunta con 'Mis' (¿Qué?) y respuesta con sustantivo sin artículo (L006) y 'aitäh' (L001)."
+      },
+      {
+        "estonio": "Kus sa praegu oled? — Mina olen siin kontoris.",
+        "traduccion": "¿Dónde estás ahora? — Yo estoy aquí en la oficina.",
+        "nota_fonetica": "[kus sa PRÆE-gu O-led — MI-na O-len siin KON-to-ris]",
+        "porque_cambia": "Pregunta con 'Kus' (¿Dónde?), 'praegu' (L005) y respuesta en 1ª persona con 'olen' (L009)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Muestrario de Casos: 'tere'",
+        "titulo": "Plantilla de Preguntas Cotidianas Instantáneas",
         "encabezados": [
-          "Caso",
-          "Singular",
-          "Significado"
+          "Objetivo",
+          "Fórmula en Estonio",
+          "Significado en Español"
         ],
         "filas": [
           [
-            "Nominativo (Nimetav)",
-            "tere",
-            "hola"
+            "Preguntar por la identidad de alguien",
+            "Kes tema on?",
+            "¿Quién es él/ella?"
           ],
           [
-            "Genitivo (Omastav)",
-            "tere",
-            "de hola"
+            "Preguntar por un objeto desconocido",
+            "Mis see on?",
+            "¿Qué es esto/eso?"
           ],
           [
-            "Partitivo (Osastav)",
-            "teret",
-            "a/con/de hola"
+            "Preguntar por la ubicación de alguien",
+            "Kus sa oled?",
+            "¿Dónde estás?"
+          ],
+          [
+            "Preguntar cómo está alguien",
+            "Kuidas läheb?",
+            "¿Cómo te va?"
+          ],
+          [
+            "Confirmar si alguien es o está algo",
+            "Kas sa oled [palabra]?",
+            "¿Eres / estás [palabra]?"
           ]
         ]
       }
     ],
-    "notes_culturales": "En Estonia, el lenguaje técnico e informático convive de forma cotidiana debido a la completa digitalización de la administración pública y su fuerte ecosistema de startups tecnológicas."
+    "notes_culturales": "En la cultura estonia, responder 'Ei tea' (no sé) es perfectamente respetado si es honesto. No hay presión social por adornar o inventar respuestas si no se tiene la información exacta."
   },
   "vocabulario": [
     {
-      "palabra": "tere",
-      "traduccion": "hola",
-      "pronunciacion_ipa": "[ˈtere]",
-      "tipo": "interjección",
-      "casos_relevantes": {
-        "nominativo": "tere",
-        "genitivo": "tere",
-        "partitivo": "teret"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "kes",
+      "traduccion": "¿quién?",
+      "pronunciacion_ipa": "[kes]",
+      "tipo": "pronombre interrogativo",
+      "frase_ejemplo": "Kes seal on?",
+      "traduccion_ejemplo": "¿Quién está allí?"
     },
     {
-      "palabra": "õppima",
-      "traduccion": "aprender / estudiar",
-      "pronunciacion_ipa": "[ˈøppimɑ]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "õppida",
-        "genitivo": "õpin",
-        "partitivo": "õpib"
-      },
-      "frase_ejemplo": "Ma õpin eesti keelt.",
-      "traduccion_ejemplo": "Estudio estonio."
+      "palabra": "mis",
+      "traduccion": "¿qué?",
+      "pronunciacion_ipa": "[mis]",
+      "tipo": "pronombre interrogativo",
+      "frase_ejemplo": "Mis see maksab?",
+      "traduccion_ejemplo": "¿Qué cuesta esto?"
     },
     {
-      "palabra": "keel",
-      "traduccion": "idioma / lengua",
-      "pronunciacion_ipa": "[keːl]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "keel",
-        "genitivo": "keele",
-        "partitivo": "keelt"
-      },
-      "frase_ejemplo": "Eesti keel on ilus.",
-      "traduccion_ejemplo": "El estonio es hermoso."
+      "palabra": "kus",
+      "traduccion": "¿dónde?",
+      "pronunciacion_ipa": "[kus]",
+      "tipo": "adverbio interrogativo",
+      "frase_ejemplo": "Kus raamatukogu on?",
+      "traduccion_ejemplo": "¿Dónde está la biblioteca?"
     },
     {
-      "palabra": "raamat",
-      "traduccion": "libro",
-      "pronunciacion_ipa": "[ˈrɑːmɑt]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "raamat",
-        "genitivo": "raamatu",
-        "partitivo": "raamatut"
-      },
-      "frase_ejemplo": "Mul on uus raamat.",
-      "traduccion_ejemplo": "Tengo un libro nuevo."
+      "palabra": "kuidas",
+      "traduccion": "¿cómo?",
+      "pronunciacion_ipa": "[ˈkui̯.dɑs]",
+      "tipo": "adverbio interrogativo",
+      "frase_ejemplo": "Kuidas läheb?",
+      "traduccion_ejemplo": "¿Cómo te va?"
+    },
+    {
+      "palabra": "natuke",
+      "traduccion": "un poco",
+      "pronunciacion_ipa": "[ˈnɑ.tu.ke]",
+      "tipo": "adverbio",
+      "frase_ejemplo": "Ma räägin natuke.",
+      "traduccion_ejemplo": "Hablo un poco."
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación práctica sobre Cómo formular preguntas",
-      "contexto": "Dos profesionales hablan en su oficina en Tallin",
+      "titulo": "Conversación Espontánea en la Parada del Tranvía",
+      "contexto": "Dos conocidos se cruzan en la céntrica parada de Hobujaama en Tallin.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas see kood töötab?",
-          "traduccion": "¡Hola! ¿Cómo funciona este código?",
-          "tiempo": "presente"
+          "personaje": "Toomas",
+          "estonio": "Tere! Kuidas läheb?",
+          "traduccion": "¡Hola! ¿Cómo te va?",
+          "audio_url": null
         },
         {
-          "personaje": "Laura",
-          "estonio": "See töötab hästi. Kontrollime koos.",
-          "traduccion": "Funciona bien. Revisemos juntos.",
-          "tiempo": "presente"
+          "personaje": "Kadri",
+          "estonio": "Tere, Toomas! Väga hästi, aitäh. Ja sul?",
+          "traduccion": "¡Hola, Toomas! Muy bien, gracias. ¿Y a ti?",
+          "audio_url": null
+        },
+        {
+          "personaje": "Toomas",
+          "estonio": "Hästi! Kas sa sõidad praegu koju?",
+          "traduccion": "¡Bien! ¿Vas ahora a casa?",
+          "audio_url": null
+        },
+        {
+          "personaje": "Kadri",
+          "estonio": "Ei, ma sõidan raamatukokku. Aga kus sa ise töötad?",
+          "traduccion": "No, voy a la biblioteca. Pero ¿dónde trabajas tú mismo?",
+          "audio_url": null
+        },
+        {
+          "personaje": "Toomas",
+          "estonio": "Mina töötan siin lähedal IT-firmas. Täpselt nii!",
+          "traduccion": "Yo trabajo aquí cerca en una empresa de TI. ¡Exactamente así!",
+          "audio_url": null
         }
-      ],
-      "notes_gramaticales": "El verbo 'töötama' (trabajar/funcionar) se conjuga en tercera persona singular como 'töötab'."
+      ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Töövihik: Tarea Escrita para el Cuaderno",
+    "instrucciones": "Toma tu cuaderno de notas y escribe la fecha de hoy. Vamos a entrenar al 'detective' que llevas dentro con ejercicios escritos a mano.",
+    "secciones": [
+      {
+        "titulo": "1. El Transformador Mágico con 'Kas'",
+        "descripcion": "Copia las siguientes 4 oraciones afirmativas en tu cuaderno y transfórmalas en preguntas de confirmación anteponiendo la palabra 'Kas':",
+        "tipo": "transformacion",
+        "items": [
+          "a) Sa oled tallinlane. → _______________________________________________",
+          "b) Ta joob hommikul teed. → ___________________________________________",
+          "c) Meie oleme valmis. → _______________________________________________",
+          "d) Nemad õpivad eesti keelt. → ________________________________________"
+        ]
+      },
+      {
+        "titulo": "2. Emparejamiento del Detective (Kes, Mis, Kus, Kuidas)",
+        "descripcion": "Copia las siguientes 4 preguntas en tu cuaderno y complétalas con la palabra interrogativa correcta (Kes, Mis, Kus o Kuidas):",
+        "tipo": "completar",
+        "items": [
+          "a) ____________ see naine on? — See on minu kolleeg.",
+          "b) ____________ see on? — See on eesti leib.",
+          "c) ____________ sa praegu oled? — Ma olen kodus.",
+          "d) ____________ läheb? — Väga hästi, aitäh!"
+        ]
+      },
+      {
+        "titulo": "3. Traducción de Diálogos Breves",
+        "descripcion": "Traduce al estonio en tu cuaderno integrando los ingredientes acumulados:",
+        "tipo": "traduccion_escrita",
+        "items": [
+          "Diálogo A: '— ¿Hablas estonio? — Sí, hablo un poco, gracias.'",
+          "Diálogo B: '— ¿Quién está aquí? — Yo estoy aquí.'",
+          "Diálogo C: '— ¿Dónde está el nuevo libro? — El libro está en la mesa.'"
+        ]
+      },
+      {
+        "titulo": "4. Crea tus 3 Preguntas para un Estoniano",
+        "descripcion": "Imagina que conoces a una persona estonia en un café. Escribe en tu cuaderno 3 preguntas reales que le harías usando 'Kas...?', 'Kes...?' y 'Kus...?':",
+        "tipo": "redaccion_personal",
+        "items": [
+          "Pregunta 1 (Kas): Kas sa ...?",
+          "Pregunta 2 (Kus): Kus sa ...?",
+          "Pregunta 3 (Kuidas): Kuidas ...?"
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "• Preguntas Sí/No: añade 'Kas' al principio sin cambiar nada más.\n• Palabras clave: Kes? (Quién), Mis? (Qué), Kus? (Dónde), Kuidas? (Cómo).\n• Entonación: plana o descendente, no subas la voz al final.\n• Respuestas útiles: Jah (sí), Ei (no), Täpselt nii (exacto), Ei tea (no sé).",
+      "consejo_estudio": "Léete en voz alta las preguntas y respuestas de tu cuaderno buscando una entonación tranquila y natural."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Próximo Ingrediente: El Trío de Oro (Módulo 3 · L011)",
+    "resumen": "¡Felicidades! Has completado el Módulo 2 y ya puedes formular oraciones afirmativas, enfáticas y preguntas completas.",
+    "conexion": "En el Módulo 3 entramos al corazón del idioma estonio: el Trío de Oro de las declinaciones (Nominativo, Genitivo y Partitivo). Descubrirás que cada palabra tiene 3 formas mágicas que abren las puertas a los 14 casos."
+  },
   "ejercicios": [
     {
       "tipo": "opcion_multiple",
-      "instruccion": "Elige la traducción correcta para la palabra de esta lección: 'tere'",
-      "pregunta": "¿Cuál es el significado de 'tere'?",
+      "pregunta": "¿Qué palabra se antepone a una frase en estonio para convertirla en una pregunta de sí o no?",
       "opciones": [
-        "hola",
-        "computadora",
-        "perro",
-        "libro"
+        "Mis",
+        "Kas",
+        "Kes",
+        "Kus"
       ],
-      "respuesta_correcta": "hola",
-      "feedback": "¡Excelente! 'tere' significa 'hola'."
+      "respuesta_correcta": 1,
+      "explicacion": "'Kas' es la partícula mágica para preguntas de sí o no: 'Kas sa oled valmis?' (¿Estás listo?)."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la palabra 'tere' en el espacio en blanco.",
-      "pregunta": "En estonio se escribe: ________ (tere).",
-      "respuesta_correcta": "tere",
-      "feedback": "¡Muy bien escrito! La palabra es 'tere'."
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál de estas palabras significa '¿Quién?' en estonio?",
+      "opciones": [
+        "Mis?",
+        "Kus?",
+        "Kes?",
+        "Kuidas?"
+      ],
+      "respuesta_correcta": 2,
+      "explicacion": "'Kes?' significa '¿Quién?': 'Kes see on?' (¿Quién es este/esta?)."
     },
     {
       "tipo": "verdadero_falso",
-      "instruccion": "Responde si la afirmación es correcta.",
-      "pregunta": "¿La traducción de 'tere' es 'hola'?",
+      "pregunta": "En estonio las preguntas terminan siempre con una entonación marcadamente ascendente, igual que en español.",
+      "respuesta_correcta": false,
+      "explicacion": "¡Falso! En estonio la entonación suele mantenerse neutra o plana porque la partícula interrogativa ('Kas', 'Kes', etc.) ya clarifica la pregunta."
+    },
+    {
+      "id": "l010_ex4",
+      "tipo": "fill_in",
+      "pregunta": "Completa la pregunta de ubicación: '_______ sa praegu elad?'",
       "opciones": [
-        "Verdadero",
-        "Falso"
+        "Kus",
+        "Kust",
+        "Kuhu",
+        "Kuidas"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "¡Correcto! 'tere' se traduce exactamente como 'hola'."
+      "respuesta_correcta": "Kus",
+      "explicacion": "'Kus' pregunta '¿Dónde?' (ubicación estática), a diferencia de 'Kust' (¿De dónde?) y 'Kuhu' (¿Hacia dónde?)."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "Recuerda que en estonio la primera sílaba siempre lleva el acento tónico principal y la duración de las letras cambia el significado de la palabra.",
-    "examples_audio": [
-      "tere [[ˈtere]]",
-      "õppima [[ˈøppimɑ]]",
-      "keel [[keːl]]",
-      "raamat [[ˈrɑːmɑt]]"
-    ]
-  },
-  "referencias": "EIS / Keeleleek Educational Guide for IT Professionals"
+  ]
 }

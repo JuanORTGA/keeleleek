@@ -1,11 +1,13 @@
 import React from 'react';
 import { useUIStore } from '../../stores/useUIStore';
 import { useLesson } from '../../hooks/useLesson';
-import { Info, Bookmark, BookmarkCheck } from 'lucide-react';
+import { useTranslation } from '../../stores/useLanguageStore';
+import { Info, Bookmark, BookmarkCheck, Lightbulb } from 'lucide-react';
 
 export const VocabularyList = ({ vocabulary }) => {
   const { inspectWord } = useUIStore();
   const { isWordSaved, saveWord, removeWord } = useLesson();
+  const { t } = useTranslation();
 
   if (!vocabulary || !Array.isArray(vocabulary) || vocabulary.length === 0) return null;
 
@@ -42,18 +44,17 @@ export const VocabularyList = ({ vocabulary }) => {
                 <h4 className="text-base font-extrabold text-slate-900 font-sans tracking-wide">
                   {palabra}
                 </h4>
-                
+
                 <div className="flex items-center gap-2">
                   <span className="font-sans text-[9px] uppercase tracking-wider text-[#0072CE] px-2.5 py-0.5 bg-[#0072CE]/10 rounded-full font-bold">
                     {tipo}
                   </span>
-                  
+
                   {/* Save Word icon button */}
                   <button
                     onClick={handleSaveToggle}
-                    className={`p-1 rounded-lg hover:bg-slate-50 transition-colors ${
-                      isSaved ? 'text-emerald-500' : 'text-slate-400 hover:text-slate-700'
-                    }`}
+                    className={`p-1 rounded-lg hover:bg-slate-50 transition-colors ${isSaved ? 'text-emerald-500' : 'text-slate-400 hover:text-slate-700'
+                      }`}
                   >
                     {isSaved ? <BookmarkCheck size={14} /> : <Bookmark size={14} />}
                   </button>
@@ -64,7 +65,7 @@ export const VocabularyList = ({ vocabulary }) => {
               <p className="text-slate-700 text-sm font-sans font-semibold mb-1 lowercase">
                 {traduccion}
               </p>
-              
+
               {/* IPA Pronunciation */}
               {cleanIpa && (
                 <span className="font-sans text-[10px] text-teal-650 font-semibold block mb-3 tracking-wide">
@@ -101,17 +102,18 @@ export const VocabularyList = ({ vocabulary }) => {
                   </p>
                 )}
                 {vocab.nota && (
-                  <p className="text-slate-500 font-sans text-[11px] mt-1">
-                    💡 {vocab.nota}
+                  <p className="text-slate-500 font-sans text-[11px] mt-1 flex items-start gap-1">
+                    <Lightbulb size={12} className="text-amber-500 shrink-0 mt-0.5" strokeWidth={1.5} />
+                    <span>{vocab.nota}</span>
                   </p>
                 )}
               </div>
             )}
-            
+
             {/* Click to inspect tip */}
             <div className="flex items-center gap-1 text-[8px] text-[#0072CE] font-sans mt-3 opacity-0 group-hover:opacity-100 transition-opacity font-bold uppercase tracking-wider">
               <Info size={10} />
-              <span>click para inspeccionar morfología</span>
+              <span>{t('lessonClickInspectTip')}</span>
             </div>
           </div>
         );

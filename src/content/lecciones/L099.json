@@ -1,187 +1,296 @@
 {
   "id_leccion": "L099",
-  "nivel": "C1",
-  "modulo": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
-  "titulo": "Práctica de elevator pitch en estonio",
+  "nivel": "B1",
+  "modulo": "B1: Rumbo a la Certificación Oficial HARNO",
+  "titulo": "Tu Carta de Presentación: Mi Proyecto Personal en Estonio",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Práctica de elevator pitch en estonio"
+    "Redactar una autobiografía y proyecto profesional completo en estonio (enesetutvustus ja tulevikuplaanid).",
+    "Integrar con elegancia todas las estructuras aprendidas: Trío de Oro, 14 casos, pasado simple/perfecto, condicional y conectores subordinados.",
+    "Aprender a estructurar un discurso oral de 3 minutos para la entrevista final de residencia, ciudadanía o trabajo.",
+    "Dominar el vocabulario de ambiciones, metas y contribución social en Estonia (ühiskondlik panus, unistused).",
+    "Perfeccionar la pronunciación y entonación de tu proyecto personal mediante la lectura en voz alta."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De la Inmersión Social (L098) a Tu Obra Cumbre Escrita",
+    "resumen": "En L098 descubrimos recursos de inmersión real y cómo conectar con hablantes nativos.",
+    "conexion": "Ha llegado el momento de ponerle tu propia voz e identidad a todo lo aprendido. En esta lección redactarás y estructurarás tu proyecto personal o profesional en estonio: quién eres, cuál es tu trayectoria, qué valor aportas a la sociedad estonia y cuáles son tus metas futuras. Este texto te servirá como carta de presentación ante empresas, universidades o para la entrevista final de nacionalidad."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nUn **Elevator Pitch (liftikõne)** es una presentación ultracondensada y de alto impacto diseñada para persuadir a un cliente o inversor potencial en el tiempo estimado que dura un viaje en ascensor (aproximadamente 60 segundos / 100 palabras).\n\nEn desarrollo de software, equivale a **compilar un microservicio altamente optimizado (Microservice / Low-latency API Endpoint)**: debe recibir una petición compleja (atención del inversor), procesar la lógica de negocio de forma inmediata y devolver una respuesta de alto valor en un tiempo de respuesta de milisegundos sin desperdiciar ciclos del procesador.\n\nPara estructurar tu liftikõne de nivel C1, debes seguir estrictamente este flujo lógico de tres sentencias:\n\n1. **Probleem (El Problema de mercado):**\n   - *Fórmula:* **Paljud ettevõtted kaotavad aega ja raha, sest andmed...** (Muchas empresas pierden tiempo y dinero porque los datos...).\n2. **Lahendus (La Solución de software):**\n   - *Fórmula:* **Meie idufirma arendab uut pilvelahendust, mis...** (Nuestra startup desarrolla una nueva solución en la nube que...).\n3. **Traktsioon ja kasum (Tracción y beneficio económico):**\n   - *Fórmula:* **Selle tulemusena kasvab süsteemi jõudlus ja kasum...** (Como resultado, el rendimiento del sistema y el beneficio crecen...).\n\n```\n   [ PROBLEEM ] ──► ( kaotavad aega ) ──► [ LAHENDUS (pilvelahendus) ] ──► [ KASUM & LISAVÄÄRTUS ]\n   ¡Un liftikõne exitoso debe enganchar al inversor en menos de 60 segundos!\n```\n\n#### Vocabulario nuevo\n- **liftikõne** o **lühitutvustus** (elevator pitch): *liftikõne, liftikõne, liftikõnet* (pronunciación: [lif-ti-ke-ne])\n- **idufirma** (startup): *idufirma, idufirma, idufirmat* (pronunciación: [i-tu-fir-ma])\n- **investor** (inversor): *investor, investori, investorit* (pronunciación: [in-ves-tor])\n- **lisaväärtus** (valor añadido): *lisaväärtus, lisaväärtuse, lisaväärtust* (pronunciación: [li-sa-væːr-tus])\n- **kasum** (beneficio / ganancia económica): *kasum, kasumi, kasumit* (pronunciación: [ka-sum])\n\n#### Ejemplos\n1. **Liftikõne peamine eesmärk on meie uue tarkvara lisaväärtuse näitamine.** (El objetivo principal del elevator pitch es mostrar el valor añadido de nuestro nuevo software.)\n2. **Meie uus idufirma arendab kaasaegset andmete krüpteerimise tarkvara.** (Nuestra nueva startup desarrolla un software moderno de cifrado de datos. *idufirma* = Sujeto).\n3. **Tehnoloogia valdkonna investorid soovivad näha süsteemi kiiret jõudlust.** (Los inversores del sector tecnológico desean ver el rápido rendimiento del sistema. *investorid* = Sujeto pl.).\n4. **See unikaalne lahendus loob suurtele ettevõtetele tohutut lisaväärtust.** (Esta solución única genera un enorme valor añadido para las grandes empresas. *lisaväärtust* = Partitivo).\n5. **Kas sa suudad oma arengukava ja idufirmat ühe minutiga tutvustada?** (¿Eres capaz de presentar tu plan de desarrollo y tu startup en un minuto?)\n6. **Me teeme uue projekti esitlusi erinevatele investoritele Tallinnas.** (Hacemos presentaciones del nuevo proyecto a diferentes inversores en Tallin. *investoritele* = Alativo plural).\n\n#### Diálogo contextualizado\n* **Martin:** Jüri, kas sinu uus liftikõne (elevator pitch) Tallinna idufirma (startup) jaoks on valmis? (Jüri, is your new elevator pitch for the Tallin startup ready?)\n* **Jüri:** Jah, ma harjutasin seda eile mitu korda. See kestab täpselt üks minut ja kirjeldab meie unikaalset lisaväärtust (valor añadido). (Yes, I practiced it yesterday several times. It lasts exactly one minute and describes our unique added value.)\n* **Martin:** Väga hea! Investorid (los inversores) soovivad näha ka meie süsteemi jõudlust ja oodatavat kasumit (beneficio). (Very good! The investors also want to see our system's performance and expected profit.)\n* **Jüri:** Jah, ma esitlen kõiki andmeid ja finantsgraafikuid väga lühidalt ja selgelt. (Yes, I will present all data and financial charts very briefly and clearly.)\n\n---",
+    "texto": "### Tu Obra Cumbre: El Proyecto Personal en Estonio\n\nEn el nivel B1 dejas de ser un mero repetidor de ejercicios gramaticales: eres un creador de tu propia historia. La prueba oral más exigente de los exámenes oficiales y de las entrevistas laborales es la **presentación de proyecto (enesetutvustus ja tulevikuvisioon)**.\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     ARQUITECTURA DEL PROYECTO PERSONAL                  │\n├─────────────────┬────────────────────────────────┬───────────────────────┤\n│  Parte          │  Contenido                     │  Estructuras Clave    │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  1. Sissejuhatus│  Quién eres, tu origen         │  Nimi, päritolu,      │\n│  (Introducción) │  y cuándo llegaste a Estonia   │  eluaastad, elukoht   │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  2. Haridus ja  │  Tu profesión, experiencia     │  Amet, ülikool,       │\n│     töökogemus  │  y habilidades técnicas        │  Essiiv (-na), minevik│\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  3. Miks Eesti? │  Por qué elegiste este país    │  , sest... , kuna...  │\n│  (Motivación)   │  y qué valoras de su sociedad  │  e-riik, loodus       │\n├─────────────────┼────────────────────────────────┼───────────────────────┤\n│  4. Tuleviku-   │  Tus metas a 5 años y cómo el  │  Kui oleks...         │\n│     plaanid     │  estonio transformará tu vida  │  sooviksin panustada  │\n└─────────────────┴────────────────────────────────┴───────────────────────┘\n```\n\n### Modelo de Proyecto Personal B1 (Para Leer en Voz Alta)\n> *Tere päevast! Minu nimi on Carlos Blanco ja ma olen pärit Hispaaniast. Olen elanud Eestis juba kaks aastat koos oma perega. Töötan tarkvaraarendajana rahvusvahelises firmas Tallinna kesklinnas.  \n> Pärast ülikooli lõpetamist töötasin ma mitu aastat insenerina, kuid mind paelus alati Eesti innovaatiline digiühiskond ja puhas loodus.  \n> Minu peamine eesmärk on sooritada edukalt B1-taseme eksam, et taotleda pikaajalist elamisluba ja tulevikus kodakondsust. Kui ma räägiksin täiesti vabalt eesti keelt, saaksin ma anda veelgi suurema panuse Eesti ühiskonda ja kultuuri.  \n> Tänan teid tähelepanu eest!*",
     "ejemplos": [
       {
-        "estonio": "idufirma",
-        "traduccion": "startup",
-        "nota_fonetica": "[idufirma]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Minu eesmärk on anda oma teadmistega väärtuslik panus Eesti majandusse.",
+        "traduccion": "Mi objetivo es aportar con mis conocimientos una valiosa contribución a la economía de Estonia.",
+        "nota_fonetica": "[mi-nu ees-maerk on an-da o-ma tead-mis-te-ga vae-aer-tus-lik pa-nus ees-ti ma-yan-dus-se]",
+        "contexto": "Declaración solemne en la entrevista oficial de ciudadanía o residencia",
+        "porque_cambia": "Vocabulario cívico: 'panus' (contribución/aporte) + Ilativo 'majandusse'."
       },
       {
-        "estonio": "investor",
-        "traduccion": "inversor",
-        "nota_fonetica": "[investor]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Pärast magistrikraadi omandamist töötasin ma viis aastat projektijuhina.",
+        "traduccion": "Tras obtener el título de máster trabajé cinco años como director de proyectos.",
+        "nota_fonetica": "[pae-rast ma-gis-tri-kraa-di o-man-da-mist teoeoe-tasin ma viis aas-tat pro-yek-ti-yu-hi-na]",
+        "contexto": "Presentación curricular en una entrevista laboral en Tallinn",
+        "porque_cambia": "Pretérito simple 'töötasin' + caso Essivo de cargo 'projektijuhina'."
       },
       {
-        "estonio": "lisaväärtus",
-        "traduccion": "valor añadido",
-        "nota_fonetica": "[lisaväärtus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Mind paelub Eesti juures eriti puhas loodus ja turvaline elukeskkond.",
+        "traduccion": "De Estonia me fascina en especial la naturaleza limpia y un entorno vital seguro.",
+        "nota_fonetica": "[mind pae-lub ees-ti yuu-res e-ri-ti pu-has loo-dus ya tur-va-li-ne e-lu-kesk-kond]",
+        "contexto": "Expresando los motivos de elección del país de acogida",
+        "porque_cambia": "Verbo de fascinación 'paelub' + posposición 'Eesti juures'."
       },
       {
-        "estonio": "kasum",
-        "traduccion": "beneficio / ganancia económica",
-        "nota_fonetica": "[kasum]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kui mul oleks vaba valik, elaksin ja töötaksin ma alati Eestis.",
+        "traduccion": "Si tuviera libre elección, viviría y trabajaría siempre en Estonia.",
+        "nota_fonetica": "[kui mul o-leks va-ba va-lik e-lak-sin ya teoeoe-tak-sin ma a-la-ti ees-tis]",
+        "contexto": "Afirmación de lealtad y arraigo en la entrevista final",
+        "porque_cambia": "Modo condicional de hipótesis: 'elaksin ja töötaksin'."
+      },
+      {
+        "estonio": "Eesti keele oskus avab mulle uksed uutele võimalustele ja sõprussuhetele.",
+        "traduccion": "El conocimiento del idioma estonio me abre puertas a nuevas oportunidades y amistades.",
+        "nota_fonetica": "[ees-ti kee-le os-kus a-vab mul-le uuk-sed uu-te-le veoy-ma-lus-te-le ya seoeeb-rus-su-he-te-le]",
+        "contexto": "Conclusión inspiradora del proyecto personal",
+        "porque_cambia": "Allativo plural 'uutel võimalustele' (a nuevas oportunidades)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Práctica de elevator pitch en estonio",
+        "titulo": "Estructura Retórica del Discurso de Presentación B1",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Fase del Discurso",
+          "Tiempo Estimado",
+          "Conectores Recomendados",
+          "Meta Evaluativa"
         ],
         "filas": [
           [
-            "idufirma",
-            "idufirma",
-            "startup"
+            "1. Sissejuhatus (Introducción)",
+            "30 segundos",
+            "Tere päevast! Minu nimi on...",
+            "Claridad fonética y seguridad"
           ],
           [
-            "investor",
-            "investor",
-            "inversor"
+            "2. Taust ja haridus (Trayectoria)",
+            "45 segundos",
+            "Olen töötanud... -na; varem ma...",
+            "Dominio de pretéritos y casos"
           ],
           [
-            "lisaväärtus",
-            "lisaväärtus",
-            "valor añadido"
+            "3. Motivatsioon (Por qué Estonia)",
+            "45 segundos",
+            "Mind paelub see, et... sest...",
+            "Sintaxis compleja con comas"
           ],
           [
-            "kasum",
-            "kasum",
-            "beneficio / ganancia económica"
+            "4. Tulevik (Planes y metas)",
+            "45 segundos",
+            "Minu eesmärk on... Sooviksin...",
+            "Uso de condicional diplomático"
+          ],
+          [
+            "5. Lõppsõna (Agradecimiento)",
+            "15 segundos",
+            "Tänan teid tähelepanu eest!",
+            "Elegancia y cierre cortés"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "idufirma",
-      "traduccion": "startup",
-      "pronunciacion_ipa": "[idufirma]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "idufirma",
-        "genitivo": "idufirma",
-        "partitivo": "idufirmat"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "panus",
+      "traduccion": "contribución / aporte",
+      "ejemplo": "Soovin anda oma panuse.",
+      "audio": "panus"
     },
     {
-      "palabra": "investor",
-      "traduccion": "inversor",
-      "pronunciacion_ipa": "[investor]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "investor",
-        "genitivo": "investori",
-        "partitivo": "investorit"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "paeluma",
+      "traduccion": "fascinar / cautivar / atraer",
+      "ejemplo": "Eesti kultuur paelub mind.",
+      "audio": "paeluma"
     },
     {
-      "palabra": "lisaväärtus",
-      "traduccion": "valor añadido",
-      "pronunciacion_ipa": "[lisaväärtus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "lisaväärtus",
-        "genitivo": "lisaväärtuse",
-        "partitivo": "lisaväärtust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "elukeskkond",
+      "traduccion": "entorno vital / calidad de vida",
+      "ejemplo": "Eestis on turvaline elukeskkond.",
+      "audio": "elukeskkond"
     },
     {
-      "palabra": "kasum",
-      "traduccion": "beneficio / ganancia económica",
-      "pronunciacion_ipa": "[kasum]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kasum",
-        "genitivo": "kasumi",
-        "partitivo": "kasumit"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "enesetutvustus",
+      "traduccion": "presentación de uno mismo",
+      "ejemplo": "Kirjuta lühike enesetutvustus.",
+      "audio": "enesetutvustus"
+    },
+    {
+      "palabra": "tulevikuplaanid",
+      "traduccion": "planes de futuro",
+      "ejemplo": "Millised on teie tulevikuplaanid?",
+      "audio": "tulevikuplaanid"
+    },
+    {
+      "palabra": "haridus",
+      "traduccion": "educación / formación académica",
+      "ejemplo": "Mul on kõrgharidus.",
+      "audio": "haridus"
+    },
+    {
+      "palabra": "ühiskond",
+      "traduccion": "sociedad",
+      "ejemplo": "Eesti ühiskond on avatud.",
+      "audio": "uhiskond"
+    },
+    {
+      "palabra": "tähelepanu eest",
+      "traduccion": "por su atención",
+      "ejemplo": "Tänan teid tähelepanu eest!",
+      "audio": "tahelepanu_eest"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "La Entrevista de Presentación de Proyecto",
+      "contexto": "El candidato expone su proyecto personal ante el tribunal examinador.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Komisjoni esimees",
+          "texto": "Tere päevast! Palun tutvustage ennast ja rääkige oma plaanidest Eestis.",
+          "traduccion": "¡Buenas tardes! Por favor preséntese y háblenos de sus planes en Estonia."
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Kandidaat",
+          "texto": "Tere päevast! Minu nimi on Carlos. Olen töötanud IT-valdkonnas viis aastat ja soovin siduda oma tuleviku Eestiga.",
+          "traduccion": "¡Buenas tardes! Mi nombre es Carlos. He trabajado en el sector IT cinco años y deseo vincular mi futuro con Estonia."
+        },
+        {
+          "personaje": "Komisjoni esimees",
+          "texto": "Kuidas te kavatsete eesti keelt oma töös kasutada?",
+          "traduccion": "¿Cómo piensa utilizar el idioma estonio en su trabajo?"
+        },
+        {
+          "personaje": "Kandidaat",
+          "texto": "Tahan suhelda kohalike klientidega eesti keeles ja osaleda aktiivselt konverentsidel ja seminaridel.",
+          "traduccion": "Quiero comunicarme con clientes locales en estonio y participar activamente en conferencias y seminarios."
+        },
+        {
+          "personaje": "Komisjoni esimees",
+          "texto": "Väga tubli ja asjalik siht! Me soovime teile palju edu.",
+          "traduccion": "¡Una meta muy meritoria y profesional! Le deseamos mucho éxito."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Redacción de Mi Proyecto Personal B1",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios para escribir y afianzar tu presentación profesional oficial.",
+    "secciones": [
+      {
+        "seccion": "1. Estructura de Mi Perfil Personal",
+        "tipo": "analisis",
+        "instruccion": "Completa los datos clave de tu propio perfil en tu cuaderno.",
+        "items": [
+          "1. Minu päritolumaa ja emakeel: _______________________________________________",
+          "2. Minu amet ja töökogemus (aastates): ________________________________________",
+          "3. Aeg, mil ma saabusin Eestisse: ____________________________________________",
+          "4. Minu peamine eesmärk (keeleeksam / töö / pere): ____________________________"
+        ]
+      },
+      {
+        "seccion": "2. Redacción Manuscrita de Mi Proyecto (80-100 Palabras)",
+        "tipo": "transformacion",
+        "instruccion": "Escribe en tu cuaderno tu presentación personal completa adaptando el modelo de la teoría a tu propia vida real.",
+        "items": [
+          "Párrafo 1 (Sissejuhatus ja taust): Minu nimi on ... Olen elanud Eestis ...",
+          "Párrafo 2 (Miks Eesti?): Mind paelub Eesti juures see, et ...",
+          "Párrafo 3 (Tulevik ja panus): Minu eesmärk on sooritada ... ja ma soovin ...",
+          "Párrafo 4 (Cierre): Tänan teid tähelepanu eest!"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Metas Cívicas y Laborales",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando vocabulario formal de nivel B1.",
+        "items": [
+          "1. Deseo aportar mi experiencia profesional al desarrollo de la sociedad estonia.",
+          "2. Si dominara completamente el estonio, podría comunicarme sin barreras con todos.",
+          "3. Me fascina el equilibrio entre la tecnología moderna y la naturaleza virgen.",
+          "4. Muchas gracias por su atención y por darme esta oportunidad."
+        ]
+      },
+      {
+        "seccion": "4. Grabación y Ensayo en Voz Alta",
+        "tipo": "redaccion",
+        "instruccion": "Lee tu proyecto personal en voz alta cronometrando 2 minutos y anota en tu cuaderno tu autoevaluación de fluidez.",
+        "items": [
+          "Línea 1 (aeg): Minu kõne kestis täpselt ... minutit ja ... sekundit.",
+          "Línea 2 (hääldus): Kõige puhtamalt kõlasid sõnad ...",
+          "Línea 3 (tunne): Tundsin rääkides enesekindlust ja rahu.",
+          "Línea 4 (valmisolek): Olen valmis astuma komisjoni ette."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Tu proyecto personal es tu bandera: integra tu origen, tu oficio con -na (insenerina, arendajana), tus motivos para amar Estonia y tus metas futuras con el condicional ('sooviksin panustada').",
+      "errores_comunes": "Aprender el texto de memoria como un robot. Ensaya la entonación como si le estuvieras contando tu pasión a un nuevo amigo respetuoso: con pausas naturales y convicción.",
+      "consejo_estudio": "Guarda esta página de tu cuaderno como un tesoro: es tu carta de identidad en estonio que te acompañará en tu vida laboral y cívica en este país."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Palju Õnne! Celebración y Tu Futuro en Estonia (L100)",
+    "descripcion": "Tu proyecto personal en estonio está redactado y listo para ser presentado con orgullo.",
+    "puente": "En L100 celebraremos la gran graduación: la lección número 100 que corona todo el currículo canónico de Keeleleek, con las llaves hacia el bilingüismo pleno y la ciudadanía estonia."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el término correcto para \"startup\" en Genitivo singular modificador: \"El equipo de la startup\".",
-      "pregunta": "Frase: `Meie ________ meeskond asub Tallinnas.` Opciones: `idufirma`, `idufirmat`, `idufirmaga`.",
+      "pregunta": "¿Qué expresión formal se utiliza para decir 'aportar una contribución valiosa a la sociedad'?",
       "opciones": [
-        "idufirma",
-        "idufirmat",
-        "idufirmaga."
+        "anda väärtuslik panus ühiskonda",
+        "teha raha ühiskonnale",
+        "panema panuse välja",
+        "minema ühiskonnaga"
       ],
-      "respuesta_correcta": "idufirma",
-      "feedback": "Opción `idufirma` es correcta. Feedback: *\"¡Excelente! El genitivo modificador de pertenencia es 'idufirma'\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "'Anda panus ühiskonda' (con Ilativo) es la locución formal de alto prestigio que significa 'hacer un aporte / contribución a la sociedad'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el término \"valor añadido\" en Partitivo (*lisaväärtust*) para completar la frase.",
-      "pregunta": "Frase: `Tarkvara loob ettevõtetele suurt ____________.`",
-      "respuesta_correcta": "lisaväärtust",
-      "feedback": "Entrada esperada: `lisaväärtust`. Feedback: *\"¡Correcto! El objeto directo de looma (crear) se coloca en Partitivo 'lisaväärtust'\"*."
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la fórmula de cierre protocolario para concluir una presentación o discurso: 'Tänan teid _____ (por su atención)!'.",
+      "opciones": [
+        "tähelepanu eest",
+        "raha eest",
+        "töö eest",
+        "kodu eest"
+      ],
+      "respuesta_correcta": "tähelepanu eest",
+      "explicacion": "'Tänan teid tähelepanu eest!' es la frase canónica para '¡Muchas gracias por su atención!'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué caso adopta la profesión en una presentación curricular como 'trabajé como ingeniero'?",
+      "opciones": [
+        "Caso Essivo - Olev (-na: insenerina)",
+        "Caso Inesivo (-s)",
+        "Caso Translatiivo (-ks)",
+        "Caso Nominativo"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "El caso Essivo (terminación '-na') expresa la función o cargo que se desempeña: 'insenerina' (como ingeniero)."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el término técnico en estonio con la sección del Elevator Pitch que describe ante la mesa de inversión.",
-      "pregunta": "- `idufirma` -> `Compañía tecnológica emergente de base digital (Startup)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado el diseño y los parámetros del Elevator Pitch en C1\"*.-"
+      "pregunta": "¿En la entrevista oficial de B1 se valora positivamente que el candidato explique sus motivaciones personales y de arraigo en Estonia?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. Mostrar una visión clara de futuro y aprecio por la sociedad estonia demuestra una competencia sociolingüística excelente."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "idufirma [[idufirma]]",
-      "investor [[investor]]",
-      "lisaväärtus [[lisaväärtus]]",
-      "kasum [[kasum]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

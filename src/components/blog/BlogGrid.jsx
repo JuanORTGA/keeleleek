@@ -1,6 +1,8 @@
 import React, { useState, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useBlog } from '../../hooks/useBlog';
+import { useLanguageStore } from '../../stores/useLanguageStore';
+import { LearningCard } from '../ui/LearningCard';
 import {
   ArrowRight, Search, Sparkles, Calendar, BookOpen,
   ChevronDown, ArrowUpRight, Compass, Filter, ArrowUpLeft
@@ -174,13 +176,18 @@ const defaultBentoFallback = [
 
 export const BlogGrid = () => {
   const navigate = useNavigate();
-  const { posts, postsLoading, error, blogLang } = useBlog();
+  const { posts, blogLang } = useBlog();
+  const { currentLang: globalLang } = useLanguageStore();
   const [selectedCategory, setSelectedCategory] = useState('Todos');
   const [searchQuery, setSearchQuery] = useState('');
   const [showSearchInput, setShowSearchInput] = useState(false);
-  const [visibleCount, setVisibleCount] = useState(7);
+  const [visibleCount, setVisibleCount] = useState(9);
 
-  const currentLang = ['es', 'en', 'et'].includes(blogLang) ? blogLang : 'es';
+  const currentLang = ['es', 'en', 'et'].includes(globalLang)
+    ? globalLang
+    : ['es', 'en', 'et'].includes(blogLang)
+    ? blogLang
+    : 'es';
   const t = blogGridUI[currentLang];
 
   // Helper to extract localized title and summary
@@ -251,7 +258,7 @@ export const BlogGrid = () => {
       {/* 1. EDITORIAL HEADER WITH POLAROID COMPASS & CULTURAL SEAL */}
       {/* ========================================================= */}
       <header className="pt-2 pb-2 flex flex-col md:flex-row items-center justify-between gap-6 border-b border-[#CCE7EB]/60 pb-6 relative">
-        
+
         {/* Left Column: Editorial Typography */}
         <div className="space-y-3.5 max-w-md z-10 w-full md:w-5/12 flex-shrink-0">
           <div className="flex items-center gap-2 text-[#0072CE] font-mono text-[10px] font-bold tracking-wider uppercase">
@@ -271,7 +278,7 @@ export const BlogGrid = () => {
 
         {/* Right Column: Travel Artwork shifted left + Cultural Seal at Top-Right */}
         <div className="relative w-full md:w-7/12 flex items-center justify-center md:justify-end">
-          
+
           {/* Main Travel Composition (Polaroids & Compass): slightly reduced & shifted left */}
           <div className="relative z-10 w-full max-w-md sm:max-w-lg lg:max-w-xl flex items-center justify-center md:justify-start md:-ml-6 lg:-ml-10">
             <img
@@ -306,8 +313,8 @@ export const BlogGrid = () => {
                   setVisibleCount(7);
                 }}
                 className={`px-5 py-2 rounded-full font-mono text-xs font-bold transition-all duration-200 cursor-pointer ${isSelected
-                    ? 'bg-[#002244] text-white shadow-xs scale-100'
-                    : 'bg-white hover:bg-slate-100 text-slate-600 border border-slate-200/90'
+                  ? 'bg-[#002244] text-white shadow-xs scale-100'
+                  : 'bg-white hover:bg-slate-100 text-slate-600 border border-slate-200/90'
                   }`}
               >
                 {cat}
@@ -354,232 +361,60 @@ export const BlogGrid = () => {
       </div>
 
       {/* ========================================================= */}
-      {/* 3. BENTO GRID ARCHITECTURE (Mockup 1 Exact Layout)        */}
+      {/* 3. GALERÍA EDITORIAL DE ARTÍCULOS CULTURALES              */}
       {/* ========================================================= */}
       {displayedArticles.length === 0 ? (
-        <div className="p-16 text-center bg-white border border-[#CCE7EB] rounded-[40px] space-y-3 shadow-xs">
+        <div className="p-16 text-center bg-white border border-[#EFEFEF] rounded-[32px] space-y-3 shadow-2xs">
           <BookOpen className="mx-auto text-slate-300" size={36} />
           <p className="font-mono text-sm text-slate-500 font-bold">{t.noResults}</p>
         </div>
       ) : (
-        <div className="space-y-6">
+        <div className="space-y-8">
+          <div className="columns-1 sm:columns-2 lg:columns-3 gap-6">
+            {displayedArticles.map((item, idx) => {
+              const titleText = getTitle(item);
+              const summaryText = getSummary(item);
+              const estonianTitle = item.titulo_et || titleText;
+              const categoryText = item.category || 'KULTUUR';
+              const heights = ['min-h-[340px]', 'min-h-[280px]', 'min-h-[310px]', 'min-h-[360px]'];
 
-          {/* TOP ROW: 3 Cards (Hero 2-Col + Tall Dark + Tall Light) */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-
-            {/* 1. HERO FEATURED CARD (Spans 2 Columns) */}
-            {heroPost && (
-              <motion.div
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                onClick={() => navigate(`/blog/${heroPost.slug}`)}
-                className="lg:col-span-2 min-h-[380px] sm:min-h-[420px] rounded-[32px] overflow-hidden relative group cursor-pointer border border-[#CCE7EB] shadow-xs flex flex-col justify-between p-8 sm:p-10 bg-[#526D82] text-white"
-              >
-                {/* Background Image with Gradient Overlay */}
-                <div className="absolute inset-0 z-0">
-                  <img
-                    src={heroPost.imagen_destacada}
-                    alt={getTitle(heroPost)}
-                    className="w-full h-full object-cover group-hover:scale-104 transition-transform duration-700 ease-out opacity-75"
-                    onError={(e) => {
-                      e.target.src = 'https://images.unsplash.com/photo-1513694203232-719a280e022f?w=1200';
-                    }}
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-r from-[#203A43]/95 via-[#2C5364]/80 to-transparent"></div>
-                </div>
-
-                {/* Card Content Top */}
-                <div className="relative z-10 space-y-3 max-w-md">
-                  <span className="font-mono text-[9px] font-black uppercase tracking-[2px] text-[#0072CE]">
-                    {heroPost.category || 'DESTACADO'}
-                  </span>
-                  <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif leading-tight font-normal">
-                    {getTitle(heroPost)}
-                  </h2>
-                  <p className="text-slate-200 text-xs sm:text-sm font-sans leading-relaxed line-clamp-3">
-                    {getSummary(heroPost)}
-                  </p>
-                </div>
-
-                {/* Card Link Bottom */}
-                <div className="relative z-10 pt-6">
-                  <span className="inline-flex items-center gap-2 font-mono text-xs font-bold text-white group-hover:translate-x-1 transition-transform">
-                    {t.readArticle} →
-                  </span>
-                </div>
-              </motion.div>
-            )}
-
-            {/* 2. TALL VERTICAL DARK PHOTO CARD */}
-            {tallDarkPost && (
-              <motion.div
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.08 }}
-                onClick={() => navigate(`/blog/${tallDarkPost.slug}`)}
-                className="min-h-[380px] sm:min-h-[420px] rounded-[32px] overflow-hidden relative group cursor-pointer border border-[#CCE7EB] shadow-xs flex flex-col justify-end p-8 bg-slate-900 text-white"
-              >
-                <div className="absolute inset-0 z-0">
-                  <img
-                    src={tallDarkPost.imagen_destacada}
-                    alt={getTitle(tallDarkPost)}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out opacity-80"
-                    onError={(e) => {
-                      e.target.src = 'https://images.unsplash.com/photo-1448375240586-882707db888b?w=800';
-                    }}
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent"></div>
-                </div>
-
-                <div className="relative z-10 space-y-2.5">
-                  <span className="font-mono text-[9px] font-black uppercase tracking-[2px] text-slate-300">
-                    {tallDarkPost.category || 'IDIOMA'}
-                  </span>
-                  <h3 className="text-xl sm:text-2xl font-serif leading-snug font-normal">
-                    {getTitle(tallDarkPost)}
-                  </h3>
-                  <span className="inline-block text-[#0072CE] font-mono text-xs group-hover:translate-x-1 transition-transform">
-                    →
-                  </span>
-                </div>
-              </motion.div>
-            )}
-
-            {/* 3. TALL VERTICAL LIGHT CARD (Cream/Sand #EFEBE4 style) */}
-            {tallLightPost && (
-              <motion.div
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.12 }}
-                onClick={() => navigate(`/blog/${tallLightPost.slug}`)}
-                className="min-h-[380px] sm:min-h-[420px] rounded-[32px] overflow-hidden relative group cursor-pointer border border-[#E0D8CC] shadow-xs flex flex-col justify-between p-8 bg-[#EFEBE4] text-[#2C241E]"
-              >
-                {/* Subtle textured photo on top half */}
-                <div className="h-44 w-full rounded-2xl overflow-hidden relative mb-4 bg-stone-200">
-                  <img
-                    src={tallLightPost.imagen_destacada}
-                    alt={getTitle(tallLightPost)}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    onError={(e) => {
-                      e.target.src = 'https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800';
-                    }}
-                  />
-                </div>
-
-                <div className="space-y-2">
-                  <span className="font-mono text-[9px] font-black uppercase tracking-[2px] text-stone-500">
-                    {tallLightPost.category || 'TRADICIONES'}
-                  </span>
-                  <h3 className="text-xl sm:text-2xl font-serif text-[#2C241E] leading-snug font-normal">
-                    {getTitle(tallLightPost)}
-                  </h3>
-                </div>
-
-                <div className="pt-2">
-                  <span className="inline-block text-[#0072CE] font-mono text-xs group-hover:translate-x-1 transition-transform">
-                    →
-                  </span>
-                </div>
-              </motion.div>
-            )}
-
-          </div>
-
-          {/* BOTTOM ROW: 4 Distinctive Thematic Cards (Mockup 1 Lower Grid) */}
-          {gridCards.length > 0 && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-2">
-              {gridCards.map((item, idx) => {
-                // Color and atmosphere themes matching Mockup 1
-                const bgThemes = [
-                  'bg-[#2C3E50] text-white', // Navy
-                  'bg-[#D8D2C2] text-[#2C241E]', // Sand / Coast
-                  'bg-[#1E3A2F] text-white', // Deep Nordic Forest Green
-                  'bg-[#8E979D] text-white'  // Muted Architecture Blue/Grey
-                ];
-                const currentTheme = bgThemes[idx % bgThemes.length];
-
-                return (
-                  <motion.div
-                    key={item.id || item.slug}
-                    initial={{ opacity: 0, y: 15 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.16 + idx * 0.06 }}
-                    onClick={() => navigate(`/blog/${item.slug}`)}
-                    className={`min-h-[280px] sm:min-h-[320px] rounded-[32px] overflow-hidden relative group cursor-pointer border border-[#CCE7EB] shadow-xs flex flex-col justify-end p-7 ${currentTheme}`}
-                  >
-                    {/* Background photo */}
-                    <div className="absolute inset-0 z-0">
-                      <img
-                        src={item.imagen_destacada}
-                        alt={getTitle(item)}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out opacity-80"
-                        onError={(e) => {
-                          e.target.src = 'https://images.unsplash.com/photo-1549144511-f099e773c147?w=600';
-                        }}
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent"></div>
-                    </div>
-
-                    <div className="relative z-10 space-y-2">
-                      <span className="font-mono text-[9px] font-black uppercase tracking-[2px] text-slate-300">
-                        {item.category}
-                      </span>
-                      <h4 className="text-lg sm:text-xl font-serif text-white leading-snug font-normal">
-                        {getTitle(item)}
-                      </h4>
-                      <span className="inline-block text-[#0072CE] font-mono text-xs group-hover:translate-x-1 transition-transform">
-                        →
-                      </span>
-                    </div>
-                  </motion.div>
-                );
-              })}
-            </div>
-          )}
-
-          {/* Additional Cards (If > 7) */}
-          {additionalCards.length > 0 && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-4">
-              {additionalCards.map((item, idx) => (
-                <div
-                  key={item.id || item.slug}
+              return (
+                <LearningCard
+                  key={item.id || item.slug || idx}
+                  id={`blog-card-${item.slug || idx}`}
+                  category={categoryText}
+                  level="Eesti Kultuur"
+                  deck="Frases Cotidianas"
+                  estonianWord={titleText}
+                  phonetic={item.titulo_et && currentLang !== 'et' ? item.titulo_et : ''}
+                  translation={summaryText}
+                  title={titleText}
+                  subtitle={summaryText}
+                  image={item.imagen_destacada}
+                  heightClass={heights[idx % heights.length]}
+                  paletteIndex={idx}
+                  audioText={estonianTitle}
+                  ctaLabel={t.readArticle}
+                  footerMeta={`Keeleleek · ${categoryText}`}
                   onClick={() => navigate(`/blog/${item.slug}`)}
-                  className="bg-white border border-[#CCE7EB] rounded-[32px] overflow-hidden shadow-xs hover:shadow-md transition-all group cursor-pointer p-6 space-y-4"
-                >
-                  <div className="h-44 w-full rounded-2xl overflow-hidden bg-slate-100">
-                    <img
-                      src={item.imagen_destacada}
-                      alt={getTitle(item)}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    />
-                  </div>
-                  <div className="space-y-1.5">
-                    <span className="font-mono text-[9px] font-bold uppercase tracking-wider text-[#0072CE]">
-                      {item.category}
-                    </span>
-                    <h4 className="font-serif text-lg font-bold text-[#002244] leading-snug group-hover:text-[#0072CE] transition-colors">
-                      {getTitle(item)}
-                    </h4>
-                  </div>
-                </div>
-              ))}
-            </div>
-          )}
+                />
+              );
+            })}
+          </div>
 
           {/* Load More Button */}
           {visibleCount < filteredArticles.length && (
-            <div className="text-center pt-8">
+            <div className="text-center pt-4">
               <button
                 type="button"
                 onClick={() => setVisibleCount(prev => prev + 6)}
-                className="inline-flex items-center gap-2 px-8 py-3 bg-white hover:bg-slate-50 text-slate-700 font-mono text-xs font-bold rounded-full border border-slate-200/90 shadow-2xs hover:border-[#0072CE] transition-all cursor-pointer"
+                className="inline-flex items-center gap-2 px-7 py-3 bg-[#EFEFEF] hover:bg-[#E2E2E2] text-[#111111] text-xs font-bold rounded-full transition-all cursor-pointer"
               >
                 <span>{t.loadMore}</span>
                 <ChevronDown size={14} />
               </button>
             </div>
           )}
-
         </div>
       )}
 

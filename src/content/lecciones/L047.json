@@ -1,213 +1,244 @@
 {
   "id_leccion": "L047",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Adjetivos calificativos: concordancia y declinación",
+  "nivel": "A2",
+  "modulo": "A2: Describiendo el Mundo",
+  "titulo": "Poniendo Cualidades: Adjetivos Calificativos",
   "objetivos": [
-    "Dominar la declinación avanzada de adjetivos calificativos (*omadussõnad*) en singular y plural."
+    "Ampliar el repertorio de adjetivos calificativos esenciales: carácter, apariencia física, clima y sensaciones.",
+    "Dominar los sufijos derivativos más productivos para crear adjetivos: -lik (amistoso, extraño), -kas (trabajador) y -ne (dorado, de ayer).",
+    "Aprender a matizar descripciones usando intensificadores: väga (muy), üsna (bastante), veidi (un poco) y liiga (demasiado).",
+    "Describir personas, comidas y lugares con riqueza y naturalidad en estonio."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L025 y L026)",
+    "resumen": "En L025 aprendimos cómo concuerdan los adjetivos con los nombres y en L026 dominamos el baile del Astmevaheldus (tuba -> toa, leib -> leiva).",
+    "conexion": "Ya tienes la estructura y la fonética dominadas. Ahora vamos a enriquecer tu paleta de colores: aprenderás los adjetivos que los estonios usan a diario para describir el carácter de alguien, el sabor de una comida tradicional o la atmósfera de una noche de invierno."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nLos adjetivos calificativos (**omadussõnad**) sirven para describir, calificar y restringir las propiedades de un sustantivo. \n\nEn términos de programación orientada a objetos, equivalen a los **atributos descriptivos o metadatos (properties/metadata)** que definen el estado interno de una instancia de clase.\n\nEn el nivel A2, aprendimos la regla general de concordancia (el adjetivo adopta el mismo caso y número del sustantivo al que acompaña). En este nivel B1, profundizaremos en cómo se declinan adjetivos complejos en plural y cómo operan las restricciones morfológicas en oraciones técnicas.\n\n**Excepciones de Concordancia (Repaso y Ampliación):**\nRecuerda que para los últimos 4 casos circunstanciales (Terminativo `-ni`, Esivo `-na`, Abesivo `-ta`, Comitativo `-ga`), el adjetivo **no toma el sufijo del caso**. En su lugar, el adjetivo se queda estancado en **Genitivo** (singular o plural), actuando como una propiedad estática:\n\n- Singular: *uus seade* (dispositivo nuevo) -> Comitativo: Genitivo adjetivo (*uue*) + Comitativo sustantivo (*seadmega*) = **uue seadmega** (con el dispositivo nuevo).\n- Plural: *uued seadmed* (dispositivos nuevos) -> Comitativo: Genitivo plural adjetivo (*uute*) + Comitativo plural sustantivo (*seadmetega*) = **uute seadmetega** (con los dispositivos nuevos).\n\n```\nCaso Comitativo:  [ uute ] (Genitivo Plural) + [ seadmetega ] (Comitativo Plural)\n                  ¡El adjetivo \"uute\" no lleva el sufijo -tega!\n```\n\nCuando coordinamos varios sustantivos con un único adjetivo (por ejemplo: *\"los nuevos teclado y ratón\"*), el adjetivo se declina obligatoriamente en plural si califica a la suma de ambos elementos.\n\n#### Vocabulario nuevo\n- **omadussõna** (adjetivo): *omadussõna, omadussõna, omadussõna* (pronunciación: [o-ma-dus-se-na])\n- **kvaliteet** (calidad): *kvaliteet, kvaliteedi, kvaliteeti* (pronunciación: [kva-li-teːt])\n- **turvaline** (seguro / fiable): *turvaline, turvalise, turvalist* (pronunciación: [tur-va-li-ne])\n- **kiire** (rápido): *kiire, kiire, kiiret* (pronunciación: [kiː-re])\n- **aeglane** (lento): *aeglane, aeglase, aeglast* (pronunciación: [ɑeg-la-ne])\n\n#### Ejemplos\n1. **Me kasutame igapäevatöös turvalist andmebaasi.** (Usamos una base de datos segura en nuestro trabajo diario. *turvalist* = Partitivo concordado).\n2. **See on kiire arvuti, aga see töötab aeglase kõvakettaga.** (Este es un ordenador rápido, pero trabaja con un disco duro lento. *aeglase* = Genitivo por excepción del comitativo).\n3. **Arendajad vajavad kvaliteetseid lahendusi.** (Los desarrolladores necesitan soluciones de alta calidad. *kvaliteetseid* = Partitivo plural concordado).\n4. **Ta logib sisse uues kontoris suurel toolil istudes.** (Inicia sesión sentado en una silla grande en la oficina nueva.)\n5. **Me reisisime välismaale uute passidega.** (Viajamos al extranjero con pasaportes nuevos. *uute* = Genitivo plural por excepción).\n6. **Projekt valmis tänu kiirete programmeerijate tööle.** (El proyecto se completó gracias al trabajo de programadores rápidos. *kiirete* = Genitivo plural).\n\n#### Diálogo contextualizado\n* **Jaan:** Kas sul on kontoris kiire internetiühendus? (¿Tienes una conexión a Internet rápida en la oficina?)\n* **Mari:** Jah, ma töötan kiire internetiga (Comitativo). Aga mul on üsna aeglane sülearvuti. (Sí, trabajo con un Internet rápido. Pero tengo un portátil bastante lento.)\n* **Jaan:** Uue arvutiga (Comitativo) oleks koodi kirjutamine palju lihtsam. (Con un ordenador nuevo, escribir código sería mucho más sencillo.)\n* **Mari:** Jah, ma plaanin uue ja kiirema seadme osta järgmisel kuul. (Sí, planeo comprar un dispositivo nuevo y más rápido el próximo mes.)\n\n---",
+    "texto": "### La Paleta de Colores del Idioma: Adjetivos Calificativos\n\nPara comunicarte con naturalidad en Estonia, necesitas adjetivos precisos para cuatro grandes áreas de la vida cotidiana:\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         LAS 4 FAMILIAS DE ADJETIVOS CALIFICATIVOS           │\n├──────────────┬──────────────────┬───────────────────────────┤\n│  Área        │  Adjetivos Clave │  Ejemplo Práctico         │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  1. Carácter │  tark (listo)    │  Ta on väga tark ja       │\n│     y Ánimo  │  lahke (amable)  │  rahulik inimene.         │\n│              │  sõbralik (amig.)│  (Es una persona muy      │\n│              │  töökas (trabaj.)│  inteligente y tranquila) │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  2. Físico   │  pikk (alto/larg)│  Pikk poiss kannab        │\n│     y Forma  │  lühike (bajo)   │  musta mantlit.           │\n│              │  noor (joven)    │  (El chico alto lleva un  │\n│              │  vana (viejo)    │  abrigo negro)            │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  3. Clima y  │  külm (frío)     │  Eestis on pime ja        │\n│     Luz      │  soe (cálido)    │  külm talv.               │\n│              │  valge (claro)   │  (En Estonia hay un       │\n│              │  pime (oscuro)   │  invierno oscuro y frío)  │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  4. Sabor y  │  maitsev (rico)  │  See supp on liiga soolane│\n│     Textura  │  magus (dulce)   │  aga leib on pehme.       │\n│              │  hapu (ácido)    │  (Esta sopa está muy sala-│\n│              │  pehme (suave)   │  da pero el pan es suave) │\n└──────────────┴──────────────────┴───────────────────────────┘\n```\n\n### La Fábrica de Adjetivos: Sufijos Mágicos\nEn estonio puedes construir docenas de adjetivos nuevos a partir de sustantivos comunes usando tres sufijos muy transparentes:\n\n1. **Sufijo `-lik` (actitud o semejanza):**\n   - *sõber* (amigo) -> **sõbralik** (amistoso / cordial)\n   - *laps* (niño) -> **lapsik** (infantil / inmaduro)\n   - *ime* (maravilla) -> **imelik** (curioso / extraño)\n   - *rahvas* (pueblo) -> **rahvalik** (popular / folclórico)\n\n2. **Sufijo `-kas` (abundancia de una cualidad):**\n   - *töö* (trabajo) -> **töökas** (trabajador / laborioso)\n   - *jõud* (fuerza) -> **jõukas** (pujante / próspero)\n\n3. **Sufijo `-ne` (materia, origen temporal o composición):**\n   - *kuld* (oro) -> **kuldne** (dorado / de oro)\n   - *eile* (ayer) -> **eilne** (de ayer / del día anterior)\n   - *raud* (hierro) -> **raudne** (férreo / de hierro)\n\n### Intensificadores de Cualidad\nColoca estas pequeñas palabras antes de cualquier adjetivo para darle el matiz exacto a tu frase:\n- **väga** = muy (*väga soe* = muy cálido)\n- **üsna / päris** = bastante (*päris maitsev* = bastante rico)\n- **veidi / natuke** = un poco (*natuke väsinud* = un poco cansado)\n- **liiga** = demasiado (*liiga kallis* = demasiado caro)",
     "ejemplos": [
       {
-        "estonio": "omadussõna",
-        "traduccion": "adjetivo",
-        "nota_fonetica": "[omadussõna]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ta on väga sõbralik ja abivalmis kolleeg.",
+        "traduccion": "Él/Ella es un colega muy amistoso y servicial.",
+        "nota_fonetica": "[ta on vae-ga seoe-bra-lik ya a-bi-val-mis kol-leeg]",
+        "contexto": "Presentando a un nuevo compañero de equipo",
+        "porque_cambia": "Uso de adjetivos derivados con sufijos -lik y -valmis."
       },
       {
-        "estonio": "kvaliteet",
-        "traduccion": "calidad",
-        "nota_fonetica": "[kvaliteet]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Talvel on Eestis päevad väga lühikesed ja pimedad.",
+        "traduccion": "En invierno los días en Estonia son muy cortos y oscuros.",
+        "nota_fonetica": "[tal-vel on ees-tis pae-vad vae-ga lue-hi-ke-sed ya pi-me-dad]",
+        "contexto": "Describiendo las temporadas del año en el Báltico",
+        "porque_cambia": "Adjetivos en plural nominativo (-d) concordando con 'päevad'."
       },
       {
-        "estonio": "turvaline",
-        "traduccion": "seguro / fiable",
-        "nota_fonetica": "[turvaline]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "See must kohv on liiga kibe, palun pane suhkrut.",
+        "traduccion": "Este café negro está demasiado amargo, por favor ponle azúcar.",
+        "nota_fonetica": "[see must kohv on lii-ga ki-be pa-lun pa-ne suhk-rut]",
+        "contexto": "Pidiendo ajustar una bebida en la cafetería",
+        "porque_cambia": "Intensificador de exceso 'liiga' + adjetivo de sabor 'kibe'."
       },
       {
-        "estonio": "kiire",
-        "traduccion": "rápido",
-        "nota_fonetica": "[kiire]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Eestlased on tuntud kui rahulikud ja töökad inimesed.",
+        "traduccion": "Los estonios son conocidos como personas tranquilas y trabajadoras.",
+        "nota_fonetica": "[eest-la-sed on tun-tud kui ra-hu-li-kud ya teoeoe-kad i-ni-me-sed]",
+        "contexto": "Comentario cultural sobre la identidad nacional",
+        "porque_cambia": "Plurales en -d: rahulikud (-lik) y töökad (-kas)."
       },
       {
-        "estonio": "aeglane",
-        "traduccion": "lento",
-        "nota_fonetica": "[aeglane]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Väljas puhub üsna külm ja kõva tuul.",
+        "traduccion": "Afuera sopla un viento bastante frío y fuerte.",
+        "nota_fonetica": "[vael-yas pu-hub ues-na kuelm ya keo-va tuul]",
+        "contexto": "Mirando por la ventana antes de salir a la calle",
+        "porque_cambia": "Intensificador 'üsna' + adjetivos de clima 'külm' y 'kõva'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Adjetivos calificativos: concordancia y declinación",
-        "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
-        ],
+        "titulo": "Adjetivos y sus Antónimos Esenciales en Estonio",
+        "encabezados": ["Cualidad Positiva", "Significado", "Cualidad Opuesta (Antónimo)", "Significado"],
         "filas": [
-          [
-            "omadussõna",
-            "omadussõna",
-            "adjetivo"
-          ],
-          [
-            "kvaliteet",
-            "kvaliteet",
-            "calidad"
-          ],
-          [
-            "turvaline",
-            "turvaline",
-            "seguro / fiable"
-          ],
-          [
-            "kiire",
-            "kiire",
-            "rápido"
-          ],
-          [
-            "aeglane",
-            "aeglane",
-            "lento"
-          ]
+          ["soe", "cálido / tibio", "külm", "frío"],
+          ["valge", "claro / blanco", "pime", "oscuro / sombrío"],
+          ["pikk", "alto / largo", "lühike", "bajo / corto"],
+          ["uus", "nuevo", "vana", "viejo"],
+          ["odav", "barato", "kallis", "caro / costoso"],
+          ["kerge", "fácil / ligero", "raske", "difícil / pesado"],
+          ["maitsev", "sabroso / rico", "maitsetu", "insípido / desabrido"],
+          ["pehme", "suave / blando", "kõva", "duro / rígido"]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "omadussõna",
-      "traduccion": "adjetivo",
-      "pronunciacion_ipa": "[omadussõna]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "omadussõna",
-        "genitivo": "omadussõna",
-        "partitivo": "omadussõna"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "lahke",
+      "traduccion": "amable / cordial / generoso",
+      "ejemplo": "Müüja oli väga lahke ja naeratav.",
+      "audio": "lahke"
     },
     {
-      "palabra": "kvaliteet",
-      "traduccion": "calidad",
-      "pronunciacion_ipa": "[kvaliteet]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kvaliteet",
-        "genitivo": "kvaliteedi",
-        "partitivo": "kvaliteeti"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "sõbralik",
+      "traduccion": "amistoso / amigable",
+      "ejemplo": "Meil on väga sõbralik naaber.",
+      "audio": "sõbralik"
     },
     {
-      "palabra": "turvaline",
-      "traduccion": "seguro / fiable",
-      "pronunciacion_ipa": "[turvaline]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "turvaline",
-        "genitivo": "turvalise",
-        "partitivo": "turvalist"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "rahulik",
+      "traduccion": "tranquilo / sosegado / pacífico",
+      "ejemplo": "Vanalinnas on hommikuti rahulik.",
+      "audio": "rahulik"
     },
     {
-      "palabra": "kiire",
-      "traduccion": "rápido",
-      "pronunciacion_ipa": "[kiire]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kiire",
-        "genitivo": "kiire",
-        "partitivo": "kiiret"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "töökas",
+      "traduccion": "trabajador / diligente",
+      "ejemplo": "Ta on väga töökas üliõpilane.",
+      "audio": "töökas"
     },
     {
-      "palabra": "aeglane",
-      "traduccion": "lento",
-      "pronunciacion_ipa": "[aeglane]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "aeglane",
-        "genitivo": "aeglase",
-        "partitivo": "aeglast"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "liiga",
+      "traduccion": "demasiado (intensificador)",
+      "ejemplo": "Täna on liiga palav ilm.",
+      "audio": "liiga"
+    },
+    {
+      "palabra": "üsna",
+      "traduccion": "bastante / relativamente",
+      "ejemplo": "Eesti keel on üsna loogiline.",
+      "audio": "üsna"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Uue kolleegiga tutvumas (Conociendo al nuevo colega)",
+      "contexto": "Kristina y Toomas comentan sus primeras impresiones sobre el nuevo integrante del equipo.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Kristina",
+          "texto": "Tere, Toomas! Kas sa oled juba meie uue kolleegiga rääkinud?",
+          "traduccion": "¡Hola, Toomas! ¿Has hablado ya con nuestro nuevo colega?",
+          "audio": "Tere, Toomas! Kas sa oled juba meie uue kolleegiga rääkinud?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Toomas",
+          "texto": "Jah, me jõime hommikul koos kohvi. Ta tundub väga tark ja sõbralik inimene.",
+          "traduccion": "Sí, tomamos café juntos por la mañana. Parece una persona muy inteligente y amistosa (tark ja sõbralik).",
+          "audio": "Jah, me jõime hommikul koos kohvi. Ta tundub väga tark ja sõbralik inimene."
+        },
+        {
+          "hablante": "Kristina",
+          "texto": "Kust ta pärit on? Kas ta on varem suures firmas töötanud?",
+          "traduccion": "¿De dónde proviene él? ¿Ha trabajado antes en una empresa grande?",
+          "audio": "Kust ta pärit on? Kas ta on varem suures firmas töötanud?"
+        },
+        {
+          "hablante": "Toomas",
+          "texto": "Jah, ta töötas ühes tuntud tarkvarafirmas. Ta on üsna noor, aga väga töökas ja kogenud.",
+          "traduccion": "Sí, trabajó en una conocida empresa de software. Es bastante joven (üsna noor), pero muy trabajador y experimentado (töökas ja kogenud).",
+          "audio": "Jah, ta töötas ühes tuntud tarkvarafirmas. Ta on üsna noor, aga väga töökas ja kogenud."
+        },
+        {
+          "hablante": "Kristina",
+          "texto": "Väga tore! Siis saab temaga kindlasti meeldiv koos töötada.",
+          "traduccion": "¡Qué bien! Entonces sin duda será agradable trabajar con él.",
+          "audio": "Väga tore! Siis saab temaga kindlasti meeldiv koos töötada."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Retrato de Cualidades",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Dibuja cuatro recuadros etiquetados como: 'Inimesed' (Personas), 'Ilm' (Clima), 'Toit' (Comida) y 'Kohad' (Lugares), y completa las actividades a mano.",
+    "secciones": [
+      {
+        "seccion": "1. Laboratorio de Creación de Adjetivos con Sufijos",
+        "tipo": "analisis",
+        "instruccion": "Deriva un nuevo adjetivo en tu cuaderno aplicando el sufijo correspondiente (-lik, -kas, -ne).",
+        "items": [
+          "a) sõber (amigo) + -lik -> _______ (Significado: _______)",
+          "b) töö (trabajo) + -kas -> _______ (Significado: _______)",
+          "c) kuld (oro) + -ne -> _______ (Significado: _______)",
+          "d) rahvas (pueblo) + -lik -> _______ (Significado: _______)",
+          "e) eile (ayer) + -ne -> _______ (Significado: _______)"
+        ]
+      },
+      {
+        "seccion": "2. Emparejamiento de Antónimos en Contexto",
+        "tipo": "transformacion",
+        "instruccion": "Escribe en tu cuaderno la oración opuesta sustituyendo el adjetivo por su antónimo exacto.",
+        "items": [
+          "1. See kohv on väga soe -> See kohv on väga ___________________",
+          "2. Korter on liiga kallis -> Korter on üsna ___________________",
+          "3. Tuba on pime ja kitsas -> Tuba on ___________________ ja avar",
+          "4. See test oli väga raske -> See test oli üsna ___________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Descripciones Cotidianas",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio combinando los intensificadores (väga, üsna, liiga, veidi) con los adjetivos aprendidos.",
+        "items": [
+          "1. Mi nuevo colega es muy amable y trabajador.",
+          "2. Hoy hace un clima bastante frío y oscuro en la ciudad.",
+          "3. Esta sopa tradicional está un poco salada pero muy rica.",
+          "4. Este libro es demasiado largo y aburrido."
+        ]
+      },
+      {
+        "seccion": "4. Radiografía de mi Mejor Amigo o Colega",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno una descripción de 4 oraciones sobre tu mejor amigo, tu pareja o un colega, utilizando al menos 4 adjetivos calificativos de distintas familias.",
+        "items": [
+          "Línea 1 (Apariencia): Minu sõber on ... (alto/bajo, joven, etc.).",
+          "Línea 2 (Carácter): Iseloomult on ta ... (amable, tranquilo, trabajador, etc.).",
+          "Línea 3 (Intensificador): Ta on alati väga ...",
+          "Línea 4 (Convivencia): Temaga koos on alati tore ja ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Sufijos clave: -lik (sõbralik, rahulik), -kas (töökas), -ne (kuldne, eilne). Intensificadores: väga (muy), üsna/päris (bastante), veidi (un poco), liiga (demasiado).",
+      "errores_comunes": "Confundir 'liiga' (demasiado) con 'väga' (muy). 'Väga hea' es un cumplido positivo ('muy bueno'), pero 'liiga magus' indica un problema ('demasiado dulce').",
+      "consejo_estudio": "Observa el menú en cafeterías de Estonia: 'päevapraad' suele describirse con 'värske' (fresco), 'maitsev' (sabroso) o 'kodune' (casero)."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Más Alto, Más Rápido (L048)",
+    "descripcion": "Ya dominas los adjetivos calificativos en su forma base (suur, kiire, ilus, kallis).",
+    "puente": "En la lección L048 aprenderás a compararlos: ¿cómo se dice 'más grande' (suurem), 'más rápido' (kiirem) o 'más caro' (kallim)? Descubrirás el sufijo comparativo -M y cómo contrastar dos cosas con la palabra 'kui' (que)."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Completa la frase seleccionando el adjetivo correctamente declinado: \"Trabajamos en una red segura\". (red: *võrgus* - Inesivo).",
-      "pregunta": "Frase: `Me töötame ________ võrgus.` Opciones: `turvalise`, `turvalises`, `turvalisest`.",
-      "opciones": [
-        "turvalise",
-        "turvalises",
-        "turvalisest."
-      ],
-      "respuesta_correcta": "turvalises",
-      "feedback": "Opción `turvalises` es correcta. Feedback: *\"¡Correcto! El adjetivo debe concordar en caso Inesivo con 'võrgus'\"*."
+      "pregunta": "¿Qué sufijo se añade comúnmente a un sustantivo para formar un adjetivo de actitud o relación (como 'sõbralik')?",
+      "opciones": ["-lik", "-des", "-st", "-sse"],
+      "respuesta_correcta": 0,
+      "explicacion": "El sufijo '-lik' es uno de los más productivos para derivar adjetivos en estonio: sõber (amigo) -> sõbralik (amistoso)."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el adjetivo \"nuevo\" en la forma correcta para completar: \"Trabajamos con nuevos colegas\". (colegas: *kolleegidega*, Gen. pl: *uute*).",
-      "pregunta": "Frase: `Me töötame ____________ kolleegidega.`",
-      "respuesta_correcta": "uute",
-      "feedback": "Entrada esperada: `uute`. Feedback: *\"¡Perfecto! En el comitativo plural, el adjetivo se mantiene en Genitivo plural ('uute')\"*."
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige el antónimo correcto de 'külm' (frío) para completar: 'Täna ei ole külm ilm, vaid üsna _____'.",
+      "opciones": ["soe", "pime", "kallis", "raske"],
+      "respuesta_correcta": "soe",
+      "explicacion": "El opuesto directo de 'külm' (frío) es 'soe' (cálido/templado)."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál de las siguientes palabras significa 'demasiado' para indicar un exceso negativo en estonio?",
+      "opciones": ["liiga", "väga", "üsna", "veidi"],
+      "respuesta_correcta": 0,
+      "explicacion": "'Liiga' significa 'demasiado' (ej. liiga kallis = demasiado caro; liiga soolane = demasiado salado)."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el adjetivo calificado con el sustantivo correspondiente según su concordancia de caso.",
-      "pregunta": "- `kiirest` (elativo sg.) -> `arvutist`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas las reglas de concordancia y excepciones de los adjetivos B1\"*.-"
+      "pregunta": "¿Es correcto decir 'Ta on väga töökas inimene' para expresar que alguien es una persona muy trabajadora?",
+      "opciones": ["Verdadero", "Falso"],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. 'Töökas' es el adjetivo estonio para 'trabajador' (derivado de töö + -kas)."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "omadussõna [[omadussõna]]",
-      "kvaliteet [[kvaliteet]]",
-      "turvaline [[turvaline]]",
-      "kiire [[kiire]]",
-      "aeglane [[aeglane]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

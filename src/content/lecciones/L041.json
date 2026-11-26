@@ -1,211 +1,289 @@
 {
   "id_leccion": "L041",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "El futuro: presente como futuro, uso de saama",
+  "nivel": "A2",
+  "modulo": "A2: El Mundo del Pasado",
+  "titulo": "Viajeros del Tiempo: Cómo Expresar el Futuro sin Tiempo Futuro",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: El futuro: presente como futuro, uso de saama"
+    "Descubrir la fascinante particularidad del estonio: la inexistencia de un tiempo verbal futuro morfológico.",
+    "Aprender las cuatro estrategias nativas para hablar del porvenir con total claridad y elegancia.",
+    "Reconectar con L016 para ver cómo el objeto total en Genitivo convierte una frase en presente en una promesa de futuro completado.",
+    "Utilizar el verbo comodín 'saama' (saab valmis, saab soe) y la estructura de arranque 'hakkama + -ma' para proyectar metas y planes."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L016 y L038 - L040)",
+    "resumen": "Hemos recorrido todo el espectro del pasado estonio: el pasado simple (L038: lihtminevik), el compuesto (L039: täisminevik) y el pluscuamperfecto (L040: enneminevik).",
+    "conexion": "Muchos estudiantes preguntan: '¿Y cuándo aprenderemos el tiempo futuro?'. La respuesta te dejará boquiabierto: ¡los estonios no tienen tiempo futuro en sus verbos! Hoy descubrirás cómo una cultura tan avanzada y tecnológica como la de Estonia organiza el mañana usando ingredientes que ya tienes en tu despensa mental."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nComo se mencionó en la lección L034, el estonio carece de un tiempo futuro sintáctico. No existen desinencias verbales exclusivas para el futuro como en español (*\"escribiré\"*, *\"viajarás\"*). Sin embargo, existen dos métodos principales para proyectar acciones hacia el futuro:\n\n**1. Futuro por Contexto (Presente con Adverbio):**\nConsiste simplemente en utilizar el verbo en tiempo presente afirmativo y acompañarlo de un marcador de tiempo futuro como **homme** (mañana), **järgmisel nädalal** (la próxima semana) o **tulevikus** (en el futuro).\n- *Ma kirjutan koodi.* (Escribo / Estoy escribiendo código).\n- *Ma kirjutan **homme** koodi.* (Escribiré código mañana).\n\nHaciendo una analogía con la programación, esto funciona como un **desencadenador programado (Scheduled Task o Cron Job)**: la lógica del código (tiempo presente) es idéntica, pero se programa su hilo de ejecución para que corra ante una condición temporal futura específica.\n\n**2. Futuro Analítico con el Verbo *saama*:**\nEl verbo **saama** (obtener / poder / convertirse en) se utiliza combinado con el **infinitivo en -da** del verbo principal para formar una estructura que expresa una **promesa, garantía de éxito o posibilidad futura**.\n\nEquivale conceptualmente a una **Promesa en JavaScript (`Promise`)**: la estructura garantiza que un proceso asíncrono se resolverá con éxito en la línea de tiempo futura:\n\n```\nPronombre  +  Verbo saama (presente)  +  Verbo Principal (Infinitivo -da)\n   Ma               saan                       töötada (Podré trabajar / Trabajaré)\n```\n\nEsta estructura es sumamente común al prometer entregas o finalización de hitos profesionales:\n- *Ma **saan** projekti valmis.* (Terminaré el proyecto. *valmis saama* = terminar/completar).\n\n#### Vocabulario nuevo\n- **saama** (obtener / poder / convertirse en): *saama / saada* (presente: *saan*) (pronunciación: [sɑː-ma])\n- **tulevik** (tiempo futuro): *tulevik, tuleviku, tulevikku* (pronunciación: [tu-le-vik])\n- **järgmine** (siguiente / próximo): *järgmine, järgmise, järgmist* (pronunciación: [yærk-mi-ne])\n- **lubama** (prometer / permitir): *lubama / lubada* (presente: *luban*) (pronunciación: [lu-ba-ma])\n- **valmis saama** (terminar / completar): *valmis saama / valmis saada* (presente: *saan valmis*) (pronunciación: [val-mis sɑː-ma])\n\n#### Ejemplos\n1. **Ma saan selle projekti reedeks valmis.** (Tendré este proyecto terminado para el viernes. *reedeks* = Translativo de plazo).\n2. **Kas sa saad homme uude kontorisse tulla?** (¿Podrás venir mañana a la oficina nueva? *tulla* = Infinitivo -da).\n3. **Järgmisel nädalal hakkame uut andmebaasi looma.** (La próxima semana empezaremos a crear una base de datos nueva.)\n4. **Ma luban, et ma saan selle vea parandada.** (Prometo que podré corregir este error. *parandada* = Infinitivo -da).\n5. **Ta saab sügisel uueks projektijuhiks.** (Él se convertirá en el nuevo director de proyecto en otoño. *uueks* = Translativo de conversión).\n6. **Arendajad saavad failid homme kätte.** (Los desarrolladores recibirán los archivos mañana. *kätte saama* = recibir/obtener en mano).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, millal sa uue funktsiooni valmis saad (presente de *saama*)? (Laura, ¿cuándo terminarás la nueva función?)\n* **Laura:** Ma saan selle funktsiooni täna õhtuks valmis. (Terminaré esta función para hoy por la tarde.)\n* **Martin:** Kas me saame siis homme tarkvara testida (da-inf)? (¿Podremos entonces probar el software mañana?)\n* **Laura:** Jah, me saame seda koos teha (da-inf). (Sí, podremos hacerlo juntos.)\n\n---",
+    "texto": "### La Filosofía Temporal del Estonio: No Hay Futuro Verbal\n\nEn español decimos *'cantaré'*, *'viajaremos'* o *'vivirán'* usando terminaciones de futuro. En estonio, tal como ocurre en finés y en alemán coloquial, **el tiempo futuro gramatical no existe**. No hay una desinencia especial para el mañana.\n\nSin embargo, los estonios son famosos por su puntualidad y planificación. ¿Cómo expresan el futuro sin margen de error? A través de **cuatro estrategias maestras**:\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         LAS 4 ESTRATEGIAS PARA EXPRESAR EL FUTURO           │\n├──────────────────────────┬──────────────────────────────────┤\n│  Estrategia              │  Ejemplo Práctico en Estonio     │\n├──────────────────────────┼──────────────────────────────────┤\n│  1. Presente + Adverbio  │  • Homme sõidan ma Tartusse.     │\n│     temporal de futuro   │    (Mañana viajo/viajaré a Tartu)│\n│                          │  • Varsti algab suvi.            │\n│                          │    (Pronto comienza el verano)   │\n├──────────────────────────┼──────────────────────────────────┤\n│  2. Objeto Total en      │  • Ma loen selle raamatu läbi.   │\n│     GENITIVO (de L016)   │    (Me leeré este libro entero)  │\n│                          │  • Ma joon kohvi ära ja tulen.   │\n│                          │    (Me tomaré todo el café y voy)│\n├──────────────────────────┼──────────────────────────────────┤\n│  3. El Verbo 'SAAMA'     │  • Töö saab varsti valmis.       │\n│     (llegar a ser /      │    (El trabajo estará listo pr.) │\n│      estar concluido)    │  • Ilm saab homme soojemaks.     │\n│                          │    (El clima se pondrá más cálido)│\n├──────────────────────────┼──────────────────────────────────┤\n│  4. 'HAKKAMA + -MA'      │  • Homme hakkan ma õppima.       │\n│     (inicio de un plan)  │    (Mañana voy a ponerme a est.) │\n└──────────────────────────┴──────────────────────────────────┘\n```\n\n### 1. Presente con Marcador Temporal (La Vía Más Común)\nBasta con poner el verbo en presente estándar (-n, -d, -b...) y añadir una palabra que apunte hacia el futuro:\n- **homme** = mañana (*Homme helistan sulle* - Mañana te llamo / llamaré).\n- **ülehomme** = pasado mañana.\n- **varsti** = pronto (*Varsti näeme!* - ¡Nos vemos pronto!).\n- **tulevikus** = en el futuro.\n- **järgmisel nädalal** = la próxima semana.\n- **järgmise kuu pärast** = dentro de un mes.\n\n### 2. El Objeto en Genitivo como Señal de Futuro (Magia de L016)\n¿Recuerdas la lección L016? Si dices *Ma loen raamatut* (Partitivo), significa 'Estoy leyendo el libro ahora'. Pero si dices *Ma loen raamatu läbi* (Genitivo), la única forma lógica de interpretar que el libro se completará al 100% es que **la acción concluirá en el futuro**:\n- *Ta teeb selle ülesande ära.* = Él hará / resolverá esa tarea (terminada).\n- *Me ostame uue korteri.* = Compraremos un apartamento nuevo (compra consumada).\n\n### 3. El Verbo 'saama' para Procesos que Concluyen\n- *Kõik saab korda!* = ¡Todo saldrá bien! / ¡Todo se arreglará! (Una de las frases más tranquilizadoras de Estonia).\n- *Söök saab kümne minutiga valmis.* = La comida estará lista en diez minutos.",
     "ejemplos": [
       {
-        "estonio": "saama",
-        "traduccion": "obtener / poder / convertirse en",
-        "nota_fonetica": "[saama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Homme hommikul sõidame me perega Saaremaale.",
+        "traduccion": "Mañana por la mañana viajaremos con la familia a Saaremaa.",
+        "nota_fonetica": "[hom-me hom-mi-kul seoy-da-me me pe-re-ga saa-re-maa-le]",
+        "contexto": "Planes de viaje para el fin de semana",
+        "porque_cambia": "Verbo en presente (sõidame) + marcador temporal 'homme' proyecta el futuro."
       },
       {
-        "estonio": "tulevik",
-        "traduccion": "tiempo futuro",
-        "nota_fonetica": "[tulevik]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ära muretse, kõik saab korda!",
+        "traduccion": "¡No te preocupes, todo saldrá bien / se pondrá en orden!",
+        "nota_fonetica": "[ae-ra mu-ret-se keoyk saab kor-da]",
+        "contexto": "Consolando a un colega antes de una presentación difícil",
+        "porque_cambia": "Uso del verbo saama (saab) indicando desenlace positivo futuro."
       },
       {
-        "estonio": "järgmine",
-        "traduccion": "siguiente / próximo",
-        "nota_fonetica": "[järgmine]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ma kirjutan selle aruande homme lõunaks valmis.",
+        "traduccion": "Terminaré de escribir este informe para mañana al mediodía.",
+        "nota_fonetica": "[ma kir-ju-tan sel-le a-ru-an-de hom-me leoe-naks val-mis]",
+        "contexto": "Compromiso de entrega con el gerente",
+        "porque_cambia": "Objeto en genitivo (aruande) + valmis = garantía de finalización en el futuro."
       },
       {
-        "estonio": "lubama",
-        "traduccion": "prometer / permitir",
-        "nota_fonetica": "[lubama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Järgmisel esmaspäeval hakkab ta uues kohas töötama.",
+        "traduccion": "El próximo lunes él empezará a trabajar en un lugar nuevo.",
+        "nota_fonetica": "[yaerg-mi-sel es-mas-pae-val hak-kab ta uues ko-has teoe-ta-ma]",
+        "contexto": "Noticia sobre cambio de empleo de un compañero",
+        "porque_cambia": "Marcador de futuro + hakkama + infinitivo -MA (töötama)."
       },
       {
-        "estonio": "valmis saama",
-        "traduccion": "terminar / completar",
-        "nota_fonetica": "[valmis saama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas sa tuled homme minuga kinno?",
+        "traduccion": "¿Vendrás mañana conmigo al cine?",
+        "nota_fonetica": "[kas sa tu-led hom-me mi-nu-ga kin-no]",
+        "contexto": "Invitación casual de ocio",
+        "porque_cambia": "Presente simple (tuled) con valor de invitación futura por 'homme'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: El futuro: presente como futuro, uso de saama",
+        "titulo": "Comparativa Temporal: Cómo Interpretar el Tiempo en Estonio",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Frase en Estonio",
+          "Tiempo Real",
+          "Mecanismo Semántico",
+          "Traducción al Español"
         ],
         "filas": [
           [
-            "saama",
-            "saama / saada",
-            "obtener / poder / convertirse en"
+            "Ma söön õuna.",
+            "Presente en curso",
+            "Partitivo (õuna): acción no terminada",
+            "Estoy comiendo una manzana."
           ],
           [
-            "tulevik",
-            "tulevik",
-            "tiempo futuro"
+            "Ma sõin eile õuna ära.",
+            "Pasado cerrado",
+            "Lihtminevik (-in) + Genitivo + ära",
+            "Ayer me comí la manzana entera."
           ],
           [
-            "järgmine",
-            "järgmine",
-            "siguiente / próximo"
+            "Ma söön selle õuna ära.",
+            "Futuro garantizado",
+            "Presente + Genitivo de resultado (selle õuna) + ära",
+            "Me comeré esta manzana."
           ],
           [
-            "lubama",
-            "lubama / lubada",
-            "prometer / permitir"
+            "Homme söön ma sõpradega.",
+            "Futuro por contexto",
+            "Adverbio 'homme' + presente",
+            "Mañana comeré con amigos."
           ],
           [
-            "valmis saama",
-            "valmis saama / valmis saada",
-            "terminar / completar"
+            "Söök saab valmis.",
+            "Futuro de estado",
+            "Verbo 'saama' + valmis (listo)",
+            "La comida estará lista."
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "saama",
-      "traduccion": "obtener / poder / convertirse en",
-      "pronunciacion_ipa": "[saama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "saama / saada",
-        "genitivo": "saama / saada",
-        "partitivo": "saama / saada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "homme",
+      "traduccion": "mañana (día siguiente)",
+      "ejemplo": "Homme on uus ja parem päev.",
+      "audio": "homme"
+    },
+    {
+      "palabra": "ülehomme",
+      "traduccion": "pasado mañana",
+      "ejemplo": "Ülehomme algab konverents.",
+      "audio": "ülehomme"
+    },
+    {
+      "palabra": "varsti",
+      "traduccion": "pronto / en breve",
+      "ejemplo": "Buss saabub varsti peatusesse.",
+      "audio": "varsti"
     },
     {
       "palabra": "tulevik",
-      "traduccion": "tiempo futuro",
-      "pronunciacion_ipa": "[tulevik]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tulevik",
-        "genitivo": "tuleviku",
-        "partitivo": "tulevikku"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "futuro / porvenir",
+      "ejemplo": "Eesti vaatab julgelt tulevikku.",
+      "audio": "tulevik"
     },
     {
-      "palabra": "järgmine",
-      "traduccion": "siguiente / próximo",
-      "pronunciacion_ipa": "[järgmine]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "järgmine",
-        "genitivo": "järgmise",
-        "partitivo": "järgmist"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "lubama",
-      "traduccion": "prometer / permitir",
-      "pronunciacion_ipa": "[lubama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "lubama / lubada",
-        "genitivo": "lubama / lubada",
-        "partitivo": "lubama / lubada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "saama",
+      "traduccion": "llegar a ser / convertirse / estar listo",
+      "ejemplo": "Kõik saab heaks.",
+      "audio": "saama"
     },
     {
       "palabra": "valmis saama",
-      "traduccion": "terminar / completar",
-      "pronunciacion_ipa": "[valmis saama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "valmis saama / valmis saada",
-        "genitivo": "valmis saama / valmis saada",
-        "partitivo": "valmis saama / valmis saada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "completarse / quedar terminado",
+      "ejemplo": "Projekt saab reedeks valmis.",
+      "audio": "valmis saama"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Homse päeva plaanid (Los planes de mañana)",
+      "contexto": "Birgit y Tanel coordinan su agenda de trabajo y ocio para el día siguiente.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Tanel",
+          "texto": "Birgit, mis kell me homme hommikul kohtume?",
+          "traduccion": "Birgit, ¿a qué hora nos encontramos mañana por la mañana?",
+          "audio": "Birgit, mis kell me homme hommikul kohtume?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Birgit",
+          "texto": "Kohtume kell kümme kontoris. Ma kirjutan täna õhtul esitluse valmis ja homme vaatame koos läbi.",
+          "traduccion": "Nos encontramos a las diez en la oficina. Dejaré lista la presentación esta noche (valmis) y mañana la revisamos juntos.",
+          "audio": "Kohtume kell kümme kontoris. Ma kirjutan täna õhtul esitluse valmis ja homme vaatame koos läbi."
+        },
+        {
+          "hablante": "Tanel",
+          "texto": "Suurepärane! Kas arvad, et raport saab homseks valmis?",
+          "traduccion": "¡Excelente! ¿Crees que el informe estará listo para mañana? (saab valmis)",
+          "audio": "Suurepärane! Kas arvad, et raport saab homseks valmis?"
+        },
+        {
+          "hablante": "Birgit",
+          "texto": "Jah, kindlasti. Ja pärast tööd läheme koos meeskonnaga vanalinna tähistama.",
+          "traduccion": "Sí, sin duda. Y después del trabajo vamos con el equipo al casco antiguo a festejar.",
+          "audio": "Jah, kindlasti. Ja pärast tööd läheme koos meeskonnaga vanalinna tähistama."
+        },
+        {
+          "hablante": "Tanel",
+          "texto": "Väga hea mõte! Siis homme saab olema tore päev.",
+          "traduccion": "¡Muy buena idea! Entonces mañana será un gran día.",
+          "audio": "Väga hea mõte! Siis homme saab olema tore päev."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: La Máquina del Tiempo Sin Futuro",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Dibuja un calendario abierto con el título 'HOMME' (Mañana) y completa las actividades a mano.",
+    "secciones": [
+      {
+        "seccion": "1. Los 4 Caminos hacia el Futuro",
+        "tipo": "analisis",
+        "instruccion": "Identifica qué mecanismo se usa en cada una de las siguientes oraciones para expresar sentido de futuro (1 = Adverbio, 2 = Objeto en Genitivo + cierre, 3 = Verbo Saama, 4 = Hakkama + -ma).",
+        "items": [
+          "a) Homme hommikul ostan ma uue telefoni. -> Mecanismo: _______",
+          "b) Ma parandan selle vea õhtuks ära. -> Mecanismo: _______",
+          "c) Kõik saab varsti korda, ära muretse. -> Mecanismo: _______",
+          "d) Järgmisel kuul hakkab ta eesti keelt õppima. -> Mecanismo: _______",
+          "e) Ülehomme sõidame Tartusse. -> Mecanismo: _______"
+        ]
+      },
+      {
+        "seccion": "2. Conversión de Presente en Curso a Promesa Futura",
+        "tipo": "transformacion",
+        "instruccion": "Convierte la acción en proceso (Partitivo) en un compromiso concluido de futuro (Genitivo + partícula de cierre o adverbio).",
+        "items": [
+          "1. Ma loen raamatut (leo el libro ahora) -> ________________________________ (Leeré / terminaré este libro mañana).",
+          "2. Ta teeb tööd (está haciendo trabajo) -> ________________________________ (Terminará el trabajo para las cinco).",
+          "3. Me joome kohvi (tomamos café ahora) -> ________________________________ (Nos tomaremos todo el café enseguida).",
+          "4. Isa ehitab maja (está construyendo) -> ________________________________ (El padre construirá la casa el próximo año)."
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Planes Futuros",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio expresando futuro natural mediante presente y las fórmulas aprendidas.",
+        "items": [
+          "1. Mañana por la tarde te llamaré por teléfono.",
+          "2. La comida estará lista en quince minutos.",
+          "3. La próxima semana empezaremos un proyecto nuevo.",
+          "4. ¡No te preocupes, todo saldrá bien!"
+        ]
+      },
+      {
+        "seccion": "4. Mi Agenda del Mañana y Metas de Año",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno un párrafo de 4 oraciones proyectando tus planes sin inventar terminaciones de futuro inexistentes.",
+        "items": [
+          "Línea 1 (Homme): Homme hommikul ma ... (qué harás mañana al despertar).",
+          "Línea 2 (Resultado con Genitivo): Päeval kirjutan / teen ma ... valmis.",
+          "Línea 3 (Saama): Õhtuks saab minu ... valmis.",
+          "Línea 4 (Plan grande): Järgmisel kuul hakkan ma ... (nueva meta con hakkama + -ma)."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "En estonio no existe el tiempo verbal futuro. Para hablar del mañana: 1) Usa el presente + palabras como 'homme', 'varsti', 'järgmisel nädalal'; 2) Pon el objeto en Genitivo + 'ära' o 'valmis'; 3) Usa 'saab valmis' / 'kõik saab korda'; 4) Usa 'hakkan ...-ma'.",
+      "errores_comunes": "Buscar en el diccionario terminaciones de futuro o inventar palabras inexistentes. En estonio, un verbo en presente conjugado con 'homme' ya significa 'mañana haré'.",
+      "consejo_estudio": "Adopta el mantra estonio más famoso: 'Kõik saab korda' (Todo saldrá bien). Te servirá tanto para entender la gramática del futuro como para superar cualquier reto con el idioma."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Gimnasia Vocálica (L042)",
+    "descripcion": "Ya dominas los secretos temporales del pasado y el futuro.",
+    "puente": "En la lección L042 abordaremos uno de los retos más entretenidos del pasado simple: los verbos con cambio de vocal interna en pasado (sööma -> sõin, jooma -> jõin, saama -> sain, tooma -> tõin). ¡Aprenderás el truco para dominar esta alternancia vocálica!"
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la frase correcta para expresar: \"Podremos hacer esto\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Cómo expresa gramaticalmente el idioma estonio el tiempo futuro?",
       "opciones": [
-        "- a) *Me saame seda tegema.*"
+        "No tiene tiempo futuro morfológico; usa el tiempo presente contextualizado con adverbios u objetos de resultado",
+        "Añade la terminación '-bo' al final del verbo",
+        "Usa siempre el verbo 'tahtma' (querer)",
+        "Requiere duplicar la última consonante del infinitivo"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! El verbo auxiliar 'saama' rige el infinitivo en -da ('teha')\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "El estonio carece de tiempo futuro morfológico. El futuro se expresa con el tiempo presente acompañado de marcadores temporales (homme, varsti), objetos totales en genitivo o el verbo saama."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el verbo *saama* en presente afirmativo para la primera persona singular (*saan*) para completar: \"Terminaré el trabajo para mañana\".",
-      "pregunta": "Frase: `Ma ____________ töö homseks valmis.`",
-      "respuesta_correcta": "saan",
-      "feedback": "Entrada esperada: `saan`. Feedback: *\"¡Correcto! 'Ma saan valmis' indica que lograrás completar la tarea\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Completa la famosa frase de tranquilidad en estonio: 'Ära muretse, kõik _____ korda!'.",
+      "opciones": [
+        "saab",
+        "on",
+        "oleks",
+        "sai"
+      ],
+      "respuesta_correcta": "saab",
+      "explicacion": "'Kõik saab korda!' (¡Todo saldrá bien!) utiliza la tercera persona del verbo saama para indicar un resultado futuro favorable."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál de estas dos frases indica con certeza una ACCIÓN FUTURA TOTALMENTE COMPLETADA?",
+      "opciones": [
+        "Ma loen selle raamatu homme läbi.",
+        "Ma loen praegu raamatut.",
+        "Ma ei loe raamatut.",
+        "Ma tahan raamatut vaadata."
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "El objeto en Genitivo ('selle raamatu') combinado con el adverbio de resultado ('läbi') y el tiempo 'homme' garantiza que la acción se completará en el futuro."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Asocia la estructura en estonio con el tipo de futuro que representa.",
-      "pregunta": "- `Ma kirjutan homme koodi` -> `Futuro por Contexto (Presente + Adverbio)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Diferencias con claridad los tipos de futuro en estonio\"*.-"
+      "pregunta": "¿Es correcto decir 'Homme sõidan ma maale' para expresar 'Mañana viajaré al campo'?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. En estonio es la forma 100% estándar y nativa de expresar futuro."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "saama [[saama]]",
-      "tulevik [[tulevik]]",
-      "järgmine [[järgmine]]",
-      "lubama [[lubama]]",
-      "valmis saama [[valmis saama]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

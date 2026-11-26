@@ -4,11 +4,15 @@ export const GrammarTable = ({ table }) => {
   if (!table) return null;
 
   // Derive title
-  const titulo = table.titulo || 'Tabla Gramatical';
+  const titulo = table.titulo || table.title || 'Tabla Gramatical';
 
   // Normalize encabezados and filas
-  let encabezados = Array.isArray(table.encabezados) ? table.encabezados : [];
-  let filas = Array.isArray(table.filas) ? table.filas : [];
+  let encabezados = Array.isArray(table.encabezados) 
+    ? table.encabezados 
+    : (Array.isArray(table.headers) ? table.headers : []);
+  let filas = Array.isArray(table.filas) 
+    ? table.filas 
+    : (Array.isArray(table.rows) ? table.rows : []);
 
   // If filas contains objects rather than arrays of cells
   if (filas.length > 0 && typeof filas[0] === 'object' && !Array.isArray(filas[0])) {
@@ -31,11 +35,11 @@ export const GrammarTable = ({ table }) => {
   }
 
   return (
-    <div className="border border-slate-200 rounded-[28px] overflow-hidden shadow-sm bg-white font-sans text-xs my-6 p-5">
-      {/* Decorative Title (Work in Estonia Style) */}
-      <div className="flex items-center gap-2 border-b border-slate-100 pb-3.5 mb-3.5 select-none">
-        <span className="w-1.5 h-3 bg-[#0072CE] rounded-full"></span>
-        <span className="font-sans text-[10px] text-slate-600 font-bold uppercase tracking-wider">
+    <div className="border border-slate-200 rounded-2xl overflow-hidden bg-white font-sans text-xs my-6 p-5">
+      {/* Clean Title Header */}
+      <div className="flex items-center gap-2 border-b border-slate-100 pb-3 mb-3 select-none">
+        <span className="w-1 h-3.5 bg-[#0072CE] rounded-xs"></span>
+        <span className="font-sans text-[11px] text-slate-700 font-bold uppercase tracking-wider">
           {titulo}
         </span>
       </div>

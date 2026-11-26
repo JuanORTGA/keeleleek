@@ -1,211 +1,248 @@
 {
   "id_leccion": "L040",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Pretérito anterior (enneminevik): oli + -nud",
+  "nivel": "A2",
+  "modulo": "A2: El Mundo del Pasado",
+  "titulo": "Un Pasado antes del Pasado: El Pluscuamperfecto (Enneminevik)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Pretérito anterior (enneminevik): oli + -nud"
+    "Comprender el concepto y uso del pretérito pluscuamperfecto (enneminevik) para ordenar cronológicamente sucesos del pasado.",
+    "Aprender la estructura: verbo 'olema' en pasado simple (olin, olid, oli, olime, olite, olid) + participio en -nud.",
+    "Dominar la negación del pluscuamperfecto: 'ei olnud' + participio -nud (Ma ei olnud seda varem kuulnud).",
+    "Utilizar conectores de anterioridad temporal: 'enne kui' (antes de que), 'kui' (cuando), 'juba' (ya) y 'selleks ajaks' (para ese momento)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L038 y L039)",
+    "resumen": "En L038 aprendimos a contar eventos pasados concretos (lihtminevik: töötasin) y en L039 aprendimos a hablar de experiencias conectadas al presente (täisminevik: olen töötanud).",
+    "conexion": "¿Qué ocurre si estás contando una historia en el pasado y necesitas hablar de algo que sucedió TODAVÍA ANTES? En español decimos 'Cuando llegué, el tren ya se había marchado'. En estonio esa capa temporal anterior se llama Enneminevik ('antes del pasado') y se construye cambiando el auxiliar al pasado simple."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEl pretérito anterior o pluscuamperfecto del estonio (**enneminevik**) se utiliza para describir un evento pasado que ocurrió y finalizó **antes** de otro evento, también pasado, al que hacemos referencia en la oración.\n\nEn la programación y el control de flujo síncrono, equivale a un **prerrequisito o disparador previo (Pre-execution hook / Pre-requisite)**: la función A debió retornar su valor e interrumpirse por completo antes de que la función B iniciara su ciclo de ejecución.\n\n```\n[ ACCIÓN A: ENNEMINEVIK ] ──► (Se completó antes) ──► [ ACCIÓN B: LIHTMINEVIK ]\n  Ma olin salvestanud                                   arvuti jooksis kokku\n  (Yo había guardado)                                   (el ordenador se colgó)\n```\n\nPara formar el pretérito anterior afirmativo, conjugamos el verbo auxiliar **olema** en su forma de **pasado simple** (*olin, olid, oli, olime, olite, olid*) y lo acompañamos del participio invariable en **`-nud`**:\n\n| Persona | Auxiliar olema en Pasado | Participio en -nud | Ejemplo: salvestama | Traducción |\n|---|---|---|---|---|\n| Mina / Ma | **`olin`** | raíz de -ma + `-nud` | *Ma olin salvestanud* | Yo había guardado |\n| Sina / Sa | **`olid`** | raíz de -ma + `-nud` | *Sa olid salvestanud* | Tú habías guardado |\n| Tema / Ta | **`oli`** | raíz de -ma + `-nud` | *Ta oli salvestanud* | Él/Ella había guardado |\n| Meie / Me | **`olime`** | raíz de -ma + `-nud` | *Me olime salvestanud* | Nosotros habíamos guardado |\n| Teie / Te | **`olite`** | raíz de -ma + `-nud` | *Te olite salvestanud* | Vosotros habíais guardado |\n| Nemad / Nad | **`olid`** | raíz de -ma + `-nud` | *Nad olid salvestanud* | Ellos/Ellas habían guardado |\n\n**La Negación en Pretérito Anterior:**\nPara negar una acción en este tiempo, negamos el auxiliar *olema* en pasado simple (usando la forma invariable **`ei olnud`** o su contracción **`polnud`**) y lo acompañamos del participio en `-nud`:\n- *Ma **polnud kirjutanud**.* (Yo no había escrito).\n- *Nad **polnud näinud**.* (Ellos no habían visto).\n\n#### Vocabulario nuevo\n- **enneminevik** (pluscuamperfecto / pretérito anterior): *enneminevik, ennemineviku, enneminevikku* (pronunciación: [en-ne-mi-ne-vik])\n- **enne** (antes - adverbio / preposición): *enne* (pronunciación: [en-ne])\n- **kokku jooksma** (crashear / colgarse): *kokku jooksma / kokku joosta* (presente: *jookseb kokku*) (pronunciación: [kok-ku yoːs-ma])\n- **salvestama** (guardar / archivar): *salvestama / salvestada* (presente: *salvestan*) (pronunciación: [sal-ves-ta-ma])\n- **saatma** (enviar): *saatma / saata* (presente: *saadan*) (pronunciación: [sɑːt-ma / sɑː-ta])\n\n#### Ejemplos\n1. **Ma olin koodi salvestanud, enne kui sülearvuti kokku jooksis.** (Yo había guardado el código antes de que el portátil crasheara.)\n2. **Kas sa olid uue koodi kirjutanud, kui koosolek algas?** (¿Habías escrito el código nuevo cuando comenzó la reunión?)\n3. **Ta oli juba kontorist läinud, kui disainer saabus.** (Él/Ella ya se había ido de la oficina cuando llegó el diseñador.)\n4. **Me polnud seda lahendust veel näinud, kui me sellest rääkisime.** (No habíamos visto esa solución todavía cuando hablamos de ella.)\n5. **Arendajad olid andmed saatnud enne reede hommikut.** (Los desarrolladores habían enviado los datos antes de la mañana del viernes.)\n6. **Kas te olite projekti lõpetanud enne tähtaega?** (¿Habíais terminado el proyecto antes de la fecha límite?)\n\n#### Diálogo contextualizado\n* **Jaan:** Miks andmebaas kokku jooksis? Kas me kaotasime uued andmed? (¿Por qué crasheó la base de datos? ¿Perdimos los nuevos datos?)\n* **Mari:** Ei, ma olin failid juba salvestanud (enneminevik), enne kui andmebaas kokku jooksis. (No, yo ya había guardado los archivos antes de que la base de datos crasheara.)\n* **Jaan:** Ahsoo! Siis oli see hea töö. (¡Ah, ya veo! Entonces fue un buen trabajo.)\n* **Mari:** Jah, ma olin varukoopia teise serverisse saatnud. (Sí, yo había enviado la copia de seguridad al otro servidor.)\n\n---",
+    "texto": "### La Capa Profunda del Tiempo: El Enneminevik\n\nEl pretérito pluscuamperfecto (**enneminevik**, literalmente *'pasado anterior'*) sirve para narrar una acción concluida que es anterior a otra acción pasada que sirve como punto de referencia.\n\nLa fórmula matemática es sumamente intuitiva: toma la estructura del Täisminevik que aprendiste en L039, pero pon el verbo auxiliar *olema* en **pasado simple (lihtminevik)**:\n\n$$\\mathbf{\\text{Enneminevik}} = \\mathbf{\\text{olema en pasado (olin, olid, oli...)}} + \\mathbf{\\text{participio en -nud}}$$\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         EL PLUSCUAMPERFECTO (ENNEMINEVIK)                   │\n├─────────────────────┬──────────────┬────────────────────────┤\n│  Persona            │ Auxiliar     │ Ejemplo: tegema (hacer)│\n├─────────────────────┼──────────────┼────────────────────────┤\n│  Mina / Ma          │  olin        │ Ma olin teinud (había) │\n│  Sina / Sa          │  olid        │ Sa olin teinud         │\n│  Tema / Ta          │  oli         │ Ta oli teinud          │\n│  Meie / Me          │  olime       │ Me olime teinud        │\n│  Teie / Te          │  olite       │ Te olite teinud        │\n│  Nemad / Nad        │  olid        │ Nad olid teinud        │\n└─────────────────────┴──────────────┴────────────────────────┘\n```\n\n### La Negación en Enneminevik\nPara negar que algo hubiera ocurrido antes de ese momento de referencia, usamos la partícula de negación `ei` seguida de la forma de pasado del auxiliar **`olnud`**, más el participio `-nud` del verbo principal:\n\n$$\\text{Negación} = \\mathbf{ei\\ olnud} + \\mathbf{\\text{participio en -nud}}$$\n\n- *Ma olin näinud* (Yo había visto) -> **Ma ei olnud näinud** (Yo no había visto)\n- *Me olime rääkinud* (Habíamos hablado) -> **Me ei olnud rääkinud** (No habíamos hablado)\n\n### Cómo Conectar Dos Tiempos Pasados en la Misma Frase\nPara tejer historias fluidas, combina el pasado simple (el evento principal) con el pluscuamperfecto (el antecedente) utilizando conectores:\n\n1. **kui ... juba** (cuando ... ya):\n   - *Kui rong jaama jõudis, **oli ta juba lahkunud**.* (Cuando el tren llegó a la estación, él ya se había marchado).\n2. **enne kui** (antes de que):\n   - *Me **olime lepingu läbi lugenud**, enne kui direktor alla kirjutas.* (Habíamos leído el contrato por completo antes de que el director firmara).\n3. **selleks ajaks** (para ese momento):\n   - *Selleks ajaks **oli ta oma töö lõpetanud**.* (Para ese momento él ya había terminado su trabajo).",
     "ejemplos": [
       {
-        "estonio": "enneminevik",
-        "traduccion": "pluscuamperfecto / pretérito anterior",
-        "nota_fonetica": "[enneminevik]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kui mina kontorisse jõudsin, oli koosolek juba alanud.",
+        "traduccion": "Cuando yo llegué a la oficina, la reunión ya había comenzado.",
+        "nota_fonetica": "[kui mi-na kon-to-ris-se yeuyd-sin o-li koos-o-lek yu-ba a-la-nud]",
+        "contexto": "Llegando con retraso a una reunión importante",
+        "porque_cambia": "Pasado simple de llegada (jõudsin) precedido por pluscuamperfecto (oli alanud)."
       },
       {
-        "estonio": "enne",
-        "traduccion": "antes - adverbio / preposición",
-        "nota_fonetica": "[enne]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Me ei olnud seda meest varem kuskil näinud.",
+        "traduccion": "Nosotros no habíamos visto a ese hombre antes en ninguna parte.",
+        "nota_fonetica": "[me ey ol-nud se-da meest va-rem kus-kil naei-nud]",
+        "contexto": "Declaración o testimonio sobre una persona desconocida",
+        "porque_cambia": "Negación en enneminevik: 'ei olnud' + partitivo de objeto + 'näinud'."
       },
       {
-        "estonio": "kokku jooksma",
-        "traduccion": "crashear / colgarse",
-        "nota_fonetica": "[kokku jooksma]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ta oli juba söönud, seepärast ta ei tahtnud restorani tulla.",
+        "traduccion": "Él ya había comido, por eso no quería venir al restaurante.",
+        "nota_fonetica": "[ta o-li yu-ba seoe-nud see-pae-rast ta ey taht-nud res-to-ra-ni tul-la]",
+        "contexto": "Explicando la ausencia de un amigo en la cena",
+        "porque_cambia": "Causa anterior en enneminevik (oli söönud) justificando la decisión pasada."
       },
       {
-        "estonio": "salvestama",
-        "traduccion": "guardar / archivar",
-        "nota_fonetica": "[salvestama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas sa olid enne Eestisse kolimist eesti keelt õppinud?",
+        "traduccion": "¿Habías estudiado estonio antes de mudarte a Estonia?",
+        "nota_fonetica": "[kas sa o-lid en-ne ees-tis-se ko-li-mist ees-ti keelt oep-pi-nud]",
+        "contexto": "Pregunta sobre preparación previa al viaje",
+        "porque_cambia": "Interrogación con auxiliar 'olid' + participio 'õppinud'."
       },
       {
-        "estonio": "saatma",
-        "traduccion": "enviar",
-        "nota_fonetica": "[saatma]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Nad olid kõik piletid juba ära ostnud.",
+        "traduccion": "Ellos ya habían comprado todos los boletos.",
+        "nota_fonetica": "[nad o-lid keoyk pi-le-tid yu-ba ae-ra ost-nud]",
+        "contexto": "Queriendo entrar a un concierto agotado",
+        "porque_cambia": "Sujeto plural con auxiliar 'olid' + ära ostnud."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Pretérito anterior (enneminevik): oli + -nud",
-        "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
-        ],
+        "titulo": "La Escalera Cronológica de los Tres Tiempos Pasados en Estonio",
+        "encabezados": ["Tiempo Gramatical", "Fórmula", "Ejemplo con 'kirjutama' (escribir)", "Significado y Función"],
         "filas": [
-          [
-            "enneminevik",
-            "enneminevik",
-            "pluscuamperfecto / pretérito anterior"
-          ],
-          [
-            "enne",
-            "enne",
-            "antes - adverbio / preposición"
-          ],
-          [
-            "kokku jooksma",
-            "kokku jooksma / kokku joosta",
-            "crashear / colgarse"
-          ],
-          [
-            "salvestama",
-            "salvestama / salvestada",
-            "guardar / archivar"
-          ],
-          [
-            "saatma",
-            "saatma / saata",
-            "enviar"
-          ]
+          ["1. Lihtminevik (Pasado simple)", "Raíz + -sin, -sid, -s...", "Ma kirjutasin kirja", "Acción puntual en un momento cerrado (Ayer escribí la carta)"],
+          ["2. Täisminevik (Pretérito perfecto)", "olen / oled / on + -nud", "Ma olen kirja kirjutanud", "Experiencia o resultado relevante hoy (He escrito la carta / Ya está lista)"],
+          ["3. Enneminevik (Pluscuamperfecto)", "olin / olid / oli + -nud", "Ma olin kirja kirjutanud", "Acción ocurrida antes de otro evento pasado (Yo ya había escrito la carta cuando...)"]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
       "palabra": "enneminevik",
-      "traduccion": "pluscuamperfecto / pretérito anterior",
-      "pronunciacion_ipa": "[enneminevik]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "enneminevik",
-        "genitivo": "ennemineviku",
-        "partitivo": "enneminevikku"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "pretérito pluscuamperfecto",
+      "ejemplo": "Enneminevikus on abiverb oli või olin.",
+      "audio": "enneminevik"
     },
     {
-      "palabra": "enne",
-      "traduccion": "antes - adverbio / preposición",
-      "pronunciacion_ipa": "[enne]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "enne",
-        "genitivo": "enne",
-        "partitivo": "enne"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "varem",
+      "traduccion": "antes / previamente",
+      "ejemplo": "Ma olin teda varem kohanud.",
+      "audio": "varem"
     },
     {
-      "palabra": "kokku jooksma",
-      "traduccion": "crashear / colgarse",
-      "pronunciacion_ipa": "[kokku jooksma]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "kokku jooksma / kokku joosta",
-        "genitivo": "kokku jooksma / kokku joosta",
-        "partitivo": "kokku jooksma / kokku joosta"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "enne kui",
+      "traduccion": "antes de que (+ oración)",
+      "ejemplo": "Mõtle enne, kui sa räägid.",
+      "audio": "enne kui"
     },
     {
-      "palabra": "salvestama",
-      "traduccion": "guardar / archivar",
-      "pronunciacion_ipa": "[salvestama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "salvestama / salvestada",
-        "genitivo": "salvestama / salvestada",
-        "partitivo": "salvestama / salvestada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "selleks ajaks",
+      "traduccion": "para ese momento / para entonces",
+      "ejemplo": "Selleks ajaks oli töö valmis.",
+      "audio": "selleks ajaks"
     },
     {
-      "palabra": "saatma",
-      "traduccion": "enviar",
-      "pronunciacion_ipa": "[saatma]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "saatma / saata",
-        "genitivo": "saatma / saata",
-        "partitivo": "saatma / saata"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "algama",
+      "traduccion": "comenzar / dar inicio (participio: alanud)",
+      "ejemplo": "Tund oli juba alanud.",
+      "audio": "algama"
+    },
+    {
+      "palabra": "lahkuma",
+      "traduccion": "marcharse / partir (participio: lahkunud)",
+      "ejemplo": "Külalised olid juba lahkunud.",
+      "audio": "lahkuma"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Hiljaks jäänud rongile (Llegando tarde al tren)",
+      "contexto": "Kertu y Mihkel llegan a la estación de trenes de Balti Jaam en Tallinn.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Mihkel",
+          "texto": "Kertu, jookseme kiiremini! Kell on juba viis minutit läbi kolm.",
+          "traduccion": "¡Kertu, corramos más rápido! Ya son las tres y cinco minutos.",
+          "audio": "Kertu, jookseme kiiremini! Kell on juba viis minutit läbi kolm."
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Kertu",
+          "texto": "Oh ei, vaata tablood! Tartu rong oli juba kolmel lahkunud.",
+          "traduccion": "¡Oh no, mira la pantalla! El tren a Tartu ya se había marchado a las tres en punto. (oli lahkunud)",
+          "audio": "Oh ei, vaata tablood! Tartu rong oli juba kolmel lahkunud."
+        },
+        {
+          "hablante": "Mihkel",
+          "texto": "Kas sa ei olnud piletit internetist ette ostnud?",
+          "traduccion": "¿No habías comprado tú el boleto por internet con antelación? (ei olnud ostnud)",
+          "audio": "Kas sa ei olnud piletit internetist ette ostnud?"
+        },
+        {
+          "hablante": "Kertu",
+          "texto": "Olin küll, aga pilet kehtib ainult sellele rongile. Nüüd peame uue ostma.",
+          "traduccion": "Sí lo había comprado, pero el boleto solo sirve para ese tren. Ahora tenemos que comprar uno nuevo.",
+          "audio": "Olin küll, aga pilet kehtib ainult sellele rongile. Nüüd peame uue ostma."
+        },
+        {
+          "hablante": "Mihkel",
+          "texto": "Pole viga, järgmine rong läheb poole tunni pärast. Lähme joome jaamas kohvi.",
+          "traduccion": "No hay problema, el siguiente tren sale en media hora. Vamos a tomar un café a la estación.",
+          "audio": "Pole viga, järgmine rong läheb poole tunni pärast. Lähme joome jaamas kohvi."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Reloj de Doble Capa Temporal (Enneminevik)",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Dibuja dos líneas del tiempo paralelas y escribe a mano las actividades ordenando los hechos cronológicamente.",
+    "secciones": [
+      {
+        "seccion": "1. Conjugación del Pasado de Pasados",
+        "tipo": "analisis",
+        "instruccion": "Conjuga por escrito en tu cuaderno la estructura del Enneminevik afirmativo y negativo para el verbo 'lugema' (participio: lugenud).",
+        "items": [
+          "a) Ma _______ lugenud (había leído) | Negativo: Ma _______ lugenud (no había leído)",
+          "b) Sa _______ lugenud | Negativo: Sa _______ lugenud",
+          "c) Ta _______ lugenud | Negativo: Ta _______ lugenud",
+          "d) Me _______ lugenud | Negativo: Me _______ lugenud",
+          "e) Nad _______ lugenud | Negativo: Nad _______ lugenud"
+        ]
+      },
+      {
+        "seccion": "2. Coordinación Cronológica con 'Kui' y 'Enne kui'",
+        "tipo": "transformacion",
+        "instruccion": "Une los dos eventos pasados en tu cuaderno, poniendo la acción anterior en Enneminevik (olin/oli + -nud) y la posterior en Lihtminevik (-s/-sin).",
+        "items": [
+          "1. Acción 1: Mari terminó el informe. Acción 2: El jefe entró a la oficina. -> Kui ülemus kontorisse astus, ________________________________ (Mari ya había terminado el informe).",
+          "2. Acción 1: Nosotros comimos sopa. Acción 2: Empezó la película. -> Enne kui film algas, ________________________________ (nosotros ya habíamos comido sopa).",
+          "3. Acción 1: Ellos no vieron el aviso. Acción 2: Ocurrió el error. -> Nemad ________________________________ (no habían visto el aviso antes)."
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa al Estonio",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio asegurándote de usar 'olin/oli + -nud' para lo ocurrido con anterioridad.",
+        "items": [
+          "1. Yo nunca había estado en Tartu antes de este viaje.",
+          "2. Cuando llegamos al cine, la película ya había empezado.",
+          "3. Ella no había preparado el desayuno antes de las ocho.",
+          "4. Para ese momento nosotros ya habíamos hablado con el médico."
+        ]
+      },
+      {
+        "seccion": "4. Una Historia de Desencuentros en mi Pasado",
+        "tipo": "redaccion",
+        "instruccion": "Escribe una pequeña historia en tu cuaderno de 4 oraciones donde relates una anécdota personal usando tanto el pasado simple como el pluscuamperfecto.",
+        "items": [
+          "Línea 1: Un día específico en el pasado (Eelmisel kuul juhtus üks lugu...).",
+          "Línea 2: Lo que tú o alguien hizo en ese momento (Ma läksin / sõitsin ...).",
+          "Línea 3: Lo que ya había ocurrido antes sin que lo supieras (Kuid selgus, et keegi oli juba ...).",
+          "Línea 4: El desenlace y cómo lo resolviste (Lõpuks me ...)."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Enneminevik = olin, olid, oli, olime, olite, olid + participio -nud. Negativo = ei olnud + participio -nud. Indica que un hecho ocurrió antes de otro momento del pasado.",
+      "errores_comunes": "Confundir 'olen teinud' (täisminevik: he hecho, conectado al presente) con 'olin teinud' (enneminevik: había hecho, antes de otro hecho pasado).",
+      "consejo_estudio": "Memoriza la palabra 'enneminevik' por sus partes: 'enne' (antes) + 'minevik' (pasado). Literalmente significa 'el antes del pasado'."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Viajeros del Tiempo (L041)",
+    "descripcion": "Has completado la trilogía completa del pasado: Lihtminevik (L038), Täisminevik (L039) y Enneminevik (L040). Ahora miremos hacia adelante.",
+    "puente": "En la lección L041 descubrirás una de las curiosidades más fascinantes del estonio: ¿cómo hablan del futuro si el idioma NO tiene tiempo futuro gramatical? Aprenderás las estrategias nativas para viajar al mañana con total certeza."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la frase correcta en pretérito anterior para: \"Nosotros habíamos visto\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Qué verbo auxiliar se utiliza para construir el Enneminevik (pretérito pluscuamperfecto)?",
       "opciones": [
-        "- a) *Me oleme näinud.* (pasado compuesto)"
+        "El verbo 'olema' conjugado en pasado simple (olin, olid, oli...)",
+        "El verbo 'olema' conjugado en presente (olen, oled, on...)",
+        "El verbo 'saama' en presente (saan, saad, saab...)",
+        "El verbo 'pidama' en infinitivo (pidada)"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Correcto! El pluscuamperfecto para nosotros combina 'olime' con el participio 'näinud'\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "El Enneminevik se construye con el pasado simple del auxiliar olema ('olin, olid, oli, olime, olite, olid') más el participio en '-nud': 'olin teinud'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el negativo del auxiliar *olema* en pasado (*polnud*) para completar: \"No habíamos probado la aplicación\".",
-      "pregunta": "Frase: `Me ____________ rakendust testinud.`",
-      "respuesta_correcta": "polnud",
-      "feedback": "Entrada esperada: `polnud`. Feedback: *\"¡Perfecto! 'polnud' (o 'ei olnud') representa la negación del pluscuamperfecto\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Completa con la forma adecuada para 'él ya se había marchado': 'Kui me jaama jõudsime, _____ ta juba lahkunud'.",
+      "opciones": ["oli", "on", "oleks", "sai"],
+      "respuesta_correcta": "oli",
+      "explicacion": "Para la tercera persona singular en enneminevik se emplea el auxiliar 'oli': 'oli juba lahkunud' (ya se había marchado)."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se niega correctamente en Enneminevik la frase 'Ma olin seda kuulnud'?",
+      "opciones": [
+        "Ma ei olnud seda kuulnud.",
+        "Ma ei ole seda kuulnud.",
+        "Ma mitte olin seda kuulnud.",
+        "Ma ei kuulanud seda."
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "La negación del pluscuamperfecto se forma con 'ei olnud' + participio: 'Ma ei olnud seda kuulnud' (Yo no había escuchado eso)."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Empareja el tiempo verbal en estonio con su equivalente lógico en la línea del tiempo.",
-      "pregunta": "- `Ma olin töötanud` -> `Pretérito Anterior (Había trabajado - Antes de otra acción pasada)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las tres distinciones de la línea de tiempo pasada\"*.-"
+      "pregunta": "¿Es correcto afirmar que el Enneminevik se usa para acciones que ocurrieron ANTES de otro evento en el pasado?",
+      "opciones": ["Verdadero", "Falso"],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. Esa es precisamente la función del Enneminevik: señalar la anterioridad respecto a otro hecho pasado de referencia."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "enneminevik [[enneminevik]]",
-      "enne [[enne]]",
-      "kokku jooksma [[kokku jooksma]]",
-      "salvestama [[salvestama]]",
-      "saatma [[saatma]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

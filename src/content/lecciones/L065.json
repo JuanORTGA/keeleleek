@@ -1,211 +1,314 @@
 {
   "id_leccion": "L065",
-  "nivel": "B2",
-  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
-  "titulo": "Participio pasivo pasado: -tud/-dud",
+  "nivel": "B1",
+  "modulo": "B1: Modos Verbales y Pasiva",
+  "titulo": "Cosas Hechas: Participio Pasivo Pasado (-tud / -dud)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Participio pasivo pasado: -tud/-dud"
+    "Comprender la función del Participio Pasivo Pasado (Mineviku umbisikuline kesksõna ehk tud-kesksõna): indicar el resultado final de una acción sobre un objeto.",
+    "Dominar la terminación '-tud' (tras vocal o consonante sorda) y '-dud' (tras vocal larga o raíz sonora).",
+    "Aprender a usar los participios en '-tud / -dud' como adjetivos calificativos de estado (avatud uks, tehtud töö).",
+    "Dominar los tiempos compuestos de la pasiva: perfecto impersonal (on tehtud) y pluscuamperfecto impersonal (oli tehtud).",
+    "Reconocer participios pasados de uso constante en carteles y software: salvestatud (guardado), uuendatud (actualizado), suletud (cerrado)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De la Acción en Marcha (-v en L064) al Objeto Culminado (-tud)",
+    "resumen": "En L064 aprendimos a describir cosas activas en progreso usando el participio en -v ('töötav', 'õppiv', 'keev').",
+    "conexion": "¿Y qué ocurre cuando una tarea ya está completada, un libro ya fue leído o una puerta ya quedó cerrada? En español usamos los participios en '-ado / -ido'. En estonio se emplea el Participio Pasivo Pasado en `-tud / -dud`: 'tehtud töö' (trabajo hecho), 'suletud uks' (puerta cerrada)."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEl participio pasivo pasado (**tud-kesksõna**) describe un estado inmutable y definitivo que resulta de una acción pasiva completada sobre un objeto. Equivale en español a los adjetivos verbales terminados en *-ado* e *-ido* (como *escrito*, *hecho*, *guardado*).\n\nEn la arquitectura de bases de datos y la programación de aplicaciones, este participio representa el **estado final persistido o confirmado de una transacción (Immutable Output State / Saved State)**: describe un recurso de datos que ya ha sido procesado por completo y almacenado en memoria de forma definitiva.\n\nPara formar el participio pasivo pasado en estonio, aplicamos los sufijos **`-tud`** o **`-dud`** a la raíz de infinitivo de la palabra. Al ser un derivado directo de la voz impersonal (pasiva), la raíz es idéntica a la que estudiamos en la lección L063:\n\n1. **Sufijo `-tud`:** Para la mayoría de verbos regulares e infinitivos en vocal larga:\n   - *kirjutada* -> **kirjutatud** (escrito).\n   - *testida* -> **testitud** (probado / testeado).\n   - *salvestada* -> **salvestatud** (guardado).\n2. **Sufijo `-dud` / Irregulares de raíz corta:**\n   - *teha* (hacer) -> **tehtud** (hecho).\n   - *juua* (beber) -> **juodud**? No, **joodud** (bebido).\n   - *süüa* (comer) -> **söödud** (comido).\n\n**Declinación del Participio Pasivo Pasado:**\nAl funcionar como adjetivos calificativos, concuerdan plenamente en caso y número con el sustantivo al que acompañan:\n- Nominativo: *salvestatud fail* (archivo guardado).\n- Inesivo: *salvestatud failis* (en el archivo guardado).\n- Comitativo: *salvestatud failidega* (con los archivos guardados - *¡Excepción de adjetivo en Genitivo plural!*).\n\n```\nDeclinación:   [ salvestatud ] (Nominativo)  ──►  [ salvestatud ] (Genitivo/Invariable en comitativo)\nEjemplo:       \"Ma töötan salvestatud andmetega\" (Trabajo con datos guardados)\n```\n\n#### Vocabulario nuevo\n- **tud-kesksõna** (participio pasivo pasado): *tud-kesksõna* (forma nominativa) (pronunciación: [tud-kesk-se-na])\n- **kirjutatud** (escrito): *kirjutatud, kirjutatud, kirjutatut* (pronunciación: [kir-ju-ta-tud])\n- **tehtud** (hecho): *tehtud, tehtud, tehtut* (pronunciación: [teh-tud])\n- **salvestatud** (guardado): *salvestatud, salvestatud, salvestatut* (pronunciación: [sal-ves-ta-tud])\n- **testitud** (probado / testeado): *testitud, testitud, testitut* (pronunciación: [tes-ti-tud])\n\n#### Ejemplos\n1. **See on väga hästi kirjutatud kood.** (Este es un código muy bien escrito.)\n2. **Ma leidsin vajalikud andmed salvestatud failist.** (Encontré los datos necesarios en el archivo guardado. *salvestatud* = Elativo concordado).\n3. **Kas kõik tehtud muudatused on serveris salvestatud?** (¿Están todos los cambios hechos guardados en el servidor? *tehtud* = Nominativo plural concordado).\n4. **Testitud tarkvara töötab kiiresti ja ilma vigadeta.** (El software probado funciona rápidamente y sin errores.)\n5. **Meie tiim töötab salvestatud andmetega pilves.** (Nuestro equipo trabaja con datos guardados en la nube. *salvestatud* = Genitivo plural por excepción).\n6. **See viga on administraatori poolt juba parandatud.** (Este error ya ha sido corregido por el administrador. *parandatud* = participio de *parandama*).\n\n#### Diálogo contextualizado\n* **Jaan:** Kas sul on uues serveris testitud (probado) kood olemas? (¿Tienes el código probado disponible en el servidor nuevo?)\n* **Mari:** Jah, see on kirjutatud (escrito) ja salvestatud (guardado) uude faili. (Sí, está escrito y guardado en el archivo nuevo.)\n* **Jaan:** Kas kõik tehtud (hechas) parandused on seal olemas? (¿Están todas las correcciones hechas disponibles allí?)\n* **Mari:** Jah, kõik parandatud (corregidos) vead on logifailis kirjas. (Sí, todos los errores corregidos están registrados en el archivo de registro.)\n\n---",
+    "texto": "### El Participio Pasivo Pasado (Tud-kesksõna)\n\nEl Participio Pasivo Pasado indica que una acción ya ha sido completada sobre un objeto o situación, dejando un resultado tangible. En español corresponde a los participios regulares e irregulares terminados en **-ado**, **-ido**, **-to**, **-so**, **-cho** (*'trabajo terminado'*, *'puerta cerrada'*, *'comida hecha'*).\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│         FORMACIÓN DEL PARTICIPIO PASIVO PASADO (-TUD / -DUD)             │\n├──────────────┬───────────────────────────────┬───────────────────────────┤\n│  Infinitivo  │  Participio Pasivo            │  Significado Español      │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  tegema      │  tehtud                       │  hecho                    │\n│  (hacer)     │                               │                           │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  avama       │  avatud                       │  abierto                  │\n│  (abrir)     │                               │                           │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  sulgema     │  suletud                      │  cerrado                  │\n│  (cerrar)    │                               │                           │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  müüma       │  müüdud                       │  vendido                  │\n│  (vender)    │                               │                           │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  keetma      │  keedetud                     │  hervido / cocido         │\n│  (cocer)     │                               │                           │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  kirjutama   │  kirjutatud                   │  escrito                  │\n│  (escribir)  │                               │                           │\n└──────────────┴───────────────────────────────┴───────────────────────────┘\n```\n\n### Regla de Sufijación: ¿Cuándo -tud y cuándo -dud?\nPartimos de la raíz del DA-infinitivo:\n- Si la raíz termina en consonante sorda o vocal breve precedida de consonante: se añade **`-tud`**:\n  - *tegema* (teha) -> **tehtud**\n  - *kirjutama* (kirjutada) -> **kirjutatud**\n  - *avama* (avada) -> **avatud**\n  - *lõpetama* (lõpetada) -> **lõpetatud** (terminado)\n- Si el infinitivo en -da tiene vocal larga o diptongo antes de la desinencia: se añade **`-dud`**:\n  - *müüma* (müüa) -> **müüdud** (vendido)\n  - *jooma* (juua) -> **joodud** (bebido)\n  - *sööma* (süüa) -> **söödud** (comido)\n  - *tooma* (tuua) -> **toodud** (traído)\n\n### 1. Como Adjetivo de Estado\nEl participio en `-tud / -dud` describe el estado resultante de las cosas:\n- *Kauplus on täna **suletud**.* (La tienda está cerrada hoy).\n- *Muuseum on külastajatele **avatud**.* (El museo está abierto a los visitantes).\n- *See on hästi **tuntud** eesti kirjanik.* (Este es un escritor estonio muy conocido).\n\n### 2. Tiempos Compuestos de la Pasiva (Perfecto y Pluscuamperfecto)\nCombinando el verbo *olema* con el participio en `-tud / -dud`, formamos el pretérito perfecto y el pluscuamperfecto de pasiva:\n- **Presente Perfecto Pasivo (on + -tud):**\n  - *See töö **on juba tehtud**.* (Este trabajo ya ha sido hecho / está hecho).\n  - *Kõik piletid **on välja müüdud**.* (Todos los billetes están agotados / vendidos).\n  - **Negativo:** *ei ole tehtud* o *pole tehtud* (*Seda pole veel tehtud* = Eso aún no se ha hecho).\n- **Pluscuamperfecto Pasivo (oli + -tud):**\n  - *Kiri **oli juba saadetud**, kui ta helistas.* (La carta ya había sido enviada cuando él llamó).",
     "ejemplos": [
       {
-        "estonio": "tud-kesksõna",
-        "traduccion": "participio pasivo pasado",
-        "nota_fonetica": "[tud-kesksõna]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas see raske ülesanne on sul juba tehtud?",
+        "traduccion": "¿Ya tienes hecha esta tarea difícil?",
+        "nota_fonetica": "[kas see ras-ke ue-le-san-ne on sul yu-ba teh-tud]",
+        "contexto": "Preguntando a un compañero de clase por los deberes",
+        "porque_cambia": "Participio pasivo 'tehtud' (de tegema) con 'on sul' (posesión/resultado)."
       },
       {
-        "estonio": "kirjutatud",
-        "traduccion": "escrito",
-        "nota_fonetica": "[kirjutatud]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Panga uksed on nädalavahetusel klientidele suletud.",
+        "traduccion": "Las puertas del banco están cerradas a los clientes los fines de semana.",
+        "nota_fonetica": "[pan-ga uuk-sed on nae-da-la-va-he-tu-sel klien-ti-de-le su-le-tud]",
+        "contexto": "Cartel informativo en la entrada de la sucursal",
+        "porque_cambia": "Participio 'suletud' (de sulgema, cerrar) funcionando como predicativo."
       },
       {
-        "estonio": "tehtud",
-        "traduccion": "hecho",
-        "nota_fonetica": "[tehtud]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kõik selle suve festivali piletid on kahjuks välja müüdud.",
+        "traduccion": "Desgraciadamente todas las entradas del festival de este verano están agotadas.",
+        "nota_fonetica": "[keoyk sel-le su-ve fes-ti-va-li pi-le-tid on kah-yuks vael-ya mueue-dud]",
+        "contexto": "Aviso de entradas agotadas en la página web oficial",
+        "porque_cambia": "Expresión fija 'välja müüdud' (vendido hacia fuera = agotado)."
       },
       {
-        "estonio": "salvestatud",
-        "traduccion": "guardado",
-        "nota_fonetica": "[salvestatud]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "See ajalooline maja on ehitatud eelmise sajandi alguses.",
+        "traduccion": "Esta casa histórica fue construida a principios del siglo pasado.",
+        "nota_fonetica": "[see a-ya-loo-li-ne ma-ya on e-hi-ta-tud eel-mi-se sa-yan-di al-gu-ses]",
+        "contexto": "Comentario arquitectónico en una visita guiada",
+        "porque_cambia": "Pasiva de estado: 'on ehitatud' (está construida / fue construida)."
       },
       {
-        "estonio": "testitud",
-        "traduccion": "probado / testeado",
-        "nota_fonetica": "[testitud]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Need dokumendid pole veel allkirjastatud, palun oodake veidi.",
+        "traduccion": "Estos documentos no están firmados todavía, por favor espere un momento.",
+        "nota_fonetica": "[need do-ku-men-did po-le veel all-kir-yas-ta-tud pa-lun oo-da-ke vei-di]",
+        "contexto": "Aviso administrativo en una secretaría",
+        "porque_cambia": "Negación pasiva perfecta: 'pole veel allkirjastatud'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Participio pasivo pasado: -tud/-dud",
+        "titulo": "Participios Clave en -tud y -dud de Uso Constante",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Infinitivo (-ma)",
+          "Participio Pasivo",
+          "Español",
+          "Área de Uso Común"
         ],
         "filas": [
           [
-            "tud-kesksõna",
-            "tud-kesksõna",
-            "participio pasivo pasado"
-          ],
-          [
-            "kirjutatud",
-            "kirjutatud",
-            "escrito"
-          ],
-          [
+            "tegema (hacer)",
             "tehtud",
-            "tehtud",
-            "hecho"
+            "hecho / completado",
+            "Tareas, proyectos, check-lists"
           ],
           [
-            "salvestatud",
-            "salvestatud",
-            "guardado"
+            "avama (abrir)",
+            "avatud",
+            "abierto",
+            "Horarios de tiendas y locales"
           ],
           [
-            "testitud",
-            "testitud",
-            "probado / testeado"
+            "sulgema (cerrar)",
+            "suletud",
+            "cerrado",
+            "Festivos, obras, avisos"
+          ],
+          [
+            "müüma (vender)",
+            "müüdud",
+            "vendido / agotado",
+            "Comercio, taquillas"
+          ],
+          [
+            "salvestama (guardar)",
+            "salvestatud",
+            "guardado",
+            "Software, informática"
+          ],
+          [
+            "uuendama (actualizar)",
+            "uuendatud",
+            "actualizado",
+            "Versiones, noticias"
+          ],
+          [
+            "lõpetama (terminar)",
+            "lõpetatud",
+            "finalizado",
+            "Estudios, obras, contratos"
+          ],
+          [
+            "unustama (olvidar)",
+            "unustatud",
+            "olvidado",
+            "Contraseñas, objetos"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
       "palabra": "tud-kesksõna",
-      "traduccion": "participio pasivo pasado",
-      "pronunciacion_ipa": "[tud-kesksõna]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tud-kesksõna",
-        "genitivo": "tud-kesksõna",
-        "partitivo": "tud-kesksõna"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "kirjutatud",
-      "traduccion": "escrito",
-      "pronunciacion_ipa": "[kirjutatud]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kirjutatud",
-        "genitivo": "kirjutatud",
-        "partitivo": "kirjutatut"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "participio pasivo pasado (-tud/-dud)",
+      "ejemplo": "Tud-kesksõna väljendab tehtud tegevust.",
+      "audio": "tud_kesksona"
     },
     {
       "palabra": "tehtud",
-      "traduccion": "hecho",
-      "pronunciacion_ipa": "[tehtud]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tehtud",
-        "genitivo": "tehtud",
-        "partitivo": "tehtut"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "hecho / ¡listo!",
+      "ejemplo": "Töö on tehtud!",
+      "audio": "tehtud"
+    },
+    {
+      "palabra": "avatud",
+      "traduccion": "abierto",
+      "ejemplo": "Pood on avatud kella kaheksani.",
+      "audio": "avatud"
+    },
+    {
+      "palabra": "suletud",
+      "traduccion": "cerrado",
+      "ejemplo": "Tee on remondiks suletud.",
+      "audio": "suletud"
+    },
+    {
+      "palabra": "välja müüdud",
+      "traduccion": "agotado (billetes, stock)",
+      "ejemplo": "Kontsert on välja müüdud.",
+      "audio": "valja_muudud"
     },
     {
       "palabra": "salvestatud",
-      "traduccion": "guardado",
-      "pronunciacion_ipa": "[salvestatud]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "salvestatud",
-        "genitivo": "salvestatud",
-        "partitivo": "salvestatut"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "guardado (archivo, datos)",
+      "ejemplo": "Fail on edukalt salvestatud.",
+      "audio": "salvestatud"
     },
     {
-      "palabra": "testitud",
-      "traduccion": "probado / testeado",
-      "pronunciacion_ipa": "[testitud]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "testitud",
-        "genitivo": "testitud",
-        "partitivo": "testitut"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "lõpetatud",
+      "traduccion": "terminado / concluido",
+      "ejemplo": "Projekt on lõpetatud.",
+      "audio": "lopetatud"
+    },
+    {
+      "palabra": "tuntud",
+      "traduccion": "conocido / famoso",
+      "ejemplo": "Ta on tuntud muusik.",
+      "audio": "tuntud"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Revisando el Estado de las Tareas",
+      "contexto": "Dos colegas revisan la lista de tareas pendientes antes de la entrega final.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Siim",
+          "texto": "Liis, kuidas meil esitlusega läheb? Kas slaidid on valmis?",
+          "traduccion": "Liis, ¿cómo nos va con la presentación? ¿Están listas las diapositivas?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Liis",
+          "texto": "Jah, kõik slaidid on tehtud ja fail on ühisesse kausta salvestatud.",
+          "traduccion": "Sí, todas las diapositivas están hechas y el archivo está guardado en la carpeta compartida."
+        },
+        {
+          "personaje": "Siim",
+          "texto": "Suurepärane! Aga kas kliendi andmed on ka juba uuendatud?",
+          "traduccion": "¡Excelente! ¿Pero los datos del cliente también están ya actualizados?"
+        },
+        {
+          "personaje": "Liis",
+          "texto": "Jah, need kontrolliti hommikul üle. Kõik vajalik on lõpetatud!",
+          "traduccion": "Sí, esos fueron revisados esta mañana. ¡Todo lo necesario está terminado!"
+        },
+        {
+          "personaje": "Siim",
+          "texto": "Väga tubli töö! Nüüd võime rahuliku südamega kohvile minna.",
+          "traduccion": "¡Muy buen trabajo! Ahora podemos ir a por café con el corazón tranquilo."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Participio Pasivo Pasado (-tud / -dud)",
+    "instrucciones": "Completa estas 4 actividades en tu cuaderno manuscrito para consolidar los participios más habituales del estonio formal e informático.",
+    "secciones": [
+      {
+        "seccion": "1. Creación de Participios Pasivos",
+        "tipo": "analisis",
+        "instruccion": "Escribe el participio pasivo pasado (-tud o -dud) correspondiente a cada verbo y su significado en español.",
+        "items": [
+          "1. 'kirjutama' (escribir) -> Participio: _______________ (Significado: _______________)",
+          "2. 'müüma' (vender) -> Participio: ____________________ (Significado: _______________)",
+          "3. 'keetma' (cocer) -> Participio: ____________________ (Significado: _______________)",
+          "4. 'unustama' (olvidar) -> Participio: ________________ (Significado: _______________)"
+        ]
+      },
+      {
+        "seccion": "2. Afirmación vs. Negación de Estado Completado",
+        "tipo": "transformacion",
+        "instruccion": "Transforma cada oración afirmativa de tarea completada en su correspondiente negativa con 'pole veel' (aún no).",
+        "items": [
+          "1. 'See kiri on juba saadetud.' -> Negativo: See kiri _________________________.",
+          "2. 'Uksed on avatud.' -> Negativo: Uksed ______________________________________.",
+          "3. 'Töö on tehtud.' -> Negativo: Töö __________________________________________.",
+          "4. 'Arve on makstud.' -> Negativo: Arve ________________________________________."
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Carteles y Estados Cotidianos",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando los participios en -tud / -dud correctos.",
+        "items": [
+          "1. ¡Hecho! El trabajo está completamente terminado.",
+          "2. La farmacia está abierta de 9:00 a 20:00.",
+          "3. Lo sentimos, las entradas para este concierto están agotadas.",
+          "4. Tu contraseña ha sido cambiada con éxito."
+        ]
+      },
+      {
+        "seccion": "4. Mi Lista de Logros de la Semana (Mis Tareas 'Tehtud')",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno una lista de 4 cosas que ya has hecho esta semana usando la estructura 'Mul on ... tehtud / loetud / ostetud / koristatud'.",
+        "items": [
+          "Logro 1 (tehtud): Mul on eesti keele kodutöö juba tehtud.",
+          "Logro 2 (loetud): Mul on see uus raamat läbi ...",
+          "Logro 3 (ostetud): Nädalavahetuseks on toidud ...",
+          "Logro 4 (koristatud): Tuba on kenasti ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "La forma en -tud/-dud indica acción terminada (tehtud = hecho, avatud = abierto, suletud = cerrado, müüdud = vendido). Se usa con 'on' (está hecho) o 'oli' (estaba hecho). Negación: 'pole tehtud'.",
+      "errores_comunes": "Confundir el participio activo en -nud (que hizo el sujeto: 'Ta on teinud') con el pasivo en -tud (lo que le hicieron a la cosa: 'Töö on tehtud').",
+      "consejo_estudio": "Cuando termines cualquier ejercicio en tu cuaderno, escribe con orgullo en la parte superior: 'Tehtud!' [teh-tud] (¡Hecho!). Es la palabra más satisfactoria del estonio."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: La Naturaleza Habla con Verbos Impersonales (L066)",
+    "descripcion": "Dominas los participios pasivos pasados indispensables ('tehtud', 'keedetud', 'avatud', 'suletud').",
+    "puente": "En L066 descubriremos los verbos de la naturaleza y las sensaciones físicas que no tienen sujeto humano: 'sajab vihma', 'tuiskab', 'mul on külm'."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la opción que traduzca correctamente el estado inmutable: \"El archivo escrito\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Qué cartel verás en la puerta de una tienda de Tallinn cuando esté fuera de horario de atención?",
       "opciones": [
-        "- a) *kirjuta fail*"
+        "Suletud",
+        "Avatud",
+        "Töötav",
+        "Müügil"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! El participio en -tud ('kirjutatud') expresa que la acción sobre el archivo ya finalizó y es pasiva\"*.-"
+      "respuesta_correcta": 0,
+      "explicacion": "'Suletud' (participio pasivo de sulgema) significa 'cerrado'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el participio pasivo pasado del verbo \"tegema\" (*tehtud*) para completar: \"El trabajo hecho es bueno\".",
-      "pregunta": "Frase: `____________ (tegema) töö on hea.`",
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la palabra que completa la exclamación de éxito: 'Kõik ülesanded on lõpuks ometi _____ (hechas)!'.",
+      "opciones": [
+        "tehtud",
+        "tegevad",
+        "tegema",
+        "tegi"
+      ],
       "respuesta_correcta": "tehtud",
-      "feedback": "Entrada esperada: `tehtud`. Feedback: *\"¡Correcto! El participio de tegema es tehtud (hecho)\"*.-"
+      "explicacion": "'Tehtud' es el participio pasivo pasado de tegema ('on tehtud' = están hechas)."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la expresión estonia correcta para decir que las entradas de un espectáculo están 'agotadas'?",
+      "opciones": [
+        "välja müüdud",
+        "ära ostnud",
+        "sisse tulnud",
+        "maha kukkunud"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "'Välja müüdud' significa literalmente 'vendido hacia fuera', es decir, 'agotado'."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el verbo con su correspondiente participio pasivo pasado.",
-      "pregunta": "- `salvestama` -> `salvestatud` (guardado)",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado con éxito la matriz de estados terminados B2\"*.-"
+      "pregunta": "¿Es correcto decir 'See raamat on juba loetud' para 'Este libro ya está leído'?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. 'Loetud' (de lugema) es el participio pasivo pasado que indica que la lectura ya se completó."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "tud-kesksõna [[tud-kesksõna]]",
-      "kirjutatud [[kirjutatud]]",
-      "tehtud [[tehtud]]",
-      "salvestatud [[salvestatud]]",
-      "testitud [[testitud]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

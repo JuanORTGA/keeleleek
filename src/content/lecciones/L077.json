@@ -1,213 +1,309 @@
 {
   "id_leccion": "L077",
-  "nivel": "C1",
-  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
-  "titulo": "Números ordinales avanzados y fechas",
+  "nivel": "B1",
+  "modulo": "B1: Fábrica de Palabras y Números",
+  "titulo": "Lego Lingüístico: Palabras Compuestas Bálticas (Liitsõnad)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Números ordinales avanzados y fechas"
+    "Comprender la estructura de las palabras compuestas (liitsõnad): palabra determinante (täiendsõna) + palabra base (põhisõna).",
+    "Dominar la regla del Genitivo en el primer elemento: la palabra determinante suele estar en caso Genitivo (töö + päev -> tööpäev).",
+    "Reconocer palabras compuestas con primer elemento en Nominativo (vana + linn -> vanalinn).",
+    "Aprender a descomponer palabras largas en sus bloques fundamentales para deducir su significado exacto al instante.",
+    "Dominar las reglas ortográficas clave: cuándo dos palabras se escriben juntas (kokkukirjutamine) y cuándo separadas (lahkukirjutamine)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De los Sufijos Derivativos (L076) a la Unión de Palabras Compuestas",
+    "resumen": "En L076 aprendimos a expandir el léxico derivando agentes con -ja, procesos con -mine y cualidades con -us y -lik.",
+    "conexion": "Cuando un estonio ve un concepto nuevo (como un 'teléfono inteligente' o un 'cuaderno de ejercicios'), no inventa una raíz exótica: une dos palabras que ya conoce: nutitelefon (nuti + telefon), töövihik (töö + vihik). En esta lección aprenderás a descifrar palabras compuestas kilométricas descomponiéndolas en su parte determinante en Genitivo y su núcleo base, aprendiendo cuándo van juntas y cuándo separadas."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nLos números ordinales se utilizan para indicar el orden, la jerarquía o la secuencia cronológica de los elementos en un conjunto.\n\nEn informática, equivalen directamente a los **índices de matrices o numeración de versiones de software (Array Indices / Version Keys)**: definen el índice exacto de un elemento dentro de una colección o cola de peticiones (`index = 0` -> `esimene`).\n\n**1. Formación de los Ordinales Básicos:**\nLos tres primeros números ordinales tienen raíces irregulares que deben memorizarse:\n- *üks* (1) -> **esimene** (primero) -> Gen: *esimese* -> Part: *esimest*\n- *kaks* (2) -> **teine** (segundo) -> Gen: *teise* -> Part: *teist*\n- *kolm* (3) -> **kolmas** (tercero) -> Gen: **`kolmanda`** -> Part: *kolmandat*\n\nA partir del 4, los ordinales se construyen añadiendo el sufijo **`-das`** (o `-es` según el número) a la raíz de Genitivo del número cardinal correspondiente:\n- *neli* (4 -> Gen: *nelja*) -> **neljas** (cuarto) -> Gen: **`neljanda`**\n- *viis* (5 -> Gen: *viie*) -> **viies** (quinto) -> Gen: **`viienda`**\n- *kümme* (10 -> Gen: *kümne*) -> **kümnes** (décimo) -> Gen: **`kümnenda`**\n\n**2. Lectura y Escritura de Fechas:**\nPara formular una fecha del tipo *\"el 5 de julio\"*, el estonio emplea la siguiente estructura: **Número Ordinal en caso Adesivo (`-l`) + Mes en caso Genitivo** (o Adesivo también para concordar):\n- el 5 de julio -> **viiendal juulil** (*viiendal* = Adesivo de *viies*, *juulil* = Adesivo de *juuli* / mes de julio).\n- En la escritura técnica se representa con un punto después del número: **5. juuli** (el punto indica que se lee como número ordinal).\n\n```\nOrdinal en Adesivo + Mes en Adesivo ──► viies + juuli  =  viiendal juulil\n  (Coordenada de día)   (Coordenada de mes)\n```\n\n#### Vocabulario nuevo\n- **järgarv** (número ordinal): *järgarv, järgarvu, järgarvu* (pronunciación: [yærk-arf])\n- **kuupäev** (fecha): *kuupäev, kuupäeva, kuupäeva* (pronunciación: [kuː-pæev])\n- **esimene** (primero): *esimene, esimese, esimest* (pronunciación: [e-si-me-ne])\n- **teine** (segundo): *teine, teise, teist* (pronunciación: [tei-ne])\n- **kolmas** (tercero): *kolmas, kolmanda, kolmandat* (pronunciación: [kol-mas])\n\n#### Ejemplos\n1. **Meie uus IT projekt algab esimesel septembril.** (Nuestro nuevo proyecto de TI comienza el primero de septiembre. *esimesel septembril* = Ambos en Adesivo).\n2. **See on juba meie teine koosolek täna pärastlõunal.** (Esta ya es nuestra segunda reunión hoy por la tarde. *teine* = Ordinal concordado).\n3. **Andmebaasi kolmas viga oli süsteemile kõige kriitilisem.** (El tercer error de la base de datos era el más crítico para el sistema.)\n4. **Meie töölaud asub selle kontori viiendas ruumis.** (Nuestra mesa de trabajo se encuentra en la quinta habitación de esta oficina. *viiendas* = Inesivo de *viies*).\n5. **Mis kuupäev täna on? Täna on viies juuli.** (¿Qué fecha es hoy? Hoy es cinco de julio. *viies juuli* = Nominativos).\n6. **Süsteemi audit toimub kahekümnendal detsembril.** (La auditoría del sistema se celebrará el veinte de diciembre. *kahekümnendal* = Adesivo de *kahekümnes*).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, mis kuupäeval (Adesivo) uus arendaja meie tiimiga liitub? (Laura, ¿en qué fecha se une el desarrollador nuevo a nuestro equipo?)\n* **Laura:** Ta alustab tööd esimesel (Adesivo) oktoobril. (Empieza a trabajar el primero de octubre.)\n* **Martin:** Kas see on tema esimene (primer) tööpäev Eestis? (¿Es este su primer día de trabajo en Estonia?)\n* **Laura:** Jah, see on tema esimene päev meie arendusmeeskonnas ja Tallinna kontoris. (Sí, es su primer día en nuestro equipo de desarrollo y en la oficina de Tallin.)\n\n---",
+    "texto": "### El Lego Lingüístico: Las Palabras Compuestas (Liitsõnad)\n\nUna de las características más fascinantes de las lenguas nórdicas y finougrias es su asombrosa capacidad para encastrar palabras independientes como si fueran **bloques de Lego**. En lugar de usar preposiciones como 'de' (*'tarjeta de crédito'*, *'casa de madera'*, *'parada de autobús'*), el estonio las funde en un solo vocablo continuo (**liitsõna**).\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     ANATOMÍA DE UNA PALABRA COMPUESTA                    │\n├──────────────────────────┬──────────────────────────┬────────────────────┤\n│  Palabra Determinante    │  Palabra Núcleo Base     │  Palabra Compuesta │\n│  (Täiendsõna)            │  (Põhisõna - la que manda│  (Liitsõna)        │\n│  *Casi siempre en Gen.*  │  y se declina al final)  │                    │\n├──────────────────────────┼──────────────────────────┼────────────────────┤\n│  töö (del trabajo)       │  päev (día)              │  tööpäev           │\n│                          │                          │  (día laboral)     │\n├──────────────────────────┼──────────────────────────┼────────────────────┤\n│  bussi (del autobús)     │  peatus (parada)         │  bussipeatus       │\n│                          │                          │  (parada de bus)   │\n├──────────────────────────┼──────────────────────────┼────────────────────┤\n│  eesti (de Estonia)      │  keel (lengua/idioma)    │  eestikeel         │\n│                          │                          │  (idioma estonio)  │\n├──────────────────────────┼──────────────────────────┼────────────────────┤\n│  päikese (del sol)       │  prillid (gafas)         │  päikeseprillid    │\n│                          │                          │  (gafas de sol)    │\n└──────────────────────────┴──────────────────────────┴────────────────────┘\n```\n\n### 1. La Regla de Oro de la Declinación\nCuando declinas una palabra compuesta en cualquiera de los 14 casos gramaticales, **¡solo se declina el último elemento (la palabra base)!** La primera palabra permanece inmutable como un bloque fijo:\n- **Nominativo:** *bussipeatus* (la parada de autobús)\n- **Genitivo:** *bussipeatuse* (de la parada de autobús)\n- **Partitivo:** *bussipeatust* (a la parada de autobús)\n- **Inesivo:** *bussipeatuses* (en la parada de autobús)\n- **Allativo:** *bussipeatusele* (hacia la parada de autobús)\n\n### 2. Primer Elemento en Genitivo vs. en Nominativo\n- **La gran mayoría lleva el primer elemento en caso GENITIVO:**\n  - *kohvitass* (taza de café - *kohvi* es genitivo de kohv)\n  - *sünnipäev* (cumpleaños - *sünni* es genitivo de sünd)\n  - *keeleõpe* (aprendizaje de idiomas - *keele* es genitivo de keel)\n  - *rongipilet* (billete de tren - *rongi* es genitivo de rong)\n- **Casos con primer elemento en NOMINATIVO (adjetivos calificativos):**\n  - *vanalinn* (casco antiguo - *vana* + *linn*)\n  - *uusaasta* (año nuevo - *uus* + *aasta*)\n  - *külmkapis* (frigorífico - *külm* + *kapp*)\n\n### 3. ¿Junto (Kokku) o Separado (Lahku)?\nUna duda frecuente de los estudiantes es saber si dos palabras se escriben juntas o separadas:\n- **Se escriben JUNTAS (kokkukirjutamine):**\n  1. Si forman un concepto unitario que define un tipo específico de objeto: *tööpäev* (día de trabajo), *arvutihiir* (ratón de ordenador).\n  2. Si el primer elemento responde a la pregunta **Mis liiki? (¿De qué tipo?)**: *puumaja* (casa de madera), *talvemantel* (abrigo de invierno).\n- **Se escriben SEPARADAS (lahkukirjutamine):**\n  1. Si el primer elemento es un adjetivo ordinario que describe una cualidad temporal: *ilus päev* (día bonito), *soe mantel* (abrigo caliente).\n  2. Si el primer elemento indica una posesión personal concreta de alguien: *Peetri auto* (el coche de Peeter), *minu raamat* (mi libro).",
     "ejemplos": [
       {
-        "estonio": "järgarv",
-        "traduccion": "número ordinal",
-        "nota_fonetica": "[järgarv]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kohtume täpselt kell viis Vabaduse väljaku bussipeatuses.",
+        "traduccion": "Nos vemos exactamente a las cinco en la parada de autobús de la Plaza de la Libertad.",
+        "nota_fonetica": "[koh-tu-me taep-selt kell viis va-ba-du-se vael-ya-ku bus-si-pea-tu-ses]",
+        "contexto": "Punto de encuentro fijado entre dos amigos",
+        "porque_cambia": "Palabra compuesta declinada en Inesivo en su elemento final: 'bussipeatuses' (bussi + peatuses)."
       },
       {
-        "estonio": "kuupäev",
-        "traduccion": "fecha",
-        "nota_fonetica": "[kuupäev]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Unustasin oma päikeseprillid ja rannarätiku autosse.",
+        "traduccion": "Olvidé mis gafas de sol y la toalla de playa en el coche.",
+        "nota_fonetica": "[u-nus-ta-sin o-ma paei-ke-se-pril-lid ya ran-na-rae-ti-ku au-tos-se]",
+        "contexto": "Dándose cuenta de un olvido al llegar a la arena de la playa",
+        "porque_cambia": "Dos compuestas: 'päikeseprillid' (päikese + prillid) y 'rannarätiku' (ranna + rätiku)."
       },
       {
-        "estonio": "esimene",
-        "traduccion": "primero",
-        "nota_fonetica": "[esimene]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Keeleõpe nõuab kannatlikkust, aga tulemused teevad suurt rõõmu.",
+        "traduccion": "El aprendizaje del idioma requiere paciencia, pero los resultados dan una gran alegría.",
+        "nota_fonetica": "[kee-le-eoe-pe neou-ab kan-nat-lik-kust a-ga tu-le-mu-sed tee-vad suurt reoeoe-mu]",
+        "contexto": "Reflexión motivadora en un curso de estonio",
+        "porque_cambia": "Compuesta: 'keeleõpe' (keele [Gen] + õpe [Nom])."
       },
       {
-        "estonio": "teine",
-        "traduccion": "segundo",
-        "nota_fonetica": "[teine]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Meie korteri külmkapp on rikkis ja vajab kiiret remonti.",
+        "traduccion": "El frigorífico de nuestro apartamento está estropeado y necesita una reparación urgente.",
+        "nota_fonetica": "[mei-e kor-te-ri kuelm-kapp on rik-kis ya va-yab kii-ret re-mon-ti]",
+        "contexto": "Aviso al casero sobre una avería doméstica",
+        "porque_cambia": "Compuesta de adjetivo + nombre: 'külmkapp' (külm + kapp)."
       },
       {
-        "estonio": "kolmas",
-        "traduccion": "tercero",
-        "nota_fonetica": "[kolmas]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Homme on ametlik tööpäev, aga reede õhtul algab nädalavahetus.",
+        "traduccion": "Mañana es día laboral oficial, pero el viernes por la noche comienza el fin de semana.",
+        "nota_fonetica": "[hom-me on a-met-lik teoeoe-paev a-ga ree-de eoh-tul al-gab nae-da-la-va-he-tus]",
+        "contexto": "Planificando los días restantes de la semana",
+        "porque_cambia": "Dos compuestas: 'tööpäev' (töö + päev) y 'nädalavahetus' (nädala + vahetus)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Números ordinales avanzados y fechas",
+        "titulo": "Palabras Compuestas Cotidianas Imprescindibles",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Primer Elemento (Gen/Nom)",
+          "Segundo Elemento",
+          "Palabra Compuesta",
+          "Significado en Español"
         ],
         "filas": [
           [
-            "järgarv",
-            "järgarv",
-            "número ordinal"
+            "töö (trabajo)",
+            "päev (día)",
+            "tööpäev",
+            "día laborable"
           ],
           [
-            "kuupäev",
-            "kuupäev",
-            "fecha"
+            "töö (trabajo)",
+            "vihik (cuaderno)",
+            "töövihik",
+            "cuaderno de ejercicios"
           ],
           [
-            "esimene",
-            "esimene",
-            "primero"
+            "keele (de la lengua)",
+            "õpe (estudio)",
+            "keeleõpe",
+            "aprendizaje de idiomas"
           ],
           [
-            "teine",
-            "teine",
-            "segundo"
+            "rongi (del tren)",
+            "pilet (billete)",
+            "rongipilet",
+            "billete de tren"
           ],
           [
-            "kolmas",
-            "kolmas",
-            "tercero"
+            "nädala (de la semana)",
+            "vahetus (cambio)",
+            "nädalavahetus",
+            "fin de semana"
+          ],
+          [
+            "sünni (del nacimiento)",
+            "päev (día)",
+            "sünnipäev",
+            "cumpleaños"
+          ],
+          [
+            "vana (viejo)",
+            "linn (ciudad)",
+            "vanalinn",
+            "casco antiguo"
+          ],
+          [
+            "külm (frío)",
+            "kapp (armario)",
+            "külmkapp",
+            "frigorífico / nevera"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "järgarv",
-      "traduccion": "número ordinal",
-      "pronunciacion_ipa": "[järgarv]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "järgarv",
-        "genitivo": "järgarvu",
-        "partitivo": "järgarvu"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "liitsõna",
+      "traduccion": "palabra compuesta",
+      "ejemplo": "Liitsõna koosneb kahest sõnast.",
+      "audio": "liitsona"
     },
     {
-      "palabra": "kuupäev",
-      "traduccion": "fecha",
-      "pronunciacion_ipa": "[kuupäev]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kuupäev",
-        "genitivo": "kuupäeva",
-        "partitivo": "kuupäeva"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "tööpäev",
+      "traduccion": "día laborable",
+      "ejemplo": "Tööpäev kestab kella viieni.",
+      "audio": "toopaev"
     },
     {
-      "palabra": "esimene",
-      "traduccion": "primero",
-      "pronunciacion_ipa": "[esimene]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "esimene",
-        "genitivo": "esimese",
-        "partitivo": "esimest"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "töövihik",
+      "traduccion": "cuaderno de trabajo / ejercicios",
+      "ejemplo": "Ava oma töövihik leheküljelt kümme.",
+      "audio": "toovihik"
     },
     {
-      "palabra": "teine",
-      "traduccion": "segundo",
-      "pronunciacion_ipa": "[teine]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "teine",
-        "genitivo": "teise",
-        "partitivo": "teist"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "nädalavahetus",
+      "traduccion": "fin de semana",
+      "ejemplo": "Head nädalavahetust!",
+      "audio": "nadalavahetus"
     },
     {
-      "palabra": "kolmas",
-      "traduccion": "tercero",
-      "pronunciacion_ipa": "[kolmas]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kolmas",
-        "genitivo": "kolmanda",
-        "partitivo": "kolmandat"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "sünnipäev",
+      "traduccion": "cumpleaños",
+      "ejemplo": "Palju õnne sünnipäevaks!",
+      "audio": "sunnipaev"
+    },
+    {
+      "palabra": "vanalinn",
+      "traduccion": "casco antiguo",
+      "ejemplo": "Tallinna vanalinn on väga ilus.",
+      "audio": "vanalinn"
+    },
+    {
+      "palabra": "külmkapp",
+      "traduccion": "frigorífico / nevera",
+      "ejemplo": "Piim on külmkapis.",
+      "audio": "kulmkapp"
+    },
+    {
+      "palabra": "bussipeatus",
+      "traduccion": "parada de autobús",
+      "ejemplo": "Bussipeatus asub maja ees.",
+      "audio": "bussipeatus"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Preparando la Fiesta de Cumpleaños",
+      "contexto": "Dos amigos hacen la lista de compras para una celebración de fin de semana.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Kertu",
+          "texto": "Rasmus, laupäeval on minu sünnipäev! Kas sa aitad mul peolauda ette valmistada?",
+          "traduccion": "Rasmus, ¡el sábado es mi cumpleaños! ¿Me ayudas a preparar la mesa de la fiesta?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Rasmus",
+          "texto": "Jah, meeleldi! Mida meil toidupoest osta vaja on?",
+          "traduccion": "¡Sí, con mucho gusto! ¿Qué necesitamos comprar en la tienda de comestibles?"
+        },
+        {
+          "personaje": "Kertu",
+          "texto": "Ostame sünnipäevatordi, puuvilju ja mahla. Paneme joogid külmkappi jahtuma.",
+          "traduccion": "Compremos una tarta de cumpleaños, fruta y zumo. Pondremos las bebidas en el frigorífico a enfriar."
+        },
+        {
+          "personaje": "Rasmus",
+          "texto": "Väga hea plaan. Tuleb tore nädalavahetus!",
+          "traduccion": "Muy buen plan. ¡Será un fin de semana genial!"
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Palabras Compuestas Bálticas (Liitsõnad)",
+    "instrucciones": "Resuelve en tu cuaderno estos 4 ejercicios a mano para dominar el arte del ensamblaje y declinación de palabras compuestas.",
+    "secciones": [
+      {
+        "seccion": "1. Descomposición Anatómica de Liitsõnad",
+        "tipo": "analisis",
+        "instruccion": "Separa cada palabra compuesta en sus dos partes constituyentes y escribe la traducción individual de cada bloque y del conjunto.",
+        "items": [
+          "1. 'tööpäev' -> Bloque 1: _______ (_____) + Bloque 2: _______ (_____) = ___________________",
+          "2. 'külmkapp' -> Bloque 1: _______ (_____) + Bloque 2: _______ (_____) = ___________________",
+          "3. 'keeleõpe' -> Bloque 1: _______ (_____) + Bloque 2: _______ (_____) = ___________________",
+          "4. 'rongipilet' -> Bloque 1: _______ (_____) + Bloque 2: _______ (_____) = _________________"
+        ]
+      },
+      {
+        "seccion": "2. Declinación del Bloque Final",
+        "tipo": "transformacion",
+        "instruccion": "Declina la palabra compuesta entera en el caso que se pide, asegurándote de cambiar SOLO la segunda palabra.",
+        "items": [
+          "1. 'vanalinn' -> Inesivo (en el casco antiguo): _______________________________",
+          "2. 'bussipeatus' -> Allativo (a la parada de bus): ____________________________",
+          "3. 'töövihik' -> Comitativo (con el cuaderno de trabajo): _____________________",
+          "4. 'sünnipäev' -> Allativo (para el cumpleaños): _______________________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Conceptos Compuestos",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio uniendo las palabras en un solo vocablo compuesto (liitsõna).",
+        "items": [
+          "1. ¡Buen fin de semana a todos los colegas!",
+          "2. La leche y el queso están en el frigorífico.",
+          "3. La parada de autobús se encuentra justo delante del hospital.",
+          "4. Compré dos billetes de tren para viajar a Tartu."
+        ]
+      },
+      {
+        "seccion": "4. Mi Vida Diaria en Palabras Compuestas",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones sobre tu rutina usando al menos 4 palabras compuestas distintas ('tööpäev', 'vanalinn', 'töövihik', 'nädalavahetus').",
+        "items": [
+          "Línea 1 (tööpäev): Minu tööpäev algab kell ...",
+          "Línea 2 (töövihik): Ma kirjutan oma eesti keele ...",
+          "Línea 3 (vanalinn): Õhtuti meeldib mulle jalutada ...",
+          "Línea 4 (nädalavahetus): Nädalavahetusel ma tavaliselt ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Las liitsõnad unen dos palabras: determinante (en Genitivo o Nom) + base. Solo se declina la segunda palabra: bussipeatus -> bussipeatuse -> bussipeatuses. Se escriben juntas si definen un tipo específico de objeto.",
+      "errores_comunes": "Declinar ambas partes de la palabra compuesta (*vanaslinnas*). ¡Incorrecto! La primera palabra se queda fija: 'vanalinnas'.",
+      "consejo_estudio": "Cuando leas un texto largo en estonio y te topes con una palabra de 15 o 20 letras, busca las uniones interiores: casi siempre son dos palabras sencillas de A1 juntas."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: ¡Los Números También Declinan! Conteo y Operaciones (L078)",
+    "descripcion": "Sabes descifrar y ensamblar palabras compuestas estonias ('keeleõpe', 'bussipeatus', 'vanalinn').",
+    "puente": "En L078 entraremos en el fascinante mundo de las matemáticas bálticas: aprenderás que en estonio los números no son meras cifras estáticas, sino que se declinan en concordancia con los sustantivos ('kolme lapsega', 'kahesajas majas')."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el número ordinal correcto para completar: \"Esta es la tercera versión\".",
-      "pregunta": "Frase: `See on juba tarkvara ________ versioon.` Opciones: `kolm`, `kolmas`, `kolmandal`.",
+      "pregunta": "¿Qué parte de una palabra compuesta se declina cuando cambia el caso de la oración?",
       "opciones": [
-        "kolm",
-        "kolmas",
-        "kolmandal."
+        "Solo la última palabra (la palabra base)",
+        "Ambas palabras al mismo tiempo",
+        "Solo la primera palabra",
+        "Ninguna palabra cambia"
       ],
-      "respuesta_correcta": "kolmas",
-      "feedback": "Opción `kolmas` es correcta. Feedback: *\"¡Excelente! El ordinal nominativo para concordar con 'versioon' es 'kolmas'\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "En las palabras compuestas estonias solo se declina la palabra final (põhisõna): bussipeatus -> bussipeatuses."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el ordinal \"teine\" en caso Adesivo (*teisel*) para indicar: \"El dos de noviembre\". (noviembre: *novembril*).",
-      "pregunta": "Frase: `Sprint lõppeb ____________ novembril.`",
-      "respuesta_correcta": "teisel",
-      "feedback": "Entrada esperada: `teisel`. Feedback: *\"¡Perfecto! 'teisel novembril' expresa de forma correcta la coordenada del día en Adesivo\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la palabra compuesta correcta para 'fin de semana': 'Mida sa teed sel _____ (fin de semana)?'.",
+      "opciones": [
+        "nädalavahetusel",
+        "tööpäeval",
+        "sünnipäeval",
+        "vanalinnas"
+      ],
+      "respuesta_correcta": "nädalavahetusel",
+      "explicacion": "'Nädalavahetusel' (en el fin de semana) es la forma en Adesivo de la palabra compuesta 'nädalavahetus'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿En qué caso suele encontrarse el primer elemento de la mayoría de las palabras compuestas (ej. 'keeleõpe', 'rongipilet')?",
+      "opciones": [
+        "En caso Genitivo (keele, rongi)",
+        "En caso Partitivo",
+        "En caso Inesivo",
+        "En caso Ilativo"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "La inmensa mayoría de las palabras compuestas estonias llevan su primer elemento en caso Genitivo (keele + õpe, rongi + pilet)."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el número cardinal en estonio con su correspondiente ordinal en caso Genitivo.",
-      "pregunta": "- `üks (1)` -> `esimese (del primero)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las raíces de declinación de los números ordinales\"*.-"
+      "pregunta": "¿Es correcto escribir 'töö päev' por separado cuando nos referimos a un 'día laboral'?",
+      "opciones": [
+        "Falso",
+        "Verdadero"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Falso. Los conceptos unitarios que definen un tipo específico de jornada se escriben obligatoriamente juntos: 'tööpäev'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "järgarv [[järgarv]]",
-      "kuupäev [[kuupäev]]",
-      "esimene [[esimene]]",
-      "teine [[teine]]",
-      "kolmas [[kolmas]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

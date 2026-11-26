@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { X, Save, AlertCircle } from 'lucide-react';
 import { useAdminVocabulary } from '../../hooks/useAdminVocabulary';
+import { vocabularyService } from '../../services/vocabularyService';
 import { motion } from 'framer-motion';
 
 const AdminVocabularyModal = ({ onClose, onSave }) => {
@@ -14,6 +15,14 @@ const AdminVocabularyModal = ({ onClose, onSave }) => {
     pronunciacion: '',
     categoria: 'General'
   });
+
+  const [categoriesList, setCategoriesList] = useState([]);
+
+  React.useEffect(() => {
+    vocabularyService.getCategories().then(cats => {
+      if (cats && cats.length > 0) setCategoriesList(cats);
+    });
+  }, []);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -30,7 +39,10 @@ const AdminVocabularyModal = ({ onClose, onSave }) => {
     setLoading(true);
     setError(null);
     try {
-      await createWord(formData);
+      await createWord({
+        ...formData,
+        etiquetas: [formData.categoria.toLowerCase()]
+      });
       onSave();
     } catch (err) {
       setError(err.message || 'Error al guardar la palabra.');
@@ -104,15 +116,33 @@ const AdminVocabularyModal = ({ onClose, onSave }) => {
             </div>
 
             <div className="space-y-2">
-              <label className="block text-xs font-bold text-slate-700 uppercase tracking-wide">categoría</label>
-              <input
-                type="text"
-                name="categoria"
-                value={formData.categoria}
-                onChange={handleChange}
-                className="w-full px-4 py-3.5 bg-white border border-slate-200/80 rounded-xl focus:border-[#0072CE] focus:ring-4 focus:ring-[#0072CE]/10 outline-none transition-all text-sm shadow-sm font-medium"
-                placeholder="Ej. General, Verbo, Sustantivo"
-              />
+              <label className="block text-xs font-bold text-slate-700 uppercase tracking-wide">
+                Tema / Tarjeta de Categoría
+              </label>
+              <div className="space-y-2">
+                {categoriesList.length > 0 && (
+                  <select
+                    value={formData.categoria}
+                    onChange={(e) => setFormData(prev => ({ ...prev, categoria: e.target.value }))}
+                    className="w-full px-4 py-3 bg-white border border-slate-200/80 rounded-xl focus:border-[#0072CE] outline-none text-sm font-semibold text-[#002848]"
+                  >
+                    <option value="">-- Selecciona una tarjeta de tema existente --</option>
+                    {categoriesList.map(cat => (
+                      <option key={cat.id} value={cat.nombre}>
+                        {cat.icono} {cat.nombre} ({cat.nombre_estonio || cat.nivel})
+                      </option>
+                    ))}
+                  </select>
+                )}
+                <input
+                  type="text"
+                  name="categoria"
+                  value={formData.categoria}
+                  onChange={handleChange}
+                  className="w-full px-4 py-3 bg-white border border-slate-200/80 rounded-xl focus:border-[#0072CE] outline-none text-sm shadow-sm font-medium"
+                  placeholder="O escribe una categoría personalizada..."
+                />
+              </div>
             </div>
           </form>
         </div>
@@ -129,7 +159,7 @@ const AdminVocabularyModal = ({ onClose, onSave }) => {
             type="submit" 
             form="vocab-form"
             disabled={loading}
-            className="px-8 py-3 rounded-xl text-xs font-bold uppercase tracking-wider text-white bg-[#0072CE] hover:bg-[#005CAD] transition-all flex items-center gap-2 disabled:opacity-50 shadow-md hover:shadow-lg"
+            className="px-8 py-3 rounded-xl text-xs font-bold uppercase tracking-wider text-white bg-[#0072CE] hover:bg-[#005CAD] transition-all flex items-center gap-2 disabled:opacity-50 shadow-md hover:shadow-2xs border border-slate-200/70"
           >
             {loading ? <span className="animate-pulse">Guardando...</span> : <><Save size={16} /> Guardar Palabra</>}
           </button>

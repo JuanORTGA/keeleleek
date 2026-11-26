@@ -106,7 +106,7 @@ const ImagePlaceholder = ({ src, alt, className, fallbackText, pathInfo, objectP
           style={{ objectPosition }}
         />
       ) : (
-        <div className="absolute inset-0 bg-gradient-to-tr from-[#0072CE]/10 to-teal-500/5 flex flex-col items-center justify-center p-6 text-center select-none">
+        <div className="absolute inset-0 bg-slate-100 flex flex-col items-center justify-center p-6 text-center select-none">
           <Camera size={28} className="text-[#0072CE] mb-1.5" strokeWidth={1.8} />
           <span className="font-mono text-[9px] text-[#0072CE] font-bold uppercase tracking-wider block">Falta Imagen</span>
           <span className="text-[11px] text-slate-500 mt-1 font-sans font-medium">{fallbackText}</span>
@@ -534,7 +534,7 @@ export const LandingPage = () => {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="fixed top-16 left-1/2 -translate-x-1/2 z-50 px-4 py-2 bg-slate-900/95 text-white text-xs font-semibold rounded-full shadow-lg border border-slate-700 flex items-center gap-2 backdrop-blur-md"
+            className="fixed top-16 left-1/2 -translate-x-1/2 z-50 px-4 py-2 bg-slate-900/95 text-white text-xs font-semibold rounded-full shadow-2xs border border-slate-200/70 border border-slate-700 flex items-center gap-2 backdrop-blur-md"
           >
             <CheckCircle2 size={14} className="text-cyan-400" />
             <span>{toastMessage}</span>
@@ -692,12 +692,12 @@ export const LandingPage = () => {
                 className="hidden lg:flex h-[25%] rounded-[60px] shadow-sm"
               />
 
-              <div className="bg-slate-900 text-white p-7 sm:p-8 rounded-[40px] md:rounded-[60px] flex flex-col justify-between flex-1 relative overflow-hidden shadow-lg">
+              <div className="bg-slate-900 text-white p-7 sm:p-8 rounded-[40px] md:rounded-[60px] flex flex-col justify-between flex-1 relative overflow-hidden shadow-2xs border border-slate-200/70">
                 <div
                   className="absolute inset-0 bg-cover bg-center z-0 opacity-65 hover:opacity-75 transition-opacity duration-300"
                   style={{ backgroundImage: `url(${heroCtaBgImg})` }}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/10 z-0" />
+                <div className="absolute inset-0 bg-black/60 z-0" />
 
                 <div className="relative z-10 flex flex-col justify-between h-full flex-1">
                   <div className="space-y-4">
@@ -854,7 +854,7 @@ export const LandingPage = () => {
                   backgroundPosition: 'center 80%'
                 }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/10 z-0" />
+              <div className="absolute inset-0 bg-black/60 z-0" />
 
               <div className="relative z-10 w-full h-full flex flex-col justify-between items-center space-y-4 flex-1">
                 <span className="text-[9px] text-[#0072CE] font-bold tracking-widest px-2.5 py-0.5 bg-white rounded-full block font-mono">{t.featured.badgeIntro}</span>
@@ -880,7 +880,7 @@ export const LandingPage = () => {
                 className="absolute inset-0 bg-cover bg-center z-0 opacity-80 group-hover:opacity-95 transition-opacity duration-300"
                 style={{ backgroundImage: `url(${lessonA2BgImg})` }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/10 z-0" />
+              <div className="absolute inset-0 bg-black/60 z-0" />
 
               <div className="relative z-10 w-full h-full flex flex-col justify-between items-center space-y-4 flex-1">
                 <span className="text-[9px] text-[#0072CE] font-bold tracking-widest px-2.5 py-0.5 bg-white rounded-full block font-mono">{t.featured.badgeCases}</span>
@@ -909,7 +909,7 @@ export const LandingPage = () => {
                   backgroundPosition: 'center 10%'
                 }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/10 z-0" />
+              <div className="absolute inset-0 bg-black/60 z-0" />
 
               <div className="relative z-10 w-full h-full flex flex-col justify-between items-center space-y-4 flex-1">
                 <span className="text-[9px] text-[#0072CE] font-bold tracking-widest px-2.5 py-0.5 bg-white rounded-full block font-mono">{t.featured.badgeAdvanced}</span>
@@ -935,7 +935,7 @@ export const LandingPage = () => {
                 className="absolute inset-0 bg-cover bg-center z-0 opacity-80 group-hover:opacity-95 transition-opacity duration-300"
                 style={{ backgroundImage: `url(${lessonItBgImg})` }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/10 z-0" />
+              <div className="absolute inset-0 bg-black/60 z-0" />
 
               <div className="relative z-10 w-full h-full flex flex-col justify-between items-center space-y-4 flex-1">
                 <span className="text-[9px] text-[#0072CE] font-bold tracking-widest px-2.5 py-0.5 bg-white rounded-full block font-mono">{t.featured.badgeIT}</span>
@@ -981,14 +981,14 @@ export const LandingPage = () => {
         </div>
 
         <div className="relative w-full overflow-hidden py-4">
-          <div className="absolute left-0 top-0 bottom-0 w-20 md:w-40 bg-gradient-to-r from-[#E3F5F7] via-[#E3F5F7]/70 to-transparent z-10 pointer-events-none" />
-          <div className="absolute right-0 top-0 bottom-0 w-20 md:w-40 bg-gradient-to-l from-[#E3F5F7] via-[#E3F5F7]/70 to-transparent z-10 pointer-events-none" />
+          <div className="absolute left-0 top-0 bottom-0 w-20 md:w-40 bg-[#E3F5F7] z-10 pointer-events-none" />
+          <div className="absolute right-0 top-0 bottom-0 w-20 md:w-40 bg-[#E3F5F7] z-10 pointer-events-none" />
 
           <div className="animate-marquee flex gap-6">
             {doubleLevels.map((item, index) => (
               <div
                 key={index}
-                className="flex-shrink-0 w-64 h-48 p-5 rounded-[32px] flex flex-col items-center justify-between shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 relative overflow-hidden group bg-slate-900 text-white border-2 border-[#0072CE]/20 hover:border-[#0072CE]/60"
+                className="flex-shrink-0 w-64 h-48 p-5 rounded-[32px] flex flex-col items-center justify-between shadow-sm hover:shadow-xs border border-slate-200/80 hover:-translate-y-1.5 transition-all duration-300 relative overflow-hidden group bg-slate-900 text-white border-2 border-[#0072CE]/20 hover:border-[#0072CE]/60"
               >
                 {item.bgImage && (
                   <div
@@ -996,7 +996,7 @@ export const LandingPage = () => {
                     style={{ backgroundImage: `url(${item.bgImage})` }}
                   />
                 )}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/15 z-0 pointer-events-none" />
+                <div className="absolute inset-0 bg-black/60 z-0 pointer-events-none" />
 
                 <div className="relative z-10 w-full h-full flex flex-col items-center justify-between pointer-events-none text-center">
                   <span className="font-sans text-4xl font-black text-white tracking-tight drop-shadow-md">
@@ -1062,14 +1062,14 @@ export const LandingPage = () => {
       </section>
 
       {/* 7. ESTUDIO TRADUCTOR GLOBAL REDISEÑADO CON APRENDIZAJE PROFUNDO (UI SCREENSHOT 1 & 2) */}
-      <section id="traductor-global" className="py-16 md:py-24 relative overflow-hidden bg-gradient-to-b from-[#E3F5F7] via-slate-100 to-[#E3F5F7]">
+      <section id="traductor-global" className="py-16 md:py-24 relative overflow-hidden bg-[#F8FAFC]">
 
         {/* Background Ambient Landscape Glow with blur */}
         <div
           className="absolute inset-0 bg-cover bg-center opacity-35 mix-blend-multiply pointer-events-none filter blur-[2px]"
           style={{ backgroundImage: `url(${heroTallinnImg})` }}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#E3F5F7]/90 via-white/80 to-[#E3F5F7]/95 pointer-events-none" />
+        <div className="absolute inset-0 bg-white/80 pointer-events-none" />
 
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 relative z-10">
 
@@ -1087,7 +1087,7 @@ export const LandingPage = () => {
           <div className="relative flex flex-col md:flex-row items-center justify-between gap-4 md:gap-3">
 
             {/* LEFT CARD: INPUT BOX */}
-            <div className="w-full md:w-[48.5%] bg-white/95 backdrop-blur-md rounded-[28px] md:rounded-[32px] p-6 shadow-lg border border-slate-200/80 flex flex-col justify-between min-h-[260px] md:min-h-[290px] transition-all hover:shadow-xl relative group">
+            <div className="w-full md:w-[48.5%] bg-white/95 backdrop-blur-md rounded-[28px] md:rounded-[32px] p-6 shadow-2xs border border-slate-200/70 border border-slate-200/80 flex flex-col justify-between min-h-[260px] md:min-h-[290px] transition-all hover:shadow-xs border border-slate-200/80 relative group">
 
               {/* Language Selector Header */}
               <div className="flex items-center justify-between pb-3 border-b border-slate-100">
@@ -1248,7 +1248,7 @@ export const LandingPage = () => {
               <button
                 type="button"
                 onClick={handleSwapLanguages}
-                className="w-11 h-11 md:w-12 md:h-12 bg-white text-[#0072CE] hover:bg-[#0072CE] hover:text-white rounded-full shadow-lg border border-slate-200/90 flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95 group"
+                className="w-11 h-11 md:w-12 md:h-12 bg-white text-[#0072CE] hover:bg-[#0072CE] hover:text-white rounded-full shadow-2xs border border-slate-200/70 border border-slate-200/90 flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95 group"
                 title="Intercambiar idiomas de entrada y salida"
               >
                 <ArrowLeftRight size={18} strokeWidth={2.5} className="group-hover:rotate-180 transition-transform duration-300" />
@@ -1256,7 +1256,7 @@ export const LandingPage = () => {
             </div>
 
             {/* RIGHT CARD: OUTPUT TRANSLATION BOX */}
-            <div className="w-full md:w-[48.5%] bg-white/95 backdrop-blur-md rounded-[28px] md:rounded-[32px] p-6 shadow-lg border border-slate-200/80 flex flex-col justify-between min-h-[260px] md:min-h-[290px] transition-all hover:shadow-xl relative group">
+            <div className="w-full md:w-[48.5%] bg-white/95 backdrop-blur-md rounded-[28px] md:rounded-[32px] p-6 shadow-2xs border border-slate-200/70 border border-slate-200/80 flex flex-col justify-between min-h-[260px] md:min-h-[290px] transition-all hover:shadow-xs border border-slate-200/80 relative group">
 
               {/* Target Language Selector Header */}
               <div className="flex items-center justify-between pb-3 border-b border-slate-100">
@@ -1382,7 +1382,7 @@ export const LandingPage = () => {
             <motion.div
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
-              className="bg-white rounded-[28px] md:rounded-[34px] border border-slate-200 shadow-xl p-6 md:p-8 space-y-6 text-left"
+              className="bg-white rounded-[28px] md:rounded-[34px] border border-slate-200 shadow-xs border border-slate-200/80 p-6 md:p-8 space-y-6 text-left"
             >
 
               {/* Header: Title */}
@@ -1631,7 +1631,7 @@ export const LandingPage = () => {
                 initial={{ opacity: 0, height: 0 }}
                 animate={{ opacity: 1, height: 'auto' }}
                 exit={{ opacity: 0, height: 0 }}
-                className="bg-white rounded-[32px] border-2 border-amber-200/80 p-6 md:p-7 shadow-xl text-left space-y-4 relative overflow-hidden"
+                className="bg-white rounded-[32px] border-2 border-amber-200/80 p-6 md:p-7 shadow-xs border border-slate-200/80 text-left space-y-4 relative overflow-hidden"
               >
                 {/* Top header with management tools */}
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-amber-100">
@@ -1703,7 +1703,7 @@ export const LandingPage = () => {
                       .map((item, idx) => (
                         <div
                           key={idx}
-                          className="p-3.5 bg-gradient-to-br from-amber-50/40 via-white to-amber-50/20 hover:bg-amber-50/70 border border-amber-200/80 hover:border-amber-400 rounded-2xl transition-all shadow-2xs hover:shadow-md flex flex-col justify-between group space-y-2"
+                          className="p-3.5 bg-white hover:bg-amber-50/70 border border-amber-200/80 hover:border-amber-400 rounded-2xl transition-all shadow-2xs hover:shadow-md flex flex-col justify-between group space-y-2"
                         >
                           <div className="flex items-start justify-between gap-2">
                             <div className="space-y-0.5 flex-1 min-w-0">
@@ -1788,7 +1788,7 @@ export const LandingPage = () => {
                 initial={{ opacity: 0, height: 0 }}
                 animate={{ opacity: 1, height: 'auto' }}
                 exit={{ opacity: 0, height: 0 }}
-                className="bg-white rounded-[32px] border-2 border-cyan-200/80 p-6 md:p-7 shadow-xl text-left space-y-4 relative overflow-hidden"
+                className="bg-white rounded-[32px] border-2 border-cyan-200/80 p-6 md:p-7 shadow-xs border border-slate-200/80 text-left space-y-4 relative overflow-hidden"
               >
                 {/* Top header with category filters & Random phrase trigger */}
                 <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-3 border-b border-cyan-100">
@@ -1809,7 +1809,7 @@ export const LandingPage = () => {
                   <button
                     type="button"
                     onClick={handleRandomSuggestion}
-                    className="px-3.5 py-1.5 bg-gradient-to-r from-[#0072CE] to-[#005FA3] hover:from-[#005FA3] hover:to-[#002244] text-white rounded-xl font-mono text-xs font-bold flex items-center gap-1.5 transition-all shadow-xs hover:scale-105 active:scale-95 self-start md:self-auto"
+                    className="px-3.5 py-1.5 bg-[#0072CE] hover:bg-[#005FA3] text-white rounded-xl font-mono text-xs font-bold flex items-center gap-1.5 transition-all shadow-xs hover:scale-105 active:scale-95 self-start md:self-auto"
                   >
                     <Shuffle size={13} />
                     <span>¡Sorpréndeme!</span>
@@ -1851,7 +1851,7 @@ export const LandingPage = () => {
                     .map(item => (
                       <div
                         key={item.id}
-                        className="p-3.5 bg-gradient-to-br from-slate-50 via-white to-cyan-50/20 hover:bg-blue-50/40 border border-slate-200/80 hover:border-[#0072CE] rounded-2xl transition-all shadow-2xs hover:shadow-md flex flex-col justify-between group space-y-2"
+                        className="p-3.5 bg-white hover:bg-blue-50/40 border border-slate-200/80 hover:border-[#0072CE] rounded-2xl transition-all shadow-2xs hover:shadow-md flex flex-col justify-between group space-y-2"
                       >
                         <div className="space-y-1">
                           <div className="flex items-center justify-between">
@@ -1923,7 +1923,7 @@ export const LandingPage = () => {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-stretch">
 
             {/* Tarjeta Izquierda: Reseña Informativa de Keeleleek (Sustituyendo Proverbio del Día) */}
-            <div className="md:col-span-6 flex flex-col justify-between p-7 md:p-8 rounded-[36px] bg-gradient-to-tr from-[#00008F]/5 to-[#0072CE]/5 border border-slate-200/80 shadow-sm hover:shadow-md transition-all duration-300 space-y-5 text-left">
+            <div className="md:col-span-6 flex flex-col justify-between p-7 md:p-8 rounded-[36px] bg-[#F8FAFC] border border-slate-200/80 shadow-sm hover:shadow-md transition-all duration-300 space-y-5 text-left">
               <div className="space-y-3">
                 <h3 className="text-xl md:text-2xl font-bold text-slate-900 tracking-tight leading-tight">
                   {t.translatorHub.reviewTitle}
@@ -1972,7 +1972,7 @@ export const LandingPage = () => {
             </div>
 
             {/* Tarjeta Derecha: Herramientas Explicativas Oficiales (Sõnaveeb & Keeleveeb) - 100% al ras con la izquierda */}
-            <div className="md:col-span-6 flex flex-col justify-between p-7 md:p-8 rounded-[36px] bg-gradient-to-tr from-[#00008F]/5 to-[#0072CE]/5 border border-slate-200/80 shadow-sm hover:shadow-md transition-all duration-300 space-y-5 text-left">
+            <div className="md:col-span-6 flex flex-col justify-between p-7 md:p-8 rounded-[36px] bg-[#F8FAFC] border border-slate-200/80 shadow-sm hover:shadow-md transition-all duration-300 space-y-5 text-left">
 
               {/* Header idéntico en nivel y estructura al de la izquierda */}
               <div className="space-y-3">
@@ -1996,7 +1996,7 @@ export const LandingPage = () => {
                   href="https://sonaveeb.ee/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="p-5 sm:p-6 rounded-[28px] bg-white border border-slate-200 hover:border-[#0072CE] shadow-2xs hover:shadow-lg hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between group relative overflow-hidden text-left"
+                  className="p-5 sm:p-6 rounded-[28px] bg-white border border-slate-200 hover:border-[#0072CE] shadow-2xs hover:shadow-2xs border border-slate-200/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between group relative overflow-hidden text-left"
                 >
                   {/* Línea superior tricolor de la Bandera de Estonia (Sinimustvalge) */}
                   <div className="absolute top-0 left-0 right-0 h-1 flex z-20 overflow-hidden rounded-t-[28px]">
@@ -2063,7 +2063,7 @@ export const LandingPage = () => {
                   href="https://keeleveeb.ee/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="p-5 sm:p-6 rounded-[28px] bg-white border border-slate-200 hover:border-[#002244] shadow-2xs hover:shadow-lg hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between group relative overflow-hidden text-left"
+                  className="p-5 sm:p-6 rounded-[28px] bg-white border border-slate-200 hover:border-[#002244] shadow-2xs hover:shadow-2xs border border-slate-200/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between group relative overflow-hidden text-left"
                 >
                   {/* Línea superior tricolor de la Bandera de Estonia (Sinimustvalge) */}
                   <div className="absolute top-0 left-0 right-0 h-1 flex z-20 overflow-hidden rounded-t-[28px]">
@@ -2357,7 +2357,7 @@ export const LandingPage = () => {
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95, y: 20 }}
               transition={{ duration: 0.2, ease: "easeOut" }}
-              className="relative w-full max-w-2xl bg-white rounded-[32px] shadow-2xl border border-slate-200/80 overflow-hidden z-10 flex flex-col max-h-[88vh]"
+              className="relative w-full max-w-2xl bg-white rounded-[32px] shadow-xs border border-slate-200/80 border border-slate-200/80 overflow-hidden z-10 flex flex-col max-h-[88vh]"
             >
               {/* Modal Header */}
               <div className="p-6 sm:p-8 bg-slate-50/80 border-b border-slate-100 flex items-start justify-between gap-4">

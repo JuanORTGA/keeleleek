@@ -34,7 +34,8 @@ export default {
         }
       },
       fontFamily: {
-        display: ['"Plus Jakarta Sans"', 'sans-serif'],
+        display: ['"Space Grotesk"', '"Outfit"', 'sans-serif'],
+        heading: ['"Space Grotesk"', '"Outfit"', 'sans-serif'],
         mono: ['"JetBrains Mono"', 'monospace'],
         serif: ['Merriweather', 'serif'],
         sans: ['Inter', 'sans-serif'],

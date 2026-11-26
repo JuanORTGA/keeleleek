@@ -1,239 +1,248 @@
 {
   "id_leccion": "L053",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Pronombres y adverbios relativos: kes, mis, kus",
+  "nivel": "A2",
+  "modulo": "A2: Describiendo el Mundo",
+  "titulo": "Conectores Inteligentes: Pronombres y Adverbios Relativos",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Pronombres y adverbios relativos: kes, mis, kus"
+    "Aprender a tejer oraciones compuestas complejas utilizando pronombres relativos: 'kes' (para personas) y 'mis' (para cosas y conceptos).",
+    "Dominar las formas declinadas del relativo: 'mida ma loen' (el libro que leo), 'keda ma nägin' (la persona a quien vi), 'mille üle me räägime' (el tema de que hablamos).",
+    "Utilizar adverbios relativos de espacio y tiempo: kus (donde), kuhu (adónde) y millal (cuando).",
+    "Conectar causas y contrastes con conectores lógicos de nivel A2: sest (porque), seepärast et (ya que), kuigi (aunque) y nii et (de modo que)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L050 y L052)",
+    "resumen": "En L050 aprendimos los demostrativos (see, need) y en L052 dominamos las preguntas con kes y mis (keda, mida, millest, kellega).",
+    "conexion": "¡Hoy esas mismas palabras dan un salto evolutivo! No solo sirven para hacer preguntas, sino que se convierten en los puentes que unen dos ideas en una sola oración fluida: 'El hombre que conocí ayer...', 'La cafetería donde tomamos café...'. Dejarás de hablar con frases telegráficas para expresarte con elegancia y madurez."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nLos pronombres y adverbios relativos se emplean para introducir oraciones subordinadas de relativo, las cuales aportan información adicional o descriptiva sobre un antecedente (un sustantivo o idea mencionado previamente).\n\nEn términos de base de datos y desarrollo de software, actúan exactamente como **llaves foráneas o consultas de unión (Foreign Keys / SQL Join Queries)**: conectan un registro principal de una tabla con datos de soporte ubicados en otra tabla utilizando una referencia compartida.\n\n**1. Pronombres Relativos (kes / mis):**\n- **kes** (quien / que): Se utiliza exclusivamente para referirse a personas. Se declina exactamente igual que el pronombre interrogativo *kes* (*kelle*, *keda*, *kellega*, etc.), según la función en la oración subordinada.\n  - *Arendaja, **kes** kirjutab koodi, on siin.* (El desarrollador que escribe el código está aquí. *kes* = Nominativo de sujeto).\n  - *Arendaja, **kellega** ma rääkisin, on tiimijuht.* (El desarrollador con quien hablé es el líder de equipo. *kellega* = Comitativo).\n- **mis** (que / el cual): Se refiere a objetos, conceptos o cosas. Se declina igual que el interrogativo *mis* (*mille*, *mida*, *millega*, etc.).\n  - *Tarkvara, **mida** me testime, on uus.* (El software que probamos es nuevo. *mida* = Partitivo de objeto parcial).\n  - *See on fail, **mille** ma kustutasin.* (Este es el archivo que borré. *mille* = Genitivo de objeto total).\n\n**2. Adverbios Relativos de Lugar (kus / kuhu / kust):**\nA diferencia del español, donde la palabra \"donde\" suele ser estática, el estonio exige seleccionar el adverbio según el vector de dirección:\n- **kus** (donde): Indica ubicación estática.\n- **kuhu** (a donde / hacia donde): Indica dirección de entrada o destino.\n- **kust** (de donde / desde donde): Indica dirección de salida u origen.\n  - *See on kontor, **kus** ma töötan.* (Esta es la oficina donde trabajo).\n  - *See on server, **kust** andmed tulevad.* (Este es el servidor de donde provienen los datos).\n\n#### Vocabulario nuevo\n- **siduv asesõna** (pronombre relativo): *siduv asesõna, siduva asesõna, siduvat asesõna* (pronunciación: [si-duv a-se-se-na])\n- **kes** (quien / que - personas): *kes, kelle, keda* (pronunciación: [kes])\n- **mis** (que / el cual - objetos): *mis, mille, mida* (pronunciación: [mis])\n- **kus** (donde): *kus* (pronunciación: [kus])\n- **kuhu** (a donde): *kuhu* (pronunciación: [ku-hu])\n- **kust** (de donde): *kust* (pronunciación: [kust])\n\n#### Ejemplos\n1. **Arendaja, kes selle programmi kirjutas, on väga kogenud.** (El desarrollador que escribió este programa es muy experimentado.)\n2. **See on uue süsteemi fail, mille ma eile salvestasin.** (Este es el archivo del sistema nuevo que guardé ayer. *mille* = Genitivo).\n3. **Server, kus andmed asuvad, on praegu maas.** (El servidor donde se encuentran los datos está caído actualmente.)\n4. **See on see kaunis riik, kuhu ma järgmisel nädalal reisin.** (Este es el hermoso país a donde viajo la próxima semana. *kuhu* = dirección).\n5. **Tarkvara, mida sa ekraanil näed, on täiesti turvaline.** (El software que ves en la pantalla es completamente seguro. *mida* = Partitivo).\n6. **Kaust, kust ma failid kustutasin, oli andmebaasis tühi.** (La carpeta de donde borré los archivos estaba vacía en la base de datos.)\n\n#### Diálogo contextualizado\n* **Martin:** Kas see on see andmebaas, millest (Elativo) te eile koosolekul rääkisite? (¿Es esta la base de datos de la que hablasteis ayer en la reunión?)\n* **Laura:** Jah, see on see süsteem, kus (Adverbio relativo) kõik meie failid asuvad. (Sí, es el sistema donde se encuentran todos nuestros archivos.)\n* **Martin:** Ja arendaja, kes (Pronombre relativo) selle andmebaasi lõi, on täna kontoris? (¿And the developer who created this database is in the office today?)\n* **Laura:** Jah, ta töötab uues ruumis, kuhu me praegu lähed. (Sí, trabaja en la sala nueva a donde vamos ahora.)\n\n---",
+    "texto": "### El Telar de las Ideas: Pronombres y Adverbios Relativos\n\nUn estudiante básico habla con oraciones separadas: *'See on mees. Ta töötab minuga.'* (Este es un hombre. Él trabaja conmigo). Un estudiante avanzado de nivel A2 las une con un pronombre relativo: *'See on mees, **kes** töötab minuga.'* (Este es el hombre **que** trabaja conmigo).\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         LOS PRONOMBRES Y ADVERBIOS RELATIVOS                │\n├──────────────┬──────────────────┬───────────────────────────┤\n│  Tipo        │  Relativo        │  Ejemplo Práctico         │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  1. Personas │  kes (que/quien) │  Naine, kes räägib hästi. │\n│              │  keda (a quien)  │  Sõber, keda ma ootan.    │\n│              │  kellega (con q) │  Inimene, kellega töötan. │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  2. Cosas e  │  mis (que)       │  Maja, mis on valge.      │\n│     Ideas    │  mida (que/obj)  │  Raamat, mida ma loen.    │\n│              │  millest (de lo) │  Teema, millest räägime.  │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  3. Espacio  │  kus (donde)     │  Linn, kus ma elan.       │\n│     y Tiempo │  kuhu (adónde)   │  Koht, kuhu me sõidame.   │\n│              │  millal (cuando) │  Päev, millal me kohtume. │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  4. Lógica   │  sest (porque)   │  Õpin, sest mulle meeldib.│\n│     Causal   │  kuigi (aunque)  │  Lähen, kuigi sajab vihma.│\n│              │  nii et (así que)│  Töö sai valmis, nii et...│\n└──────────────┴──────────────────┴───────────────────────────┘\n```\n\n> [!NOTE]\n> **¡La Coma Obligatoria en Estonio!**\n> En estonio la puntuación es estricta: **SIEMPRE se debe colocar una coma (,) antes de un pronombre o conector relativo** (*kes*, *mis*, *kus*, *sest*, *kuigi*). Es la marca visual que separa la oración principal de la subordinada.\n\n### Contraste Vital: 'MIDA' vs. 'MIS'\nUn error muy común es usar *mis* para todo. Recuerda la regla del objeto directo de L016:\n- Si la cosa es el sujeto de la segunda frase -> usa **`mis`**: *See on arvuti, **mis** töötab hästi.* (Esta es la computadora que funciona bien).\n- Si la cosa es el objeto directo de la acción -> usa **`mida`** (Partitivo): *See on arvuti, **mida** ma tahan osta.* (Esta es la computadora que quiero comprar).",
     "ejemplos": [
       {
-        "estonio": "siduv asesõna",
-        "traduccion": "pronombre relativo",
-        "nota_fonetica": "[siduv asesõna]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "See on minu hea sõber, kes räägib vabalt nelja keelt.",
+        "traduccion": "Este es mi buen amigo, que habla con fluidez cuatro idiomas.",
+        "nota_fonetica": "[see on mi-nu hea seoe-ber kes raea-gib va-balt nel-ya keelt]",
+        "contexto": "Presentando a un amigo políglota",
+        "porque_cambia": "Relativo de persona 'kes' precedido obligatoriamente por coma (,)."
       },
       {
-        "estonio": "kes",
-        "traduccion": "quien / que - personas",
-        "nota_fonetica": "[kes]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Raamat, mida ma praegu loen, on äärmiselt põnev.",
+        "traduccion": "El libro que estoy leyendo ahora es sumamente emocionante.",
+        "nota_fonetica": "[raa-mat mi-da ma prae-gu lo-en on aeear-mi-selt peoe-nev]",
+        "contexto": "Comentando tu lectura actual",
+        "porque_cambia": "Relativo de objeto directo 'mida' porque 'lugema' rige partitivo."
       },
       {
-        "estonio": "mis",
-        "traduccion": "que / el cual - objetos",
-        "nota_fonetica": "[mis]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tallinn on linn, kus ajalugu kohtub kaasaegse tehnoloogiaga.",
+        "traduccion": "Tallinn es una ciudad donde la historia se encuentra con la tecnología moderna.",
+        "nota_fonetica": "[tal-linn on linn kus a-ya-lu-gu koh-tub kaa-sa-aeg-se teh-no-loo-gi-a-ga]",
+        "contexto": "Definiendo el espíritu de la capital de Estonia",
+        "porque_cambia": "Adverbio relativo de lugar 'kus' (donde)."
       },
       {
-        "estonio": "kus",
-        "traduccion": "donde",
-        "nota_fonetica": "[kus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Me läksime parki jalutama, kuigi väljas oli üsna külm.",
+        "traduccion": "Fuimos al parque a caminar, aunque afuera hacía bastante frío.",
+        "nota_fonetica": "[me laek-si-me par-ki ya-lu-ta-ma kui-gi vael-yas o-li ues-na kuelm]",
+        "contexto": "Paseo a pesar del mal tiempo",
+        "porque_cambia": "Conector concesivo 'kuigi' (aunque) + coma."
       },
       {
-        "estonio": "kuhu",
-        "traduccion": "a donde",
-        "nota_fonetica": "[kuhu]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
-      },
-      {
-        "estonio": "kust",
-        "traduccion": "de donde",
-        "nota_fonetica": "[kust]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ta õpib iga päev usinasti, sest ta tahab eksami ära teha.",
+        "traduccion": "Él estudia diligentemente todos los días, porque quiere aprobar el examen.",
+        "nota_fonetica": "[ta oep-ib i-ga paev u-si-nas-ti sest ta ta-hab ek-sa-mi ae-ra te-ha]",
+        "contexto": "Explicando la motivación de un estudiante",
+        "porque_cambia": "Conector causal 'sest' (porque) + coma."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Pronombres y adverbios relativos: kes, mis, kus",
-        "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
-        ],
+        "titulo": "Tabla de Conectores Subordinantes y sus Funciones Lógicas",
+        "encabezados": ["Conector", "Significado", "Función Lógica", "Ejemplo Práctico"],
         "filas": [
-          [
-            "siduv asesõna",
-            "siduv asesõna",
-            "pronombre relativo"
-          ],
-          [
-            "kes",
-            "kes",
-            "quien / que - personas"
-          ],
-          [
-            "mis",
-            "mis",
-            "que / el cual - objetos"
-          ],
-          [
-            "kus",
-            "kus",
-            "donde"
-          ],
-          [
-            "kuhu",
-            "kuhu",
-            "a donde"
-          ],
-          [
-            "kust",
-            "kust",
-            "de donde"
-          ]
+          ["kes", "que / quien", "Relativo de persona (sujeto)", "Mees, kes seal seisab..."],
+          ["keda", "a quien / que", "Relativo de persona (objeto)", "Naine, keda ma tunnen..."],
+          ["mis", "que", "Relativo de cosa (sujeto)", "Telefon, mis heliseb..."],
+          ["mida", "que", "Relativo de cosa (objeto)", "Kohv, mida ma joon..."],
+          ["kus / kuhu", "donde / adónde", "Relativo espacial", "Kool, kus ma õpin..."],
+          ["sest", "porque", "Causal directa", "Tulen, sest mul on vaba aeg."],
+          ["kuigi", "aunque", "Concesiva / Contraste", "Töötan, kuigi olen väsinud."],
+          ["nii et", "de modo que / así que", "Consecutiva", "Sadas, nii et jäime koju."]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "siduv asesõna",
-      "traduccion": "pronombre relativo",
-      "pronunciacion_ipa": "[siduv asesõna]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "siduv asesõna",
-        "genitivo": "siduva asesõna",
-        "partitivo": "siduvat asesõna"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "sest",
+      "traduccion": "porque (conector causal)",
+      "ejemplo": "Ma ei söö, sest mul pole nälg.",
+      "audio": "sest"
     },
     {
-      "palabra": "kes",
-      "traduccion": "quien / que - personas",
-      "pronunciacion_ipa": "[kes]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kes",
-        "genitivo": "kelle",
-        "partitivo": "keda"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kuigi",
+      "traduccion": "aunque / a pesar de que",
+      "ejemplo": "Kuigi on külm, lähen ma välja.",
+      "audio": "kuigi"
     },
     {
-      "palabra": "mis",
-      "traduccion": "que / el cual - objetos",
-      "pronunciacion_ipa": "[mis]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "mis",
-        "genitivo": "mille",
-        "partitivo": "mida"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "seepärast et",
+      "traduccion": "por la razón de que / ya que",
+      "ejemplo": "Ma hilinesin, seepärast et buss hilines.",
+      "audio": "seepärast et"
     },
     {
-      "palabra": "kus",
-      "traduccion": "donde",
-      "pronunciacion_ipa": "[kus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kus",
-        "genitivo": "kus",
-        "partitivo": "kus"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "nii et",
+      "traduccion": "de modo que / así que",
+      "ejemplo": "Kõik oli valmis, nii et me alustasime.",
+      "audio": "nii et"
+    },
+    {
+      "palabra": "mida",
+      "traduccion": "que (pronombre relativo objeto)",
+      "ejemplo": "See on kook, mida ma küpsetasin.",
+      "audio": "mida"
     },
     {
       "palabra": "kuhu",
-      "traduccion": "a donde",
-      "pronunciacion_ipa": "[kuhu]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kuhu",
-        "genitivo": "kuhu",
-        "partitivo": "kuhu"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "kust",
-      "traduccion": "de donde",
-      "pronunciacion_ipa": "[kust]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kust",
-        "genitivo": "kust",
-        "partitivo": "kust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "adónde (adverbio relativo)",
+      "ejemplo": "See on linn, kuhu ma tahan reisida.",
+      "audio": "kuhu"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Uuest töökohast rääkimas (Hablando del nuevo puesto de trabajo)",
+      "contexto": "Ott y Eva conversan sobre la oficina y los colegas del nuevo empleo de Eva.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Ott",
+          "texto": "Eva, kuidas sulle meeldib see uus firma, kus sa nüüd töötad?",
+          "traduccion": "Eva, ¿cómo te gusta esta nueva empresa donde trabajas ahora? (kus)",
+          "audio": "Eva, kuidas sulle meeldib see uus firma, kus sa nüüd töötad?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Eva",
+          "texto": "Väga meeldib! Meeskond, kellega ma koos töötan, on äärmiselt professionaalne ja lahke.",
+          "traduccion": "¡Me gusta mucho! El equipo con el que trabajo (kellega) es sumamente profesional y amable.",
+          "audio": "Väga meeldib! Meeskond, kellega ma koos töötan, on äärmiselt professionaalne ja lahke."
+        },
+        {
+          "hablante": "Ott",
+          "texto": "Ja kas projekt, mida sa juhid, on huvitav?",
+          "traduccion": "¿Y el proyecto que lideras es interesante? (mida sa juhid: objeto)",
+          "audio": "Ja kas projekt, mida sa juhid, on huvitav?"
+        },
+        {
+          "hablante": "Eva",
+          "texto": "Jah, see on väga põnev, kuigi vahepeal on tähtaegadega üsna kiire.",
+          "traduccion": "Sí, es muy emocionante, aunque a veces vamos bastante apresurados con los plazos. (kuigi)",
+          "audio": "Jah, see on väga põnev, kuigi vahepeal on tähtaegadega üsna kiire."
+        },
+        {
+          "hablante": "Ott",
+          "texto": "Aga see on hea väljakutse, sest sa õpid iga päev uusi asju!",
+          "traduccion": "¡Pero es un buen reto, porque aprendes cosas nuevas todos los días! (sest)",
+          "audio": "Aga see on hea väljakutse, sest sa õpid iga päev uusi asju!"
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Telar de las Oraciones Complejas",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Recuerda dibujar la coma (,) obligatoria antes de cada conector relativo y completa las actividades a mano.",
+    "secciones": [
+      {
+        "seccion": "1. Selección del Relativo Preciso (KES vs. MIS / MIDA)",
+        "tipo": "analisis",
+        "instruccion": "Completa el espacio en blanco con el pronombre relativo adecuado en tu cuaderno (kes, keda, mis, mida, kus, kuhu).",
+        "items": [
+          "a) See on see õpetaja, _______ õpetas mulle eesti keelt. (persona sujeto)",
+          "b) See on see film, _______ me eile õhtul vaatasime. (cosa objeto)",
+          "c) See on see linn, _______ mina sündisin. (lugar)",
+          "d) See on see kolleeg, _______ ma eile konverentsil nägin. (persona objeto)",
+          "e) See on see kohvik, _______ me homme hommikul läheme. (dirección hacia lugar)"
+        ]
+      },
+      {
+        "seccion": "2. Fusión de Dos Oraciones con Conector Lógico",
+        "tipo": "transformacion",
+        "instruccion": "Une las dos oraciones simples en una sola oración compuesta usando 'sest' (porque), 'kuigi' (aunque) o 'nii et' (de modo que).",
+        "items": [
+          "1. Ma ei lähe täna tööle. Mul on kõrge palavik. -> _______________________________________",
+          "2. Väljas sadas lund. Me läksime ikkagi parki jalutama. -> _______________________________",
+          "3. Töö sai kell viis valmis. Me läksime koos koju. -> ____________________________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Ideas Subordinadas",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio asegurándote de colocar la coma obligatoria antes del relativo.",
+        "items": [
+          "1. Este es el restaurante donde comemos todos los viernes.",
+          "2. La computadora que compré la semana pasada funciona muy rápido.",
+          "3. Yo estudio estonio todos los días, porque quiero vivir en Tallinn.",
+          "4. Vinimos temprano, aunque el autobús llegó con retraso."
+        ]
+      },
+      {
+        "seccion": "4. Mi Biografía Conectada",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno un párrafo continuo de 4 oraciones sobre tu vida personal o profesional utilizando al menos 3 conectores relativos distintos (kes, mis/mida, kus, sest, kuigi).",
+        "items": [
+          "Línea 1 (kus): Ma elan kohas, kus ...",
+          "Línea 2 (mida / mis): Minu töö / hobi on asi, mida ...",
+          "Línea 3 (kes): Mul on sõbrad / pere, kes ...",
+          "Línea 4 (sest / kuigi): Ma õpin eesti keelt, sest ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "kes (personas sujeto), keda (personas objeto), mis (cosas sujeto), mida (cosas objeto), kus (donde), kuhu (adónde), sest (porque), kuigi (aunque). SIEMPRE pon una coma (,) antes del conector.",
+      "errores_comunes": "Olvidar la coma en estonio ('Mees kes töötab' ¡ERROR!). La regla gramatical estonia exige estricta puntuación: 'Mees, kes töötab'. Otro error: usar 'mis' como objeto en vez de 'mida'.",
+      "consejo_estudio": "Hazte la pregunta: ¿la cosa es el sujeto o la recibe el verbo? Si tú lees el libro, el libro recibe la acción, por tanto es 'Raamat, mida ma loen'."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Alguien, Algo y Nadie (L054)",
+    "descripcion": "Has aprendido a unir oraciones con precisión lógica y relativa.",
+    "puente": "En la lección L054 culminaremos con honores el Módulo 7 conociendo a los Pronombres Indefinidos: keegi (alguien), miski (algo), mitte keegi (nadie) y mitte miski (nada)."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el pronombre relativo correcto para la frase: \"La aplicación que yo testeo...\". (testeo: *testin* - requiere objeto partitivo).",
-      "pregunta": "Frase: `Rakendus, ________ ma testin, on valmis.` Opciones: `mis`, `mille`, `mida`.",
-      "opciones": [
-        "mis",
-        "mille",
-        "mida."
-      ],
+      "pregunta": "¿Qué pronombre relativo se utiliza para conectar una oración referida a una PERSONA en función de sujeto?",
+      "opciones": ["kes", "mis", "mida", "kuhu"],
+      "respuesta_correcta": 0,
+      "explicacion": "'Kes' es el pronombre relativo correspondiente a personas: 'Mees, kes räägib eesti keelt'."
+    },
+    {
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Completa con el relativo de objeto para el libro que estás leyendo: 'See on raamat, _____ (que) ma praegu loen'.",
+      "opciones": ["mida", "mis", "kes", "kus"],
       "respuesta_correcta": "mida",
-      "feedback": "Opción `mida` es correcta. Feedback: *\"¡Excelente! El objeto directo de la acción progresiva 'testin' exige el partitivo relativo 'mida'\"*."
+      "explicacion": "Al ser el objeto directo de 'lugema' (que rige Partitivo), se utiliza 'mida': 'raamat, mida ma loen'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el adverbio relativo \"de donde\" (*kust*) para completar: \"Esta es la base de datos de donde descargo los datos\".",
-      "pregunta": "Frase: `See on andmebaas, ____________ ma andmed laadin.`",
-      "respuesta_correcta": "kust",
-      "feedback": "Entrada esperada: `kust`. Feedback: *\"¡Correcto! 'kust' indica el origen o procedencia de la transferencia\"*.-"
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué regla de puntuación es OBLIGATORIA en estonio antes de palabras como 'kes', 'mis', 'sest' o 'kuigi'?",
+      "opciones": [
+        "Se debe colocar obligatoriamente una coma (,)",
+        "Se debe poner un punto y coma (;)",
+        "No se permite ningún signo de puntuación",
+        "Se debe escribir en mayúscula"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "En estonio es una regla ortográfica estricta colocar una coma (,) antes de cualquier proposición subordinada o conector relativo."
     },
     {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el pronombre o adverbio relativo en estonio con su equivalente lógico.",
-      "pregunta": "- `kellega` -> `Con quien (Personas - Comitativo)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas las referencias cruzadas de relativo en estonio\"*.-"
+      "pregunta": "¿Es correcto decir 'Lähen koju, sest olen väsinud' para decir 'Voy a casa porque estoy cansado'?",
+      "opciones": ["Verdadero", "Falso"],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. 'Sest' es el conector causal estándar ('porque') y lleva su coma reglamentaria."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "siduv asesõna [[siduv asesõna]]",
-      "kes [[kes]]",
-      "mis [[mis]]",
-      "kus [[kus]]",
-      "kuhu [[kuhu]]",
-      "kust [[kust]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

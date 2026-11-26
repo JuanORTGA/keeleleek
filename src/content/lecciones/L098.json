@@ -1,213 +1,296 @@
 {
   "id_leccion": "L098",
-  "nivel": "C1",
-  "modulo": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
-  "titulo": "Repaso de comunicación de negocios",
+  "nivel": "B1",
+  "modulo": "B1: Rumbo a la Certificación Oficial HARNO",
+  "titulo": "Inmersión Real: Recursos y Canales para Hablar con Nativos",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Repaso de comunicación de negocios"
+    "Conocer las plataformas y espacios presenciales gratuitos en Estonia para practicar conversación con nativos (Keelekohvikud, integratsioon.ee).",
+    "Aprender a aprovechar el archivo audiovisual de ERR (Eesti Rahvusringhääling): series clásicas como 'Õnne 13', Vikerraadio y Jupiter.",
+    "Dominar las frases de apertura para iniciar conversaciones espontáneas en el trabajo, gimnasio o vecindario.",
+    "Aprender a gestionar la transición del inglés al estonio cuando un interlocutor nativo intenta cambiar de idioma.",
+    "Diseñar un ecosistema personal de inmersión pasiva y activa en el hogar."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De los Simulacros de Examen (L097) a la Vida Real en la Calle",
+    "resumen": "En L097 completamos con éxito el simulacro de examen estatal A2 con 100 puntos de evaluación.",
+    "conexion": "Los exámenes son solo puertas de entrada; el verdadero premio es poder conversar con los estonios en su propio idioma, reírte con sus anécdotas y sentirte en casa. En esta lección descubrirás los mejores canales de inmersión: cómo funcionan los Keelekohvikud de las bibliotecas, las aplicaciones de intercambio de idiomas, los canales de YouTube y series de televisión de ERR (como 'Õnne 13') y cómo romper el hielo con frases mágicas que desarman la timidez nórdica."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEn la gestión de proyectos de software, antes de abrir una aplicación al público en general (Public Release / General Availability), el equipo de ingeniería realiza una **reunión de revisión de lanzamiento (Launch Readiness Review - LRR)** para verificar que todos los canales de soporte, interfaces de usuario y APIs de comunicación operen con absoluta fluidez. \n\nEsta lección de repaso funciona como esa revisión de lanzamiento para tu capacidad de comunicación de negocios en el ecosistema informático de Estonia.\n\nHagamos una auditoría rápida de los términos clave y sus firmas sintácticas de caso:\n\n1. **valdama (dominar):** Rige obligatoriamente caso **Partitivo** directo para los conocimientos o lenguajes dominados.\n   - *Ma valdan eesti keelt.* (Domino el estonio).\n2. **läbi rääkima (negociar):** Rige la posposición **üle** (sobre) acompañada del sustantivo en caso **Genitivo** (singular o plural).\n   - *Me räägime läbi uue palga üle.* (Negociamos sobre el salario nuevo).\n3. **esitlema (presentar):** Rige caso **Alativo** (`-le`) para marcar al receptor o destinatario de la demostración.\n   - *Arendaja esitleb koodi kliendile.* (El desarrollador presenta el código al cliente).\n\n```\n   Estructura: [ Pronombre ] + [ valdan ] + [ Lenguaje en Partitivo ] ──► Ma valdan Pythonit\n   Estructura: [ Verbo ] + [ ülevaade ] + [ Genitivo + üle ]         ──► palga üle läbi rääkima\n```\n\n#### Vocabulario nuevo\n- **ärikommunikatsioon** (comunicación de negocios): *ärikommunikatsioon, ärikommunikatsiooni, ärikommunikatsiooni* (pronunciación: [æ-ri-kom-mu-ni-kat-si-on])\n- **tööandja** (empleador / patrono): *tööandja, tööandja, tööandjat* (pronunciación: [teː-and-ya])\n- **töövõtja** (empleado / contratista): *töövõtja, töövõtja, töövõtjat* (pronunciación: [teː-vet-ya])\n- **pakkumine** (propuesta / oferta): *pakkumine, pakkumise, pakkumist* (pronunciación: [pak-ku-mi-ne])\n- **esinema** (hacer una presentación / actuar): *esinema / esineda* (presente: *esinen*) (pronunciación: [e-si-ne-ma])\n\n#### Ejemplos\n1. **Täna me analüüsime eesti keele ärikommunikatsiooni peamisi reegleid.** (Hoy analizamos las reglas principales de la comunicación de negocios del estonio.)\n2. **Tööandja tegi kogenud arendajale uue ja väga hea pakkumise.** (El empleador le hizo una oferta nueva y muy buena al desarrollador experimentado. *pakkumise* = Genitivo total).\n3. **Pikaajaliste läbirääkimiste tulemus on töövõtjale väga kasulik.** (El resultado de las largas negociaciones es muy beneficioso para el empleado.)\n4. **Ma pean homme suure ja olulise kliendi ees edukalt esinema.** (Tengo que hacer una presentación con éxito ante un cliente grande e importante mañana. *ees* = Posposición).\n5. **Kas sa oled uue lepingu pakkumise andmed juba üle vaadanud?** (¿Has revisado ya los datos de la propuesta del nuevo contrato? *üle vaadanud* = Verbo compuesto).\n6. **See suurepärane äripakkumine tekitab meie meeskonnas palju huvi.** (Esta excelente propuesta de negocio genera mucho interés en nuestro equipo.)\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas sa oled valmis alustama uute läbirääkimistega tööandjaga (con el empleador)? (Laura, are you ready to start new negotiations with the employer?)\n* **Laura:** Jah, ma vaatasin pakkumise (la propuesta) uuesti üle ja kirjutasin oma palgasoovi valmis. (Yes, I reviewed the offer again and wrote my salary expectation.)\n* **Martin:** Kuidas on teiste tingimustega? Kas sa soovid ka paindlikku kodukontorit? (How about other conditions? Do you also want a flexible home office?)\n* **Laura:** Jah, see sisaldub meie ärikommunikatsioonis (comunicación de negocios) ja on kirjas lepingus. (Yes, that is included in our business communication and is written in the contract.)\n\n---",
+    "texto": "### Más Allá de los Exámenes: La Vida Real en Estonio\n\nMuchos extranjeros que viven en Tallinn o Tartu se encuentran con un dilema curioso: al intentar hablar estonio en una cafetería o en la oficina, el interlocutor local detecta el acento y cambia inmediatamente al inglés por cortesía o rapidez (**inglise keele lõks** = la trampa del inglés).\n\nPara superar esta barrera necesitas una estrategia deliberada y la frase mágica:\n- ***Palun räägime eesti keeles! Ma harjutan eksamiks.***  \n  *(¡Por favor hablemos en estonio! Estoy practicando para el examen).*  \n¡Al escuchar esta frase, el 99% de los estonios cambiará al estonio con una enorme sonrisa de orgullo y admiración hacia tu esfuerzo!\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     EL MAPA DE INMERSIÓN TOTAL EN ESTONIA                │\n├─────────────────┬──────────────────────────────┬─────────────────────────┤\n│  Canal          │  Plataforma / Lugar          │  Utilidad Práctica      │\n├─────────────────┼──────────────────────────────┼─────────────────────────┤\n│  1. Keelekohvik │  Bibliotecas públicas y      │  Conversación gratuita  │\n│                 │  Tallinna Keskraamatukogu    │  semanal con nativos    │\n├─────────────────┼──────────────────────────────┼─────────────────────────┤\n│  2. Tele y Cine │  Jupiter (jupiter.err.ee)    │  Películas estonias con │\n│                 │  Serie legendaria: 'Õnne 13' │  subtítulos en estonio  │\n├─────────────────┼──────────────────────────────┼─────────────────────────┤\n│  3. Raadio      │  Vikerraadio (vikerraadio.ee)│  Voz modulada y debates │\n│                 │  Podcast: 'Keelesaade'       │  culturales profundos   │\n├─────────────────┼──────────────────────────────┼─────────────────────────┤\n│  4. Diccionarios│  Sõnaveeb (sonaveeb.ee)      │  Ejemplos reales del EKI│\n│                 │  Keeleklikk (keeleklikk.ee)  │  y pronunciación nativa │\n└─────────────────┴──────────────────────────────┴─────────────────────────┘\n```\n\n### Frases Clave para Romper el Hielo con Nativos\n- *Vabandust, kas see koht on vaba?* (Disculpe, ¿este asiento está libre?).\n- *Ilus ilm täna, kas pole?* (Lindo día hoy, ¿verdad? - ¡El tiempo siempre funciona!).\n- *Kuidas see eesti keeles öeldakse?* (¿Cómo se dice esto en estonio?).\n- *Kas sa saaksid seda sõna palun korrata?* (¿Podrías repetir esa palabra, por favor?).",
     "ejemplos": [
       {
-        "estonio": "ärikommunikatsioon",
-        "traduccion": "comunicación de negocios",
-        "nota_fonetica": "[ärikommunikatsioon]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Palun räägime eesti keeles, sest ma soovin oma keeleoskust parandada!",
+        "traduccion": "¡Por favor hablemos en estonio, porque deseo mejorar mi nivel de idioma!",
+        "nota_fonetica": "[pa-lun raea-gi-me ees-ti kee-les sest ma soo-vin o-ma kee-le-os-kust pa-ran-da-da]",
+        "contexto": "La frase mágica para evitar que el interlocutor cambie al inglés",
+        "porque_cambia": "Inesivo de idioma 'eesti keeles' + subordinada causal ', sest'."
       },
       {
-        "estonio": "tööandja",
-        "traduccion": "empleador / patrono",
-        "nota_fonetica": "[tööandja]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Keskraamatukogus toimuvad igal kolmapäeval tasuta eesti keele kohvikud.",
+        "traduccion": "En la Biblioteca Central tienen lugar cada miércoles cafés de idioma estonio gratuitos.",
+        "nota_fonetica": "[kesk-raa-ma-tu-ko-gus toi-mu-vad i-gal kol-ma-pae-val ta-su-ta ees-ti kee-le koh-vi-kud]",
+        "contexto": "Información comunitaria de acceso libre",
+        "porque_cambia": "Adverbio temporal en Adesivo 'igal kolmapäeval' + adjetivo 'tasuta'."
       },
       {
-        "estonio": "töövõtja",
-        "traduccion": "empleado / contratista",
-        "nota_fonetica": "[töövõtja]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Jupiteri veebikanalist saab vaadata häid Eesti filme eesti subtiitritega.",
+        "traduccion": "En el canal web Jupiter se pueden ver buenas películas estonias con subtítulos en estonio.",
+        "nota_fonetica": "[yu-pi-te-ri vee-bi-ka-na-list saab vaa-da-ta haeid ees-ti fil-me ees-ti sub-tii-tri-te-ga]",
+        "contexto": "Estrategia de comprensión audiovisual en casa",
+        "porque_cambia": "Caso Comitativo plural de acompañamiento: 'subtiitritega'."
       },
       {
-        "estonio": "pakkumine",
-        "traduccion": "propuesta / oferta",
-        "nota_fonetica": "[pakkumine]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Vikerraadio saade 'Keelesaade' selgitab huvitavalt sõnade päritolu.",
+        "traduccion": "El programa 'Keelesaade' de Vikerraadio explica de forma interesante el origen de las palabras.",
+        "nota_fonetica": "[vi-ker-raad-yo saa-de kee-le-saa-de sel-gi-tab hu-vi-ta-valt seoe-na-de pae-ri-to-lu]",
+        "contexto": "Recomendación cultural para estudiantes curiosos",
+        "porque_cambia": "Palabra compuesta: 'Keelesaade' (programa de lengua) + objeto 'päritolu'."
       },
       {
-        "estonio": "esinema",
-        "traduccion": "hacer una presentación / actuar",
-        "nota_fonetica": "[esinema]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Isegi viis minutit igapäevast suhtlust naabriga teeb suuri imesid.",
+        "traduccion": "Incluso cinco minutos de conversación diaria con el vecino hace grandes milagros.",
+        "nota_fonetica": "[i-se-gi viis mi-nu-tit i-ga-pae-vast suht-lust naab-ri-ga teeb suu-ri i-me-sid]",
+        "contexto": "Estímulo y motivación para la práctica social cotidiana",
+        "porque_cambia": "Partitivo tras número 'viis minutit' + comitativo 'naabriga' + partitivo plural 'imesid'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Repaso de comunicación de negocios",
+        "titulo": "Recursos Gratuitos de Inmersión en Estonia",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Plataforma",
+          "Dirección Web",
+          "Contenido",
+          "Nivel Recomendado"
         ],
         "filas": [
           [
-            "ärikommunikatsioon",
-            "ärikommunikatsioon",
-            "comunicación de negocios"
+            "ERR Jupiter",
+            "jupiter.err.ee",
+            "Películas, series y documentales estonios",
+            "A2 — B1"
           ],
           [
-            "tööandja",
-            "tööandja",
-            "empleador / patrono"
+            "ERR Lihtsad Uudised",
+            "err.ee/lihtsad",
+            "Noticias diarias en estonio fácil",
+            "A2"
           ],
           [
-            "töövõtja",
-            "töövõtja",
-            "empleado / contratista"
+            "Sõnaveeb",
+            "sonaveeb.ee",
+            "Diccionario oficial y buscador de declinaciones",
+            "Todos los niveles"
           ],
           [
-            "pakkumine",
-            "pakkumine",
-            "propuesta / oferta"
+            "Keeleklikk",
+            "keeleklikk.ee",
+            "Cursos interactivos multimedia del ministerio",
+            "A1 — A2"
           ],
           [
-            "esinema",
-            "esinema / esineda",
-            "hacer una presentación / actuar"
+            "Integratsiooni Sihtasutus",
+            "integratsioon.ee",
+            "Cursos gratuitos, tandems y eventos culturales",
+            "A2 — B1"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "ärikommunikatsioon",
-      "traduccion": "comunicación de negocios",
-      "pronunciacion_ipa": "[ärikommunikatsioon]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "ärikommunikatsioon",
-        "genitivo": "ärikommunikatsiooni",
-        "partitivo": "ärikommunikatsiooni"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "keeleoskus",
+      "traduccion": "dominio del idioma / competencia lingüística",
+      "ejemplo": "Minu keeleoskus paraneb iga päevaga.",
+      "audio": "keeleoskus"
     },
     {
-      "palabra": "tööandja",
-      "traduccion": "empleador / patrono",
-      "pronunciacion_ipa": "[tööandja]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tööandja",
-        "genitivo": "tööandja",
-        "partitivo": "tööandjat"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "suhtlus",
+      "traduccion": "comunicación / interacción social",
+      "ejemplo": "Igapäevane suhtlus on oluline.",
+      "audio": "suhtlus"
     },
     {
-      "palabra": "töövõtja",
-      "traduccion": "empleado / contratista",
-      "pronunciacion_ipa": "[töövõtja]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "töövõtja",
-        "genitivo": "töövõtja",
-        "partitivo": "töövõtjat"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "subtiitrid",
+      "traduccion": "subtítulos",
+      "ejemplo": "Vaatan filmi subtiitritega.",
+      "audio": "subtiitrid"
     },
     {
-      "palabra": "pakkumine",
-      "traduccion": "propuesta / oferta",
-      "pronunciacion_ipa": "[pakkumine]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "pakkumine",
-        "genitivo": "pakkumise",
-        "partitivo": "pakkumist"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "tasuta",
+      "traduccion": "gratis / gratuito",
+      "ejemplo": "Keelekohvik on kõigile tasuta.",
+      "audio": "tasuta"
     },
     {
-      "palabra": "esinema",
-      "traduccion": "hacer una presentación / actuar",
-      "pronunciacion_ipa": "[esinema]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "esinema / esineda",
-        "genitivo": "esinema / esineda",
-        "partitivo": "esinema / esineda"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "naaber",
+      "traduccion": "vecino / vecina",
+      "ejemplo": "Rääkisin hommikul naabriga.",
+      "audio": "naaber"
+    },
+    {
+      "palabra": "enesetunne",
+      "traduccion": "estado de ánimo / cómo se siente uno",
+      "ejemplo": "Pärast saunaskäiku on hea enesetunne.",
+      "audio": "enesetunne"
+    },
+    {
+      "palabra": "päritolu",
+      "traduccion": "origen / procedencia",
+      "ejemplo": "Mis on selle sõna päritolu?",
+      "audio": "paritolu"
+    },
+    {
+      "palabra": "harjutamine",
+      "traduccion": "práctica / entrenamiento",
+      "ejemplo": "Harjutamine teeb meistriks.",
+      "audio": "harjutamine"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "En la Panadería del Barrio: Superando la Trampa del Inglés",
+      "contexto": "El estudiante compra pan y pide amablemente que continúen la conversación en estonio.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Müüja",
+          "texto": "Tere! Can I help you with something?",
+          "traduccion": "¡Hola! ¿Puedo ayudarle con algo?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Klient",
+          "texto": "Tere päevast! Palun räägime eesti keeles, ma harjutan eksamiks. Sooviksin ühe sooja rukkileiva ja kaks pirukat.",
+          "traduccion": "¡Buenas tardes! Por favor hablemos en estonio, estoy practicando para el examen. Quisiera un pan de centeno caliente y dos empanadillas."
+        },
+        {
+          "personaje": "Müüja",
+          "texto": "Oi, kui tore! Väga meeleldi! Kas soovite liha- või porgandipirukaid?",
+          "traduccion": "¡Uy, qué bien! ¡Con mucho gusto! ¿Desea empanadillas de carne o de zanahoria?"
+        },
+        {
+          "personaje": "Klient",
+          "texto": "Võtaksin ühe lihapiruka ja ühe porgandipiruka. Kui palju see kokku maksab?",
+          "traduccion": "Tomaría una de carne y una de zanahoria. ¿Cuánto cuesta todo junto?"
+        },
+        {
+          "personaje": "Müüja",
+          "texto": "Kokku teeb neli eurot ja viiskümmend senti. Te räägite väga ilusti eesti keelt!",
+          "traduccion": "En total son cuatro euros con cincuenta céntimos. ¡Usted habla estonio muy bien!"
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Mi Plan de Inmersión Social y Cultural",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios para romper la barrera del inglés y crear tus oportunidades de práctica.",
+    "secciones": [
+      {
+        "seccion": "1. Mis Frases Escudo contra el Inglés",
+        "tipo": "analisis",
+        "instruccion": "Copia a mano en tu cuaderno las 3 frases maestras para mantener la conversación en estonio y memorízalas.",
+        "items": [
+          "1. 'Palun räägime eesti keeles, sest ma harjutan eksamiks!'",
+          "2. 'Vabandage, ma õpin eesti keelt ja tahaksin harjutada.'",
+          "3. 'Kas te saaksite palun rääkida veidi aeglasemalt eesti keeles?'",
+          "4. 'Kuidas see eesti keeles täpselt kõlab?'"
+        ]
+      },
+      {
+        "seccion": "2. Plan Semanal de Consumo Cultural en Estonio",
+        "tipo": "transformacion",
+        "instruccion": "Escribe en tu cuaderno qué recurso multimedia consultarás cada día de la semana.",
+        "items": [
+          "1. Esmaspäev (ERR Lihtsad Uudised): Ma loen ja kuulan ...",
+          "2. Kolmapäev (Keelekohvik / Raadio): Ma kuulan Vikerraadio ...",
+          "3. Reede (Jupiter): Ma vaatan ühte Eesti filmi ... subtiitritega.",
+          "4. Laupäev (Pood / Turg): Ma ostan toitu ja räägin müüjaga ..."
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Conversaciones en la Comunidad",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio las siguientes interacciones de la vida cotidiana.",
+        "items": [
+          "1. Buenos días, ¿este periódico está en estonio fácil para estudiantes?",
+          "2. Disculpe, ¿podría decirme qué autobús va hacia la Plaza de la Libertad?",
+          "3. En la biblioteca hay un ambiente muy acogedor para leer en silencio.",
+          "4. Muchas gracias por su paciencia, me ayuda mucho hablar con usted."
+        ]
+      },
+      {
+        "seccion": "4. Mi Compromiso de Valentía Lingüística",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno una promesa de 4 oraciones comprometiéndote a hablar estonio en público a partir de hoy sin miedo al error.",
+        "items": [
+          "Línea 1 (julgus): Tänasest alates ei karda ma teha vigu, sest ...",
+          "Línea 2 (inglise keel): Kui keegi vastab mulle inglise keeles, siis ma ...",
+          "Línea 3 (igapäevaelu): Poodides, kohvikutes ja transpordis räägin ma ...",
+          "Línea 4 (tulevik): Eesti keel teeb minu elu siin palju ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Frase mágica: 'Palun räägime eesti keeles!' Recursos clave: err.ee/lihtsad, jupiter.err.ee, sonaveeb.ee y los keelekohvikud en bibliotecas. La práctica en comercios y con vecinos acelera la fluidez más que 100 horas de gramática teórica.",
+      "errores_comunes": "Avergonzarse cuando alguien nos corrige una declinación. Los estonios valoran enormemente que un extranjero intente hablar su idioma: cada corrección es un regalo de aprendizaje.",
+      "consejo_estudio": "Cambia el idioma del menú de tu teléfono móvil al estonio: en una semana habrás aprendido 50 palabras nuevas de uso constante sin darte cuenta."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Tu Carta de Presentación: Mi Proyecto Personal en Estonio (L099)",
+    "descripcion": "Conoces las plataformas y estrategias para hablar con nativos todos los días.",
+    "puente": "En L099 crearás tu obra cumbre: redactarás tu proyecto personal o profesional en estonio (minu projekt / enesetutvustus), sintetizando todo el vocabulario y las estructuras aprendidas para tu futuro en el país."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el término correcto para \"empleador\" como sujeto en: \"El empleador ofrece teletrabajo\".",
-      "pregunta": "Frase: `________ pakub kodukontorit.` Opciones: `tööandja`, `töövõtja`, `pakkumine`.",
+      "pregunta": "¿Qué frase es la más eficaz y cordial para pedir a un estonio que continúe la conversación en su idioma?",
       "opciones": [
-        "tööandja",
-        "töövõtja",
-        "pakkumine."
+        "Palun räägime eesti keeles! Ma harjutan eksamiks.",
+        "Miks sa räägid inglise keelt?",
+        "Ära räägi minuga inglise keeles!",
+        "Ei oska inglise keelt."
       ],
-      "respuesta_correcta": "tööandja",
-      "feedback": "Opción `tööandja` es correcta. Feedback: *\"¡Excelente! 'tööandja' es el empleador (quien da el trabajo), a diferencia de 'töövõtja' (quien lo toma)\"*.-"
+      "respuesta_correcta": 0,
+      "explicacion": "'Palun räägime eesti keeles! Ma harjutan eksamiks' es la petición amable y motivadora que desarma cualquier cambio al inglés."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el término \"propuesta/oferta\" en Genitivo (*pakkumise*) para completar: \"Acepto la propuesta\".",
-      "pregunta": "Frase: `Ma võtan uue ____________ vastu.`",
-      "respuesta_correcta": "pakkumise",
-      "feedback": "Entrada esperada: `pakkumise`. Feedback: *\"¡Correcto! El objeto directo total del verbo compuesto 'vastu võtma' (aceptar) va en Genitivo\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige el nombre del portal oficial de la televisión pública estonia con películas y series gratuitas: 'Vaatan filme lehel _____ (jupiter.err.ee)'.",
+      "opciones": [
+        "Jupiter",
+        "Saturn",
+        "Kroon",
+        "Postimees"
+      ],
+      "respuesta_correcta": "Jupiter",
+      "explicacion": "'Jupiter' (jupiter.err.ee) es la plataforma de streaming pública y gratuita de la radiotelevisión estonia (ERR)."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué actividad comunitaria gratuita organizan habitualmente las bibliotecas estonias para practicar conversación?",
+      "opciones": [
+        "Keelekohvik (Café de idiomas)",
+        "Tantsupidu",
+        "Laulupidu",
+        "Spordipäev"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Los 'Keelekohvikud' (cafés de idiomas) son tertulias semanales gratuitas en bibliotecas para conversar en estonio con apoyo de nativos."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el rol o término corporativo en estonio con su equivalente en la dinámica laboral.",
-      "pregunta": "- `tööandja` -> `Entidad que contrata y paga (Employer)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has superado con éxito la auditoría de comunicación de negocios C1\"*.-"
+      "pregunta": "¿Ver películas estonias con subtítulos en estonio ayuda a asociar la ortografía de dobles vocales y consonantes con su sonido real?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. La doble estimulación visual y auditiva sincronizada es uno de los métodos más potentes de aprendizaje báltico."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "ärikommunikatsioon [[ärikommunikatsioon]]",
-      "tööandja [[tööandja]]",
-      "töövõtja [[töövõtja]]",
-      "pakkumine [[pakkumine]]",
-      "esinema [[esinema]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

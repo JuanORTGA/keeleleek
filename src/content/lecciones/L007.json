@@ -1,183 +1,317 @@
 {
   "id_leccion": "L007",
   "nivel": "A1",
-  "modulo": "La Estructura de la Oración",
-  "titulo": "Género gramatical",
+  "modulo": "A1: La Oración Básica",
+  "titulo": "Paz Mental: Un Idioma Libre de Géneros",
   "objetivos": [
-    "Estudiar los fundamentos de la clase: Género gramatical.",
-    "Aprender el vocabulario y términos específicos relacionados.",
-    "Completar la práctica escrita para el cuaderno y las pruebas interactivas."
+    "Celebrar la ausencia total de género gramatical (masculino/femenino) en estonio.",
+    "Comprobar que adjetivos y profesiones no cambian jamás por el género de la persona o cosa.",
+    "Reutilizar 'tema / ta' con naturalidad para referirse a 'él' o a 'ella'.",
+    "Practicar la traducción y escritura en el cuaderno combinando descripciones y pronombres."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L001 - L006)",
+    "resumen": "En L006 vimos que en estonio no hay artículos ('el', 'la', 'un', 'una'). Además, desde el Módulo 1 sabemos que 'tema / ta' significa tanto 'él' como 'ella'.",
+    "conexion": "Hoy le añadimos a nuestra sopa la confirmación definitiva: en estonio las cosas no tienen sexo ni género gramatical. No tienes que memorizar si la mesa es femenina o el libro masculino, ni cambiar las terminaciones de los adjetivos de -o a -a."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "¿El Sol es masculino o femenino? ¡Ninguno!",
+      "texto": "En las lenguas romances nos pasamos la vida memorizando el género de cada objeto: ¿es *el* agua o *la* agua?, ¿es *el* puente o *la* puente? En estonio todo eso no existe.\n\nTodos los sustantivos son neutros por naturaleza. Y lo mejor de todo: **los adjetivos no cambian de terminación según el sujeto**.\n• *hea mees* = un hombre bueno\n• *hea naine* = una mujer buena\n• *hea kohv* = un café bueno"
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "Adjetivos Universales Invariables",
+      "encabezados": [
+        "Adjetivo Estonio",
+        "Con Sujeto Masculino",
+        "Con Sujeto Femenino",
+        "Con Objeto Inanimado"
+      ],
+      "filas": [
+        [
+          "ilus (hermoso/a)",
+          "ilus poiss (chico guapo)",
+          "ilus tüdruk (chica guapa)",
+          "ilus maja (casa bonita)"
+        ],
+        [
+          "tark (inteligente)",
+          "tark mees (hombre inteligente)",
+          "tark naine (mujer inteligente)",
+          "tark raamat (libro sabio)"
+        ],
+        [
+          "uus (nuevo/a)",
+          "uus kolleeg (nuevo colega)",
+          "uus kolleeg (nueva colega)",
+          "uus arvuti (ordenador nuevo)"
+        ],
+        [
+          "hea (bueno/a)",
+          "hea sõber (buen amigo)",
+          "hea sõber (buena amiga)",
+          "hea leib (buen pan)"
+        ]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "Profesiones para Todos",
+      "texto": "En estonio no existen palabras distintas para 'médico' y 'médica', o 'profesor' y 'profesora'. La palabra es idéntica:\n• *Ta on arst.* = Él es médico / Ella es médica.\n• *Ta on õpetaja.* = Él es profesor / Ella es profesora.\n• *Ta on arendaja.* = Él es desarrollador / Ella es desarrolladora."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "¿Cómo sabemos el sexo de alguien si hace falta?",
+      "texto": "Exactamente igual que en inglés o en la vida real: por el nombre propio (Kaspar, Laura), por palabras específicas como *mees* (hombre), *naine* (mujer), o simplemente por el contexto visual de la situación."
+    }
   ],
   "explicacion": {
-    "texto": "# Clase L007: Ausencia de Género Gramatical\n\nEl estonio no distingue entre masculino y femenino en sus sustantivos ni pronombres.\n\n## 1. El Pronombre Universal \"Tema / Ta\"\nExiste un único pronombre de tercera persona singular para referirse a \"él\", \"ella\" y a veces \"ello\":\n* **tema** (forma larga) o **ta** (forma corta).\n* *Tema on arendaja.* -> Él es desarrollador / Ella es desarrolladora.\n\nTampoco los adjetivos cambian de forma según el sexo del sujeto.\n\n---\n\n### Ejercicios para el Cuaderno\n1. Traduce al estonio: \"Él es profesor y ella es estudiante.\" (usa *õpetaja* y *õpilane*).\n2. Escribe una oración que demuestre que el adjetivo *tark* (inteligente) no cambia para masculino o femenino.\n",
+    "texto": "El estonio carece totalmente de género gramatical. Los adjetivos y profesiones no varían en función del sexo del referente. El pronombre de 3ª persona 'tema / ta' representa tanto a 'él' como a 'ella'.",
     "ejemplos": [
       {
-        "estonio": "Tere hommikust!",
-        "traduccion": "¡Buenos días!",
-        "nota_fonetica": "[ˈtere]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'tere'"
+        "estonio": "Tere! Tema on minu hea kolleeg Laura.",
+        "traduccion": "¡Hola! Ella es mi buena colega Laura.",
+        "nota_fonetica": "[TE-re TE-ma on MI-nu hea KOL-leeg LAU-ra]",
+        "porque_cambia": "'Tema' significa 'ella' gracias al nombre propio Laura, y 'hea' no cambia."
       },
       {
-        "estonio": "Ma õpin eesti keelt.",
-        "traduccion": "Estudio estonio.",
-        "nota_fonetica": "[ˈøppimɑ]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'õppima'"
+        "estonio": "Ta on väga tark arst.",
+        "traduccion": "Él/Ella es un/a médico/a muy inteligente.",
+        "nota_fonetica": "[ta on VÆ-ga tark arst]",
+        "porque_cambia": "La frase es completamente neutra y válida para un hombre o una mujer."
       },
       {
-        "estonio": "Eesti keel on ilus.",
-        "traduccion": "El estonio es hermoso.",
-        "nota_fonetica": "[keːl]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'keel'"
+        "estonio": "See poiss ja see tüdruk on head sõbrad, aitäh!",
+        "traduccion": "Este chico y esta chica son buenos amigos, ¡gracias!",
+        "nota_fonetica": "[see poiss ja see TÜD-ruk on head SÕB-rad ai-tæh]",
+        "porque_cambia": "Uso de sustantivos de género biológico (poiss / tüdruk) unidos por 'see' (L006) y 'aitäh' (L001)."
+      },
+      {
+        "estonio": "Eesti keel on väga ilus ja loogiline.",
+        "traduccion": "El idioma estonio es muy hermoso y lógico.",
+        "nota_fonetica": "[EES-ti keel on VÆ-ga I-lus ja LOO-gi-li-ne]",
+        "porque_cambia": "Dos adjetivos en su forma pura describiendo a 'keel' (idioma) con el verbo 'on' (L009)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Muestrario de Casos: 'tere'",
+        "titulo": "Sustantivos de Género Biológico Cotidianos",
         "encabezados": [
-          "Caso",
-          "Singular",
-          "Significado"
+          "Palabra Estonia",
+          "Pronunciación",
+          "Significado",
+          "Frase de Ejemplo"
         ],
         "filas": [
           [
-            "Nominativo (Nimetav)",
-            "tere",
-            "hola"
+            "mees",
+            "[mees]",
+            "hombre / esposo",
+            "Ta on tubli mees."
           ],
           [
-            "Genitivo (Omastav)",
-            "tere",
-            "de hola"
+            "naine",
+            "[NAI-ne]",
+            "mujer / esposa",
+            "Ta on tark naine."
           ],
           [
-            "Partitivo (Osastav)",
-            "teret",
-            "a/con/de hola"
+            "poiss",
+            "[poiss]",
+            "chico / niño",
+            "Poiss mängib."
+          ],
+          [
+            "tüdruk",
+            "[TÜD-ruk]",
+            "chica / niña",
+            "Tüdruk loeb raamatut."
+          ],
+          [
+            "ema / isa",
+            "[E-ma / I-sa]",
+            "madre / padre",
+            "Ema ja isa on kodus."
           ]
         ]
       }
     ],
-    "notes_culturales": "En Estonia, el lenguaje técnico e informático convive de forma cotidiana debido a la completa digitalización de la administración pública y su fuerte ecosistema de startups tecnológicas."
+    "notes_culturales": "Estonia es pionera global en igualdad social y digitalización. La ausencia de género en su gramática refleja una cultura donde las capacidades profesionales de una persona priman absolutamente sobre cualquier etiqueta."
   },
   "vocabulario": [
     {
-      "palabra": "tere",
-      "traduccion": "hola",
-      "pronunciacion_ipa": "[ˈtere]",
-      "tipo": "interjección",
-      "casos_relevantes": {
-        "nominativo": "tere",
-        "genitivo": "tere",
-        "partitivo": "teret"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
-    },
-    {
-      "palabra": "õppima",
-      "traduccion": "aprender / estudiar",
-      "pronunciacion_ipa": "[ˈøppimɑ]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "õppida",
-        "genitivo": "õpin",
-        "partitivo": "õpib"
-      },
-      "frase_ejemplo": "Ma õpin eesti keelt.",
-      "traduccion_ejemplo": "Estudio estonio."
-    },
-    {
-      "palabra": "keel",
-      "traduccion": "idioma / lengua",
-      "pronunciacion_ipa": "[keːl]",
+      "palabra": "mees",
+      "traduccion": "hombre / marido",
+      "pronunciacion_ipa": "[meːs]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "keel",
-        "genitivo": "keele",
-        "partitivo": "keelt"
-      },
-      "frase_ejemplo": "Eesti keel on ilus.",
-      "traduccion_ejemplo": "El estonio es hermoso."
+      "frase_ejemplo": "See mees räägib eesti keelt.",
+      "traduccion_ejemplo": "Este hombre habla estonio."
     },
     {
-      "palabra": "raamat",
-      "traduccion": "libro",
-      "pronunciacion_ipa": "[ˈrɑːmɑt]",
+      "palabra": "naine",
+      "traduccion": "mujer / esposa",
+      "pronunciacion_ipa": "[ˈnɑi.ne]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "raamat",
-        "genitivo": "raamatu",
-        "partitivo": "raamatut"
-      },
-      "frase_ejemplo": "Mul on uus raamat.",
-      "traduccion_ejemplo": "Tengo un libro nuevo."
+      "frase_ejemplo": "Naine loeb huvitavat lehte.",
+      "traduccion_ejemplo": "La mujer lee un periódico interesante."
+    },
+    {
+      "palabra": "tark",
+      "traduccion": "inteligente / sabio/a",
+      "pronunciacion_ipa": "[tɑrk]",
+      "tipo": "adjetivo",
+      "frase_ejemplo": "Sa oled väga tark.",
+      "traduccion_ejemplo": "Eres muy inteligente."
+    },
+    {
+      "palabra": "arst",
+      "traduccion": "médico / médica",
+      "pronunciacion_ipa": "[ɑrst]",
+      "tipo": "sustantivo (profesión)",
+      "frase_ejemplo": "Arst aitab haiget.",
+      "traduccion_ejemplo": "El/la médico/a ayuda al enfermo."
+    },
+    {
+      "palabra": "õpetaja",
+      "traduccion": "profesor / profesora",
+      "pronunciacion_ipa": "[ˈø.pe.tɑ.jɑ]",
+      "tipo": "sustantivo (profesión)",
+      "frase_ejemplo": "Meie õpetaja on tore.",
+      "traduccion_ejemplo": "Nuestro/a profesor/a es agradable."
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación práctica sobre Género gramatical",
-      "contexto": "Dos profesionales hablan en su oficina en Tallin",
+      "titulo": "Presentaciones en el Equipo de Startups",
+      "contexto": "Una bienvenida informal a nuevos integrantes en una empresa tecnológica de Tallin.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas see kood töötab?",
-          "traduccion": "¡Hola! ¿Cómo funciona este código?",
-          "tiempo": "presente"
+          "personaje": "Sander",
+          "estonio": "Tere kõigile! Tema on meie uus arendaja Maria.",
+          "traduccion": "¡Hola a todos! Ella es nuestra nueva desarrolladora Maria.",
+          "audio_url": null
         },
         {
-          "personaje": "Laura",
-          "estonio": "See töötab hästi. Kontrollime koos.",
-          "traduccion": "Funciona bien. Revisemos juntos.",
-          "tiempo": "presente"
+          "personaje": "Maria",
+          "estonio": "Tere! Väga meeldiv teiega kohtuda. Mina olen Maria.",
+          "traduccion": "¡Hola! Mucho gusto en conocerles. Yo soy Maria.",
+          "audio_url": null
+        },
+        {
+          "personaje": "Sander",
+          "estonio": "Ja tema on Rasmus, meie peadisainer. Ta on väga kogenud.",
+          "traduccion": "Y él es Rasmus, nuestro diseñador principal. Él tiene mucha experiencia.",
+          "audio_url": null
+        },
+        {
+          "personaje": "Rasmus",
+          "estonio": "Tere, Maria! Tere tulemast meie tiimi, aitäh!",
+          "traduccion": "¡Hola, Maria! Bienvenida a nuestro equipo, ¡gracias!",
+          "audio_url": null
         }
-      ],
-      "notes_gramaticales": "El verbo 'töötama' (trabajar/funcionar) se conjuga en tercera persona singular como 'töötab'."
+      ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Töövihik: Tarea Escrita para el Cuaderno",
+    "instrucciones": "Toma tu cuaderno de estonio y tu bolígrafo. Practiquemos la libertad de escribir sin preocuparte por el género.",
+    "secciones": [
+      {
+        "titulo": "1. El Espejo de los Adjetivos",
+        "descripcion": "Copia las siguientes frases en tu cuaderno y complétalas usando el mismo adjetivo 'tark' (inteligente) o 'ilus' (hermoso/a), comprobando que no sufre ninguna modificación:",
+        "tipo": "completar",
+        "items": [
+          "a) See mees on ____________ (tark).",
+          "b) See naine on ____________ (tark).",
+          "c) See maja on ____________ (ilus).",
+          "d) See tüdruk on ____________ (ilus)."
+        ]
+      },
+      {
+        "titulo": "2. Traducción Doble con 'Tema / Ta'",
+        "descripcion": "Traduce al estonio las siguientes dos frases y observa cómo la frase en estonio resulta ser idéntica para ambas:",
+        "tipo": "traduccion_escrita",
+        "items": [
+          "Frase 1: 'Él es un buen profesor.' → ___________________________________",
+          "Frase 2: 'Ella es una buena profesora.' → _______________________________",
+          "¿Qué notas en la traducción estonia?"
+        ]
+      },
+      {
+        "titulo": "3. Conexión de Ingredientes de la Sopa",
+        "descripcion": "Escribe en tu cuaderno las siguientes oraciones completas integrando saludos, pronombres, OLEMA y ausencia de género:",
+        "tipo": "redaccion_guiada",
+        "items": [
+          "a) '¡Hola! Ella es médica y él es profesor en Tallin.'",
+          "b) 'Hoy nosotros estamos con nuestro buen amigo, gracias.'",
+          "c) 'Este idioma es muy lógico y hermoso.'"
+        ]
+      },
+      {
+        "titulo": "4. Mini-perfil de dos personas en tu cuaderno",
+        "descripcion": "Escribe 2 frases sobre un amigo y una amiga tuya usando 'Ta on...':",
+        "tipo": "redaccion_personal",
+        "items": [
+          "Ejemplo 1 (sobre él): Ta on Markus ja ta on arendaja.",
+          "Ejemplo 2 (sobre ella): Ta on Laura ja ta on tark."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "• Sin género gramatical: ni adjetivos ni sustantivos tienen masculino/femenino.\n• 'Tema / ta' = él o ella indistintamente.\n• 'Hea' = bueno o buena; 'tark' = inteligente; 'arst' = médico o médica.",
+      "consejo_estudio": "Léete en voz alta tus oraciones del cuaderno para acostumbrarte a escuchar 'ta' tanto para hombres como para mujeres."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Próximo Ingrediente: El Detective Curioso (L010)",
+    "resumen": "Ya sabes afirmar con SVO, enfatizar con V2, hablar sin artículos y sin preocuparte por géneros.",
+    "conexion": "En la última lección del Módulo 2 (L010) aprenderás a hacer preguntas de investigación: ¿Quién? (Kes?), ¿Qué? (Mis?), ¿Dónde? (Kus?) y preguntas de confirmación con 'Kas'."
+  },
   "ejercicios": [
     {
       "tipo": "opcion_multiple",
-      "instruccion": "Elige la traducción correcta para la palabra de esta lección: 'tere'",
-      "pregunta": "¿Cuál es el significado de 'tere'?",
+      "pregunta": "¿Cómo cambia el adjetivo 'ilus' (hermoso) si se refiere a una mujer ('ilus naine') en lugar de a un hombre ('ilus mees')?",
       "opciones": [
-        "hola",
-        "computadora",
-        "perro",
-        "libro"
+        "Añade una '-a' final (ilusa naine)",
+        "No cambia en absoluto (ilus)",
+        "Añade '-e' (iluse naine)",
+        "Cambia de raíz completamente"
       ],
-      "respuesta_correcta": "hola",
-      "feedback": "¡Excelente! 'tere' significa 'hola'."
+      "respuesta_correcta": 1,
+      "explicacion": "En estonio no hay concordancia de género masculino/femenino, por lo que el adjetivo 'ilus' permanece idéntico."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la palabra 'tere' en el espacio en blanco.",
-      "pregunta": "En estonio se escribe: ________ (tere).",
-      "respuesta_correcta": "tere",
-      "feedback": "¡Muy bien escrito! La palabra es 'tere'."
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué significa la oración 'Ta on hea õpetaja'?",
+      "opciones": [
+        "Solo 'Él es un buen profesor'",
+        "Solo 'Ella es una buena profesora'",
+        "Puede significar tanto 'Él es un buen profesor' como 'Ella es una buena profesora'",
+        "Significa 'Nosotros somos buenos profesores'"
+      ],
+      "respuesta_correcta": 2,
+      "explicacion": "'Ta' significa indistintamente 'él' o 'ella', y 'õpetaja' sirve tanto para profesor como para profesora."
     },
     {
       "tipo": "verdadero_falso",
-      "instruccion": "Responde si la afirmación es correcta.",
-      "pregunta": "¿La traducción de 'tere' es 'hola'?",
+      "pregunta": "En estonio, las cosas inanimadas (como una casa o una mesa) tienen género masculino o femenino.",
+      "respuesta_correcta": false,
+      "explicacion": "¡Falso! En estonio no existe el género gramatical en ninguna palabra ni objeto."
+    },
+    {
+      "id": "l007_ex4",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Qué terminación adopta el verbo con el pronombre 'nemad' (ellos/ellas) en presente afirmativo?",
       "opciones": [
-        "Verdadero",
-        "Falso"
+        "-vad",
+        "-me",
+        "-te",
+        "-b"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "¡Correcto! 'tere' se traduce exactamente como 'hola'."
+      "respuesta_correcta": "-vad",
+      "explicacion": "La tercera persona del plural termina siempre en '-vad': 'nemad elavad, õpivad, räägivad'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "Recuerda que en estonio la primera sílaba siempre lleva el acento tónico principal y la duración de las letras cambia el significado de la palabra.",
-    "examples_audio": [
-      "tere [[ˈtere]]",
-      "õppima [[ˈøppimɑ]]",
-      "keel [[keːl]]",
-      "raamat [[ˈrɑːmɑt]]"
-    ]
-  },
-  "referencias": "EIS / Keeleleek Educational Guide for IT Professionals"
+  ]
 }

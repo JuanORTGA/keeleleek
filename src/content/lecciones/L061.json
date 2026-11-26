@@ -1,211 +1,302 @@
 {
   "id_leccion": "L061",
-  "nivel": "B2",
-  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
-  "titulo": "Modo potencial (kaheldav): -ne, probabilidad",
+  "nivel": "B1",
+  "modulo": "B1: Modos Verbales y Pasiva",
+  "titulo": "Posibilidades en el Aire: El Modo Potencial (-ne)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Modo potencial (kaheldav): -ne, probabilidad"
+    "Comprender la función del modo potencial (Potentsiaal / Võimaluslik kõneviis): expresar probabilidad o suposición sin certeza absoluta.",
+    "Reconocer el sufijo arcaico y formal '-ne-' en las conjugaciones verbales (lieneb, teadnevad).",
+    "Identificar cómo el estonio moderno suele sustituir el modo sintético por adverbios de probabilidad (arvatavasti, vist, tõenäoliselt).",
+    "Aprender a interpretar textos literarios, jurídicos o periodísticos donde el potencial aporta elegancia y matices de duda.",
+    "Distinguir con claridad el condicional hipotético (-ks) del potencial probable (-ne)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De las Hipótesis con -KS (L060) a las Probabilidades Reales",
+    "resumen": "En L060 dominamos el condicional (oleksin, teeksin, kui oleks) para hipótesis irreales y cortesía.",
+    "conexion": "¿Qué ocurre cuando algo no es una condición hipotética, sino una probabilidad sobre los hechos? El estonio cuenta con el Modo Potencial (Võimaluslik kõneviis o Potentsiaal) con el sufijo `-ne-`, utilizado para expresar probabilidad matizada ('Lieneb', 'Teadneva')."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEl modo **Potencial o de duda (kaheldav / võimalikkuse kõneviis)** se utiliza cuando el hablante no está cien por cien seguro de una afirmación o cuando reporta un hecho con cierto grado de probabilidad, escepticismo o basado en aproximaciones.\n\nEn el ámbito informático, equivale a realizar un **análisis probabilístico, simulaciones de pruebas o control de incertidumbre (Probability analysis / Fuzzing)**: evaluamos el comportamiento del sistema bajo un porcentaje de latencia o probabilidad de éxito estimado.\n\nEn el estonio formal, la probabilidad se puede expresar morfológicamente mediante el infijo **`-ne-`** insertado antes de la desinencia del presente (muy común en verbos como **tuleneda** - derivar / provenir):\n- *tulenema* (deberse a / derivar) -> *Süsteemi tõrge tule**ne**b vanast koodist.* (El fallo del sistema probablemente se debe a / deriva del código viejo).\n\nSin embargo, en el estonio hablado y profesional contemporáneo, el modo potencial se estructura de forma analítica combinando el verbo en tiempo presente o condicional con **adverbios de probabilidad**:\n\n- **tõenäoliselt** (probablemente): Indica alta certidumbre aproximada.\n- **võib-olla** (tal vez / quizás): Indica posibilidad abierta.\n- **tundub** (parece / dar la impresión): Expresa una observación de estado no confirmada oficialmente.\n\n```\nCertidumbre 100%:  [ Ma teen seda ]     (Hago esto - Hecho)\nProbabilidad Alta: [ Ma tõenäoliselt teen ] (Probablemente lo haga)\nPosibilidad:       [ Võib-olla ma teen ]    (Tal vez lo haga)\n```\n\nSaber matizar el nivel de certeza en tus reportes semanales evitará que asumas compromisos absolutos antes de realizar las pruebas unitarias pertinentes.\n\n#### Vocabulario nuevo\n- **kaheldav kõneviis** (modo potencial / de duda): *kaheldav kõneviis* (forma nominativa) (pronunciación: [ka-hel-dav ke-ne-viːs])\n- **tõenäoliselt** (probablemente): *tõenäoliselt* (adverbio) (pronunciación: [teː-næ-o-li-selt])\n- **võib-olla** (tal vez / quizás): *võib-olla* (adverbio) (pronunciación: [veib-ol-la])\n- **tunduma** (parecer / dar la impresión): *tunduma / tunduda* (presente: *tundub*) (pronunciación: [tun-du-ma])\n- **tuleneda** (deberse a / provenir de): *tuleneda / tuleneda* (presente: *tuleneb*) (pronunciación: [tu-le-ne-da])\n\n#### Ejemplos\n1. **See andmebaasi viga laheneb tõenäoliselt täna õhtuks.** (Este error de la base de datos probablemente se resolverá para hoy por la tarde.)\n2. **Võib-olla peame me uue serveri käivitama.** (Tal vez tengamos que arrancar un servidor nuevo.)\n3. **Süsteemi tõrge tuleneb sellest vanast koodist.** (El fallo del sistema se debe / probablemente proviene de este código viejo.)\n4. **See lahendus tundub olevat kõige parem ja turvalisem.** (Esta solución parece ser la mejor y más segura. *tundub olevat* = parece ser).\n5. **Tõenäoliselt me saame projekti esmaspäevaks valmis.** (Probablemente terminemos el proyecto para el lunes.)\n6. **Võib-olla ei ole see fail õiges kaustas salvestatud.** (Tal vez este archivo no esté guardado en la carpeta correcta.)\n\n#### Diálogo contextualizado\n* **Jaan:** Mis sa arvad, millest see võrguühenduse tõrge tuleneb (Potencial)? (¿Qué piensas, de dónde proviene este fallo de conexión de red?)\n* **Mari:** See tuleneb tõenäoliselt (probablemente) uue andmebaasi seadistusest. (Probablemente se deba a la configuración de la base de datos nueva.)\n* **Jaan:** Võib-olla (tal vez) me peaksime uuesti teste käivitama? (¿Tal vez deberíamos ejecutar las pruebas de nuevo?)\n* **Mari:** Jah, see tundub olevat hea oletus. Alustame kohe. (Sí, parece ser una buena suposición. Empecemos de inmediato.)\n\n---",
+    "texto": "### El Modo Potencial (Potentsiaal): La Expresión de la Probabilidad\n\nEl **Modo Potencial (potentsiaal)** es uno de los cuatro modos clásicos de la gramática estonia (junto al indicativo, imperativo y condicional). Expresa que una acción no es un hecho seguro, sino algo **probable, verosímil o conjeturable**.\n\nEn español equivale a construcciones como: *'Probablemente esté'*, *'Quizás sea'*, *'Acaso lo sepa'*.\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     ARQUITECTURA DEL MODO POTENCIAL                      │\n├──────────────┬───────────────────────────────┬───────────────────────────┤\n│  Verbo       │  Forma Potencial (-ne-)       │  Significado Español      │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  olema       │  lienen, liened, lieneb       │  quizás sea / puede ser   │\n│  (ser/estar) │  lieneme, lienete, lienevad   │                           │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  teadma      │  teadnen, teadned, teadneb    │  tal vez sepa             │\n│  (saber)     │  teadneme, teadnete, teadnevad│                           │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  saama       │  saanen, saaned, saaneb       │  quizás pueda / consiga   │\n│  (poder)     │  saaneme, saanete, saanevad   │                           │\n└──────────────┴───────────────────────────────┴───────────────────────────┘\n```\n\n### El Verbo OLEMA en Potencial: LIENEB\nEl verbo más célebre en este modo es la forma irregular **lieneb** (procedente de una raíz finougria arcaica compartida con el finés *lienee*):\n- *See asi **lieneb** tõsi.* = *Quizás esto sea verdad / Esto bien puede ser cierto.*\n- *Ta **lieneb** juba kodus.* = *Probablemente ya esté en casa.*\n\n### ¿Cómo Habla el Estonio Moderno de Hoy?\nEn la conversación cotidiana actual, los estonios prefieren usar el indicativo acompañado de potentes **adverbios de probabilidad**, aunque el modo potencial sigue muy vivo en la literatura, discursos formales y la prensa escrita culta:\n\n1. **vist** (probablemente / creo que / tal vez):\n   - *Ta on **vist** haige.* (Probablemente esté enfermo).\n2. **arvatavasti** (presumiblemente / según se cree):\n   - *Rong saabub **arvatavasti** õigel ajal.* (El tren presumiblemente llegará a tiempo).\n3. **tõenäoliselt** (muy probablemente):\n   - *Homme on **tõenäoliselt** päikesepaisteline ilm.* (Mañana con alta probabilidad hará sol).\n4. **vahest / ehk** (acaso / quizá):\n   - *Ehk kohtume homme.* (Quizá nos encontremos mañana).\n\nConocer el modo potencial te otorga una comprensión lectora de nivel C1 sobre textos solemnes y te permite distinguir matices entre certeza rotunda (*Ta teab*), hipótesis (*Ta teaks*) y mera probabilidad (*Ta teadneb / Ta vist teab*).",
     "ejemplos": [
       {
-        "estonio": "kaheldav kõneviis",
-        "traduccion": "modo potencial / de duda",
-        "nota_fonetica": "[kaheldav kõneviis]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "See uudis lieneb tõsi, kuigi keegi pole seda veel ametlikult kinnitanud.",
+        "traduccion": "Esta noticia probablemente sea cierta, aunque nadie la ha confirmado oficialmente aún.",
+        "nota_fonetica": "[see uu-dis lie-neb teo-si kui-gi kee-gi po-le se-da veel a-met-li-kult kin-ni-ta-nud]",
+        "contexto": "Artículo de opinión y análisis periodístico serio",
+        "porque_cambia": "Uso del potencial culto 'lieneb' (quizás sea / es probable que sea)."
       },
       {
-        "estonio": "tõenäoliselt",
-        "traduccion": "probablemente",
-        "nota_fonetica": "[tõenäoliselt]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ta teadneb sellest probleemist rohkem kui räägib.",
+        "traduccion": "Tal vez él sepa de este problema más de lo que cuenta.",
+        "nota_fonetica": "[ta tead-neb sel-lest prob-lee-mist roh-kem kui raea-gib]",
+        "contexto": "Comentario evaluativo sobre un testigo o colega",
+        "porque_cambia": "Potencial del verbo teadma -> 'teadneb' (expresa sospecha/probabilidad)."
       },
       {
-        "estonio": "võib-olla",
-        "traduccion": "tal vez / quizás",
-        "nota_fonetica": "[võib-olla]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tõenäoliselt jõuab meie lennuk Tallinna lennujaama enne südaööd.",
+        "traduccion": "Muy probablemente nuestro avión llegue al aeropuerto de Tallinn antes de medianoche.",
+        "nota_fonetica": "[teoe-nae-o-li-selt yeou-ab mei-e len-nuk tal-lin-na len-nu-yaa-ma en-ne sue-da-eoeod]",
+        "contexto": "Estimación del viaje en un vuelo con viento favorable",
+        "porque_cambia": "Expresión moderna de probabilidad con el adverbio 'tõenäoliselt'."
       },
       {
-        "estonio": "tunduma",
-        "traduccion": "parecer / dar la impresión",
-        "nota_fonetica": "[tunduma]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Arvatavasti on koosolek juba lõppenud ja ruum tühi.",
+        "traduccion": "Presumiblemente la reunión ya ha terminado y la sala está vacía.",
+        "nota_fonetica": "[ar-va-ta-vas-ti on koos-o-lek yu-ba leop-pe-nud ya ruum tue-hi]",
+        "contexto": "Deducción lógica al ver las luces apagadas",
+        "porque_cambia": "Uso del adverbio 'arvatavasti' para denotar conclusión probable."
       },
       {
-        "estonio": "tuleneda",
-        "traduccion": "deberse a / provenir de",
-        "nota_fonetica": "[tuleneda]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ehk lieneb parem oodata homseni enne otsuse tegemist.",
+        "traduccion": "Acaso sea mejor esperar hasta mañana antes de tomar una decisión.",
+        "nota_fonetica": "[ehk lie-neb pa-rem oo-da-ta hom-se-ni en-ne ot-su-se te-ge-mist]",
+        "contexto": "Consejo prudente en una junta directiva",
+        "porque_cambia": "Combinación del adverbio 'ehk' con el verbo en potencial 'lieneb'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Modo potencial (kaheldav): -ne, probabilidad",
+        "titulo": "Escala de Certeza en Estonio: De la Certeza a la Conjetura",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Nivel de Certeza",
+          "Modo / Recurso",
+          "Ejemplo en Estonio",
+          "Traducción al Español"
         ],
         "filas": [
           [
-            "kaheldav kõneviis",
-            "kaheldav kõneviis",
-            "modo potencial / de duda"
+            "100% Certeza",
+            "Indicativo puro",
+            "Ta on kodus.",
+            "Él está en casa (lo sé seguro)."
           ],
           [
-            "tõenäoliselt",
-            "tõenäoliselt",
-            "probablemente"
+            "80% Alta probabilidad",
+            "Adverbio tõenäoliselt",
+            "Ta on tõenäoliselt kodus.",
+            "Él está muy probablemente en casa."
           ],
           [
-            "võib-olla",
-            "võib-olla",
-            "tal vez / quizás"
+            "60% Probabilidad media",
+            "Adverbio arvatavasti",
+            "Ta on arvatavasti kodus.",
+            "Presumiblemente está en casa."
           ],
           [
-            "tunduma",
-            "tunduma / tunduda",
-            "parecer / dar la impresión"
+            "50% Duda razonable",
+            "Adverbio vist / ehk",
+            "Ta on vist kodus.",
+            "Creo que está en casa / Quizás."
           ],
           [
-            "tuleneda",
-            "tuleneda / tuleneda",
-            "deberse a / provenir de"
+            "50% Formal/Literario",
+            "Modo Potencial (-ne)",
+            "Ta lieneb kodus.",
+            "Quizás esté en casa / Es conjeturable."
+          ],
+          [
+            "0% Hipótesis pura",
+            "Modo Condicional (-ks)",
+            "Ta oleks kodus (kui...)",
+            "Él estaría en casa (si pudiera)."
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "kaheldav kõneviis",
-      "traduccion": "modo potencial / de duda",
-      "pronunciacion_ipa": "[kaheldav kõneviis]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kaheldav kõneviis",
-        "genitivo": "kaheldav kõneviis",
-        "partitivo": "kaheldav kõneviis"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "potentsiaal",
+      "traduccion": "modo potencial",
+      "ejemplo": "Potentsiaal väljendab tõenäosust.",
+      "audio": "potentsiaal"
+    },
+    {
+      "palabra": "lieneb",
+      "traduccion": "tal vez sea / probablemente es (olema)",
+      "ejemplo": "See lieneb parim lahendus.",
+      "audio": "lieneb"
     },
     {
       "palabra": "tõenäoliselt",
-      "traduccion": "probablemente",
-      "pronunciacion_ipa": "[tõenäoliselt]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tõenäoliselt",
-        "genitivo": "tõenäoliselt",
-        "partitivo": "tõenäoliselt"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "muy probablemente",
+      "ejemplo": "Tõenäoliselt tuleb homme vihma.",
+      "audio": "toenaoliselt"
     },
     {
-      "palabra": "võib-olla",
-      "traduccion": "tal vez / quizás",
-      "pronunciacion_ipa": "[võib-olla]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "võib-olla",
-        "genitivo": "võib-olla",
-        "partitivo": "võib-olla"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "arvatavasti",
+      "traduccion": "presumiblemente / al parecer",
+      "ejemplo": "Ta arvatavasti ei tea seda veel.",
+      "audio": "arvatavasti"
     },
     {
-      "palabra": "tunduma",
-      "traduccion": "parecer / dar la impresión",
-      "pronunciacion_ipa": "[tunduma]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "tunduma / tunduda",
-        "genitivo": "tunduma / tunduda",
-        "partitivo": "tunduma / tunduda"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "vist",
+      "traduccion": "quizás / tal vez / creo que",
+      "ejemplo": "Kell on vist juba kümme.",
+      "audio": "vist"
     },
     {
-      "palabra": "tuleneda",
-      "traduccion": "deberse a / provenir de",
-      "pronunciacion_ipa": "[tuleneda]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "tuleneda / tuleneda",
-        "genitivo": "tuleneda / tuleneda",
-        "partitivo": "tuleneda / tuleneda"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "ehk",
+      "traduccion": "tal vez / acaso / o bien",
+      "ejemplo": "Ehk saame homme kokku?",
+      "audio": "ehk"
+    },
+    {
+      "palabra": "teadneb",
+      "traduccion": "tal vez sabe (teadma)",
+      "ejemplo": "Ta teadneb selle vastust.",
+      "audio": "teadneb"
+    },
+    {
+      "palabra": "võimalus",
+      "traduccion": "posibilidad / oportunidad",
+      "ejemplo": "Alati on võimalus õppida.",
+      "audio": "voimalus"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Buscando al Colega Desaparecido",
+      "contexto": "Dos empleados buscan al jefe de proyecto antes de una videoconferencia importante.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Marek",
+          "texto": "Kas sa tead, kus direktor on? Koosolek algab viie minuti pärast!",
+          "traduccion": "¿Sabes dónde está el director? ¡La reunión empieza dentro de cinco minutos!"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Kadri",
+          "texto": "Teda pole kabinetis. Ta lieneb veel teel lennujaamast siia.",
+          "traduccion": "No está en su despacho. Probablemente todavía esté de camino desde el aeropuerto hacia aquí."
+        },
+        {
+          "personaje": "Marek",
+          "texto": "Kas ta helistas või kirjutas?",
+          "traduccion": "¿Llamó o escribió?"
+        },
+        {
+          "personaje": "Kadri",
+          "texto": "Ei, aga arvatavasti oli tema lend edasi lükatud. Helistan talle kohe.",
+          "traduccion": "No, pero presumiblemente su vuelo fue aplazado. Lo llamo de inmediato."
+        },
+        {
+          "personaje": "Marek",
+          "texto": "Jah, tee seda! Tõenäoliselt alustame meie koosolekut ilma temata.",
+          "traduccion": "¡Sí, hazlo! Con alta probabilidad iniciaremos nuestra reunión sin él."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Modo Potencial y la Expresión de Probabilidad",
+    "instrucciones": "Realiza estos 4 ejercicios a mano en tu cuaderno para asimilar la escala de probabilidad y las formas potenciales del estonio.",
+    "secciones": [
+      {
+        "seccion": "1. Análisis de Certeza vs. Probabilidad",
+        "tipo": "analisis",
+        "instruccion": "Copia las oraciones y clasifícalas según indiquen 'Certeza Absoluta (100%)', 'Probabilidad/Duda (50-80%)' o 'Hipótesis Condicional'.",
+        "items": [
+          "1. 'Buss saabub täpselt kell viis.' -> Categoría: _______________________________",
+          "2. 'See asi lieneb väga keeruline.' -> Categoría: _______________________________",
+          "3. 'Ta ostaks auto, kui tal oleks raha.' -> Categoría: _________________________",
+          "4. 'Nad on vist juba teatrisse läinud.' -> Categoría: _________________________"
+        ]
+      },
+      {
+        "seccion": "2. Modernización del Potencial Clásico",
+        "tipo": "transformacion",
+        "instruccion": "Reescribe cada oración literaria con el modo potencial sustituyéndola por una versión moderna coloquial con 'vist', 'tõenäoliselt' o 'arvatavasti'.",
+        "items": [
+          "1. 'Ta lieneb väsinud.' -> Versión moderna: ____________________________________",
+          "2. 'Meister teadneb selle masina saladust.' -> Versión moderna: ________________",
+          "3. 'See lieneb tõsi.' -> Versión moderna: ______________________________________",
+          "4. 'Koosolek lõppeneb varsti.' -> Versión moderna: _____________________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Matices de Probabilidad",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio expresando con exactitud los distintos grados de probabilidad.",
+        "items": [
+          "1. Muy probablemente ellos lleguen mañana a Tartu.",
+          "2. Creo que (tal vez) dejé las llaves en casa.",
+          "3. Presumiblemente el examen no será demasiado difícil.",
+          "4. Quizá sea mejor hablar con el médico hoy mismo."
+        ]
+      },
+      {
+        "seccion": "4. Mis Pronósticos para el Fin de Semana",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno un breve párrafo de 4 oraciones formulando predicciones probables para tu próximo fin de semana usando 'tõenäoliselt', 'arvatavasti', 'vist' y 'ehk'.",
+        "items": [
+          "Oración 1 (tõenäoliselt): Nädalavahetusel ma tõenäoliselt ...",
+          "Oración 2 (arvatavasti): Ilm on arvatavasti ...",
+          "Oración 3 (vist): Laupäeva õhtul ma vist ...",
+          "Oración 4 (ehk): Pühapäeval me ehk ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "El modo potencial utiliza el sufijo '-ne-' (lieneb = tal vez sea, teadneb = tal vez sepa). En el lenguaje diario moderno se sustituye por adverbios como tõenäoliselt (muy probablemente), arvatavasti (presumiblemente) o vist (tal vez/creo que).",
+      "errores_comunes": "Confundir condicional (-ks) con potencial (-ne). 'Oleks' es 'sería' (si se cumpliera algo irreal). 'Lieneb' es 'probablemente es' (un hecho del mundo real del que dudamos).",
+      "consejo_estudio": "Aprende el comodín 'vist' [vist]: es la palabra más común que usan los estonios para suavizar cualquier afirmación cotidiana sin sonar tajantes."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: El Modo Citativo y el 'Dicen por ahí' (L062)",
+    "descripcion": "Ya sabes cómo expresar probabilidades objetivas y conjeturas.",
+    "puente": "En L062 conocerás una de las joyas lingüísticas más fascinantes del estonio: el Kaudne kõneviis (Modo Citativo en -vat), que te permite reportar lo que otros dicen sin asumir responsabilidad por la veracidad de la noticia."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la opción que traduzca correctamente: \"Probablemente vendré\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Qué significado transmite la forma verbal en modo potencial 'lieneb' (verbo olema)?",
       "opciones": [
-        "- a) *Ma kindlasti tulen.* (con seguridad)"
+        "Tal vez sea / Es probable que sea",
+        "Ojalá fuera",
+        "Era obligatoriamente",
+        "No puede ser"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Correcto! 'tõenäoliselt' indica una probabilidad elevada de que ocurra la acción\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "'Lieneb' es la forma del modo potencial del verbo 'olema', que expresa que algo es probable o verosímil."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la tercera persona singular del verbo \"tulenema\" (*tuleneb*) para expresar \"proviene de\".",
-      "pregunta": "Frase: `Probleem ____________ (tulenema) vanast seadmest.`",
-      "respuesta_correcta": "tuleneb",
-      "feedback": "Entrada esperada: `tuleneb`. Feedback: *\"¡Perfecto! 'tuleneb' expresa que el problema se debe o deriva probabilísticamente de una causa específica\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige el adverbio cotidiano más natural para decir 'Creo que / Tal vez': 'Ta on _____ (tal vez) juba kodus'.",
+      "opciones": [
+        "vist",
+        "alati",
+        "mitte",
+        "enam"
+      ],
+      "respuesta_correcta": "vist",
+      "explicacion": "'Vist' es el adverbio más frecuente en el estonio diario para indicar suposición o probabilidad ('creo que / tal vez')."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál de estos adverbios indica el grado más alto de probabilidad demostrable?",
+      "opciones": [
+        "tõenäoliselt",
+        "vahel",
+        "harva",
+        "mitte kunagi"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "'Tõenäoliselt' significa 'muy probablemente / con alta probabilidad' (de 'tõenäoline' = verosímil/probable)."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une la expresión en estonio con el nivel de seguridad que transmite.",
-      "pregunta": "- `Süsteem töötab` -> `Certeza Absoluta (Hecho / 100%)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has asimilado la gradación del potencial en la comunicación técnica\"*.-"
+      "pregunta": "¿En el estonio hablado actual los adverbios como 'tõenäoliselt' y 'vist' han sustituido casi por completo al modo potencial sintético con '-ne-'?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. En la conversación cotidiana se usan los adverbios, reservando el modo potencial para textos formales, literarios o jurídicos."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "kaheldav kõneviis [[kaheldav kõneviis]]",
-      "tõenäoliselt [[tõenäoliselt]]",
-      "võib-olla [[võib-olla]]",
-      "tunduma [[tunduma]]",
-      "tuleneda [[tuleneda]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

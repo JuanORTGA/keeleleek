@@ -1,183 +1,341 @@
 {
   "id_leccion": "L005",
   "nivel": "A1",
-  "modulo": "La Estructura de la Oración",
-  "titulo": "Flexibilidad del orden",
+  "modulo": "A1: La Oración Básica",
+  "titulo": "El Arte de la Flexibilidad: Énfasis a tu Manera y la Regla V2",
   "objetivos": [
-    "Estudiar los fundamentos de la clase: Flexibilidad del orden.",
-    "Aprender el vocabulario y términos específicos relacionados.",
-    "Completar la práctica escrita para el cuaderno y las pruebas interactivas."
+    "Descubrir la flexibilidad sintáctica del estonio para enfatizar tiempo, lugar u objeto.",
+    "Comprender y dominar la 'Regla del Verbo en Segunda Posición' (V2).",
+    "Aprender a invertir Sujeto y Verbo de forma natural cuando una frase empieza por adverbios como 'Täna' (hoy) o 'Siin' (aquí).",
+    "Practicar la transformación de oraciones SVO a oraciones con énfasis escrito en el cuaderno."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L001 - L004)",
+    "resumen": "En la lección anterior (L004) cocinamos la estructura estándar SVO ('Ma söön leiba', 'Ta joob kohvi'). Sabemos que el orden neutro coloca siempre al sujeto primero, seguido de la acción.",
+    "conexion": "¿Pero qué pasa cuando queremos destacar CUÁNDO o DÓNDE ocurre algo? En esta lección aprendemos el truco estonio del V2: puedes mover casi cualquier ingrediente al inicio, siempre que el verbo permanezca en la segunda posición."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "¿Qué es la Regla V2?",
+      "texto": "En estonio, la posición número 1 de la oración es el 'foco de atención'. Si pones una palabra de tiempo (como *Täna* = hoy) o de lugar (como *Siin* = aquí) en primer lugar, el Sujeto da un paso atrás y el **Verbo conjugado se mantiene firme en la 2ª posición**.\n\n• Neutro (SVO): **Ma** (1) **õpin** (2) täna eesti keelt.\n• Énfasis en el tiempo (V2): **Täna** (1) **õpin** (2) **ma** (3) eesti keelt."
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "Comparación: Orden Neutro vs Énfasis Frontal",
+      "encabezados": [
+        "Elemento Inicial (Foco)",
+        "Verbo (2ª posición)",
+        "Sujeto (3ª posición)",
+        "Resto de la Frase",
+        "Significado y Matiz"
+      ],
+      "filas": [
+        [
+          "Ma (Sujeto)",
+          "joon",
+          "—",
+          "hommikul kohvi.",
+          "Neutral: Yo bebo café por la mañana."
+        ],
+        [
+          "Hommikul (Tiempo)",
+          "joon",
+          "ma",
+          "kohvi.",
+          "Énfasis en el momento: Por la mañana bebo café."
+        ],
+        [
+          "Kohvi (Objeto)",
+          "joon",
+          "ma",
+          "igal hommikul.",
+          "Énfasis en lo que tomo: ¡Café es lo que bebo cada mañana!"
+        ],
+        [
+          "Siin (Lugar)",
+          "on",
+          "meie",
+          "uus kontor.",
+          "Énfasis en el lugar: Aquí está nuestra nueva oficina."
+        ],
+        [
+          "Täna (Tiempo)",
+          "oleme",
+          "me",
+          "Tallinnas.",
+          "Énfasis: Hoy estamos en Tallin."
+        ]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "Regla Mnemotécnica del Imán Verbal",
+      "texto": "Imagina que el verbo tiene un imán atado al número 2. No importa qué palabra pongas al principio de la frase: el verbo vendrá inmediatamente después, y el sujeto pasará detrás de él."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "¿Por qué los estonios hacen esto?",
+      "texto": "Porque el estonio es un idioma muy expresivo que no necesita entonaciones exageradas ni palabras adicionales para dar énfasis. Con solo colocar al principio lo más importante de tu mensaje, el oyente sabe al instante dónde está el foco de tu atención."
+    }
   ],
   "explicacion": {
-    "texto": "# Clase L005: Flexibilidad del Orden (OVS y la Regla del Verbo en Segunda Posición)\n\nEl estonio permite flexibilidad sintáctica para cambiar el enfoque (énfasis) de la oración.\n\n## 1. La Regla del Verbo en Segunda Posición (V2)\nAunque los elementos se muevan, en la mayoría de las oraciones declarativas principales, el verbo conjugado prefiere mantenerse como el **segundo elemento** lógico de la oración.\n* *Täna (1) õpin (2) ma eesti keelt.* (Hoy estudio yo estonio).\n\n## 2. Orden OVS (Objeto - Verbo - Sujeto)\nSe usa para dar énfasis al objeto:\n* *Selle raamatu (O) ostis (V) isa (S).* -> Este libro lo compró papá (enfatizando el libro).\n\n---\n\n### Ejercicios para el Cuaderno\n1. Reescribe la oración *Ma söön õuna* usando el orden OVS.\n2. Explica con tus palabras la regla V2 en estonio.\n3. Escribe una oración que comience con un adverbio de tiempo (ej. *Täna*) y coloca el verbo en segunda posición.\n",
+    "texto": "La regla V2 establece que el verbo conjugado ocupa el segundo lugar lógico de la oración. Cuando un adverbio de tiempo o lugar se coloca al inicio para darle énfasis, el sujeto se traslada a la tercera posición.",
     "ejemplos": [
       {
-        "estonio": "Tere hommikust!",
-        "traduccion": "¡Buenos días!",
-        "nota_fonetica": "[ˈtere]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'tere'"
+        "estonio": "Täna õpin ma eesti keelt, aitäh!",
+        "traduccion": "Hoy estudio yo estonio, ¡gracias!",
+        "nota_fonetica": "[TÆ-na Õ-pin ma EES-ti keelt ai-tæh]",
+        "porque_cambia": "Empieza con 'Täna' (posición 1), el verbo 'õpin' queda en posición 2 y 'ma' pasa a la posición 3."
       },
       {
-        "estonio": "Ma õpin eesti keelt.",
-        "traduccion": "Estudio estonio.",
-        "nota_fonetica": "[ˈøppimɑ]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'õppima'"
+        "estonio": "Siin on minu hea sõber Kaspar.",
+        "traduccion": "Aquí está mi buen amigo Kaspar.",
+        "nota_fonetica": "[siin on MI-nu hea SÕ-ber KAS-par]",
+        "porque_cambia": "Adverbio de lugar 'siin' en posición 1 + verbo 'on' (L009) en posición 2."
       },
       {
-        "estonio": "Eesti keel on ilus.",
-        "traduccion": "El estonio es hermoso.",
-        "nota_fonetica": "[keːl]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'keel'"
+        "estonio": "Kohvi joob ta ainult hommikuti.",
+        "traduccion": "Café lo bebe él/ella únicamente por las mañanas.",
+        "nota_fonetica": "[KOH-vi joob ta AI-nult HOM-mi-ku-ti]",
+        "porque_cambia": "Énfasis frontal en el objeto 'Kohvi' seguido del verbo 'joob' y el pronombre 'ta'."
+      },
+      {
+        "estonio": "Praegu oleme me väga hõivatud.",
+        "traduccion": "Ahora estamos nosotros muy ocupados.",
+        "nota_fonetica": "[PRÆE-gu O-le-me me VÆ-ga HÕI-va-tud]",
+        "porque_cambia": "'Praegu' (ahora) en 1ª posición + 'oleme' en 2ª + 'me' en 3ª."
       }
     ],
     "tablas": [
       {
-        "titulo": "Muestrario de Casos: 'tere'",
+        "titulo": "Adverbios Clave para Iniciar Frases con Énfasis",
         "encabezados": [
-          "Caso",
-          "Singular",
-          "Significado"
+          "Adverbio Estonio",
+          "Pronunciación",
+          "Significado",
+          "Ejemplo V2"
         ],
         "filas": [
           [
-            "Nominativo (Nimetav)",
-            "tere",
-            "hola"
+            "Täna",
+            "[TÆ-na]",
+            "Hoy",
+            "Täna olen ma kodus."
           ],
           [
-            "Genitivo (Omastav)",
-            "tere",
-            "de hola"
+            "Homme",
+            "[HOM-me]",
+            "Mañana",
+            "Homme loen ma raamatut."
           ],
           [
-            "Partitivo (Osastav)",
-            "teret",
-            "a/con/de hola"
+            "Nüüd / Praegu",
+            "[nüüd / PRÆE-gu]",
+            "Ahora",
+            "Nüüd räägime me eesti keeles."
+          ],
+          [
+            "Siin",
+            "[siin]",
+            "Aquí",
+            "Siin elan ma."
+          ],
+          [
+            "Seal",
+            "[seal]",
+            "Allí",
+            "Seal töötavad nad."
           ]
         ]
       }
     ],
-    "notes_culturales": "En Estonia, el lenguaje técnico e informático convive de forma cotidiana debido a la completa digitalización de la administración pública y su fuerte ecosistema de startups tecnológicas."
+    "notes_culturales": "En la comunicación estonia, empezar con el tiempo o el lugar es sumamente común: 'Täna teeme seda' (Hoy haremos esto). Demuestra pragmatismo y orientación directa a los hechos."
   },
   "vocabulario": [
     {
-      "palabra": "tere",
-      "traduccion": "hola",
-      "pronunciacion_ipa": "[ˈtere]",
-      "tipo": "interjección",
-      "casos_relevantes": {
-        "nominativo": "tere",
-        "genitivo": "tere",
-        "partitivo": "teret"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "täna",
+      "traduccion": "hoy",
+      "pronunciacion_ipa": "[ˈtæ.nɑ]",
+      "tipo": "adverbio",
+      "frase_ejemplo": "Täna on ilus ilm.",
+      "traduccion_ejemplo": "Hoy hace buen tiempo."
     },
     {
-      "palabra": "õppima",
-      "traduccion": "aprender / estudiar",
-      "pronunciacion_ipa": "[ˈøppimɑ]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "õppida",
-        "genitivo": "õpin",
-        "partitivo": "õpib"
-      },
-      "frase_ejemplo": "Ma õpin eesti keelt.",
-      "traduccion_ejemplo": "Estudio estonio."
+      "palabra": "homme",
+      "traduccion": "mañana (el día siguiente)",
+      "pronunciacion_ipa": "[ˈhom.me]",
+      "tipo": "adverbio",
+      "frase_ejemplo": "Homme kohtume uuesti.",
+      "traduccion_ejemplo": "Mañana nos encontramos de nuevo."
     },
     {
-      "palabra": "keel",
-      "traduccion": "idioma / lengua",
-      "pronunciacion_ipa": "[keːl]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "keel",
-        "genitivo": "keele",
-        "partitivo": "keelt"
-      },
-      "frase_ejemplo": "Eesti keel on ilus.",
-      "traduccion_ejemplo": "El estonio es hermoso."
+      "palabra": "praegu",
+      "traduccion": "ahora / en este momento",
+      "pronunciacion_ipa": "[ˈpræe.gu]",
+      "tipo": "adverbio",
+      "frase_ejemplo": "Praegu mul pole aega.",
+      "traduccion_ejemplo": "Ahora no tengo tiempo."
     },
     {
-      "palabra": "raamat",
-      "traduccion": "libro",
-      "pronunciacion_ipa": "[ˈrɑːmɑt]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "raamat",
-        "genitivo": "raamatu",
-        "partitivo": "raamatut"
-      },
-      "frase_ejemplo": "Mul on uus raamat.",
-      "traduccion_ejemplo": "Tengo un libro nuevo."
+      "palabra": "siin",
+      "traduccion": "aquí",
+      "pronunciacion_ipa": "[siːn]",
+      "tipo": "adverbio",
+      "frase_ejemplo": "Mina olen siin.",
+      "traduccion_ejemplo": "Yo estoy aquí."
+    },
+    {
+      "palabra": "seal",
+      "traduccion": "allí",
+      "pronunciacion_ipa": "[seɑl]",
+      "tipo": "adverbio",
+      "frase_ejemplo": "Kontor on seal.",
+      "traduccion_ejemplo": "La oficina está allí."
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación práctica sobre Flexibilidad del orden",
-      "contexto": "Dos profesionales hablan en su oficina en Tallin",
+      "titulo": "Planes en la Biblioteca Central de Tartu",
+      "contexto": "Dos estudiantes universitarios coordinan su sesión de estudio.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas see kood töötab?",
-          "traduccion": "¡Hola! ¿Cómo funciona este código?",
-          "tiempo": "presente"
+          "personaje": "Mirel",
+          "estonio": "Tere, Rasmus! Kus sa praegu oled?",
+          "traduccion": "¡Hola, Rasmus! ¿Dónde estás ahora?",
+          "audio_url": null
         },
         {
-          "personaje": "Laura",
-          "estonio": "See töötab hästi. Kontrollime koos.",
-          "traduccion": "Funciona bien. Revisemos juntos.",
-          "tiempo": "presente"
+          "personaje": "Rasmus",
+          "estonio": "Tere! Siin olen ma, teisel korrusel.",
+          "traduccion": "¡Hola! Aquí estoy yo, en el segundo piso.",
+          "audio_url": null
+        },
+        {
+          "personaje": "Mirel",
+          "estonio": "Suurepärane. Täna loeme me seda artiklit, eks?",
+          "traduccion": "Excelente. Hoy leemos este artículo, ¿verdad?",
+          "audio_url": null
+        },
+        {
+          "personaje": "Rasmus",
+          "estonio": "Jah, täna loeme me artiklit ja homme kirjutame kokkuvõtte.",
+          "traduccion": "Sí, hoy leemos el artículo y mañana escribimos el resumen.",
+          "audio_url": null
+        },
+        {
+          "personaje": "Mirel",
+          "estonio": "Väga hea plaan, aitäh!",
+          "traduccion": "¡Muy buen plan, gracias!",
+          "audio_url": null
         }
-      ],
-      "notes_gramaticales": "El verbo 'töötama' (trabajar/funcionar) se conjuga en tercera persona singular como 'töötab'."
+      ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Töövihik: Tarea Escrita para el Cuaderno",
+    "instrucciones": "Toma tu cuaderno de estonio. Vamos a entrenar la gimnasia mental del orden V2 para que te salga de forma completamente automática.",
+    "secciones": [
+      {
+        "titulo": "1. El Juego de la Inversión V2",
+        "descripcion": "Copia las siguientes oraciones neutras en tu cuaderno y reescríbelas al lado comenzando con la palabra indicada entre corchetes, aplicando la regla del verbo en 2ª posición:",
+        "tipo": "transformacion",
+        "items": [
+          "a) Ma söön täna leiba. → [Täna] _______________________________________",
+          "b) Me oleme siin Tallinnas. → [Siin] __________________________________",
+          "c) Ta loeb praegu raamatut. → [Praegu] ________________________________",
+          "d) Nad õpivad homme eesti keelt. → [Homme] ____________________________"
+        ]
+      },
+      {
+        "titulo": "2. Detección de Errores de Posición",
+        "descripcion": "Una de estas oraciones rompe la regla V2. Escribe en tu cuaderno cuál es la incorrecta y corrígela:",
+        "tipo": "correccion_errores",
+        "items": [
+          "Opción A: Täna ma söön suppi.",
+          "Opción B: Täna söön ma suppi.",
+          "¿Cuál es el error y por qué?"
+        ]
+      },
+      {
+        "titulo": "3. Traducción y Uso de Ingredientes Previos",
+        "descripcion": "Traduce al estonio en tu cuaderno asegurando que el verbo ocupe la 2ª posición:",
+        "tipo": "traduccion_escrita",
+        "items": [
+          "a) 'Hoy estoy muy feliz, ¡gracias!'",
+          "b) 'Aquí bebemos café caliente.'",
+          "c) 'Ahora ellos leen el libro en casa.'",
+          "d) 'Mañana estudio estonio con mi amigo.'"
+        ]
+      },
+      {
+        "titulo": "4. Escribe tu Agenda Personal en Cuaderno",
+        "descripcion": "Escribe 2 oraciones reales en tu cuaderno: una que empiece por 'Täna...' (Hoy...) y otra por 'Homme...' (Mañana...), recordando colocar tu verbo en la 2ª posición.",
+        "tipo": "redaccion_personal",
+        "items": [
+          "Línea 1: Täna [verbo] ma ...",
+          "Línea 2: Homme [verbo] ma ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "• Regla V2: Posición 1 = Énfasis (Täna, Siin, Kohvi) → Posición 2 = Verbo → Posición 3 = Sujeto.\n• Nunca digas *'Täna ma olen'* en tono formal estándar; di *'Täna olen ma'*.\n• Reutiliza tus ingredientes: Tere, Aitäh, Olen, Söön, Joon.",
+      "consejo_estudio": "Di cada frase en voz alta con ritmo nórdico acentuando la 1ª sílaba de cada palabra."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Próximo Ingrediente: Preguntas con la Partícula 'Kas' (L006)",
+    "resumen": "Ya sabes cómo afirmar y cómo poner énfasis cambiando el orden con la regla V2.",
+    "conexion": "En la lección L006 aprenderemos la forma más elegante y sencilla del estonio para hacer preguntas de sí/no sin alterar el orden de la frase: la partícula 'Kas'."
+  },
   "ejercicios": [
     {
       "tipo": "opcion_multiple",
-      "instruccion": "Elige la traducción correcta para la palabra de esta lección: 'tere'",
-      "pregunta": "¿Cuál es el significado de 'tere'?",
+      "pregunta": "Si comienzas una oración con 'Täna' (Hoy), ¿qué elemento debe ocupar obligatoriamente la 2ª posición?",
       "opciones": [
-        "hola",
-        "computadora",
-        "perro",
-        "libro"
+        "El sujeto (Täna ma...)",
+        "El verbo conjugado (Täna õpin ma...)",
+        "El objeto (Täna eesti keelt...)",
+        "Un signo de puntuación"
       ],
-      "respuesta_correcta": "hola",
-      "feedback": "¡Excelente! 'tere' significa 'hola'."
+      "respuesta_correcta": 1,
+      "explicacion": "Por la regla del verbo en segunda posición (V2), si pones un elemento enfático al principio, el verbo conjugado debe ir en la 2ª posición lógica."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la palabra 'tere' en el espacio en blanco.",
-      "pregunta": "En estonio se escribe: ________ (tere).",
-      "respuesta_correcta": "tere",
-      "feedback": "¡Muy bien escrito! La palabra es 'tere'."
+      "tipo": "ordenar_palabras",
+      "pregunta": "Ordena las palabras para decir 'Hoy estoy en casa' aplicando la regla V2:",
+      "palabras": [
+        "kodus",
+        "Täna",
+        "olen",
+        "ma"
+      ],
+      "respuesta_correcta": [
+        "Täna",
+        "olen",
+        "ma",
+        "kodus"
+      ],
+      "explicacion": "Täna (1) + olen (2) + ma (3) + kodus (4)."
     },
     {
       "tipo": "verdadero_falso",
-      "instruccion": "Responde si la afirmación es correcta.",
-      "pregunta": "¿La traducción de 'tere' es 'hola'?",
+      "pregunta": "En la oración 'Siin joon ma kohvi', la palabra 'kohvi' está en la primera posición.",
+      "respuesta_correcta": false,
+      "explicacion": "¡Falso! La palabra en la primera posición es 'Siin' (Aquí), el verbo 'joon' está en 2ª, 'ma' en 3ª y 'kohvi' al final."
+    },
+    {
+      "id": "l005_ex4",
+      "tipo": "fill_in",
+      "pregunta": "Completa la negación con el verbo 'olema': 'Nemad _______ siin.'",
       "opciones": [
-        "Verdadero",
-        "Falso"
+        "ei ole",
+        "on",
+        "oleme",
+        "olin"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "¡Correcto! 'tere' se traduce exactamente como 'hola'."
+      "respuesta_correcta": "ei ole",
+      "explicacion": "En presente negativo, todas las personas utilizan la partícula invariable 'ei ole'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "Recuerda que en estonio la primera sílaba siempre lleva el acento tónico principal y la duración de las letras cambia el significado de la palabra.",
-    "examples_audio": [
-      "tere [[ˈtere]]",
-      "õppima [[ˈøppimɑ]]",
-      "keel [[keːl]]",
-      "raamat [[ˈrɑːmɑt]]"
-    ]
-  },
-  "referencias": "EIS / Keeleleek Educational Guide for IT Professionals"
+  ]
 }

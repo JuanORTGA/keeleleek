@@ -10,17 +10,17 @@ export const Button = ({
   className = '',
   ...props
 }) => {
-  let baseStyle = "px-5 py-2.5 rounded-xl font-sans font-bold tracking-wide transition-all shadow-sm flex items-center justify-center gap-2 outline-none select-none text-xs";
+  let baseStyle = "px-5 py-2.5 rounded-xl font-sans font-bold tracking-wide transition-all flex items-center justify-center gap-2 outline-none select-none text-xs cursor-pointer";
   let variantStyle = "";
 
   if (variant === 'primary') {
-    variantStyle = "bg-[#0072CE] text-white hover:bg-[#005A9C] active:translate-y-[1px]";
+    variantStyle = "bg-[#002848] text-white hover:bg-[#0072CE] transition-colors border border-slate-800/20 shadow-2xs";
   } else if (variant === 'secondary') {
-    variantStyle = "bg-[#E3F5F7] text-[#0072CE] hover:bg-[#C2E2E6] active:translate-y-[1px]";
+    variantStyle = "bg-white text-slate-800 border border-slate-200 hover:bg-slate-50 transition-colors shadow-2xs";
   } else if (variant === 'terminal') {
-    variantStyle = "bg-slate-50 text-slate-700 border border-slate-200 hover:bg-slate-100 font-mono shadow-sm";
+    variantStyle = "bg-slate-50 text-slate-700 border border-slate-200 hover:bg-slate-100 font-mono shadow-2xs";
   } else if (variant === 'danger') {
-    variantStyle = "bg-red-50 text-red-700 border border-red-200 hover:bg-red-100 shadow-sm";
+    variantStyle = "bg-red-50 text-red-700 border border-red-200 hover:bg-red-100 shadow-2xs";
   }
 
   if (disabled) {

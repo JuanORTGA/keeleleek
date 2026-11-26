@@ -1,17 +1,17 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { useAuth } from '../hooks/useAuth';
 import Card from '../components/ui/Card';
 import Input from '../components/ui/Input';
 import Button from '../components/ui/Button';
-import { Terminal, ShieldAlert, Award, ArrowLeft, Mail, Lock, Eye, EyeOff, Shield } from 'lucide-react';
+import { ArrowLeft, Mail, Lock, Eye, EyeOff, AlertTriangle } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const loginBgImg = "/src/assets/images/tallinn-real.jpg";
 
 export const Login = () => {
   const navigate = useNavigate();
-  const { login, isDemo } = useAuth();
+  const { user, isAdmin, login } = useAuth();
 
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -19,29 +19,48 @@ export const Login = () => {
   const [loading, setLoading] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
 
+  // Si el usuario ya cuenta con sesión activa en Supabase, redirigir automáticamente
+  useEffect(() => {
+    if (user) {
+      console.log('[Login] Sesión activa detectada, redirigiendo...');
+      navigate(isAdmin ? '/admin' : '/dashboard', { replace: true });
+    }
+  }, [user, isAdmin, navigate]);
+
   const handleSubmit = async (e) => {
     e.preventDefault();
-    setLoading(true);
     setErrorMsg('');
 
-    try {
-      await login(email, password);
-      navigate('/dashboard');
-    } catch (err) {
-      setErrorMsg('Error de autenticación: ' + (err.message || 'Credenciales inválidas.'));
-    } finally {
-      setLoading(false);
+    if (!email || !email.includes('@')) {
+      setErrorMsg('Por favor ingresa un correo electrónico válido.');
+      return;
     }
-  };
 
-  const handleDemoBypass = async () => {
+    if (password.length < 8) {
+      setErrorMsg('La contraseña debe contener al menos 8 caracteres.');
+      return;
+    }
+
     setLoading(true);
+
     try {
-      localStorage.setItem('keeleleek_force_demo', 'true');
-      await login('demo@keeleleek.ee', 'demopassword');
-      navigate('/dashboard');
+      console.log('[Login] Ejecutando login...');
+      const authResult = await login(email.trim(), password);
+      console.log('[Login] Login resuelto con éxito:', authResult);
+      if (authResult?.isAdmin) {
+        navigate('/admin', { replace: true });
+      } else {
+        navigate('/dashboard', { replace: true });
+      }
     } catch (err) {
-      setErrorMsg('Error al iniciar modo demo.');
+      console.error('[Login] Error atrapado en handleSubmit:', err);
+      let userFriendlyMsg = err.message || 'Credenciales inválidas.';
+      if (userFriendlyMsg.includes('Invalid login credentials')) {
+        userFriendlyMsg = 'Credenciales incorrectas: correo o contraseña no válidos.';
+      } else if (userFriendlyMsg.includes('Email not confirmed')) {
+        userFriendlyMsg = 'Tu correo aún no ha sido confirmado en Supabase. Revisa tu bandeja de entrada o confirma el usuario en el dashboard de Supabase.';
+      }
+      setErrorMsg('Error de autenticación: ' + userFriendlyMsg);
     } finally {
       setLoading(false);
     }
@@ -57,7 +76,7 @@ export const Login = () => {
           alt="Estonia Work & Study"
           className="absolute inset-0 w-full h-full object-cover pointer-events-none opacity-85"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/60"></div>
+        <div className="absolute inset-0 bg-black/60"></div>
 
         {/* Brand Tag Top */}
         <div className="relative z-10 self-start px-4 py-2 bg-[#002244]/80 backdrop-blur-md border border-white/15 rounded-full flex items-center gap-2.5 select-none shadow-md">
@@ -69,13 +88,13 @@ export const Login = () => {
         </div>
 
         {/* Work in Estonia Quote Badge Bottom */}
-        <div className="relative z-10 space-y-2 max-w-xs text-left p-5 bg-black/60 backdrop-blur-md border border-white/10 rounded-2xl shadow-lg">
+        <div className="relative z-10 space-y-2 max-w-xs text-left p-5 bg-black/60 backdrop-blur-md border border-white/10 rounded-2xl shadow-2xs border border-slate-200/70">
           <span className="text-[#0072CE] font-serif text-2xl font-black block leading-none">“</span>
           <p className="text-[11.5px] font-normal text-slate-200 leading-relaxed font-sans -mt-1.5">
             Aprende el idioma de la nación más digital y tecnológica de toda Europa.
           </p>
           <span className="text-[8.5px] uppercase font-mono tracking-widest text-[#0072CE] font-bold block pt-0.5">
-            • WORK IN ESTONIA
+            WORK IN ESTONIA
           </span>
         </div>
       </div>
@@ -88,7 +107,7 @@ export const Login = () => {
           to="/"
           className="absolute top-5 right-5 z-20 flex items-center gap-1.5 px-3.5 py-1.5 bg-white/90 hover:bg-white border border-[#CCE7EB] rounded-full font-sans text-[11px] font-bold text-slate-600 hover:text-black shadow-2xs hover:shadow-xs transition-all group backdrop-blur-sm"
         >
-          <ArrowLeft size={11} className="group-hover:-translate-x-0.5 transition-transform" /> Volver a Inicio
+          <ArrowLeft size={13} strokeWidth={1.5} className="group-hover:-translate-x-0.5 transition-transform" /> Volver a Inicio
         </Link>
 
         {/* Ambient Blur */}
@@ -99,7 +118,7 @@ export const Login = () => {
           animate={{ opacity: 1, y: 0 }}
           className="w-full max-w-[390px] z-10 my-auto"
         >
-          <Card className="bg-white border border-[#CCE7EB] p-6 sm:p-7 shadow-lg rounded-[28px] relative overflow-hidden">
+          <Card className="bg-white border border-[#CCE7EB] p-6 sm:p-7 shadow-2xs border border-slate-200/70 rounded-[28px] relative overflow-hidden">
             {/* Top Accent Strip */}
             <div className="absolute top-0 left-0 right-0 h-1 flex">
               <div className="flex-1 bg-[#0072CE]"></div>
@@ -123,7 +142,7 @@ export const Login = () => {
                 </label>
                 <div className="relative group">
                   <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400 group-focus-within:text-[#0072CE] transition-colors">
-                    <Mail size={15} />
+                    <Mail size={16} strokeWidth={1.5} />
                   </div>
                   <input
                     type="email"
@@ -142,7 +161,7 @@ export const Login = () => {
                 </label>
                 <div className="relative group">
                   <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400 group-focus-within:text-[#0072CE] transition-colors">
-                    <Lock size={15} />
+                    <Lock size={16} strokeWidth={1.5} />
                   </div>
                   <input
                     type={showPassword ? 'text' : 'password'}
@@ -157,7 +176,7 @@ export const Login = () => {
                     onClick={() => setShowPassword(!showPassword)}
                     className="absolute inset-y-0 right-0 pr-3.5 flex items-center text-slate-400 hover:text-slate-700 focus:outline-none"
                   >
-                    {showPassword ? <EyeOff size={15} /> : <Eye size={15} />}
+                    {showPassword ? <EyeOff size={16} strokeWidth={1.5} /> : <Eye size={16} strokeWidth={1.5} />}
                   </button>
                 </div>
               </div>
@@ -172,10 +191,23 @@ export const Login = () => {
                 type="submit"
                 variant="primary"
                 disabled={loading}
-                className="w-full font-sans mt-1 py-3 rounded-xl text-xs font-bold uppercase tracking-wider bg-[#0072CE] hover:bg-[#005FA3] text-white shadow-xs hover:shadow transition-all cursor-pointer"
+                className="w-full font-sans mt-1 py-3 rounded-xl text-xs font-bold uppercase tracking-wider bg-[#0072CE] hover:bg-[#005FA3] text-white shadow-xs hover:shadow transition-all cursor-pointer flex items-center justify-center gap-2"
               >
-                {loading ? 'AUTENTICANDO...' : 'EJECUTAR LOGIN'}
+                {loading && <div className="w-3.5 h-3.5 border-2 border-white/30 border-t-white rounded-full animate-spin" />}
+                <span>{loading ? 'AUTENTICANDO...' : 'EJECUTAR LOGIN'}</span>
               </Button>
+
+              {loading && (
+                <div className="text-center pt-1">
+                  <button
+                    type="button"
+                    onClick={() => setLoading(false)}
+                    className="text-[10px] font-sans text-slate-400 hover:text-slate-600 underline cursor-pointer"
+                  >
+                    ¿Tarda demasiado? Haz clic aquí para cancelar
+                  </button>
+                </div>
+              )}
             </form>
 
             <div className="mt-5 flex flex-col items-center space-y-2 border-t border-slate-100 pt-4">
@@ -186,22 +218,13 @@ export const Login = () => {
               </div>
             </div>
 
-            <div className="mt-4 text-center space-y-1.5">
+            <div className="mt-4 text-center">
               <span className="font-sans text-[11px] text-slate-500 block">
                 ¿No tienes una cuenta?{' '}
                 <Link to="/register" className="text-[#0072CE] font-bold hover:underline">
                   Regístrate aquí
                 </Link>
               </span>
-
-              {/* Direct Link to Admin Login */}
-              <Link
-                to="/admin/login"
-                className="inline-flex items-center gap-1.5 text-[10px] font-mono font-bold text-slate-400 hover:text-[#002244] transition-colors pt-1"
-              >
-                <Shield size={11} className="text-[#0072CE]" />
-                <span>Acceso para Administradores →</span>
-              </Link>
             </div>
           </Card>
         </motion.div>

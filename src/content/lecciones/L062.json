@@ -1,211 +1,302 @@
 {
   "id_leccion": "L062",
-  "nivel": "B2",
-  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
-  "titulo": "Modo citativo (kvotatiiv): -vat, discurso referido indirecto",
+  "nivel": "B1",
+  "modulo": "B1: Modos Verbales y Pasiva",
+  "titulo": "Dicen por Ahí: El Curioso Modo Citativo (Kaudne kõneviis)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Modo citativo (kvotatiiv): -vat, discurso referido indirecto"
+    "Comprender la función del modo citativo o indirecto (Kaudne kõneviis): transmitir información de oídas sin garantizar su veracidad.",
+    "Dominar la terminación característica del presente citativo: '-vat' añadida a la raíz de infinitivo.",
+    "Aprender la formación del pasado citativo con el participio en '-nud / -tud' seguido de la partícula 'ovat' (o simplemente '-nud').",
+    "Dominar la negación del modo citativo con 'ei' + verbo en '-vat' (ei tulevat, ei teadvat).",
+    "Saber cuándo utilizar el modo citativo en el periodismo, los rumores cotidianos y el estilo indirecto neutral."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De la Probabilidad (L061) al Reporte de Terceros",
+    "resumen": "En L061 descubrimos cómo expresar probabilidad con el modo potencial y adverbios como 'vist' y 'tõenäoliselt'.",
+    "conexion": "¿Has escuchado un rumor en las noticias o en el trabajo y quieres contarlo sin decir 'yo aseguro que es verdad'? En español decimos 'Dicen que está enfermo' o 'Supuestamente viene'. En estonio simplemente cambias la terminación del verbo a `-vat`: 'Ta olevat haige'. Es el Kaudne kõneviis (modo citativo o indirecto)."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEl modo **Citativo o de reporte indirecto (kvotatiiv / tunnistuskõneviis)** se utiliza cuando el hablante transmite una información de la cual no ha sido testigo directo y que proviene de una tercera fuente o rumor (*\"dicen que\"*, *\"según se informa\"*, *\"supuestamente\"*).\n\nEn la arquitectura de sistemas, se asemeja a una **redirección de peticiones o proxy (Forwarded Response / Proxy Pattern)**: no somos la fuente de origen de los datos ni garantizamos su veracidad directamente; simplemente reenviamos un paquete de información externa manteniendo las cabeceras intactas.\n\nPara formar el modo citativo en estonio, añadimos la terminación **`-vat`** a la raíz de presente del verbo (la primera persona singular sin la `-n` final). Lo más práctico de este modo es que es **invariable**: adopta la misma forma para todas las personas gramaticales:\n\n- *rääkima* (hablar) -> raíz: *räägi-* -> **räägivat** (dicen que habla / supuestamente habla).\n- *olema* (ser/estar) -> raíz: *ole-* -> **olevat** (dicen que es/está).\n- *tegema* (hacer) -> raíz de infinitivo/presente -> **tegevat** (se dice que hace).\n\n*Ejemplo:*\n- *Ta **õppivat** eesti keelt.* (Dicen que él estudia estonio / Supuestamente estudia estonio).\n- *Nad **töötavat** kodus.* (Se dice que ellos trabajan en casa).\n\nEl uso del citativo evita que tengas que repetir constantemente fórmulas como *\"he oído que\"* o *\"según dice X\"*, integrando el origen indirecto directamente en la morfología del verbo.\n\n#### Vocabulario nuevo\n- **kvotatiiv** (modo citativo): *kvotatiiv* (forma nominativa) (pronunciación: [kvo-ta-tiːv])\n- **väitma** (afirmar / sostener): *väitma / väita* (presente: *väidan*) (pronunciación: [væit-ma])\n- **kuuldus** (rumor / reporte no confirmado): *kuuldus, kuuldusel, kuuldust* (pronunciación: [kuːl-dus])\n- **kuulma** (oír / escuchar): *kuulma / kuulda* (presente: *kuulen*) (pronunciación: [kuːl-ma])\n- **olevat** (dicen que es/está - citativo de *olema*): *olevat* (pronunciación: [o-le-vat])\n\n#### Ejemplos\n1. **Andmebaas olevat rikutud, aga ma ei ole kindel.** (Dicen que la base de datos está corrupta, pero no estoy seguro. *olevat* = Citativo).\n2. **Ta räägivat suurepäraselt eesti keelt.** (Supuestamente él habla estonio de forma excelente.)\n3. **Kolleegid tegevat uut projekti teises ruumis.** (Se dice que los colegas están haciendo el proyecto nuevo en la otra habitación.)\n4. **See tarkvara töötavat väga aeglaselt.** (Según informan, este software funciona de manera muy lenta.)\n5. **Jüri väitvat, et kood on juba valmis.** (Jüri afirma [supuestamente] que el código ya está listo. *väitvat* = Citativo).\n6. **Nad saavat andmed homme kätte.** (Dicen que ellos recibirán los datos mañana. *saavat* = Citativo de *saama*).\n\n#### Diálogo contextualizado\n* **Martin:** Ma kuulsin, et andmeserver olevat (Citativo) katki. Kas see vastab tõele? (Escuché que el servidor de datos supuestamente está roto. ¿Es eso verdad?)\n* **Laura:** Jah, Jüri väitvat (Citativo), et võrguühendus jooksvat (Citativo) pidevalt kokku. (Sí, Jüri afirma que la conexión de red supuestamente se cae constantemente.)\n* **Martin:** Kas meie varukoopiad olevat (Citativo) siis turvalises kohas? (¿Dicen entonces que nuestras copias de seguridad están en un lugar seguro?)\n* **Laura:** Tema sõnul olevat kõik failid pilves salvestatud. (Según sus palabras, supuestamente todos los archivos están guardados en la nube.)\n\n---",
+    "texto": "### El Modo Citativo (Kaudne kõneviis): El 'Dicen que...' Incorporado al Verbo\n\nEl estonio posee un recurso gramatical fascinante que fascina a los lingüistas: el **Kaudne kõneviis (Modo Citativo o Indirecto)**. Este modo permite al hablante relatar un hecho que no presenció personalmente, distanciándose de la responsabilidad de su veracidad.\n\nEn español necesitamos toda una frase: *'Dicen que...'*, *'Se rumorea que...'*, *'Supuestamente...'*. En estonio basta con añadir la terminación **`-vat`** al verbo.\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     ARQUITECTURA DEL MODO CITATIVO                       │\n├─────────────┬───────────────────────────────┬────────────────────────────┤\n│  Indicativo │  Modo Citativo (-VAT)         │  Significado Español       │\n├─────────────┼───────────────────────────────┼────────────────────────────┤\n│  Ta on      │  Ta olevat haige.             │  Dicen que está enfermo    │\n│  haige.     │                               │  (según cuentan).          │\n├─────────────┼───────────────────────────────┼────────────────────────────┤\n│  Ta tuleb   │  Ta tulevat homme.            │  Dicen que viene mañana /  │\n│  homme.     │                               │  supuestamente vendrá.     │\n├─────────────┼───────────────────────────────┼────────────────────────────┤\n│  Ta teab    │  Ta teadvat vastust.          │  Dicen que sabe la         │\n│  vastust.   │                               │  respuesta.                │\n├─────────────┼───────────────────────────────┼────────────────────────────┤\n│  Nad        │  Nad ostvat uue maja.         │  Cuentan que compran una   │\n│  ostavad.   │                               │  casa nueva.               │\n└─────────────┴───────────────────────────────┴────────────────────────────┘\n```\n\n### Invariable para Todas las Personas\n¡Una maravillosa noticia para el estudiante! La terminación **`-vat`** es idéntica y no cambia con el pronombre:\n- *Ma tulevat* (Dicen que yo vendré)\n- *Sa tulevat* (Dicen que tú vendrás)\n- *Ta tulevat* (Dicen que él/ella vendrá)\n- *Me tulevat* (Dicen que nosotros vendremos)\n- *Te tulevat* (Dicen que vosotros vendréis)\n- *Nad tulevat* (Dicen que ellos vendrán)\n\n### Negación en Modo Citativo\nPara negar en citativo, anteponemos **ei** manteniendo la forma en **`-vat`**:\n- *Ta **ei tulevat** koosolekule.* (Dicen que él no vendrá a la reunión).\n- *See **ei olevat** üldse tõsi.* (Dicen que eso no es verdad en absoluto).\n\n### El Pasado Citativo: Olevat + Participio Pasado (-nud / -tud)\nPara hablar de algo que supuestamente ocurrió en el pasado, usamos la forma citativa de *olema* (**olevat**) más el participio en `-nud`:\n- *Ta **olevat elanud** varem Tartus.* (Dicen que antes vivió en Tartu).\n- *Nad **olevat müünud** oma vana korteri maha.* (Se dice que vendieron su apartamento viejo).\n\n### ¿Dónde se Encuentra el Modo Citativo?\n1. **En la prensa y noticias serias:** Cuando los periodistas reportan declaraciones judiciales o rumores de fuentes sin confirmación oficial de primera mano.\n2. **En conversaciones cotidianas:** Para contar anécdotas ajenas sin jurar que ocurrieron tal cual (*'Mihkel olevat võitnud maratoni!'*).\n3. **En cuentos populares y leyendas:** *'Elanud kord vanamees ja eit... vanamees olevat olnud kalur.'* (Érase una vez... dicen que el anciano era pescador).",
     "ejemplos": [
       {
-        "estonio": "kvotatiiv",
-        "traduccion": "modo citativo",
-        "nota_fonetica": "[kvotatiiv]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Uudiste kohaselt olevat peaminister otsustanud tagasi astuda.",
+        "traduccion": "Según las noticias, dicen que el primer ministro ha decidido dimitir.",
+        "nota_fonetica": "[uu-dis-te ko-ha-selt o-le-vat pea-mi-nis-ter ot-sus-ta-nud ta-ga-si as-tu-da]",
+        "contexto": "Titular de última hora en el telediario estonio",
+        "porque_cambia": "Uso de 'olevat otsustanud' para reportar información sin confirmación directa."
       },
       {
-        "estonio": "väitma",
-        "traduccion": "afirmar / sostener",
-        "nota_fonetica": "[väitma]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kuulsin naabritelt, et see korter olevat juba ammu müüdud.",
+        "traduccion": "Escuché de los vecinos que supuestamente ese apartamento ya se vendió hace tiempo.",
+        "nota_fonetica": "[kuul-sin naab-ri-telt et see kor-ter o-le-vat yu-ba am-mu mueue-dud]",
+        "contexto": "Conversación sobre el mercado inmobiliario en el edificio",
+        "porque_cambia": "Pasado citativo pasivo: 'olevat müüdud' (dicen que fue vendido)."
       },
       {
-        "estonio": "kuuldus",
-        "traduccion": "rumor / reporte no confirmado",
-        "nota_fonetica": "[kuuldus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Liisa ei tulevat täna tööle, sest ta olevat külmetunud.",
+        "traduccion": "Dicen que Liisa no viene hoy a trabajar porque supuestamente se ha resfriado.",
+        "nota_fonetica": "[lii-sa ey tu-le-vat tae-na teoeoe-le sest ta o-le-vat kuel-me-tu-nud]",
+        "contexto": "Comentario entre compañeros sobre una ausencia laboral",
+        "porque_cambia": "Negación citativa 'ei tulevat' + razón de oídas 'olevat külmetunud'."
       },
       {
-        "estonio": "kuulma",
-        "traduccion": "oír / escuchar",
-        "nota_fonetica": "[kuulma]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Vanalinnas avatavat varsti uus ja väga kallis restoran.",
+        "traduccion": "Dicen que en el casco antiguo abrirán pronto un nuevo restaurante muy caro.",
+        "nota_fonetica": "[va-na-lin-nas a-va-ta-vat vars-ti uus ya vae-ga kal-lis res-to-ran]",
+        "contexto": "Rumor gastronómico en el vecindario",
+        "porque_cambia": "Combinación de pasiva con citativo: 'avatavat' (dicen que se abrirá)."
       },
       {
-        "estonio": "olevat",
-        "traduccion": "dicen que es/está - citativo de *olema*",
-        "nota_fonetica": "[olevat]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "See vana loss olevat ehitatud juba neljateistkümnendal sajandil.",
+        "traduccion": "Cuentan que este antiguo castillo fue construido ya en el siglo catorce.",
+        "nota_fonetica": "[see va-na loss o-le-vat e-hi-ta-tud yu-ba nel-ya-teist-kuem-nen-dal sa-yan-dil]",
+        "contexto": "Guía turística explicando leyendas históricas",
+        "porque_cambia": "Fórmula citativa tradicional de relatos históricos: 'olevat ehitatud'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Modo citativo (kvotatiiv): -vat, discurso referido indirecto",
+        "titulo": "Comparativa: Indicativo Seguro vs. Citativo de Oídas",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Infinitivo",
+          "Indicativo (Testigo Directo)",
+          "Citativo (De Oídas / Supuesto)",
+          "Significado del Citativo"
         ],
         "filas": [
           [
-            "kvotatiiv",
-            "kvotatiiv",
-            "modo citativo"
+            "olema (ser/estar)",
+            "Ta on haige.",
+            "Ta olevat haige.",
+            "Dicen que está enfermo."
           ],
           [
-            "väitma",
-            "väitma / väita",
-            "afirmar / sostener"
+            "tulema (venir)",
+            "Ta tuleb peole.",
+            "Ta tulevat peole.",
+            "Dicen que vendrá a la fiesta."
           ],
           [
-            "kuuldus",
-            "kuuldus",
-            "rumor / reporte no confirmado"
+            "teadma (saber)",
+            "Ta teab tõtt.",
+            "Ta teadvat tõtt.",
+            "Dicen que sabe la verdad."
           ],
           [
-            "kuulma",
-            "kuulma / kuulda",
-            "oír / escuchar"
+            "minema (ir)",
+            "Nad lähevad ära.",
+            "Nad minevat ära.",
+            "Cuentan que se marchan."
           ],
           [
-            "olevat",
-            "olevat",
-            "dicen que es/está - citativo de *olema*"
+            "ostma (comprar)",
+            "Ta ostab maja.",
+            "Ta ostvat maja.",
+            "Dicen que se compra una casa."
+          ],
+          [
+            "rääkima (hablar)",
+            "Ta räägib eesti keelt.",
+            "Ta rääkivat eesti keelt.",
+            "Dicen que habla estonio."
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "kvotatiiv",
-      "traduccion": "modo citativo",
-      "pronunciacion_ipa": "[kvotatiiv]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kvotatiiv",
-        "genitivo": "kvotatiiv",
-        "partitivo": "kvotatiiv"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "väitma",
-      "traduccion": "afirmar / sostener",
-      "pronunciacion_ipa": "[väitma]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "väitma / väita",
-        "genitivo": "väitma / väita",
-        "partitivo": "väitma / väita"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "kuuldus",
-      "traduccion": "rumor / reporte no confirmado",
-      "pronunciacion_ipa": "[kuuldus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kuuldus",
-        "genitivo": "kuuldusel",
-        "partitivo": "kuuldust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "kuulma",
-      "traduccion": "oír / escuchar",
-      "pronunciacion_ipa": "[kuulma]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "kuulma / kuulda",
-        "genitivo": "kuulma / kuulda",
-        "partitivo": "kuulma / kuulda"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kaudne kõneviis",
+      "traduccion": "modo citativo / estilo indirecto",
+      "ejemplo": "Kaudne kõneviis lõpeb sufiksiga -vat.",
+      "audio": "kaudne_koneviis"
     },
     {
       "palabra": "olevat",
-      "traduccion": "dicen que es/está - citativo de *olema*",
-      "pronunciacion_ipa": "[olevat]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "olevat",
-        "genitivo": "olevat",
-        "partitivo": "olevat"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "dicen que es / supuestamente es",
+      "ejemplo": "Ilm olevat homme väga ilus.",
+      "audio": "olevat"
+    },
+    {
+      "palabra": "tulevat",
+      "traduccion": "dicen que vendrá / viene",
+      "ejemplo": "Külalised tulevat kell seitse.",
+      "audio": "tulevat"
+    },
+    {
+      "palabra": "kuulujutt",
+      "traduccion": "rumor / cotilleo",
+      "ejemplo": "See on lihtsalt tühi kuulujutt.",
+      "audio": "kuulujutt"
+    },
+    {
+      "palabra": "teadvat",
+      "traduccion": "dicen que sabe",
+      "ejemplo": "Keegi ei teadvat tema aadressi.",
+      "audio": "teadvat"
+    },
+    {
+      "palabra": "kuulma",
+      "traduccion": "oír / escuchar de",
+      "ejemplo": "Ma kuulsin sellest eilses raadios.",
+      "audio": "kuulma"
+    },
+    {
+      "palabra": "väidetavalt",
+      "traduccion": "supuestamente / según se afirma",
+      "ejemplo": "Ta on väidetavalt juba lahkunud.",
+      "audio": "vaidetavalt"
+    },
+    {
+      "palabra": "otsustanud",
+      "traduccion": "decidido (participio)",
+      "ejemplo": "Ta olevat otsustanud õppida eesti keelt.",
+      "audio": "otsustanud"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Los Rumores de la Nueva Jefa de Departamento",
+      "contexto": "Dos amigos toman café y comentan los cambios en la empresa.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Toomas",
+          "texto": "Kas sa kuulsid? Meile tulevat uus osakonnajuhataja!",
+          "traduccion": "¿Escuchaste? ¡Dicen que nos llegará una nueva jefa de departamento!"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Kertu",
+          "texto": "Tõesti? Kes ta selline on?",
+          "traduccion": "¿De verdad? ¿Quién es ella?"
+        },
+        {
+          "personaje": "Toomas",
+          "texto": "Ta olevat töötanud varem Tartus ülikooli juures ja rääkivat nelja keelt.",
+          "traduccion": "Dicen que trabajó antes en la Universidad de Tartu y que habla cuatro idiomas."
+        },
+        {
+          "personaje": "Kertu",
+          "texto": "Oi, kõlab väga asjalikult! Millal ta alustavat?",
+          "traduccion": "¡Uy, suena muy profesional! ¿Cuándo dicen que empieza?"
+        },
+        {
+          "personaje": "Toomas",
+          "texto": "Ta tulevat juba järgmise kuu esimesel esmaspäeval.",
+          "traduccion": "Dicen que vendrá ya el primer lunes del mes próximo."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Modo Citativo en -VAT (Kaudne kõneviis)",
+    "instrucciones": "Resuelve en tu cuaderno estas 4 actividades para dominar el arte de transmitir información de oídas con neutralidad lingüística.",
+    "secciones": [
+      {
+        "seccion": "1. Identificación del Modo Citativo",
+        "tipo": "analisis",
+        "instruccion": "Copia las oraciones y subraya los verbos en modo citativo (-vat). Escribe al lado el verbo en indicativo equivalente y traduce la idea completa.",
+        "items": [
+          "1. 'Naaber ütles, et buss sõitvat iga poole tunni tagant.' -> Verbo citativo: _______ (Indicativo: _______).",
+          "2. 'Uudistes öeldi, et lennujaam olevat täna suletud.' -> Verbo citativo: _______ (Indicativo: _______).",
+          "3. 'Ta ei tahtvat uut lepingut allkirjastada.' -> Verbo citativo: _______ (Indicativo: _______).",
+          "4. 'Nad kolivat varsti Helsingisse.' -> Verbo citativo: _______ (Indicativo: _______)."
+        ]
+      },
+      {
+        "seccion": "2. Conversión de Afirmación Directa a Reporte Citativo",
+        "tipo": "transformacion",
+        "instruccion": "Convierte cada afirmación directa y segura en una información de oídas en modo citativo añadiendo el sufijo '-vat'.",
+        "items": [
+          "1. 'Mati on haige.' -> De oídas: Mati ________________________________________.",
+          "2. 'Piletid maksavad viiskümmend eurot.' -> De oídas: Piletid ________________.",
+          "3. 'Professori loeng algab kell kümme.' -> De oídas: Loeng ____________________.",
+          "4. 'Peeter ei tule täna peole.' -> De oídas: Peeter ___________________________."
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Estilo Indirecto",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio utilizando con elegancia el sufijo citativo '-vat'.",
+        "items": [
+          "1. Dicen que el nuevo restaurante del centro es muy bueno.",
+          "2. Supuestamente mañana no habrá clases en la escuela.",
+          "3. Me dijeron que María compró un coche nuevo la semana pasada.",
+          "4. Cuentan que él no sabe nada de esta fiesta sorpresa."
+        ]
+      },
+      {
+        "seccion": "4. Una Noticia Curiosa de Mi Ciudad",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno un breve informe de 4 oraciones sobre un rumor o proyecto futuro en tu ciudad utilizando el modo citativo en al menos 3 oraciones.",
+        "items": [
+          "Línea 1 (introducción del rumor): Ma kuulsin hiljuti, et meie linnas ...",
+          "Línea 2 (verbo en -vat): Sinna ehitatavat ...",
+          "Línea 3 (olevat + adjetivo): See projekt olevat ...",
+          "Línea 4 (conclusión): Inimesed rääkivat, et ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "El modo citativo se forma con la terminación '-vat' invariable para todas las personas: Ta olevat (dicen que es), Ta tulevat (dicen que vendrá). Negación: 'ei' + forma en -vat ('ei tulevat'). Pasado: 'olevat' + participio en -nud ('olevat rääkinud').",
+      "errores_comunes": "Añadir terminaciones de persona como *-vatin o *-vatid. ¡El citativo no cambia según la persona! Es siempre '-vat' tanto para mina, sina, tema como para nemad.",
+      "consejo_estudio": "Al leer periódicos estonios como Postimees o ERR, fíjate en cuántos artículos usan verbos en '-vat' para citar fuentes policiales o testimonios sin comprometer al periódico."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: La Voz Pasiva Impersonal (-takse / -dakse) (L063)",
+    "descripcion": "Has dominado el arte de transmitir testimonios ajenos con la desinencia neutral -vat.",
+    "puente": "En L063 descubriremos el pilar de la comunicación formal estonia: la Voz Pasiva Impersonal (Umbisikuline tegumood), donde el sujeto desaparece y la acción se realiza de manera general ('Eestis räägitakse eesti keelt')."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la opción que traduzca de forma correcta el reporte indirecto: \"Dicen que ellos escriben código\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Qué expresa la oración en modo citativo 'Ta olevat juba Tartus'?",
       "opciones": [
-        "- a) *Nad kirjutavad koodi.* (hecho directo)"
+        "Dicen / cuentan que él ya está en Tartu (información de oídas)",
+        "Él está obligatoriamente en Tartu",
+        "Él desearía estar en Tartu",
+        "Él nunca estuvo en Tartu"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! El sufijo -vat indica que la información se reporta de terceros y es invariable\"*.-"
+      "respuesta_correcta": 0,
+      "explicacion": "El modo citativo con '-vat' (olevat) indica que la información proviene de terceros y el hablante no es testigo presencial."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el citativo del verbo *olema* (*olevat*) para completar: \"Dicen que el teclado está roto\".",
-      "pregunta": "Frase: `Klaviatuur ____________ katki.`",
-      "respuesta_correcta": "olevat",
-      "feedback": "Entrada esperada: `olevat`. Feedback: *\"¡Correcto! 'olevat' representa la forma citativa de olema para reportar estados no confirmados\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la forma citativa correcta: 'Kuulsin, et homme _____ (dicen que vendrá) lumi maha'.",
+      "opciones": [
+        "tulevat",
+        "tuleb",
+        "tulnud",
+        "tuleks"
+      ],
+      "respuesta_correcta": "tulevat",
+      "explicacion": "'Tulevat' es la forma citativa del verbo 'tulema' (raíz de infinitivo + -vat)."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo cambia la terminación '-vat' cuando el sujeto es 'nemad' (ellos)?",
+      "opciones": [
+        "No cambia en absoluto, sigue siendo '-vat'",
+        "Cambia a '-vad'",
+        "Cambia a '-vaksid'",
+        "Cambia a '-vasid'"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "El sufijo citativo '-vat' es completamente invariable para todas las personas gramaticales: ma tulevat, nad tulevat."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une la forma verbal con el nivel de testigo que expresa en el mensaje.",
-      "pregunta": "- `kood töötab` -> `Testigo directo (Hecho verificado / Directo)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las cabeceras de testigo verbal en estonio\"*.-"
+      "pregunta": "¿Para negar en modo citativo se utiliza la partícula 'ei' antes del verbo en '-vat' (ej. 'Ta ei tulevat')?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. La negación citativa se forma anteponiendo 'ei': 'ei olevat', 'ei tulevat', 'ei teadvat'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "kvotatiiv [[kvotatiiv]]",
-      "väitma [[väitma]]",
-      "kuuldus [[kuuldus]]",
-      "kuulma [[kuulma]]",
-      "olevat [[olevat]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

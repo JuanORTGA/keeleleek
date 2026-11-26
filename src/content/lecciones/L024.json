@@ -1,213 +1,251 @@
 {
   "id_leccion": "L024",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Plural en casos adicionales",
+  "nivel": "A2",
+  "modulo": "A2: Los 14 Casos al Completo",
+  "titulo": "El Mapa Completo: Plurales de los Casos Funcionales",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Plural en casos adicionales"
+    "Dominar la formación unificada de los cinco casos funcionales en plural: Translativo (-ks), Terminativo (-ni), Esivo (-na), Abesivo (-ta) y Comitativo (-ga).",
+    "Comprender la fórmula matemática maestra: Genitivo Plural (-de / -te) + sufijo semántico.",
+    "Aprender expresiones cotidianas fijas indispensables: probleemideta (sin problemas), vigadeta (sin errores) y kolleegidega (con colegas).",
+    "Integrar oraciones plurales complejas combinando compañía, ausencia, roles y plazos colectivos."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L020 y L023)",
+    "resumen": "En L020 dominamos los 5 casos semánticos en singular (sõbraga, suhkruta, reedeks) y en L023 aprendimos a formar el Genitivo Plural (-de / -te).",
+    "conexion": "¡Hoy unimos ambos ingredientes en una fórmula perfecta! Si quieres decir 'con amigos', 'sin errores' o 'hasta las últimas casas', solo tienes que tomar el Genitivo Plural y pegarle los 5 sufijos que ya conoces. Es el sistema más regular y modular de toda la lengua estonia."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nAl igual que con los casos locativos, formar los **casos semánticos circunstanciales en plural** requiere aplicar el mismo algoritmo regular a partir de la raíz del **Genitivo plural**.\n\nEn términos de código, esto es equivalente a un **Type Casting o formateo de arrays**: aplicamos un sufijo de estado o transformación de manera uniforme a toda la colección de sustantivos.\n\nEl algoritmo paso a paso se define así:\n1. Toma el Genitivo plural de la palabra: *sõprade* (de los amigos).\n2. Elimina la vocal final **`-e`**: *sõprad-*\n3. Concatena el sufijo del caso semántico adicional:\n   - **Translativo plural (Sufijo `-ks`):** Conversión o plazo temporal de múltiples elementos.\n     - *sõprad-* + **`-ks`** = *sõpradeks* (convertirse en/para amigos).\n   - **Terminativo plural (Sufijo `-ni`):** Límites espaciales o temporales plurales.\n     - *sõprad-* + **`-ni`** = *sõpradeni* (hasta los amigos).\n   - **Esivo plural (Sufijo `-na`):** Roles profesionales o temporales múltiples.\n     - *sõprad-* + **`-na`** = *sõpradena* (como amigos / en calidad de amigos).\n   - **Abesivo plural (Sufijo `-ta`):** Ausencia de múltiples elementos (estado `null` colectivo).\n     - *sõprad-* + **`-ta`** = *sõpradeta* (sin amigos).\n   - **Comitativo plural (Sufijo `-ga`):** Inclusión instrumental o de compañía múltiple.\n     - *sõprad-* + **`-ga`** = *sõpradega* (con amigos).\n\n```\nGenitivo Plural: [klientide] -> Quita \"-e\" -> [klientid-]\nAplica Sufijo:   [klientid-] + -ga = [klientidega] (Comitativo Plural - con clientes)\n                 [klientid-] + -ta = [klientideta] (Abesivo Plural - sin clientes)\n```\n\n#### Vocabulario nuevo\n- **spetsialist** (especialista): *spetsialist, spetsialisti, spetsialisti* (pronunciación: [spet-si-a-list])\n- **kolleeg** (colega / compañero): *kolleeg, kolleegi, kolleegi* (pronunciación: [kol-leːg])\n- **tund** (hora / clase): *tund, tunni, tundi* (pronunciación: [tund])\n- **reegel** (regla / norma): *reegel, reegli, reeglit* (pronunciación: [reː-gel])\n- **tulemus** (resultado): *tulemus, tulemuse, tulemust* (pronunciación: [tu-le-mus])\n\n#### Ejemplos\n1. **Me töötame selles firmas spetsialistidena.** (Trabajamos en esta empresa como especialistas. *spetsialistidena* = Esivo plural).\n2. **Projektid venisid mitmeteks kuudeks.** (Los proyectos se retrasaron por varios meses. *kuudeks* = Translativo plural).\n3. **Me räägime uutest reeglitest koosolekuteni.** (Hablaremos de las nuevas reglas hasta las reuniones. *koosolekuteni* = Terminativo plural).\n4. **Süsteemid ei saa käivituda paroolideta.** (Los sistemas no pueden arrancar sin contraseñas. *paroolideta* = Abesivo plural).\n5. **Arendaja teeb koostööd teiste kolleegidega.** (El desarrollador colabora con otros colegas. *kolleegidega* = Comitativo plural).\n6. **Ma saadan failid uute tulemustega.** (Envío los archivos con los nuevos resultados. *tulemustega* = Comitativo plural).\n\n#### Diálogo contextualizado\n* **Martin:** Kas te teete seda tarkvara uute spetsialistideta (Abesivo pl.)? (¿Están haciendo este software sin los nuevos especialistas?)\n* **Laura:** Ei, me ei saa töötada uute spetsialistideta. Me vajame nende abi. (No, no podemos trabajar sin nuevos especialistas. Necesitamos su ayuda.)\n* **Martin:** Selge. Ma räägin siis teiste juhtidega (Comitativo pl.). (Entendido. Hablaré entonces con los otros directores.)\n* **Laura:** Jah, räägi nendega enne reede koosolekut. (Sí, habla con ellos antes de la reunión del viernes.)\n\n---",
+    "texto": "### La Fórmula Maestra de los Casos Funcionales Plurales\n\nMientras que el Partitivo Plural (L022) tenía diversas familias fonéticas, los cinco casos semánticos en plural son **100% matemáticos y regulares**. Se rigen por una sola regla invariable:\n\n$$\\mathbf{\\text{Caso Funcional Plural}} = \\mathbf{\\text{Genitivo Plural (-de / -te)}} + \\mathbf{\\text{Sufijo del Caso}}$$\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         LOS 5 CASOS FUNCIONALES EN PLURAL                   │\n├──────────────┬────────┬─────────────────┬───────────────────┤\n│  Caso Plural │ Sufijo │ Fórmula         │ Ejemplo Práctico  │\n├──────────────┼────────┼─────────────────┼───────────────────┤\n│  Comitativo  │  -ga   │ Gen. pl + -ga   │ sõpradega         │\n│  (¿Con qu?)  │        │                 │ (con los amigos)  │\n├──────────────┼────────┼─────────────────┼───────────────────┤\n│  Abesivo     │  -ta   │ Gen. pl + -ta   │ probleemideta     │\n│  (¿Sin qué?) │        │                 │ (sin problemas)   │\n├──────────────┼────────┼─────────────────┼───────────────────┤\n│  Terminativo │  -ni   │ Gen. pl + -ni   │ majadeni          │\n│  (¿Hasta q?) │        │                 │ (hasta las casas) │\n├──────────────┼────────┼─────────────────┼───────────────────┤\n│  Esivo       │  -na   │ Gen. pl + -na   │ lastena           │\n│  (¿Como?)    │        │                 │ (como niños)      │\n├──────────────┼────────┼─────────────────┼───────────────────┤\n│  Translativo │  -ks   │ Gen. pl + -ks   │ headeks sõpradeks │\n│  (¿En qué?)  │        │                 │ (en b. amigos)    │\n└──────────────┴────────┴─────────────────┴───────────────────┘\n```\n\n### Las Expresiones de Oro que Escucharás Todo el Tiempo\nEn la vida profesional y cotidiana en Estonia, tres de estos casos en plural son frases hechas de cortesía y eficiencia:\n\n1. **probleemideta** (Abesivo plural = sin problemas):\n   - *Kõik läks probleemideta!* = ¡Todo salió sin ningún problema / como la seda!\n2. **vigadeta** (Abesivo plural = sin errores):\n   - *Kood töötab vigadeta.* = El código funciona libre de errores.\n3. **kolleegidega / sõpradega** (Comitativo plural = con los colegas / con los amigos):\n   - *Arutame seda kolleegidega.* = Lo debatiremos con los colegas.\n4. **noortena / lastena** (Esivo plural = de jóvenes / cuando éramos niños):\n   - *Noortena me reisisime palju häälega.* = De jóvenes viajábamos mucho haciendo autostop.",
     "ejemplos": [
       {
-        "estonio": "spetsialist",
-        "traduccion": "especialista",
-        "nota_fonetica": "[spetsialist]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Projekt sai õigel ajal ja probleemideta valmis.",
+        "traduccion": "El proyecto se completó a tiempo y sin problemas.",
+        "nota_fonetica": "[pro-yekt sai eoy-gel a-yal ya prob-lee-mi-de-ta val-mis]",
+        "contexto": "Informe de cierre de sprint exitoso",
+        "porque_cambia": "Abesivo plural: probleem (Gen. pl: probleemide) + -ta = probleemideta."
       },
       {
-        "estonio": "kolleeg",
-        "traduccion": "colega / compañero",
-        "nota_fonetica": "[kolleeg]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Me sõidame nädalavahetusel heade sõpradega Saaremaale.",
+        "traduccion": "El fin de semana viajamos con buenos amigos a Saaremaa.",
+        "nota_fonetica": "[me seoy-da-me nae-da-la-va-he-tu-sel hea-de seoe-pra-de-ga saa-re-maa-le]",
+        "contexto": "Planes de viaje en grupo",
+        "porque_cambia": "Comitativo plural: adjetivo 'heade' (Gen. pl) + 'sõpradega' (-ga)."
       },
       {
-        "estonio": "tund",
-        "traduccion": "hora / clase",
-        "nota_fonetica": "[tund]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Lapsed kõndisid metsast kuni viimaste majadeni.",
+        "traduccion": "Los niños caminaron desde el bosque hasta las últimas casas.",
+        "nota_fonetica": "[lap-sed keon-di-sid met-sast ku-ni vii-mas-te ma-ya-de-ni]",
+        "contexto": "Excursión en la naturaleza",
+        "porque_cambia": "Terminativo plural: majade (Gen. pl) + -ni = majadeni."
       },
       {
-        "estonio": "reegel",
-        "traduccion": "regla / norma",
-        "nota_fonetica": "[reegel]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Lastena mängisime me suvel iga päev rannas.",
+        "traduccion": "De niños / cuando éramos niños jugábamos todos los días en la playa en verano.",
+        "nota_fonetica": "[las-te-na maen-gi-si-me me su-vel i-ga paev ran-nas]",
+        "contexto": "Recordando la infancia",
+        "porque_cambia": "Esivo plural: laps (Gen. pl: laste) + -na = lastena (como niños)."
       },
       {
-        "estonio": "tulemus",
-        "traduccion": "resultado",
-        "nota_fonetica": "[tulemus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Pärast seda reisi saime me parimateks sõpradeks.",
+        "traduccion": "Después de ese viaje nos convertimos en los mejores amigos.",
+        "nota_fonetica": "[pae-rast se-da rei-si sai-me me pa-ri-ma-teks seoe-pra-deks]",
+        "contexto": "Contando el nacimiento de una gran amistad",
+        "porque_cambia": "Translativo plural: parimateks + sõpradeks (-ks) con el verbo 'saama'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Plural en casos adicionales",
-        "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
-        ],
+        "titulo": "Declinación Plural Completa de los 5 Casos Funcionales",
+        "encabezados": ["Palabra Base", "Genitivo Plural Base", "Comitativo (-ga)", "Abesivo (-ta)", "Terminativo (-ni)"],
         "filas": [
-          [
-            "spetsialist",
-            "spetsialist",
-            "especialista"
-          ],
-          [
-            "kolleeg",
-            "kolleeg",
-            "colega / compañero"
-          ],
-          [
-            "tund",
-            "tund",
-            "hora / clase"
-          ],
-          [
-            "reegel",
-            "reegel",
-            "regla / norma"
-          ],
-          [
-            "tulemus",
-            "tulemus",
-            "resultado"
-          ]
+          ["sõber (amigo)", "sõprade", "sõpradega (con amigos)", "sõpradeta (sin amigos)", "sõpradeni"],
+          ["auto (coche)", "autode", "autodega (con coches)", "autodeta (sin coches)", "autodeni"],
+          ["probleem (problema)", "probleemide", "probleemidega", "probleemideta (sin problemas)", "probleemideni"],
+          ["viga (error)", "vigade", "vigadega", "vigadeta (sin errores)", "vigadeni"],
+          ["laps (niño)", "laste", "lastega (con niños)", "lasteta (sin niños)", "lasteni"],
+          ["inimene (persona)", "inimeste", "inimestega (con personas)", "inimesteta", "inimesteni"]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "spetsialist",
-      "traduccion": "especialista",
-      "pronunciacion_ipa": "[spetsialist]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "spetsialist",
-        "genitivo": "spetsialisti",
-        "partitivo": "spetsialisti"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "probleemideta",
+      "traduccion": "sin problemas (abesivo plural)",
+      "ejemplo": "Kõik toimib probleemideta.",
+      "audio": "probleemideta"
     },
     {
-      "palabra": "kolleeg",
-      "traduccion": "colega / compañero",
-      "pronunciacion_ipa": "[kolleeg]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kolleeg",
-        "genitivo": "kolleegi",
-        "partitivo": "kolleegi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "vigadeta",
+      "traduccion": "sin errores / perfecto",
+      "ejemplo": "Ta kirjutas teksti vigadeta.",
+      "audio": "vigadeta"
     },
     {
-      "palabra": "tund",
-      "traduccion": "hora / clase",
-      "pronunciacion_ipa": "[tund]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tund",
-        "genitivo": "tunni",
-        "partitivo": "tundi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "sõpradega",
+      "traduccion": "con los amigos (comitativo plural)",
+      "ejemplo": "Lähen sõpradega kinno.",
+      "audio": "sõpradega"
     },
     {
-      "palabra": "reegel",
-      "traduccion": "regla / norma",
-      "pronunciacion_ipa": "[reegel]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "reegel",
-        "genitivo": "reegli",
-        "partitivo": "reeglit"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kolleegidega",
+      "traduccion": "con los colegas",
+      "ejemplo": "Rääkisin eile kolleegidega.",
+      "audio": "kolleegidega"
     },
     {
-      "palabra": "tulemus",
-      "traduccion": "resultado",
-      "pronunciacion_ipa": "[tulemus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tulemus",
-        "genitivo": "tulemuse",
-        "partitivo": "tulemust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "lastena",
+      "traduccion": "de niños / como niños (esivo plural)",
+      "ejemplo": "Lastena olime väga uudishimulikud.",
+      "audio": "lastena"
+    },
+    {
+      "palabra": "sõpradeks saama",
+      "traduccion": "hacerse amigos (translativo plural)",
+      "ejemplo": "Me saime kiiresti sõpradeks.",
+      "audio": "sõpradeks saama"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Edukas esitlus ja tähistamine (Presentación exitosa y celebración)",
+      "contexto": "Artur y Kaisa celebran el éxito de un nuevo lanzamiento ante inversores.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Artur",
+          "texto": "Kaisa, palju õnne! Tänane esitlus läks täiesti probleemideta (abesivo plural).",
+          "traduccion": "¡Kaisa, felicidades! La presentación de hoy salió completamente sin problemas.",
+          "audio": "Kaisa, palju õnne! Tänane esitlus läks täiesti probleemideta."
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Kaisa",
+          "texto": "Jah, süsteem töötas vigadeta (abesivo plural) ja investorid olid väga rahul.",
+          "traduccion": "Sí, el sistema funcionó sin errores y los inversores quedaron muy satisfechos.",
+          "audio": "Jah, süsteem töötas vigadeta ja investorid olid väga rahul."
+        },
+        {
+          "hablante": "Artur",
+          "texto": "Kas sa tuled täna õhtul koos teiste kolleegidega (comitativo plural) restorani?",
+          "traduccion": "¿Vendrás hoy por la noche al restaurante junto con los demás colegas?",
+          "audio": "Kas sa tuled täna õhtul koos teiste kolleegidega restorani?"
+        },
+        {
+          "hablante": "Kaisa",
+          "texto": "Muidugi! Me alustasime kunagi noorte tudengitena (esivo plural) ja nüüd oleme head meeskonnakaaslased.",
+          "traduccion": "¡Por supuesto! Empezamos en su momento como jóvenes estudiantes y ahora somos buenos compañeros de equipo.",
+          "audio": "Muidugi! Me alustasime kunagi noorte tudengitena ja nüüd oleme head meeskonnakaaslased."
+        },
+        {
+          "hablante": "Artur",
+          "texto": "Just! Tähistame koos heade sõpradena (esivo plural) kella kümneni (terminativo) õhtul.",
+          "traduccion": "¡Exacto! Celebremos juntos como buenos amigos hasta las diez de la noche.",
+          "audio": "Just! Tähistame koos heade sõpradena kella kümneni õhtul."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Gran Mapa de los Casos Funcionales Plurales",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Toma el Genitivo Plural de las palabras dadas y añade a mano los 5 sufijos funcionales.",
+    "secciones": [
+      {
+        "seccion": "1. Laboratorio de Derivación Plural",
+        "tipo": "analisis",
+        "instruccion": "Completa la tabla en tu cuaderno para las palabras 'sõber' (Gen. pl: sõprade) y 'probleem' (Gen. pl: probleemide).",
+        "items": [
+          "a) sõber -> Comitativo pl: _______ | Abesivo pl: _______ | Esivo pl: _______ | Translativo pl: _______",
+          "b) probleem -> Abesivo pl (sin problemas): _______ | Comitativo pl (con problemas): _______",
+          "c) viga (Gen. pl: vigade) -> Abesivo pl (sin errores): _______",
+          "d) laps (Gen. pl: laste) -> Esivo pl (como niños): _______ | Comitativo pl (con niños): _______"
+        ]
+      },
+      {
+        "seccion": "2. Integración de Adjetivo y Sustantivo en Plural",
+        "tipo": "transformacion",
+        "instruccion": "Declina la pareja en el caso plural solicitado en tu cuaderno, recordando que en -ga y -ta el adjetivo queda en Genitivo plural.",
+        "items": [
+          "1. (uued kolleegid / Comitativo pl: ¿con los nuevos colegas?) -> ________________________",
+          "2. (keerulised probleemid / Abesivo pl: ¿sin problemas complicados?) -> __________________",
+          "3. (kallid autod / Abesivo pl: ¿sin coches caros?) -> ____________________________________",
+          "4. (vanad majad / Terminativo pl: ¿hasta las casas viejas?) -> ___________________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Expresiones Profesionales",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando con exactitud los casos funcionales en plural.",
+        "items": [
+          "1. Nuestro nuevo software funciona sin errores y sin problemas.",
+          "2. Nos reunimos ayer en el café con amigos de la universidad.",
+          "3. De niños vivíamos en un pueblo pequeño junto al bosque.",
+          "4. Después de muchos años de trabajo nos convertimos en grandes especialistas."
+        ]
+      },
+      {
+        "seccion": "4. Mis Alianzas y Desafíos Superados",
+        "tipo": "redaccion",
+        "instruccion": "Escribe un párrafo de 4 oraciones en tu cuaderno sobre tus relaciones de equipo y retos profesionales usando los casos plurales aprendidos.",
+        "items": [
+          "Línea 1 (-dega): Ma töötan koos heade ...",
+          "Línea 2 (-deta): Me lahendame ülesandeid ilma suuremate ...",
+          "Línea 3 (-dena): Me tegutseme professionaalsete ...",
+          "Línea 4 (-deks): Nii saame me veel paremateks ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Fórmula: Genitivo Plural (-de / -te) + -ga (comitativo), -ta (abesivo), -ni (terminativo), -na (esivo), -ks (translativo). El adjetivo previo queda en Genitivo plural: heade sõpradega, uute autodeta.",
+      "errores_comunes": "Añadir '-tega' al Nominativo plural diciendo 'sõbradega' en vez de 'sõpradega' (recuerda que sõber pierde la 'e' y se debilita a sõpra-).",
+      "consejo_estudio": "Usa 'probleemideta' en tus correos o mensajes de trabajo cuando un cliente pregunte 'Kuidas läheb?': 'Kõik läheb probleemideta!' generará admiración inmediata."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Dónde y Cómo (L055)",
+    "descripcion": "Has conquistado los 14 casos en singular y en plural.",
+    "puente": "En la lección L055 descubriremos los adverbios de modo y ubicación espacial (hästi, kiiresti, siin, seal, siia, sinna, kodus, koju). ¡Aprenderás a matizar cualquier acción con precisión milimétrica!"
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Completa la frase: \"Trabajamos como diseñadores\". (diseñador: *disainer*, Gen. Plural: *disainerite*).",
-      "pregunta": "Frase: `Me töötame disainer_______.` Opciones: `-tega`, `-tena`, `-teks`.",
+      "pregunta": "¿Cómo se forma el caso Comitativo plural (con amigos, con coches)?",
       "opciones": [
-        "-tega",
-        "-tena",
-        "-teks."
+        "Añadiendo el sufijo '-ga' al Genitivo Plural de la palabra",
+        "Añadiendo '-sid' al final del verbo",
+        "Poniendo la palabra 'koos' antes del Nominativo",
+        "Duplicando la última vocal del sustantivo"
       ],
-      "respuesta_correcta": "-tena",
-      "feedback": "Opción `-tena` es correcta. Feedback: *\"¡Perfecto! El sufijo -tena es el Esivo plural para expresar funciones o roles\"*.-"
+      "respuesta_correcta": 0,
+      "explicacion": "Los casos funcionales en plural se construyen uniendo el Genitivo Plural (-de / -te) con el sufijo correspondiente: sõprade + ga = sõpradega (con amigos)."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la palabra \"errores\" en caso Abesivo plural (*vigadeta*) para completar: \"Queremos código sin errores\". (Gen. Pl: *vigade*).",
-      "pregunta": "Frase: `Me tahame koodi ____________ (viga).`",
-      "respuesta_correcta": "vigadeta",
-      "feedback": "Entrada esperada: `vigadeta`. Feedback: *\"¡Excelente! El abesivo plural -deta indica total ausencia de errores\"*."
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Completa la famosa frase de tranquilidad en estonio: 'Kõik läks täiesti _____ (sin problemas)'.",
+      "opciones": ["probleemideta", "probleemidega", "probleemides", "probleemidest"],
+      "respuesta_correcta": "probleemideta",
+      "explicacion": "'Probleemideta' es el caso Abesivo plural de probleem, que significa 'sin problemas'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué expresa la palabra 'lastena' en la oración 'Lastena olime me väga julged'?",
+      "opciones": [
+        "En calidad de niños / De niños (caso Esivo plural)",
+        "Hacia los niños",
+        "Sin niños",
+        "Con los niños"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "'Lastena' es el caso Esivo plural de laps (laste + na), que indica el rol o estado: 'de niños' / 'cuando éramos niños'."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Empareja la frase en español con su traducción equivalente en estonio.",
-      "pregunta": "- *Con los colegas* -> `kolleegidega`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las desinencias semánticas en plural\"*."
+      "pregunta": "¿Es correcto decir 'Kood töötab vigadeta' para expresar que el código funciona libre de errores?",
+      "opciones": ["Verdadero", "Falso"],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. 'Vigadeta' es el Abesivo plural de 'viga' (error), significando 'sin errores'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "spetsialist [[spetsialist]]",
-      "kolleeg [[kolleeg]]",
-      "tund [[tund]]",
-      "reegel [[reegel]]",
-      "tulemus [[tulemus]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

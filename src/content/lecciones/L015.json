@@ -1,215 +1,349 @@
 {
   "id_leccion": "L015",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Triángulo base: NOM-GEN-PART y cómo generan toda la declinación",
+  "nivel": "A1",
+  "modulo": "A1: El Trío de Oro (Nom, Gen, Part)",
+  "titulo": "El Triángulo Mágico: La Fórmula para Declinarlas Todas",
   "objetivos": [
-    "Dominar el concepto del \"Triángulo Base\" (las tres primeras formas del sustantivo) como la firma imprescindible de cada palabra."
+    "Dominar la metodología definitiva del estonio: las tres formas básicas (kolm põhivormi).",
+    "Integrar en un solo mapa mental los tres vértices: 1. Nominativo, 2. Genitivo y 3. Partitivo.",
+    "Aprender el algoritmo de derivación: Genitivo singular + terminación del caso = 11 casos al instante.",
+    "Completar en el cuaderno de notas tus primeras tablas maestras del Triángulo Base."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L011 - L014)",
+    "resumen": "A lo largo de este módulo cocinamos cada ingrediente del trío por separado: en L012 el Nominativo (*maja* = casa), en L013 el Genitivo (*maja* = de casa) y en L014 el Partitivo (*maja* = casa en porción/números).",
+    "conexion": "Hoy unimos los tres vértices en una sola fórmula matemática infalible. A partir de hoy, cada vez que aprendas una palabra estonia, la registrarás en tu mente y en tu cuaderno con sus 3 formas base, abriéndote la puerta a todos los casos del idioma."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "Las Tres Formas Básicas (Kolm Põhivormi)",
+      "texto": "Cualquier diccionario estonio serio presenta los sustantivos y adjetivos con **tres formas obligatorias**:\n\n1. **1ª Forma (Nominativo Singular)**: La identidad pura, sujeto de la oración (*kool* = escuela).\n2. **2ª Forma (Genitivo Singular)**: La posesión y raíz constructora en vocal (*kooli* = de la escuela).\n3. **3ª Forma (Partitivo Singular)**: Las porciones, cantidades y procesos (*kooli* / *koolit* = escuela en partitivo).\n\nCon estas tres formas tienes el ADN completo de la palabra."
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "El Algoritmo de Derivación: Genitivo + Terminación",
+      "encabezados": [
+        "Caso Deseado",
+        "Fórmula de Construcción",
+        "Ejemplo con 'kool' (Gen: kooli)",
+        "Significado en Español"
+      ],
+      "filas": [
+        [
+          "Inesivo (¿Dónde?)",
+          "Genitivo + -s",
+          "kooli + s = koolis",
+          "en la escuela"
+        ],
+        [
+          "Elativo (¿De dónde?)",
+          "Genitivo + -st",
+          "kooli + st = koolist",
+          "desde / de la escuela"
+        ],
+        [
+          "Ilativo (¿Hacia dónde?)",
+          "Genitivo + -sse",
+          "kooli + sse = koolisse",
+          "hacia dentro de la escuela"
+        ],
+        [
+          "Comitativo (¿Con qué/quién?)",
+          "Genitivo + -ga",
+          "kooli + ga = kooliga",
+          "con la escuela"
+        ],
+        [
+          "Abesivo (¿Sin qué?)",
+          "Genitivo + -ta",
+          "kooli + ta = koolita",
+          "sin la escuela"
+        ],
+        [
+          "Terminativo (¿Hasta dónde?)",
+          "Genitivo + -ni",
+          "kooli + ni = koolini",
+          "hasta la escuela"
+        ]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "Regla de Oro: ¡El Genitivo es la Llave Maestra!",
+      "texto": "Fíjate en la tabla anterior: ¡la raíz nunca cambió! Siempre fue **kooli** (la 2ª forma). Solo tuvimos que pegarle la terminación correspondiente (-s, -st, -ga, -ta). Dominar la 2ª forma es dominar el 80% de toda la declinación estonia."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Palabras con Alternancia de Grado",
+      "texto": "En algunas palabras, la consonante del centro cambia de fuerza entre el Nominativo y el Genitivo:\n• *tuba* (habitación) → Genitivo: *toa* → En la habitación: *toas*.\n• *linn* (ciudad) → Genitivo: *linna* → En la ciudad: *linnas*.\n• *leib* (pan) → Genitivo: *leiva* → Con pan: *leivaga*.\nPor eso memorizar las 3 formas juntas desde el primer día te ahorra meses de confusión."
+    }
   ],
   "explicacion": {
-    "texto": "#### Explicación teórica\nEn estonio, memorizar un sustantivo requiere obligatoriamente registrar tres formas clave. Esto es lo que llamamos el **Triángulo Base**. En los diccionarios de estonio, cualquier palabra se define por este trío de formas: **Nominativo singular, Genitivo singular y Partitivo singular**.\n\nHaciendo una analogía con la arquitectura de software, podemos considerar al Triángulo Base como la **interfaz o firma del constructor** de la clase sustantivo. Si no provees estas tres formas base, el compilador (es decir, tu cerebro al hablar) no podrá generar las propiedades y métodos correctos (los 11 casos restantes tanto en singular como en plural).\n\n```\n          [1. Nominativo] (Sujeto por defecto)\n               /\\\n              /  \\\n             /    \\\n  [2. Genitivo]--[3. Partitivo]\n (Raíz constructora)  (Objeto parcial)\n```\n\n¿Por qué es tan importante la **segunda forma (Genitivo)**? Porque funciona como la **clase base (base class)** de la que heredan los casos restantes. Para formar cualquiera de los otros 11 casos en singular, simplemente tomamos la palabra en Genitivo singular y le concatenamos el sufijo del caso deseado.\n\n*Ejemplo práctico del algoritmo de declinación:*\n1. Selecciona la palabra en su segunda forma (Genitivo): *tuba* (de la habitación)\n2. Aplica la terminación del caso que necesites:\n   - Inesivo (dentro de, sufijo `-s`): Genitivo *tuba* + **`s`** = *toas* (en la habitación).\n   - Comitativo (con, sufijo `-ga`): Genitivo *tuba* + **`ga`** = *toaga* (con la habitación).\n   - Terminativo (hasta, sufijo `-ni`): Genitivo *tuba* + **`ni`** = *toani* (hasta la habitación).\n\nDe esta manera, una vez que dominas el Genitivo singular de cualquier palabra, has desbloqueado instantáneamente la capacidad de construir 11 formas gramaticales distintas sin tener que memorizarlas una por una.\n\n#### Vocabulario nuevo\n- **kolmnurk** (triángulo): *kolmnurk, kolmnurga, kolmnurka* (pronunciación: [kolm-nurk])\n- **põhivorm** (forma básica / esencial): *põhivorm, põhivormi, põhivormi* (pronunciación: [pe-hi-vorm])\n- **tuletama** (derivar / deducir): *tuletama / tuletada* (presente: *tuletan*) (pronunciación: [tu-le-ta-ma])\n- **reegel** (regla / norma): *reegel, reegli, reeglit* (pronunciación: [reː-gel])\n- **tuba** (habitación): *tuba, toa, tuba* (pronunciación: [tu-ba])\n\n#### Ejemplos\n1. **Sõna \"tuba\" teine põhivorm on \"toa\".** (La segunda forma básica de la palabra \"tuba\" es \"toa\".)\n2. **Me tuletame omastavast teisi käändeid.** (Derivamos otros casos a partir del genitivo.)\n3. **Eesti keele õppimisel on kolmnurk vundament.** (Al aprender estonio, el triángulo es el cimiento.)\n4. **See reegel lihtsustab käänamist.** (Esta regla simplifica la declinación.)\n5. **Kirjuta üles kolm põhivormi.** (Escribe las tres formas básicas.)\n6. **Toast leiame me uue arvuti.** (En la habitación encontramos un ordenador nuevo. *toast* es el elativo de *tuba* derivado de *toa*).\n\n#### Diálogo contextualizado\n* **Mari:** Kuidas ma saan luua sõna \"kool\" (escuela) inesivi vormi? (¿Cómo puedo crear la forma inesiva de la palabra \"kool\"?)\n* **Jaan:** Esmalt leiame teise põhivormi. See on \"kooli\". (Primero encontramos la segunda forma básica. Es \"kooli\".)\n* **Mari:** Ja siis? Kas ma lihtsalt lisan \"-s\"? (¿Y luego? ¿Simplemente añado \"-s\"?)\n* **Jaan:** Täpselt nii! Tulemus on \"koolis\" (en la escuela). (¡Exactamente así! El resultado es \"koolis\".)\n\n---",
+    "texto": "El Triángulo Base consiste en Nominativo, Genitivo y Partitivo singular. A partir del Genitivo se derivan los casos locativos y semánticos añadiendo sufijos fijos (-s, -st, -sse, -l, -lt, -le, -ga, -ta, -ni, -ks, -na).",
     "ejemplos": [
       {
-        "estonio": "kolmnurk",
-        "traduccion": "triángulo",
-        "nota_fonetica": "[kolmnurk]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tere! Mina olen praegu koolis ja õpin eesti keelt.",
+        "traduccion": "¡Hola! Yo estoy ahora en la escuela y estudio estonio.",
+        "nota_fonetica": "[TE-re MI-na O-len PRÆE-gu KOO-lis ja Õ-pin EES-ti keelt]",
+        "porque_cambia": "Derivación V2: 'koolis' (kooli + s), 'praegu' (L005) y 'eesti keelt' (partitivo)."
       },
       {
-        "estonio": "põhivorm",
-        "traduccion": "forma básica / esencial",
-        "nota_fonetica": "[põhivorm]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kaspar tuleb täna linnast koju.",
+        "traduccion": "Kaspar viene hoy de la ciudad a casa.",
+        "nota_fonetica": "[KAS-par TU-leb TÆ-na LIN-nast KO-ju]",
+        "porque_cambia": "'Linnast' = linna (Genitivo) + sufijo elativo '-st' (desde dentro)."
       },
       {
-        "estonio": "tuletama",
-        "traduccion": "derivar / deducir",
-        "nota_fonetica": "[tuletama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Me joome kohvi piimaga ja ilma suhkruta, aitäh!",
+        "traduccion": "¡Bebemos café con leche y sin azúcar, gracias!",
+        "nota_fonetica": "[me JOO-me KOH-vi PII-ma-ga ja IL-ma SUHK-ru-ta ai-tæh]",
+        "porque_cambia": "Dos derivaciones comitativa y abesiva: piima + ga (con leche), suhkru + ta (sin azúcar)."
       },
       {
-        "estonio": "reegel",
-        "traduccion": "regla / norma",
-        "nota_fonetica": "[reegel]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
-      },
-      {
-        "estonio": "tuba",
-        "traduccion": "habitación",
-        "nota_fonetica": "[tuba]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Need kolm põhivormi teevad süsteemi väga selgeks.",
+        "traduccion": "Estas tres formas básicas hacen el sistema muy claro.",
+        "nota_fonetica": "[need kolm PÕ-hi-vor-mi TEE-vad süs-TEE-mi VÆ-ga SEL-geks]",
+        "porque_cambia": "'Kolm põhivormi' (3 formas básicas en partitivo con número 3, L014)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Triángulo base: NOM-GEN-PART y cómo generan toda la declinación",
+        "titulo": "Colección Esencial de Triángulos Base Cotidianos",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Significado",
+          "1. Nominativo (Sujeto)",
+          "2. Genitivo (Raíz Posesión)",
+          "3. Partitivo (Porción / Números)"
         ],
         "filas": [
           [
-            "kolmnurk",
-            "kolmnurk",
-            "triángulo"
+            "coche",
+            "auto",
+            "auto",
+            "autot"
           ],
           [
-            "põhivorm",
-            "põhivorm",
-            "forma básica / esencial"
+            "casa",
+            "maja",
+            "maja",
+            "maja"
           ],
           [
-            "tuletama",
-            "tuletama / tuletada",
-            "derivar / deducir"
+            "libro",
+            "raamat",
+            "raamatu",
+            "raamatut"
           ],
           [
-            "reegel",
-            "reegel",
-            "regla / norma"
+            "café",
+            "kohv",
+            "kohvi",
+            "kohvi"
           ],
           [
+            "pan",
+            "leib",
+            "leiva",
+            "leiba"
+          ],
+          [
+            "escuela",
+            "kool",
+            "kooli",
+            "kooli"
+          ],
+          [
+            "habitación",
             "tuba",
-            "tuba",
-            "habitación"
+            "toa",
+            "tuba"
+          ],
+          [
+            "ciudad",
+            "linn",
+            "linna",
+            "linna"
           ]
         ]
       }
     ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    "notes_culturales": "En el sistema educativo estonio, los niños aprenden en primaria a recitar las 3 formas básicas como una canción rítmica: 'maja, maja, maja', 'kool, kooli, kooli', 'tuba, toa, tuba'. Este ritmo musical fija la memoria fonética de por vida."
   },
   "vocabulario": [
     {
       "palabra": "kolmnurk",
       "traduccion": "triángulo",
-      "pronunciacion_ipa": "[kolmnurk]",
+      "pronunciacion_ipa": "[ˈkolm.nurk]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kolmnurk",
-        "genitivo": "kolmnurga",
-        "partitivo": "kolmnurka"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "Kolmnurgal on kolm nurka.",
+      "traduccion_ejemplo": "El triángulo tiene tres esquinas."
     },
     {
       "palabra": "põhivorm",
-      "traduccion": "forma básica / esencial",
-      "pronunciacion_ipa": "[põhivorm]",
+      "traduccion": "forma básica / forma principal",
+      "pronunciacion_ipa": "[ˈpɤ.hi.vorm]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "põhivorm",
-        "genitivo": "põhivormi",
-        "partitivo": "põhivormi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "Õpi selgeks kolm põhivormi.",
+      "traduccion_ejemplo": "Aprende bien las tres formas básicas."
     },
     {
-      "palabra": "tuletama",
-      "traduccion": "derivar / deducir",
-      "pronunciacion_ipa": "[tuletama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "tuletama / tuletada",
-        "genitivo": "tuletama / tuletada",
-        "partitivo": "tuletama / tuletada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kool",
+      "traduccion": "escuela / colegio",
+      "pronunciacion_ipa": "[koːl]",
+      "tipo": "sustantivo",
+      "frase_ejemplo": "Kool on siin lähedal.",
+      "traduccion_ejemplo": "La escuela está aquí cerca."
+    },
+    {
+      "palabra": "tuba",
+      "traduccion": "habitación / cuarto",
+      "pronunciacion_ipa": "[ˈtu.bɑ]",
+      "tipo": "sustantivo",
+      "frase_ejemplo": "Minu tuba on soe ja valge.",
+      "traduccion_ejemplo": "Mi habitación es cálida y luminosa."
     },
     {
       "palabra": "reegel",
       "traduccion": "regla / norma",
-      "pronunciacion_ipa": "[reegel]",
+      "pronunciacion_ipa": "[ˈreː.gel]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "reegel",
-        "genitivo": "reegli",
-        "partitivo": "reeglit"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "tuba",
-      "traduccion": "habitación",
-      "pronunciacion_ipa": "[tuba]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tuba",
-        "genitivo": "toa",
-        "partitivo": "tuba"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "See reegel on lihtne.",
+      "traduccion_ejemplo": "Esta regla es simple."
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "El Secreto del Estudio en la Biblioteca",
+      "contexto": "Una tutora estonia le enseña a un nuevo estudiante el truco del triángulo.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Eliise",
+          "estonio": "Tere! Kuidas sul sõnade õppimine läheb?",
+          "traduccion": "¡Hola! ¿Cómo te va aprendiendo palabras?",
+          "audio_url": null
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Mateo",
+          "estonio": "Tere, Eliise! Vahel on raske meeles pidada, kuidas öelda 'toas' või 'toast'.",
+          "traduccion": "¡Hola, Eliise! A veces es difícil recordar cómo decir 'en la habitación' o 'de la habitación'.",
+          "audio_url": null
+        },
+        {
+          "personaje": "Eliise",
+          "estonio": "Vaata, see on lihtne! Õpi alati kolm vormi: tuba, toa, tuba. Teine vorm on 'toa'. Lisa lihtsalt -s või -st!",
+          "traduccion": "¡Mira, es fácil! Aprende siempre tres formas: tuba, toa, tuba. La segunda forma es 'toa'. ¡Simplemente añade -s o -st!",
+          "audio_url": null
+        },
+        {
+          "personaje": "Mateo",
+          "estonio": "Ahaa! Toa + s = toas! See on nagu maagia, aitäh!",
+          "traduccion": "¡Aha! ¡Toa + s = toas! ¡Es como magia, gracias!",
+          "audio_url": null
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Töövihik: Tarea Escrita para el Cuaderno",
+    "instrucciones": "Toma tu libreta de notas de estonio. En esta lección cumbre del Módulo 3 vas a construir tu propia matriz de triángulos y a derivar casos con la fórmula matemática.",
+    "secciones": [
+      {
+        "titulo": "1. El Triángulo Gráfico en tu Cuaderno",
+        "descripcion": "Dibuja un triángulo grande en tu cuaderno. En el vértice superior escribe '1. Nominativo (Sujeto)', en el vértice inferior izquierdo '2. Genitivo (Raíz en vocal)' y en el inferior derecho '3. Partitivo (Porción / Números)'.",
+        "tipo": "esquema_visual",
+        "items": [
+          "Vértice 1: Nominativo (Kes? Mis?) → Ejemplo: kool",
+          "Vértice 2: Genitivo (Kelle? Mille?) → Ejemplo: kooli [Subraya: base de 11 casos]",
+          "Vértice 3: Partitivo (Keda? Mida?) → Ejemplo: kooli / koolit"
+        ]
+      },
+      {
+        "titulo": "2. Laboratorio de Derivación: Palabra 'kool' (Genitivo: kooli)",
+        "descripcion": "Escribe en tu cuaderno la palabra en Genitivo 'kooli' y añádele los siguientes sufijos anotando al lado su significado exacto en español:",
+        "tipo": "transformacion",
+        "items": [
+          "a) kooli + -s → koolis = 'en la escuela'",
+          "b) kooli + -st → koolist = '____________________________________________'",
+          "c) kooli + -ga → kooliga = '___________________________________________'",
+          "d) kooli + -ta → koolita = '___________________________________________'",
+          "e) kooli + -ni → koolini = '___________________________________________'"
+        ]
+      },
+      {
+        "titulo": "3. Colección de Tríos: Copia y Memoriza",
+        "descripcion": "Copia en tu cuaderno los siguientes 4 tríos esenciales en tres columnas y léelos en voz alta con ritmo nórdico:",
+        "tipo": "tabla_escritura",
+        "items": [
+          "Trío A: auto — auto — autot (coche)",
+          "Trío B: raamat — raamatu — raamatut (libro)",
+          "Trío C: kohv — kohvi — kohvi (café)",
+          "Trío D: tuba — toa — tuba (habitación)"
+        ]
+      },
+      {
+        "titulo": "4. Escribe 2 Oraciones Derivadas Reales",
+        "descripcion": "Escribe en tu cuaderno 2 oraciones utilizando una palabra derivada con '-s' (en) y otra con '-ga' (con):",
+        "tipo": "redaccion_personal",
+        "items": [
+          "Ejemplo 1: Mina olen täna toas.",
+          "Ejemplo 2: Ma joon kohvi piimaga."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "• Triángulo Base = Nominativo (1) + Genitivo (2) + Partitivo (3).\n• El Genitivo singular es la raíz de 11 casos: Raíz + -s (en), + -st (de), + -ga (con), + -ta (sin).\n• Apréndete siempre las palabras en tríos de memoria: auto-auto-autot, raamat-raamatu-raamatut.",
+      "consejo_estudio": "Recita los tríos en voz alta con cadencia rítmica marcando la primera sílaba con fuerza."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Próximo Ingrediente: Dónde Estoy y Adónde Voy (Módulo 4 · L017)",
+    "resumen": "¡Felicidades! Has completado el Módulo 3 y tienes en tus manos la llave maestra de la lengua estonia: El Trío de Oro.",
+    "conexion": "En el Módulo 4 exploraremos los casos de lugar interiores y exteriores (L017, L018, L019...). Descubrirás cómo moverte por Tallin, decir en qué oficina trabajas y a qué café vas usando con total soltura la técnica del Genitivo que acabas de dominar."
+  },
   "ejercicios": [
     {
       "tipo": "opcion_multiple",
-      "instruccion": "Coloca en orden las tres formas básicas de la palabra \"habitación\" (*tuba*).",
-      "pregunta": "Formas desordenadas: `toa` / `tuba` (nominativo) / `tuba` (partitivo).",
+      "pregunta": "¿Cuáles son las tres formas básicas que componen el 'Triángulo Base' de un sustantivo estonio?",
       "opciones": [
-        "Verdadero",
-        "Falso"
+        "Presente, Pasado y Futuro",
+        "Nominativo, Genitivo y Partitivo",
+        "Singular, Plural y Dual",
+        "Masculino, Femenino y Neutro"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Orden correcto: `tuba` (NOM) -> `toa` (GEN) -> `tuba` (PART). Feedback: *\"¡Perfecto! Has ordenado el triángulo base correctamente\"*."
-    },
-    {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Deriva la palabra para expresar \"con el libro\" partiendo de su Genitivo singular `raamatu` y agregando el sufijo comitativo (`-ga`).",
-      "pregunta": "Entrada de usuario para el resultado final de la palabra.",
-      "respuesta_correcta": "raamatuga",
-      "feedback": "Entrada esperada: `raamatuga`. Feedback: *\"¡Excelente! Genitivo 'raamatu' + '-ga' = 'raamatuga' (con el libro)\"*."
+      "respuesta_correcta": 1,
+      "explicacion": "El Trío de Oro / Triángulo Base de cualquier palabra estonia está formado por el Nominativo singular (1), Genitivo singular (2) y Partitivo singular (3)."
     },
     {
       "tipo": "opcion_multiple",
-      "instruccion": "¿Cuál de las tres formas del Triángulo Base se utiliza como molde para agregar las terminaciones de los casos locativos?",
-      "pregunta": "Opciones:",
+      "pregunta": "Si el Genitivo de 'kool' (escuela) es 'kooli', ¿cómo se dice 'en la escuela'?",
       "opciones": [
-        "- a) Nominativo singular (1ª forma)"
+        "Koolin",
+        "Koolis",
+        "Koolist",
+        "Koolil"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Exacto! El Genitivo singular es la base constructora de la declinación en estonio\"*."
+      "respuesta_correcta": 1,
+      "explicacion": "Se toma la 2ª forma (kooli) y se le añade el sufijo inesivo '-s': kooli + s = koolis (en la escuela)."
+    },
+    {
+      "tipo": "verdadero_falso",
+      "pregunta": "Para construir los casos de lugar (como -s o -st) se toma como base la forma del Genitivo singular.",
+      "respuesta_correcta": true,
+      "explicacion": "¡Verdadero! El Genitivo singular termina en vocal y actúa como la raíz constructora sobre la que se ensamblan 11 casos gramaticales."
+    },
+    {
+      "id": "l015_ex4",
+      "tipo": "fill_in",
+      "pregunta": "Completa la frase con el partitivo de cantidad: 'Palun mulle kolm _______ (õun)!'",
+      "opciones": [
+        "õuna",
+        "õun",
+        "õunad",
+        "õunast"
+      ],
+      "respuesta_correcta": "õuna",
+      "explicacion": "Tras el número 'kolm' (tres), el sustantivo 'õun' debe ir en caso partitivo singular: 'kolm õuna'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "kolmnurk [[kolmnurk]]",
-      "põhivorm [[põhivorm]]",
-      "tuletama [[tuletama]]",
-      "reegel [[reegel]]",
-      "tuba [[tuba]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

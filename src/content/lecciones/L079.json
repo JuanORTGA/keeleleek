@@ -1,211 +1,333 @@
 {
   "id_leccion": "L079",
-  "nivel": "C1",
-  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
-  "titulo": "Modismos y frases hechas estonias en tecnología",
+  "nivel": "B1",
+  "modulo": "B1: Fábrica de Palabras y Números",
+  "titulo": "El Calendario y el Reloj: Diciendo Fechas y Horas Exactas",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Modismos y frases hechas estonias en tecnología"
+    "Comprender la lógica nórdica del reloj estonio: cómo el tiempo mira hacia la hora siguiente (pool neli = 3:30).",
+    "Dominar las cuatro fracciones fundamentales del reloj: täistund (en punto), veerand (y cuarto), pool (y media) y kolmveerand (menos cuarto).",
+    "Aprender a formular y responder preguntas sobre la hora: 'Mis kell on?' (¿Qué hora es?) y 'Mis kellast / Mis kellal?' (¿A qué hora?).",
+    "Dominar las fechas completas en el calendario: día en Adesivo ordinal (-l) + mes en Genitivo (kahekümne neljandal veebruaril).",
+    "Aprender a concertar citas laborales y de transporte con expresiones de puntualidad y duración."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De los Números Declinados (L078) a la Precisión del Reloj y Calendario",
+    "resumen": "En L078 aprendimos cómo declinan los numerales cardinales y ordinales en estonio.",
+    "conexion": "¿A qué hora sale el tren? ¿Qué día es tu cumpleaños? En estonio, la expresión de la hora sigue una lógica nórdica muy particular que mira hacia la hora venidera: 'pool neli' no es las cuatro y media, sino ¡la mitad de la cuarta hora (3:30)! En esta lección dominarás los cuartos de hora, los minutos y las fechas completas en caso Adesivo para moverte con puntualidad báltica."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nLos modismos e idioms (**kõnekäänud / idioomid**) son frases hechas cuyo significado global difiere del significado literal de las palabras que las componen. \n\nEn el ámbito del desarrollo de software, utilizar modismos equivale a dominar los **atajos de teclado o patrones de diseño idiomáticos (Keyboard Shortcuts / Idiomatic Patterns)**: nos permiten sintetizar conceptos abstractos de sobrecarga de trabajo, complejidad algorítmica o perfeccionamiento extremo mediante una sola expresión compartida culturalmente.\n\nAnalizaremos cuatro modismos muy comunes en el ecosistema tecnológico estonio:\n\n1. **Käed-jalad tööd täis (Tener manos y pies llenos de trabajo):** Estar sumamente ocupado o saturado de tareas (estar *\"hasta arriba\"* de trabajo).\n   - *Mul on täna enne esitlust **käed-jalad tööd täis**.* (Tengo muchísimo trabajo hoy antes de la presentación).\n2. **Hambaid murdma (Romperse los dientes sobre algo):** Enfrentarse a un problema de desarrollo de software o algoritmo extremadamente difícil que cuesta mucho resolver.\n   - *Ma **murran selle vea peal hambaid**.* (Me estoy rompiendo los dientes con este error).\n3. **Järje peale saama (Ponerse sobre el hilo/camino):** Ponerse al día o recuperar el control de un proyecto que acumulaba retrasos.\n   - *Me saime lõpuks uue koodiga **järje peale**.* (Finalmente nos pusimos al día con el código nuevo).\n4. **Pilli lõhki ajama (Llevar las cosas al extremo / romper la flauta de tanto soplar):** Exagerar o complicar demasiado un proceso simple (ej. sobre-optimizar un fragmento de código sencillo hasta romperlo).\n   - *Ära **aja pilli lõhki** selle refaktoreerimisega!* (¡No compliques demasiado las cosas con esta refactorización!).\n\n#### Vocabulario nuevo\n- **idioom** (modismo / idiom): *idioom, idiooni, idiooni*? *idioom, idioomi, idioomi* (pronunciación: [i-di-oːm])\n- **käed-jalad tööd täis** (muy ocupado): *käed-jalad tööd täis* (pronunciación: [kæet ya-lat teːt tæis])\n- **hambaid murdma** (romperse los dientes / costar mucho): *hambaid murdma / hambaid murda* (presente: *murran hambaid*) (pronunciación: [ham-pait murt-ma])\n- **järje peale saama** (ponerse al día / recuperar el ritmo): *järje peale saama / järje peale saada* (presente: *saan järje peale*) (pronunciación: [yær-ye pei-le sɑː-ma])\n- **pilli lõhki ajama** (exagerar / sobrecomplicar): *pilli lõhki ajama* (pronunciación: [pil-li leh-ki a-ya-ma])\n\n#### Ejemplos\n1. **Meil on enne uue andmebaasi käivitamist käed-jalad tööd täis.** (Tenemos muchísimo trabajo antes del lanzamiento de la nueva base de datos.)\n2. **Arendusmeeskond muretses ja murdis selle algoritmi peal hambaid.** (El equipo de desarrollo se preocupó y se rompió los dientes con este algoritmo. *murdis* = Pasado).\n3. **Palun ära aja pilli lõhki süsteemi uue disainiga.** (Por favor, no compliques demasiado las cosas con el nuevo diseño del sistema.)\n4. **Pärast rasket nädalat saime me lõpuks oma projektiga järje peale.** (Después de una semana difícil, finalmente nos pusimos al día con nuestro proyecto.)\n5. **See andmebaasi tõrge oli nii keeruline, et me murdsime selle peal hambaid.** (Este fallo de la base de datos era tan complejo que nos rompimos los dientes con él. *murdsime* = Pasado pl.).\n6. **Kiirustage, et me saaksime järgmise sprinti jaoks järje peale.** (Daos prisa para que podamos ponernos al día para el próximo sprint.)\n\n#### Diálogo contextualizado\n* **Martin:** Jüri, kuidas edeneb uue tarkvara koodi kirjutamine? (Jüri, ¿cómo progresa la escritura del código del nuevo software?)\n* **Jüri:** Mul on täna käed-jalad tööd täis (muy ocupado), sest ma murran selle turvalisuse vea peal hambaid (rompiéndome los dientes). (Tengo muchísimo trabajo hoy porque me estoy rompiendo los dientes con este error de seguridad.)\n* **Martin:** Ära aja pilli lõhki (no exageres), kirjuta esiteks lihtne ja töötav funktsioon. (No compliques demasiado las cosas, escribe primero una función simple y operativa.)\n* **Jüri:** Sul on täiesti õigus. Nii me saame kiiresti järje peale (al día) ja testime seda homme. (Tienes toda la razón. Así nos pondremos al día rápido y lo probaremos mañana.)\n\n---",
+    "texto": "### La Lógica del Reloj Estonio: Mirar hacia la Hora Venidera\n\nEn español contamos el tiempo sumando minutos después de la hora (*'las tres y media'*, *'las cuatro y cuarto'*). En estonio y las demás lenguas báltico-fínicas, **la mente se sitúa en la hora hacia la que avanzamos**:\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     LAS CUATRO FRACCIONES DEL RELOJ                      │\n├─────────────┬───────────────────────────────┬────────────────────────────┤\n│  Hora       │  Estonio                      │  Significado Exacto        │\n├─────────────┼───────────────────────────────┼────────────────────────────┤\n│  3:00       │  Kell on täpselt kolm.        │  Son las tres en punto.    │\n├─────────────┼───────────────────────────────┼────────────────────────────┤\n│  3:15       │  Kell on veerand neli.        │  Un cuarto de la 4.ª hora  │\n│             │                               │  (Las 3 y cuarto).         │\n├─────────────┼───────────────────────────────┼────────────────────────────┤\n│  3:30       │  Kell on pool neli.           │  La mitad de la 4.ª hora   │\n│             │                               │  (Las 3 y media).          │\n├─────────────┼───────────────────────────────┼────────────────────────────┤\n│  3:45       │  Kell on kolmveerand neli.    │  Tres cuartos de la 4.ª h. │\n│             │                               │  (Las 4 menos cuarto).     │\n├─────────────┼───────────────────────────────┼────────────────────────────┤\n│  4:00       │  Kell on neli.                │  Son las cuatro en punto.  │\n└─────────────┴───────────────────────────────┴────────────────────────────┘\n```\n\n*¡Atención extrema con POOL!*  \n- **pool neli** = **3:30** *(NO son las 4:30)*.  \n- **pool kaheksa** = **7:30** *(NO son las 8:30)*.  \n- **pool üks** = **12:30**.\n\n### Minutos Exactos (Coloquial vs. Digital)\n- **Formato Digital (24 horas - usado en transportes y radio):**  \n  - *15:20* = *Kell on viisteist kakskümmend.*  \n  - *08:45* = *Kell on kaheksa nelikümmend viis.*  \n- **Formato Tradicional con 'läbi' (pasadas) y 'puudu' (faltan):**  \n  - *Kümme minutit kolm läbi.* (Diez minutos pasadas las tres = 3:10).  \n  - *Viis minutit neljast puudu.* (Cinco minutos faltan para las cuatro = 3:55).\n\n### ¿A Qué Hora? (Mis kell? / Mis kellal?)\nPara responder 'a las...', usamos el caso Adesivo (**`-l`**) en el número:\n- *Kohtume kell **kolmel**.* (Nos vemos a las tres).\n- *Koosolek algab kell **pool kümme**.* (La reunión empieza a las 9:30).\n\n### Las Fechas en el Calendario: [Ordinal en Adesivo] + [Mes en Genitivo]\nPara decir *'el 24 de febrero'* (Día de la Independencia de Estonia):\n- Se toma el número ordinal en caso Adesivo (**`-l`**) y el mes en **caso Genitivo**:\n  - *24. veebruaril* = **kahekümne neljandal veebruaril**\n  - *1. mail* = **esimesel mail** (el primero de mayo)\n  - *31. detsembril* = **kolmekümne esimesel detsembril** (el 31 de diciembre)\n  - *Mis kuupäev täna on?* (¿Qué fecha es hoy?) -> *Täna on viieteistkümnes november.*",
     "ejemplos": [
       {
-        "estonio": "idioom",
-        "traduccion": "modismo / idiom",
-        "nota_fonetica": "[idioom]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Rong väljub Balti jaamast kell pool neli pärastlõunal.",
+        "traduccion": "El tren sale de la estación Balti jaam a las tres y media de la tarde.",
+        "nota_fonetica": "[rong vael-yub bal-ti yaa-mast kell pool ne-li pae-rast-leoeu-nal]",
+        "contexto": "Consultando el panel de salidas ferroviarias en Tallinn",
+        "porque_cambia": "Hora en punto estonia: 'pool neli' = 3:30."
       },
       {
-        "estonio": "käed-jalad tööd täis",
-        "traduccion": "muy ocupado",
-        "nota_fonetica": "[käed-jalad tööd täis]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Eesti Vabariigi aastapäeva tähistatakse kahekümne neljandal veebruaril.",
+        "traduccion": "El aniversario de la República de Estonia se celebra el veinticuatro de febrero.",
+        "nota_fonetica": "[ees-ti va-ba-rii-gi aas-ta-pae-va tae-his-ta-tak-se ka-he-kuem-ne nel-yan-dal veeb-ru-a-ril]",
+        "contexto": "Fiesta nacional y fecha cívica fundamental de Estonia",
+        "porque_cambia": "Fecha con ordinal en Adesivo 'neljandal' + mes en Genitivo 'veebruaril'."
       },
       {
-        "estonio": "hambaid murdma",
-        "traduccion": "romperse los dientes / costar mucho",
-        "nota_fonetica": "[hambaid murdma]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Meie arstivisiit on kinni pandud veerand kaheteistkümneks.",
+        "traduccion": "Nuestra cita médica está reservada para las once y cuarto.",
+        "nota_fonetica": "[mei-e ars-ti-vi-siit on kin-ni pan-dud vee-rand ka-he-teist-kuem-neks]",
+        "contexto": "Recordatorio de consulta médica matutina",
+        "porque_cambia": "'veerand kaksteist' = 11:15 (un cuarto de la 12.ª hora)."
       },
       {
-        "estonio": "järje peale saama",
-        "traduccion": "ponerse al día / recuperar el ritmo",
-        "nota_fonetica": "[järje peale saama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Lennuk maandub kava kohaselt kell kolmveerand seitse õhtul.",
+        "traduccion": "El avión aterriza según lo previsto a las siete menos cuarto de la tarde.",
+        "nota_fonetica": "[len-nuk maan-dub ka-va ko-ha-selt kell kolm-vee-rand seit-se eoh-tul]",
+        "contexto": "Esperando la llegada de un vuelo en el aeropuerto",
+        "porque_cambia": "'kolmveerand seitse' = 6:45 (tres cuartos de la 7.ª hora)."
       },
       {
-        "estonio": "pilli lõhki ajama",
-        "traduccion": "exagerar / sobrecomplicar",
-        "nota_fonetica": "[pilli lõhki ajama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Mis kuupäeval sa oled sündinud? — Ma olen sündinud kümnendal juunil.",
+        "traduccion": "¿En qué fecha naciste? — Nací el diez de junio.",
+        "nota_fonetica": "[mis kuu-pae-val sa o-led suen-di-nud — ma o-len suen-di-nud kuem-nen-dal yuu-nil]",
+        "contexto": "Completando un formulario administrativo de identidad",
+        "porque_cambia": "Pregunta de fecha en Adesivo 'mis kuupäeval' + respuesta 'kümnendal juunil'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Modismos y frases hechas estonias en tecnología",
+        "titulo": "Los 12 Meses del Año en Genitivo para Fechas (Millal?)",
         "encabezados": [
-          "Concepto",
-          "Estonio",
+          "Mes",
+          "Nominativo",
+          "Genitivo para Fechas (-l)",
           "Español"
         ],
         "filas": [
           [
-            "idioom",
-            "idioom",
-            "modismo / idiom"
+            "Enero",
+            "jaanuar",
+            "jaanuaril",
+            "en enero / de enero"
           ],
           [
-            "käed-jalad tööd täis",
-            "käed-jalad tööd täis",
-            "muy ocupado"
+            "Febrero",
+            "veebruar",
+            "veebruaril",
+            "en febrero / de febrero"
           ],
           [
-            "hambaid murdma",
-            "hambaid murdma / hambaid murda",
-            "romperse los dientes / costar mucho"
+            "Marzo",
+            "märts",
+            "märtsil",
+            "en marzo / de marzo"
           ],
           [
-            "järje peale saama",
-            "järje peale saama / järje peale saada",
-            "ponerse al día / recuperar el ritmo"
+            "Abril",
+            "aprill",
+            "aprillil",
+            "en abril / de abril"
           ],
           [
-            "pilli lõhki ajama",
-            "pilli lõhki ajama",
-            "exagerar / sobrecomplicar"
+            "Mayo",
+            "mai",
+            "mail",
+            "en mayo / de mayo"
+          ],
+          [
+            "Junio",
+            "juuni",
+            "juunil",
+            "en junio / de junio"
+          ],
+          [
+            "Julio",
+            "juuli",
+            "juulil",
+            "en julio / de julio"
+          ],
+          [
+            "Agosto",
+            "august",
+            "augustil",
+            "en agosto / de agosto"
+          ],
+          [
+            "Septiembre",
+            "september",
+            "septembril",
+            "en septiembre / de septiembre"
+          ],
+          [
+            "Octubre",
+            "oktoober",
+            "oktoobril",
+            "en octubre / de octubre"
+          ],
+          [
+            "Noviembre",
+            "november",
+            "novembril",
+            "en noviembre / de noviembre"
+          ],
+          [
+            "Diciembre",
+            "detsember",
+            "detsembril",
+            "en diciembre / de diciembre"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "idioom",
-      "traduccion": "modismo / idiom",
-      "pronunciacion_ipa": "[idioom]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "idioom",
-        "genitivo": "idiooni",
-        "partitivo": "idiooni"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kell",
+      "traduccion": "reloj / campana / hora",
+      "ejemplo": "Mis kell on?",
+      "audio": "kell"
     },
     {
-      "palabra": "käed-jalad tööd täis",
-      "traduccion": "muy ocupado",
-      "pronunciacion_ipa": "[käed-jalad tööd täis]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "käed-jalad tööd täis",
-        "genitivo": "käed-jalad tööd täis",
-        "partitivo": "käed-jalad tööd täis"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "veerand",
+      "traduccion": "un cuarto (15 minutos)",
+      "ejemplo": "Kell on veerand viis (4:15).",
+      "audio": "veerand"
     },
     {
-      "palabra": "hambaid murdma",
-      "traduccion": "romperse los dientes / costar mucho",
-      "pronunciacion_ipa": "[hambaid murdma]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "hambaid murdma / hambaid murda",
-        "genitivo": "hambaid murdma / hambaid murda",
-        "partitivo": "hambaid murdma / hambaid murda"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "pool",
+      "traduccion": "la mitad / y media",
+      "ejemplo": "Kell on pool kuus (5:30).",
+      "audio": "pool"
     },
     {
-      "palabra": "järje peale saama",
-      "traduccion": "ponerse al día / recuperar el ritmo",
-      "pronunciacion_ipa": "[järje peale saama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "järje peale saama / järje peale saada",
-        "genitivo": "järje peale saama / järje peale saada",
-        "partitivo": "järje peale saama / järje peale saada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kolmveerand",
+      "traduccion": "tres cuartos / menos cuarto",
+      "ejemplo": "Kell on kolmveerand seitse (6:45).",
+      "audio": "kolmveerand"
     },
     {
-      "palabra": "pilli lõhki ajama",
-      "traduccion": "exagerar / sobrecomplicar",
-      "pronunciacion_ipa": "[pilli lõhki ajama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "pilli lõhki ajama",
-        "genitivo": "pilli lõhki ajama",
-        "partitivo": "pilli lõhki ajama"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kuupäev",
+      "traduccion": "fecha del calendario",
+      "ejemplo": "Mis kuupäev täna on?",
+      "audio": "kuupaev"
+    },
+    {
+      "palabra": "täpselt",
+      "traduccion": "exactamente / en punto",
+      "ejemplo": "Kohtume täpselt kell kolm.",
+      "audio": "tapselt"
+    },
+    {
+      "palabra": "hilineb",
+      "traduccion": "se retrasa / llega tarde",
+      "ejemplo": "Buss hilineb kümme minutit.",
+      "audio": "hilineb"
+    },
+    {
+      "palabra": "aastapäev",
+      "traduccion": "aniversario",
+      "ejemplo": "Täna on meie firma aastapäev.",
+      "audio": "aastapaev"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Fijando una Reunión Urgente",
+      "contexto": "Dos compañeros coordinan sus agendas antes de reservar la sala de juntas.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Madis",
+          "texto": "Tere, Eva! Kas sa saaksid täna pärastlõunal korraks kokku saada?",
+          "traduccion": "¡Hola, Eva! ¿Podrías reunirte un momento hoy por la tarde?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Eva",
+          "texto": "Jah, ikka. Mis kell sulle kõige paremini sobiks?",
+          "traduccion": "Sí, claro. ¿A qué hora te vendría mejor?"
+        },
+        {
+          "personaje": "Madis",
+          "texto": "Kuidas oleks kell pool kolm? Mul on enne seda üks kõne.",
+          "traduccion": "¿Qué tal a las dos y media (pool kolm = 2:30)? Antes de eso tengo una llamada."
+        },
+        {
+          "personaje": "Eva",
+          "texto": "Pool kolm sobib suurepäraselt! Kohtume nõupidamiste ruumis.",
+          "traduccion": "¡Las dos y media viene de maravilla! Nos vemos en la sala de juntas."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Calendario y el Reloj Estonio",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios para dominar la hora nórdica y las fechas en estonio.",
+    "secciones": [
+      {
+        "seccion": "1. Decodificación de la Hora Nórdica",
+        "tipo": "analisis",
+        "instruccion": "Convierte la expresión tradicional estonia en su correspondiente hora numérica en formato digital.",
+        "items": [
+          "1. 'Kell on pool neli.' -> Hora digital: ____:____",
+          "2. 'Kell on veerand viis.' -> Hora digital: ____:____",
+          "3. 'Kell on kolmveerand kaheksa.' -> Hora digital: ____:____",
+          "4. 'Kell on pool kaksteist.' -> Hora digital: ____:____"
+        ]
+      },
+      {
+        "seccion": "2. Conversión Digital a Expresión Tradicional",
+        "tipo": "transformacion",
+        "instruccion": "Escribe en estonio la hora tradicional para cada una de las siguientes horas digitales.",
+        "items": [
+          "1. 02:30 -> Estonio: Kell on __________________________________________________",
+          "2. 06:15 -> Estonio: Kell on __________________________________________________",
+          "3. 08:45 -> Estonio: Kell on __________________________________________________",
+          "4. 11:30 -> Estonio: Kell on __________________________________________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Fechas de Calendario",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio expresando el día con ordinal en Adesivo (-l) y el mes en Genitivo.",
+        "items": [
+          "1. El cumpleaños de María es el quince de julio.",
+          "2. La fiesta nacional de Estonia se celebra el 24 de febrero.",
+          "3. El tren a Tartu sale exactamente a las tres y media.",
+          "4. Nos encontramos el primero de mayo en el parque."
+        ]
+      },
+      {
+        "seccion": "4. Mi Agenda Personal del Día Más Ocupado",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno tu itinerario de 4 horarios para un día típico usando 'kell pool...', 'kell veerand...' y 'kell kolmveerand...'.",
+        "items": [
+          "Línea 1 (despertar): Ma ärkan kell ...",
+          "Línea 2 (trabajo/estudio): Minu tööpäev algab kell ...",
+          "Línea 3 (almuerzo): Lõunat söön ma kell ...",
+          "Línea 4 (descanso/cena): Õhtul puhkan ma kell ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "La hora estonia mira a la hora siguiente: pool neli = 3:30 (la mitad de la 4.ª hora). veerand neli = 3:15 (un cuarto de la 4.ª). kolmveerand neli = 3:45 (tres cuartos de la 4.ª). Fechas: [ordinal en -l] + [mes en -l]: kahekümne neljandal veebruaril.",
+      "errores_comunes": "Creer que 'pool neli' es 4:30. ¡Es el error clásico! 'Pool' siempre se refiere a la mitad de la hora que está por llegar (3:30).",
+      "consejo_estudio": "Dibuja un reloj en tu cuaderno y divide la esfera en 4 cuadrantes: 15 min = 'veerand', 30 min = 'pool', 45 min = 'kolmveerand'. Todos apuntando a la hora que viene."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Las Estaciones, el Ciclo Vital y el Clima Báltico (L080)",
+    "descripcion": "Manejas la hora y las fechas de calendario con precisión natural.",
+    "puente": "En L080 culminaremos el Módulo 11 con el vocabulario más poético y arraigado en la identidad estonia: las cuatro estaciones del año ('aastaajad'), el ciclo de la luz nórdica ('valged ööd'), el deshielo y las tradiciones meteorológicas."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el modismo adecuado para expresar: *\"Estoy sumamente ocupado hoy en la oficina\"*.",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Qué hora exacta indica en estonio la expresión 'Kell on pool neli'?",
       "opciones": [
-        "- a) *Mul on käed-jalad tööd täis.*"
+        "3:30 (las tres y media)",
+        "4:30 (las cuatro y media)",
+        "4:15 (las cuatro y cuarto)",
+        "3:45 (las cuatro menos cuarto)"
       ],
-      "respuesta_correcta": "a",
-      "feedback": "Opción a es correcta. Feedback: *\"¡Perfecto! 'käed-jalad tööd täis' es el modismo estonio por excelencia para denotar una alta carga laboral\"*.-"
+      "respuesta_correcta": 0,
+      "explicacion": "'Pool neli' significa literalmente 'la mitad de la cuarta hora', es decir, las 3:30."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el sustantivo \"flauta\" (*pilli*) para completar el modismo de no sobrecomplicar: \"Ära aja ________ lõhki!\".",
-      "pregunta": "Frase: `Ära aja ____________ lõhki uue koodiga!`",
-      "respuesta_correcta": "pilli",
-      "feedback": "Entrada esperada: `pilli`. Feedback: *\"¡Correcto! El idiom 'pilli lõhki ajama' advierte contra el peligro de exagerar o sobre-optimizar hasta romper el sistema\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la expresión para 'las 5 y cuarto' (un cuarto de la 6.ª hora): 'Kell on _____ kuus'.",
+      "opciones": [
+        "veerand",
+        "pool",
+        "kolmveerand",
+        "täpselt"
+      ],
+      "respuesta_correcta": "veerand",
+      "explicacion": "'Veerand kuus' indica las 5:15 (un cuarto hacia las seis)."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se dice 'el 24 de febrero' en estonio para fijar una fecha (cuándo)?",
+      "opciones": [
+        "kahekümne neljandal veebruaril",
+        "kakskümmend neli veebruar",
+        "kahekümne neljas veebruar",
+        "kahekümne neljandast veebruarist"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Las fechas en el calendario se expresan con el número ordinal y el mes en caso Adesivo temporal: 'kahekümne neljandal veebruaril'."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el modismo estonio con la situación de desarrollo de software que mejor ilustra.",
-      "pregunta": "- `hambaid murdma` -> `Enfrentar un bug persistente de gran complejidad`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las metáforas de la cultura de desarrollo estonia\"*.-"
+      "pregunta": "¿En estonio 'kolmveerand kaheksa' equivale a las 7:45 (las ocho menos cuarto)?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. 'Kolmveerand kaheksa' son tres cuartos de la octava hora transcurridos, es decir, las 7:45."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "idioom [[idioom]]",
-      "käed-jalad tööd täis [[käed-jalad tööd täis]]",
-      "hambaid murdma [[hambaid murdma]]",
-      "järje peale saama [[järje peale saama]]",
-      "pilli lõhki ajama [[pilli lõhki ajama]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

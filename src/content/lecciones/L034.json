@@ -1,215 +1,308 @@
 {
   "id_leccion": "L034",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "El presente: formación y usos",
+  "nivel": "A1",
+  "modulo": "A1: Verbos en Presente (-ma / -da)",
+  "titulo": "El Aquí y Ahora: Conjugación en Presente (Olevik)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: El presente: formación y usos"
+    "Dominar los verbos esenciales de la rutina diaria en estonio: sööma (comer), jooma (beber), vaatama (mirar/ver), kuulama (escuchar), lugema (leer) y kirjutama (escribir).",
+    "Comprender la alternancia de gradación consonántica (astmevaheldus) que ocurre al conjugar verbos como lugema -> loen y vaatama -> vaatan.",
+    "Describir la jornada completa usando marcadores temporales: hommikul (por la mañana), päeval (durante el día) y õhtul (por la noche).",
+    "Integrar armónicamente sujeto + verbo en presente + objeto (Partitivo/Genitivo) + ubicación (locativos)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L016 y L033)",
+    "resumen": "En L016 entendimos cómo se comporta el objeto directo según si la acción está en proceso o terminada, y en L033 instalamos el motor de 6 velocidades del presente (-n, -d, -b, -me, -te, -vad) junto a la negación con 'ei'.",
+    "conexion": "Hoy le ponemos combustible a ese motor: ampliamos nuestro repertorio con los verbos que usas desde que abres los ojos por la mañana hasta que te acuestas en la noche, y aprendemos cómo se transforma la raíz en verbos muy comunes como 'lugema' (leer) o 'vaatama' (mirar)."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEl tiempo **Presente (Olevik)** en estonio se utiliza no solo para describir lo que está sucediendo en el momento actual, sino también para expresar acciones que ocurrirán en el **futuro (Future execution path)**. \n\nEl estonio **no tiene un tiempo futuro sintáctico** (es decir, no hay conjugaciones específicas para el futuro como *\"cantaré\"* o *\"escribiré\"*). Para indicar que una acción se ejecutará más adelante, simplemente empleamos el verbo en presente y lo acompañamos de un adverbio de tiempo (como **homme** - mañana, o **järgmisel nädalal** - la próxima semana).\n\n- *Ma töötan täna.* (Hoy trabajo / Estoy trabajando.)\n- *Ma töötan homme.* (Trabajaré mañana. *Literalmente: \"Trabajo mañana\"*).\n\n```\n[Presente en Estonio] ───► Usos: ┌──► Acción actual (Ahora)\n                                 └──► Acción futura (Homme / Mañana)\n```\n\n**La Negación en Presente:**\nPara negar una acción en tiempo presente, el estonio utiliza un método muy sencillo y estructurado. En lugar de conjugar el verbo para cada persona en su forma negativa, empleamos la partícula invariable **ei** seguida de la **raíz de presente** del verbo (es decir, la primera persona sin la `-n` final).\n\nEsta raíz se mantiene estática para todas las personas gramaticales, actuando como un **operador invariable (static final operator)**:\n\n- Afirmativo: *Ma tööta-n* (Yo trabajo) -> Negativo: *Ma **ei tööta*** (Yo no trabajo)\n- Afirmativo: *Nad tööta-vad* (Ellos trabajan) -> Negativo: *Nad **ei tööta*** (Ellos no trabajan)\n- Afirmativo: *Me õpi-me* (Nosotros estudiamos) -> Negativo: *Me **ei õpi*** (Nosotros no estudiamos)\n\nEste comportamiento facilita enormemente la negación verbal en la conversación diaria, ya que solo debes aprenderte una única forma de raíz para cada verbo.\n\n#### Vocabulario nuevo\n- **töötama** (trabajar): *töötama / töötada* (presente: *töötan*) (pronunciación: [teː-ta-ma])\n- **kirjutama** (escribir): *kirjutama / kirjutada* (presente: *kirjutan*) (pronunciación: [kir-ju-ta-ma])\n- **õppima** (estudiar / aprender): *õppima / õppida* (presente: *õpin*) (pronunciación: [ep-pi-ma])\n- **tulevik** (tiempo futuro): *tulevik, tuleviku, tulevikku* (pronunciación: [tu-le-vik])\n- **homme** (mañana - adverbio): *homme* (pronunciación: [hom-me])\n\n#### Ejemplos\n1. **Ma ei tööta täna kontoris, ma olen kodus.** (Hoy no trabajo en la oficina, estoy en casa.)\n2. **Kas sa kirjutad homme uue koodi valmis?** (¿Terminarás de escribir el nuevo código mañana? *presente con valor de futuro*).\n3. **Me ei õpi täna käänete reegleid.** (Nosotros no estudiamos hoy las reglas de los casos.)\n4. **Nad kirjutavad uue programmi järgmisel nädalal.** (Ellos escribirán el nuevo programa la próxima semana.)\n5. **Ta ei tule koosolekule, sest ta on haige.** (Él/Ella no vendrá a la reunión porque está enfermo/a.)\n6. **Ma teen selle töö homme valmis.** (Mañana tendré este trabajo terminado.)\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa töötad homme kontoris või kodus? (¿Trabajarás mañana en la oficina o en casa?)\n* **Laura:** Ma ei tööta homme kodus. Ma tulen kontorisse, sest meil on esitlus. (No trabajaré en casa mañana. Vendré a la oficina porque tenemos una presentación.)\n* **Martin:** Kas te kirjutate uue lahenduse koosolekuks valmis? (¿Terminaréis de escribir la nueva solución para la reunión?)\n* **Laura:** Jah, me kirjutame selle täna valmis. (Sí, lo terminaremos de escribir hoy.)\n\n---",
+    "texto": "### La Vida en Movimiento: Verbos de la Rutina Diaria\n\nPara hablar de lo que haces todos los días, necesitas dominar un grupo selecto de verbos que aparecen constantemente en cualquier conversación en Estonia:\n\n1. **sööma** (comer) y **jooma** (beber):\n   - Son verbos con raíz en vocal larga: *söön, sööd, sööb, sööme, sööte, söövad* (Neg: *ei söö*).\n   - *joon, jood, joob, joome, joote, joovad* (Neg: *ei joo*).\n\n2. **vaatama** (mirar / ver) y **kuulama** (escuchar):\n   - Observa la gradación: pierden una consonante en la raíz personal.\n   - *vaatama* -> raíz débil *vaata-*: *vaatan, vaatad, vaatab, vaatame, vaatate, vaatavad* (Neg: *ei vaata*).\n   - *kuulama* -> raíz débil *kuula-*: *kuulan, kuulad, kuulab, kuulame, kuulate, kuulavad* (Neg: *ei kuula*).\n\n3. **lugema** (leer) y **kirjutama** (escribir):\n   - ¡Atención con *lugema*! La consonante **g** desaparece en el presente: *ma loen, sa loed, ta loeb, me loeme, te loete, nad loevad* (Neg: *ei loe*).\n   - *kirjutama* mantiene su forma regular: *kirjutan, kirjutad, kirjutab, kirjutame, kirjutate, kirjutavad* (Neg: *ei kirjuta*).\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         RUTINA DEL DÍA A DÍA EN ESTONIA                     │\n├──────────────────────────┬──────────────────────────────────┤\n│  Momento del día         │  Actividades frecuentes          │\n├──────────────────────────┼──────────────────────────────────┤\n│  Hommikul (Por la mañana)│  • Joon kuuma kohvi (Bebo café)  │\n│                          │  • Söön putru (Como avena)       │\n│                          │  • Loen uudiseid (Leo noticias)  │\n├──────────────────────────┼──────────────────────────────────┤\n│  Päeval (Durante el día) │  • Töötan arvutiga (Trabajo con) │\n│                          │  • Kirjutan kirju (Escribo mails)│\n│                          │  • Räägin klientidega (Hablo)    │\n├──────────────────────────┼──────────────────────────────────┤\n│  Õhtul (Por la noche)    │  • Vaatan filmi (Miro película)  │\n│                          │  • Kuulan muusikat (Escucho mús.)│\n│                          │  • Puhkan kodus (Descanso)       │\n└──────────────────────────┴──────────────────────────────────┘\n```\n\n### La Estructura de la Oración Completa (SVO + Locativo)\nFíjate en cómo todos los ingredientes que hemos visto se unen con naturalidad:\n- *Hommikul* (tiempo) + *joon* (verbo) + *ma* (sujeto) + *köögis* (locativo interior) + *kohvi* (objeto en partitivo).\n- En estonio el orden es muy flexible, pero poner el tiempo al inicio (*Hommikul joon ma kohvi*) suena sumamente natural y nativo.",
     "ejemplos": [
       {
-        "estonio": "töötama",
-        "traduccion": "trabajar",
-        "nota_fonetica": "[töötama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Hommikul joon ma köögis musta kohvi.",
+        "traduccion": "Por la mañana bebo café negro en la cocina.",
+        "nota_fonetica": "[hom-mi-kul yoon ma keoe-gis mus-ta koh-vi]",
+        "contexto": "Rutina matutina en un apartamento en Kadriorg",
+        "porque_cambia": "Tiempo al inicio, inversión verbo-sujeto estilística, locativo en cocina (-s), objeto en partitivo."
       },
       {
-        "estonio": "kirjutama",
-        "traduccion": "escribir",
-        "nota_fonetica": "[kirjutama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas sa vaatad õhtul televiisorit?",
+        "traduccion": "¿Miras la televisión por la noche?",
+        "nota_fonetica": "[kas sa vaa-tad eoh-tul te-le-vii-so-rit]",
+        "contexto": "Pregunta casual sobre tiempo libre",
+        "porque_cambia": "Segunda persona de vaatama (-d) + partitivo de televiisor."
       },
       {
-        "estonio": "õppima",
-        "traduccion": "estudiar / aprender",
-        "nota_fonetica": "[õppima]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ta loeb igal õhtul enne magamaminekut raamatut.",
+        "traduccion": "Él/Ella lee un libro cada noche antes de ir a dormir.",
+        "nota_fonetica": "[ta lo-eb i-gal eoh-tul en-ne ma-ga-ma-mi-ne-kut raa-ma-tut]",
+        "contexto": "Hábito saludable de lectura",
+        "porque_cambia": "Tercera persona singular de lugema (loeb) + partitivo (raamatut)."
       },
       {
-        "estonio": "tulevik",
-        "traduccion": "tiempo futuro",
-        "nota_fonetica": "[tulevik]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Me ei kirjuta enam paberil kirju.",
+        "traduccion": "Nosotros ya no escribimos cartas en papel.",
+        "nota_fonetica": "[me ey kir-ju-ta e-nam pa-be-ril kir-yu]",
+        "contexto": "Comentario sobre la vida digital en Estonia",
+        "porque_cambia": "Negación universal 'ei' + raíz verbal pura 'kirjuta'."
       },
       {
-        "estonio": "homme",
-        "traduccion": "mañana - adverbio",
-        "nota_fonetica": "[homme]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Nemad kuulavad bussis podcasti.",
+        "traduccion": "Ellos escuchan un podcast en el autobús.",
+        "nota_fonetica": "[ne-mad kuu-la-vad bus-sis pod-kas-ti]",
+        "contexto": "Camino al trabajo en transporte público",
+        "porque_cambia": "Tercera persona plural (-vad) + locativo interior (-s)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: El presente: formación y usos",
+        "titulo": "Conjugación de Verbos de Rutina en Presente",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Infinitivo (-ma)",
+          "Mina (yo)",
+          "Sina (tú)",
+          "Tema (él/ella)",
+          "Meie (nosotros)",
+          "Negación (todas las personas)"
         ],
         "filas": [
           [
-            "töötama",
-            "töötama / töötada",
-            "trabajar"
+            "sööma (comer)",
+            "söön",
+            "sööd",
+            "sööb",
+            "sööme",
+            "ei söö"
           ],
           [
-            "kirjutama",
-            "kirjutama / kirjutada",
-            "escribir"
+            "jooma (beber)",
+            "joon",
+            "jood",
+            "joob",
+            "joome",
+            "ei joo"
           ],
           [
-            "õppima",
-            "õppima / õppida",
-            "estudiar / aprender"
+            "lugema (leer)",
+            "loen",
+            "loed",
+            "loeb",
+            "loeme",
+            "ei loe"
           ],
           [
-            "tulevik",
-            "tulevik",
-            "tiempo futuro"
+            "vaatama (mirar)",
+            "vaatan",
+            "vaatad",
+            "vaatab",
+            "vaatame",
+            "ei vaata"
           ],
           [
-            "homme",
-            "homme",
-            "mañana - adverbio"
+            "kuulama (escuchar)",
+            "kuulan",
+            "kuulad",
+            "kuulab",
+            "kuulame",
+            "ei kuula"
+          ],
+          [
+            "kirjutama (escribir)",
+            "kirjutan",
+            "kirjutad",
+            "kirjutab",
+            "kirjutame",
+            "ei kirjuta"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "töötama",
-      "traduccion": "trabajar",
-      "pronunciacion_ipa": "[töötama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "töötama / töötada",
-        "genitivo": "töötama / töötada",
-        "partitivo": "töötama / töötada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "hommikul",
+      "traduccion": "por la mañana",
+      "ejemplo": "Hommikul ärkan kell seitse.",
+      "audio": "hommikul"
     },
     {
-      "palabra": "kirjutama",
-      "traduccion": "escribir",
-      "pronunciacion_ipa": "[kirjutama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "kirjutama / kirjutada",
-        "genitivo": "kirjutama / kirjutada",
-        "partitivo": "kirjutama / kirjutada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "päeval",
+      "traduccion": "durante el día",
+      "ejemplo": "Päeval olen tööl.",
+      "audio": "päeval"
     },
     {
-      "palabra": "õppima",
-      "traduccion": "estudiar / aprender",
-      "pronunciacion_ipa": "[õppima]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "õppima / õppida",
-        "genitivo": "õppima / õppida",
-        "partitivo": "õppima / õppida"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "õhtul",
+      "traduccion": "por la noche / al atardecer",
+      "ejemplo": "Õhtul vaatan seriaali.",
+      "audio": "õhtul"
     },
     {
-      "palabra": "tulevik",
-      "traduccion": "tiempo futuro",
-      "pronunciacion_ipa": "[tulevik]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tulevik",
-        "genitivo": "tuleviku",
-        "partitivo": "tulevikku"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "lugema",
+      "traduccion": "leer",
+      "ejemplo": "Ma loen huvitavat uudist.",
+      "audio": "lugema"
     },
     {
-      "palabra": "homme",
-      "traduccion": "mañana - adverbio",
-      "pronunciacion_ipa": "[homme]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "homme",
-        "genitivo": "homme",
-        "partitivo": "homme"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "vaatama",
+      "traduccion": "mirar / observar",
+      "ejemplo": "Kas sa vaatad aknast välja?",
+      "audio": "vaatama"
+    },
+    {
+      "palabra": "kuulama",
+      "traduccion": "escuchar",
+      "ejemplo": "Kuula seda head laulu!",
+      "audio": "kuulama"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Tavaline tööpäev (Un día laboral típico)",
+      "contexto": "Priit y Anneli conversan sobre cómo organizan sus horas diarias.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Priit",
+          "texto": "Anneli, mida sa tavaliselt hommikul teed?",
+          "traduccion": "Anneli, ¿qué haces habitualmente por la mañana?",
+          "audio": "Anneli, mida sa tavaliselt hommikul teed?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Anneli",
+          "texto": "Hommikul joon ma kohvi ja söön kaerahelbeputru. Siis loen veidi uudiseid.",
+          "traduccion": "Por la mañana bebo café y como avena. Luego leo un poco las noticias.",
+          "audio": "Hommikul joon ma kohvi ja söön kaerahelbeputru. Siis loen veidi uudiseid."
+        },
+        {
+          "hablante": "Priit",
+          "texto": "Kas sa kuulad uudiseid ka raadiost?",
+          "traduccion": "¿Escuchas también las noticias en la radio?",
+          "audio": "Kas sa kuulad uudiseid ka raadiost?"
+        },
+        {
+          "hablante": "Anneli",
+          "texto": "Ei, ma ei kuula raadiot. Ma vaatan kõike telefonist.",
+          "traduccion": "No, no escucho la radio. Miro todo desde el teléfono.",
+          "audio": "Ei, ma ei kuula raadiot. Ma vaatan kõike telefonist."
+        },
+        {
+          "hablante": "Priit",
+          "texto": "Mina samuti! Ja õhtul me vaatame perega filmi või loeme raamatuid.",
+          "traduccion": "¡Yo también! Y por la noche miramos una película en familia o leemos libros.",
+          "audio": "Mina samuti! Ja õhtul me vaatame perega filmi või loeme raamatuid."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Crónica de mi Jornada Diaria",
+    "instrucciones": "Toma tu cuaderno físico de estonio. Divide la página en tres bloques temporales (Hommikul, Päeval, Õhtul) y completa las actividades a mano.",
+    "secciones": [
+      {
+        "seccion": "1. Laboratorio de Gradación Consonántica",
+        "tipo": "analisis",
+        "instruccion": "Escribe en tu cuaderno la transformación de los verbos con alternancia de consonantes. Completa con la forma conjugada de primera y tercera persona.",
+        "items": [
+          "a) lugema (leer) -> Ma _______, Ta _______ (¿Qué le pasó a la letra 'g'? Explícalo en una línea)",
+          "b) vaatama (mirar) -> Ma _______, Nad _______",
+          "c) kuulama (escuchar) -> Sa _______, Me _______",
+          "d) sööma (comer) -> Ma _______, Te _______"
+        ]
+      },
+      {
+        "seccion": "2. Integración de la Sopa: Sujeto + Verbo + Objeto + Lugar",
+        "tipo": "transformacion",
+        "instruccion": "Construye oraciones completas uniendo los 4 elementos en tu cuaderno, asegurando la concordancia correcta.",
+        "items": [
+          "1. (Mina / juua / kuum tee / köök) -> __________________________________________________",
+          "2. (Tema / lugema / raamat / elutuba) -> ______________________________________________",
+          "3. (Meie / vaatama / film / kino) -> __________________________________________________",
+          "4. (Nemad / sööma / supp / restoran) -> _______________________________________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Rutinas",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio las siguientes expresiones cotidianas prestando atención a los marcadores de tiempo.",
+        "items": [
+          "1. Por la mañana bebo agua y como una manzana.",
+          "2. Durante el día ellos trabajan en la oficina y escriben informes.",
+          "3. Por la tarde nosotros no miramos la televisión.",
+          "4. ¿Tú lees el periódico por la mañana?"
+        ]
+      },
+      {
+        "seccion": "4. Mi Horario Real de 24 Horas",
+        "tipo": "redaccion",
+        "instruccion": "Redacta un texto fluido en tu cuaderno de al menos 4 líneas detallando tu rutina habitual en presente.",
+        "items": [
+          "Línea 1: Hommikul ma ... (qué comes/bebes y qué escuchas o lees).",
+          "Línea 2: Päeval ma ... (dónde trabajas o estudias y qué haces con tu computadora).",
+          "Línea 3: Õhtul ma ... (qué haces para descansar o qué ves).",
+          "Línea 4: Mida ma EI tee ... (una actividad que jamás haces en tu rutina)."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "lugema pierde la 'g' (loen, loed, loeb). sööma y jooma conservan doble vocal larga (söön, joon). Los marcadores 'hommikul', 'päeval' y 'õhtul' van con frecuencia al inicio de la oración.",
+      "errores_comunes": "Escribir 'ma lugen' en lugar de 'ma loen'. Recuerda siempre que la 'g' desaparece por completo en la conjugación del presente de lugema.",
+      "consejo_estudio": "Di en voz alta tus acciones mientras las haces en tu casa: 'Ma joon vett' al beber agua, 'Ma loen raamatut' al abrir un libro. El aprendizaje motor consolida la memoria."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: La Gran Batalla (-MA vs. -DA) (L035)",
+    "descripcion": "Hasta ahora hemos usado un solo verbo conjugado por oración. Pero ¿qué sucede cuando quieres decir 'Quiero comer', 'Voy a dormir' o 'Debo estudiar'?",
+    "puente": "En la lección L035 descubrirás la joya más famosa de la gramática estonia: los dos infinitivos (-MA y -DA) y el algoritmo exacto para saber cuál usar según el verbo principal."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la forma negativa correcta de la frase: \"Ellos estudian\". (nad õpivad).",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Cómo se conjuga correctamente el verbo 'lugema' (leer) para la primera persona del singular (mina / ma)?",
       "opciones": [
-        "- a) *Nad ei õpivad.*"
+        "loen",
+        "lugen",
+        "loeb",
+        "lugin"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! El negativo requiere la partícula 'ei' más la raíz verbal sin terminación ('õpi')\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "En el verbo 'lugema', la consonante 'g' se elide por alternancia consonántica débil, dando como resultado 'ma loen'."
     },
     {
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Completa con el marcador temporal adecuado para 'Por la mañana': '_____ joon ma köögis teed'.",
+      "opciones": [
+        "Hommikul",
+        "Päeval",
+        "Õhtul",
+        "Öösel"
+      ],
+      "respuesta_correcta": "Hommikul",
+      "explicacion": "'Hommikul' significa 'por la mañana' (adverbio temporal derivado de hommik)."
+    },
+    {
+      "id": "e3",
       "tipo": "opcion_multiple",
-      "instruccion": "Ordena las palabras para traducir: \"Escribiré el código mañana\".",
-      "pregunta": "Palabras: `koodi` / `kirjutan` / `homme` / `Ma`.",
+      "pregunta": "¿Cuál es la forma negativa correcta para 'Ellos no comen carne'?",
+      "opciones": [
+        "Nad ei söö liha.",
+        "Nad ei söövad liha.",
+        "Nad mitte söövad liha.",
+        "Nad ei söönud liha."
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "La negación se construye con 'ei' + la raíz verbal invariable 'söö': 'Nad ei söö liha'."
+    },
+    {
+      "id": "e4",
+      "tipo": "verdadero_falso",
+      "pregunta": "¿Es correcto decir 'Ma vaatan televiisorit' para expresar 'Miro la televisión'?",
       "opciones": [
         "Verdadero",
         "Falso"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Orden correcto: `Ma kirjutan homme koodi.` (o `Homme kirjutan ma koodi.`). Feedback: *\"¡Estupendo! En estonio no hay tiempo futuro, usamos presente y un adverbio como 'homme'\"*."
-    },
-    {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Completa la frase escribiendo la negación del verbo \"trabajar\" (*ei tööta*).",
-      "pregunta": "Frase: `Arendaja ____________ (töötama) nädalavahetusel.` (El desarrollador no trabaja el fin de semana).",
-      "respuesta_correcta": "ei tööta",
-      "feedback": "Entrada esperada: `ei tööta`. Feedback: *\"¡Correcto! 'ei' + la raíz 'tööta' forma la negación para cualquier persona\"*.-"
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. 'Vaatan' es la primera persona de 'vaatama' y 'televiisorit' es el objeto directo en Partitivo."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "töötama [[töötama]]",
-      "kirjutama [[kirjutama]]",
-      "õppima [[õppima]]",
-      "tulevik [[tulevik]]",
-      "homme [[homme]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

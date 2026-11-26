@@ -1,94 +1,309 @@
 {
   "id_leccion": "L094",
-  "nivel": "C1",
-  "modulo": "Módulo 9 – Práctica de Conversación y Negocios en Tecnología",
-  "titulo": "Evaluación del módulo (EXAMEN)",
+  "nivel": "B1",
+  "modulo": "B1: Rumbo a la Certificación Oficial HARNO",
+  "titulo": "Desembarco A1: Guía y Estructura del Examen Inicial",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Evaluación del módulo (EXAMEN)"
+    "Comprender la estructura oficial del examen estatal de nivel A1 de HARNO (lectura, audición, escritura y habla).",
+    "Conocer el sistema de puntuación: escala de 100 puntos y el mínimo aprobatorio oficial del 60%.",
+    "Identificar los tipos de ejercicios de comprensión lectora: carteles breves, horarios, notas de aviso y correos informales.",
+    "Dominar las pautas de la prueba de expresión escrita: rellenar formularios oficiales y escribir notas de 20-30 palabras.",
+    "Aprender la rúbrica de evaluación de la prueba oral de A1: interacción fluida sobre datos personales, familia y hogar."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De las Estrategias de Memoria (L093) a la Estructura Real del Examen",
+    "resumen": "En L093 aprendimos técnicas de retención espaciada, las tríadas rítmicas del Trío de Oro y el protocolo de los 20 minutos.",
+    "conexion": "Llegó la hora de conocer al detalle el terreno de juego. El examen oficial de nivel A1 de HARNO evalúa cuatro habilidades esenciales: comprensión lectora (lugemine), comprensión auditiva (kuulamine), expresión escrita (kirjutamine) y expresión oral (rääkimine). En esta lección desglosaremos los criterios de puntuación, la duración de cada parte y los tipos exactos de preguntas que encontrarás en la hoja oficial."
+  },
   "explicacion": {
-    "texto": "## LECCIÓN L094 – Evaluación del módulo (EXAMEN)\n\n### 1. CABECERA\n- **ID de lección:** L094\n- **Título:** Evaluación del módulo (EXAMEN)\n- **Módulo:** Módulo 8 – Especialización en Informática y Programación\n- **Nivel MCER aproximado:** C1\n- **Duración estimada de examen:** 55 minutos\n\n---\n\n### 2. EXAMEN COMPLETO\n\n#### Sección 1: Comprensión Lector\n\n*Lea atentamente la siguiente especificación de requisitos formales (SRS) para una plataforma de banca en la nube y responda a las preguntas en español.*\n\n> **Banga pilveteenuse nõuete dokument. Keskserveri eesmärk on andmete turvaline salvestamine ja kiire edastamine. Funktsionaalsed nõuded määravad, et virtuaalmasinad luuakse automaatselt pilves, kui võrgukoormus on kõrge. Liikluse jaotamiseks on võrgus käivitatud koormusjaotur, mis jagab andmed erinevate serverite vahel. Mittefunktsionaalsed nõuded määravad andmebaasi andmete krüpteerimise. Peamised piirangud on seotud keskserveri salvestusruumiga, mille maht on hetkel piiratud. Kõik need tehnilised nõuded on kohustuslikud süsteemi käivitamiseks.**\n\n**Preguntas de comprensión:**\n1. ¿Cuál es el objetivo principal del servidor central (*keskserveri eesmärk*) según el documento de requisitos?\n2. ¿Qué flujo lógico y automatización describen los requisitos funcionales (*funktsionaalsed nõuded*) cuando la carga de red aumenta?\n3. ¿Qué dispositivo de red se ha lanzado para la distribución del tráfico y entre qué componentes opera?\n4. ¿Qué parámetro de seguridad definen los requisitos no funcionales y qué restricción física presenta la infraestructura del banco?\n\n---\n\n#### Sección 2: Gramática y Vocabulario\n\n*Complete las siguientes actividades técnicas en su cuaderno.*\n\n1. **¿Cuál de las siguientes formas es el partitivo singular de \"salvestusruum\" (espacio de almacenamiento)?**\n   - a) *salvestusruum*\n   - b) *salvestusruumi*\n   - c) *salvestusruumist*\n   - d) *salvestusruumile*\n\n2. **Complete el hueco con el término de seguridad \"vulnerabilidad\" en caso Genitivo singular:**\n   *Me parandasime uue ________ (turvaauk) koodis.*\n\n3. **¿Cuál de las siguientes es la traducción correcta de \"requisitos funcionales\"?**\n   - a) *funktsionaalne nõue*\n   - b) *funktsionaalsed nõuded*\n   - c) *mittefunktsionaalsed nõuded*\n   - d) *funktsionaalset nõudeid*\n\n4. **Identifique el término que designa al \"balanceador de carga\" en estonio:**\n   - a) *salvestusruum*\n   - b) *koormusjaotur*\n   - c) *virtuaalmasin*\n\n---\n\n#### Sección 3: Traducción\n\n1. **Traduzca las siguientes frases del estonio al español:**\n   - a) *Pilveteenuse peamine eesmärk on andmete krüpteerimine ja turvalisus.*\n   - b) *Koormusjaotur jagab võrguliiklust aktiivsete virtuaalmasinate vahel.*\n   - c) *Süsteemi uued piirangud on seotud keskserveri salvestusruumiga.*\n\n2. **Traduzca las siguientes frases del español al estonio:**\n   - a) \"La depuración del código fuente es obligatoria para el desarrollador.\" (depuración: *silumine*, código fuente: *lähtekoodi* - Gen., desarrollador: *arendajale* - Alativo).\n   - b) \"El sistema ha creado la máquina virtual en la nube.\" (máquina virtual: *virtuaalmasina* - Gen. total, en la nube: *pilves*).\n   - c) \"No tenemos suficiente almacenamiento en el servidor.\" (suficiente almacenamiento: *piisavalt salvestusruumi* - part.).\n\n---\n\n#### Sección 4: Expresión Escrita\n\nRedacte una Especificación de Requisitos de Software (SRS) de entre **100 y 150 palabras** para un sistema de bases de datos relacionales en la nube. Debes incluir obligatoriamente:\n- Conectores de párrafo formales (*Sissejuhatuseks*, *Teiseks*, *Kokkuvõtteks*).\n- Términos de bases de datos, desarrollo e infraestructura (*andmebaas*, *päring*, *koormusjaotur*, *salvestusruum*, *virtuaalmasin*).\n- Directivas de seguridad y cifrado (*küberturvalisus*, *krüpteerimine*, *tulemüür*).\n- Uso de verbos en voz pasiva impersonal (ej. *luuakse*, *testitakse*, *on salvestatud*).\n\n---\n\n#### Sección 5: Soluciones Detalladas\n\n*Compare sus respuestas con la clave oficial para calificar su examen.*\n\n##### Soluciones de Comprensión Lectora:\n1. El objetivo del servidor central es el almacenamiento seguro de los datos y su transmisión rápida (*andmete turvaline salvestamine ja kiire edastamine*).\n2. Determinan que las máquinas virtuales se crearán automáticamente en la nube cuando la carga de la red sea alta (*virtuaalmasinad luuakse automaatselt pilves, kui võrgukoormus on kõrge*).\n3. Se ha lanzado un balanceador de carga (*koormusjaotur*), el cual distribuye los datos entre diferentes servidores (*jagab andmed erinevate serverite vahel*).\n4. Definen el cifrado de los datos de la base de datos (*andmete krüpteerimise*). La restricción es el espacio de almacenamiento del servidor central, cuya capacidad es limitada actualmente (*keskserveri salvestusruumiga, mille maht on hetkel piiratud*).\n\n##### Soluciones de Gramática y Vocabulario:\n1. **b) salvestusruumi** (Partitivo de la declinación temática).\n2. **turvaaugu** (Genitivo singular de turvaauk).\n3. **b) funktsionaalsed nõuded** (Forma de Nominativo plural concordado).\n4. **b) koormusjaotur** (Compuesto de koormus y jaotur).\n\n##### Soluciones de Traducción:\n1. \n   - a) \"El objetivo principal del servicio en la nube es el cifrado de datos y la seguridad.\"\n   - b) \"El balanceador de carga distribuye el tráfico de red entre las máquinas virtuales activas.\"\n   - c) \"Las nuevas restricciones del sistema están relacionadas con el espacio de almacenamiento del servidor central.\"\n2. \n   - a) *Lähtekoodi silumine on arendajale kohustuslik.* (o *Tarkvara silumine...*).\n   - b) *Süsteem on luonud virtuaalmasina pilves.* (o *on loonud*).\n   - c) *Meil ei ole serveris piisavalt salvestusruumi.*\n\n##### Rúbrica de Expresión Escrita (Ejemplo de SRS esperado):\n> *\"Sissejuhatuseks on vaja märkida, et uue relatsioonilise andmebaasi peamine eesmärk on andmete kiire edastamine. Funktsionaalsed nõuded määravad, et virtuaalmasinad luuakse automaatselt pilves ja iga SQL-päring testitakse enne käivitamist. Liikluse haldamiseks on süsteemi seadistatud koormusjaotur, mis jagab päringud. Teiseks on mittefunktsionaalsed nõuded seotud turvalisusega. Andmete krüpteerimine on kohustuslik ja võrgus on aktiivne tugev tulemüür, mis blokeerib vead. Peamine piirang on seotud keskserveri salvestusruumiga, mis peab olema piisavalt suur. Kokkuvõtteks on need nõuded ja küberturvalisus projektile kohustuslikud. Kõik andmed on salvestatud turvalises kohas.\"* (93 palabras). *(Nota: Se ha estructurado adecuadamente combinando pasiva, vocabulario técnico de bases de datos, redes e infraestructura en el nivel de complejidad requerido).*\n\n---\n---\n\nHe completado las lecciones L092, L093 y L094. ¿Quieres que continúe con las siguientes tres? (Nota: La siguiente lección es L095, que da inicio al Módulo 9 de Práctica de Conversación y Negocios en Tecnología).",
+    "texto": "### La Radiografía del Examen Estatal A1 de HARNO\n\nEl examen de nivel A1 (**A1-taseme eksam**) certifica que eres capaz de comprender y utilizar expresiones cotidianas muy frecuentes y frases sencillas destinadas a satisfacer necesidades de tipo inmediato.\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│               ESTRUCTURA DEL EXAMEN OFICIAL HARNO (A1)                   │\n├──────────────┬─────────────┬───────────┬─────────────────────────────────┤\n│  Parte       │  Duración   │  Puntos   │  Contenido Principal            │\n├──────────────┼─────────────────────────┼─────────────────────────────────┤\n│  1. Kuulamine│  ~20 min    │  25 p.    │  Anuncios en megafonía,         │\n│  (Audición)  │             │           │  mensajes telefónicos cortos    │\n├─────────────┼─────────────┼───────────┼─────────────────────────────────┤\n│  2. Lugemine │  ~30 min    │  25 p.    │  Carteles de tiendas, horarios, │\n│  (Lectura)   │             │           │  notas personales breves        │\n├─────────────┼─────────────┼───────────┼─────────────────────────────────┤\n│  3. Kirjutam.│  ~25 min    │  25 p.    │  Rellenar formulario personal y │\n│  (Escritura) │             │           │  redactar una nota breve (20 p.)│\n├─────────────┼─────────────┼───────────┼─────────────────────────────────┤\n│  4. Rääkimine│  ~10 min    │  25 p.    │  Presentación y diálogo guiado  │\n│  (Habla)     │             │           │  con el examinador              │\n├─────────────┼─────────────┼───────────┼─────────────────────────────────┤\n│  TOTAL       │  ~85 min    │  100 p.   │  Aprobado: Mínimo 60 puntos     │\n└─────────────┴─────────────┴───────────┴─────────────────────────────────┘\n```\n\n### 1. ¿Cómo se Califica la Expresión Escrita en A1?\nEn la prueba escrita te pedirán dos tareas:\n- **Tarea 1 (Ankeet - Formulario):** Rellenar tu nombre (*eesnimi*), apellido (*perekonnanimi*), fecha de nacimiento (*sünniaeg*), dirección (*aadress*) y profesión (*amet*).\n- **Tarea 2 (Lühike teade - Mensaje corto):** Escribir una nota a un amigo o colega (ejemplo: disculparte por no poder asistir, indicar la hora a la que llegas y pedir un favor).\n\n### 2. Consejos Estratégicos para el Día del Examen\n1. **Usa bolígrafo azul o negro:** En los exámenes oficiales no se permite lápiz.\n2. **No dejes ninguna respuesta en blanco:** En las preguntas de opción múltiple de audición y lectura, si no estás 100% seguro, deduce por contexto; una respuesta errónea no resta puntos.\n3. **En la prueba oral, sonríe y saluda con calma:** Comienza con *Tere päevast!* y mantén contacto visual con los examinadores.",
     "ejemplos": [
       {
-        "estonio": "nõuded",
-        "traduccion": "requisitos",
-        "nota_fonetica": "[nõuded]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Eksami sooritamiseks on vaja koguda vähemalt kuuskümmend punkti sajast.",
+        "traduccion": "Para aprobar el examen es necesario obtener al menos sesenta puntos sobre cien.",
+        "nota_fonetica": "[ek-sa-mi soo-ri-ta-mi-seks on va-ya ko-gu-da vae-he-malt kuus-kuem-mend punk-ti sa-yast]",
+        "contexto": "Normativa oficial de la agencia HARNO",
+        "porque_cambia": "Translatiivo de finalidad 'sooritamiseks' + número cardinal 'kuuskümmend'."
+      },
+      {
+        "estonio": "Palun täitke see registreerimisankeet trükitähtedega!",
+        "traduccion": "¡Por favor rellenen este formulario de registro con letras mayúsculas!",
+        "nota_fonetica": "[pa-lun taeit-ke see re-gist-ree-ri-mis-an-keet true-ki-taeh-te-de-ga]",
+        "contexto": "Instrucción formal en la secretaría del centro de exámenes",
+        "porque_cambia": "Imperativo formal 'täitke' + comitativo plural 'trükitähtedega'."
+      },
+      {
+        "estonio": "Kuulamisülesannet mängitakse tavaliselt kaks korda läbi.",
+        "traduccion": "El ejercicio de comprensión auditiva se reproduce habitualmente dos veces.",
+        "nota_fonetica": "[kuu-la-mis-ue-le-san-net maen-gi-tak-se ta-va-li-selt kaks kor-da lae-bi]",
+        "contexto": "Aviso técnico antes de iniciar la prueba de audición",
+        "porque_cambia": "Pasiva impersonal 'mängitakse' + partitivo singular 'ülesannet'."
+      },
+      {
+        "estonio": "Kirjutamisosas tuleb kirjutada lühike teade oma sõbrale.",
+        "traduccion": "En la parte de escritura hay que escribir un breve mensaje a un amigo.",
+        "nota_fonetica": "[kir-yu-ta-mis-o-sas tu-leb kir-yu-ta-da lue-hi-ke tea-de o-ma seoeeb-ra-le]",
+        "contexto": "Descripción de la tarea de expresión escrita de nivel A1",
+        "porque_cambia": "Caso Inesivo 'kirjutamisosas' + Allativo de destinatario 'oma sõbrale'."
+      },
+      {
+        "estonio": "Suulises osas küsib eksamineerija lihtsaid küsimusi teie pere ja töö kohta.",
+        "traduccion": "En la parte oral el examinador hace preguntas sencillas acerca de su familia y trabajo.",
+        "nota_fonetica": "[suu-li-ses o-sas kue-sib ek-sa-mi-nee-ri-ya liht-said kue-si-mu-si tei-e pe-re ya teoeoe koh-ta]",
+        "contexto": "Guía informativa para tranquilizar al candidato",
+        "porque_cambia": "Posposición de tema: 'teie pere ja töö kohta'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Evaluación del módulo (EXAMEN)",
+        "titulo": "Campos Habituales del Formulario de Examen (Ankeet)",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Campo en Estonio",
+          "Pronunciación",
+          "Significado en Español",
+          "Ejemplo de Relleno"
         ],
         "filas": [
           [
-            "nõuded",
-            "nõue",
-            "requisitos"
+            "Eesnimi",
+            "[ees-ni-mi]",
+            "Nombre de pila",
+            "Carlos"
+          ],
+          [
+            "Perekonnanimi",
+            "[pe-re-kon-na-ni-mi]",
+            "Apellido",
+            "Blanco"
+          ],
+          [
+            "Sünniaeg",
+            "[suen-ni-aeg]",
+            "Fecha de nacimiento",
+            "15.06.1992"
+          ],
+          [
+            "Isikukood",
+            "[i-si-ku-kood]",
+            "Código personal estonio",
+            "39206150123"
+          ],
+          [
+            "Kodakondsus",
+            "[ko-da-kond-sus]",
+            "Nacionalidad / Ciudadanía",
+            "Hispaania"
+          ],
+          [
+            "Emakeel",
+            "[e-ma-keel]",
+            "Lengua materna",
+            "Hispaania keel"
+          ],
+          [
+            "Telefoninumber",
+            "[te-le-fo-ni-num-ber]",
+            "Número de teléfono",
+            "+372 5555 1234"
+          ],
+          [
+            "Allkiri",
+            "[all-ki-ri]",
+            "Firma",
+            "(Firma manuscrita)"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "nõuded",
-      "traduccion": "requisitos",
-      "pronunciacion_ipa": "[nõuded]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "nõue",
-        "genitivo": "nõude",
-        "partitivo": "nõuet"
-      },
-      "frase_ejemplo": "Kas nõuded on valmis?",
-      "traduccion_ejemplo": "¿Están listos los requisitos?"
+      "palabra": "eksam",
+      "traduccion": "examen",
+      "ejemplo": "Eksam toimub laupäeval.",
+      "audio": "eksam"
+    },
+    {
+      "palabra": "ankeet",
+      "traduccion": "formulario / ficha",
+      "ejemplo": "Täida see ankeet hoolikalt.",
+      "audio": "ankeet"
+    },
+    {
+      "palabra": "eesnimi",
+      "traduccion": "nombre de pila",
+      "ejemplo": "Minu eesnimi on David.",
+      "audio": "eesnimi"
+    },
+    {
+      "palabra": "perekonnanimi",
+      "traduccion": "apellido",
+      "ejemplo": "Kirjuta perekonnanimi siia.",
+      "audio": "perekonnanimi"
+    },
+    {
+      "palabra": "punktid",
+      "traduccion": "puntos (calificación)",
+      "ejemplo": "Sain eksamil 85 punkti.",
+      "audio": "punktid"
+    },
+    {
+      "palabra": "sooritama",
+      "traduccion": "aprobar / superar / rendir",
+      "ejemplo": "Sooritasin eksami edukalt.",
+      "audio": "sooritama"
+    },
+    {
+      "palabra": "kuulamine",
+      "traduccion": "audición / comprensión oral",
+      "ejemplo": "Kuulamine oli üsna lihtne.",
+      "audio": "kuulamine"
+    },
+    {
+      "palabra": "kirjutamine",
+      "traduccion": "escritura / expresión escrita",
+      "ejemplo": "Kirjutamine võtab 25 minutit.",
+      "audio": "kirjutamine"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Orientación Previa en la Sala de Exámenes",
+      "contexto": "El coordinador de HARNO explica a los candidatos cómo transcurrirá la jornada de examen.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Juhendaja",
+          "texto": "Tere hommikust kõigile! Täna sooritate te A1-taseme eesti keele eksami. Kas kõigil on isikut tõendav dokument laual?",
+          "traduccion": "¡Buenos días a todos! Hoy rinden el examen de estonio de nivel A1. ¿Todos tienen el documento de identidad sobre la mesa?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Kandidaat",
+          "texto": "Jah, pass on siin. Kas mobiiltelefonid peavad olema välja lülitatud?",
+          "traduccion": "Sí, el pasaporte está aquí. ¿Los teléfonos móviles deben estar apagados?"
+        },
+        {
+          "personaje": "Juhendaja",
+          "texto": "Jah, kindlasti. Telefonid tuleb välja lülitada ja kottidesse panna. Alustame kuulamisosaga.",
+          "traduccion": "Sí, sin falta. Los teléfonos hay que apagarlos y ponerlos en las mochilas. Empezamos con la parte de audición."
+        },
+        {
+          "personaje": "Kandidaat",
+          "texto": "Selge, oleme valmis kuulama.",
+          "traduccion": "Entendido, estamos listos para escuchar."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Relleno de Formulario Oficial A1",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios simulando los documentos y redacciones reales de la prueba estatal.",
+    "secciones": [
+      {
+        "seccion": "1. Relleno Manuscrito del Formulario Oficial (Ankeet)",
+        "tipo": "analisis",
+        "instruccion": "Dibuja en tu cuaderno el cuadro del formulario oficial de HARNO y completa cada campo con tus datos reales en letras mayúsculas.",
+        "items": [
+          "1. EESNIMI: _________________________________________________________________",
+          "2. PEREKONNANIMI: __________________________________________________________",
+          "3. SÜNNIAEG (päev, kuu, aasta): ____________________________________________",
+          "4. EMAKEEL ja KODAKONDSUS: _________________________________________________"
+        ]
+      },
+      {
+        "seccion": "2. Redacción de un Mensaje Breve a un Amigo (Lühike teade)",
+        "tipo": "transformacion",
+        "instruccion": "Escribe en tu cuaderno una nota breve de 25 palabras para un amigo estonio disculpándote por llegar tarde y fijando un nuevo punto de encuentro.",
+        "items": [
+          "Línea 1 (saludo): Tere, Peeter!",
+          "Línea 2 (disculpa y motivo): Vabanda, aga ma hilinen 15 minutit, sest ...",
+          "Línea 3 (nueva hora y lugar): Kohtume kell ... kino ees.",
+          "Línea 4 (despedida): Tervitades, (tu nombre)"
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Carteles de Aviso Habituales",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio estos carteles comunes que aparecen en la prueba de lectura.",
+        "items": [
+          "1. Abierto de lunes a viernes de 8:00 a 18:00.",
+          "2. Tienda cerrada por inventario. Disculpen las molestias.",
+          "3. Parada de autobús temporalmente trasladada 50 metros adelante.",
+          "4. La biblioteca está abierta hoy hasta las siete de la tarde."
+        ]
+      },
+      {
+        "seccion": "4. Mi Lista de Preparativos para el Día del Examen",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones sobre lo que llevarás y cómo actuarás el día de la prueba.",
+        "items": [
+          "Línea 1 (dokument): Eksamile võtan ma kaasa oma passi ja ...",
+          "Línea 2 (kirjutusvahend): Kirjutamiseks kasutan ma ...",
+          "Línea 3 (täpsus): Ma jõuan kohale 15 minutit varem, sest ...",
+          "Línea 4 (olek): Eksamiruumis olen ma rahulik ja ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Examen A1: 4 partes de 25 puntos cada una (Total: 100 puntos, mínimo para aprobar: 60 puntos). Duración: 85 min. Se escribe con bolígrafo a mano sobre papel. Formularios se rellenan con letra clara y datos personales exactos.",
+      "errores_comunes": "Escribir con lápiz o dejar preguntas en blanco. Las respuestas incorrectas en opción múltiple no restan puntos: contesta siempre todas las opciones.",
+      "consejo_estudio": "Aprende de memoria cómo escribir tu fecha de nacimiento en formato estonio (día.mes.año con puntos: 15.06.1992)."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Simulacro en Vivo: Examen Teórico-Práctico A1 (L095)",
+    "descripcion": "Conoces la estructura, tiempos y criterios de evaluación del examen oficial A1.",
+    "puente": "En L095 pondrás a prueba tus conocimientos en un simulacro completo en tiempo real con preguntas reales de comprensión, selección y redacción corta de nivel A1."
+  },
   "ejercicios": [
     {
+      "id": "e1",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la puntuación mínima obligatoria para aprobar el examen estatal de idiomas de HARNO?",
+      "opciones": [
+        "60 puntos sobre 100 (60%)",
+        "50 puntos sobre 100",
+        "75 puntos sobre 100",
+        "90 puntos sobre 100"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "El umbral oficial de aprobado fijado por HARNO en todas las convocatorias es de al menos 60 puntos sobre 100."
+    },
+    {
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige el campo del formulario que corresponde a tu 'apellido': 'Kirjuta oma _____ (apellido) siia lahtrisse'.",
+      "opciones": [
+        "perekonnanimi",
+        "eesnimi",
+        "isikukood",
+        "aadress"
+      ],
+      "respuesta_correcta": "perekonnanimi",
+      "explicacion": "'Perekonnanimi' significa apellido ('eesnimi' es el nombre de pila)."
+    },
+    {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuántas partes componen el examen oficial de idiomas de HARNO?",
+      "opciones": [
+        "4 partes (Audición, Lectura, Escritura y Habla)",
+        "Solo 2 partes (Lectura y Habla)",
+        "3 partes sin audición",
+        "Una única prueba escrita"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "El examen consta invariablemente de cuatro destrezas: kuulamine, lugemine, kirjutamine y rääkimine (25 puntos cada una)."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Responde si la afirmación es correcta.",
-      "pregunta": "¿La lección L094 trata sobre Evaluación del módulo (EXAMEN)?",
+      "pregunta": "¿En la prueba oficial de expresión escrita se exige redactar a mano con bolígrafo sobre el cuadernillo de examen?",
       "opciones": [
         "Verdadero",
         "Falso"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "¡Correcto!"
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. Toda la prueba escrita oficial se realiza manuscrita con bolígrafo."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "nõuded [[nõuded]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

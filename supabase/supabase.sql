@@ -16,17 +16,51 @@ CREATE TABLE IF NOT EXISTS users (
   id UUID PRIMARY KEY REFERENCES auth.users(id) ON DELETE CASCADE,
   email TEXT UNIQUE NOT NULL,
   nombre_usuario TEXT,
+  rol TEXT NOT NULL DEFAULT 'student' CHECK (rol IN ('student', 'admin', 'teacher')),
   nivel_actual TEXT DEFAULT 'A1',
   racha_dias INTEGER DEFAULT 0,
   puntos_totales INTEGER DEFAULT 0,
   created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
 );
 
-COMMENT ON TABLE users IS 'Guarda el perfil básico y progreso de racha/XP de los usuarios.';
+-- Migración idempotente para entornos donde la tabla users ya existe sin la columna rol
+DO $
+BEGIN
+  IF NOT EXISTS (
+    SELECT 1 FROM information_schema.columns 
+    WHERE table_name = 'users' AND column_name = 'rol'
+  ) THEN
+    ALTER TABLE users ADD COLUMN rol TEXT NOT NULL DEFAULT 'student' CHECK (rol IN ('student', 'admin', 'teacher'));
+  END IF;
+END $;
+
+COMMENT ON TABLE users IS 'Guarda el perfil básico, rol de autorización y progreso de racha/XP de los usuarios.';
 COMMENT ON COLUMN users.id IS 'ID único que hace referencia a auth.users(id).';
+COMMENT ON COLUMN users.rol IS 'Rol de autorización: student (defecto), admin (gestión total) o teacher.';
 COMMENT ON COLUMN users.nivel_actual IS 'Nivel actual del usuario (A1, A2, B1, B2, C1, PROG).';
 COMMENT ON COLUMN users.racha_dias IS 'Racha actual de días consecutivos de actividad.';
 COMMENT ON COLUMN users.puntos_totales IS 'Puntos de experiencia totales (XP).';
+
+-- ─────────────────────────────────────────────────────────────────────────────
+-- FUNCIÓN CANÓNICA DE AUTORIZACIÓN: is_admin()
+-- Valida permisos de administrador por 3 vías seguras:
+-- 1. Columna 'rol' = 'admin' en la tabla pública users.
+-- 2. Metadata del JWT de Supabase (auth.jwt() -> app_metadata -> role = 'admin').
+-- 3. Rol interno de servicio service_role (scripts backend/migraciones).
+-- ─────────────────────────────────────────────────────────────────────────────
+CREATE OR REPLACE FUNCTION is_admin()
+RETURNS BOOLEAN AS $
+BEGIN
+  RETURN (
+    EXISTS (
+      SELECT 1 FROM users
+      WHERE id = auth.uid() AND rol = 'admin'
+    )
+    OR (auth.jwt() -> 'app_metadata' ->> 'role') = 'admin'
+    OR auth.role() = 'service_role'
+  );
+END;
+$ LANGUAGE plpgsql SECURITY DEFINER STABLE;
 
 -- 2. Lesson Progress
 CREATE TABLE IF NOT EXISTS progreso_usuario (
@@ -55,15 +89,39 @@ CREATE TABLE IF NOT EXISTS progreso_modulo (
 
 COMMENT ON TABLE progreso_modulo IS 'Registra las puntuaciones y aprobación del examen final de cada módulo.';
 
--- 4. User Vocabulary Book (Saved Words)
+-- 4. User Vocabulary Book (Saved Words & SRS Spaced Repetition)
 CREATE TABLE IF NOT EXISTS vocabulario_guardado (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
   user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
   palabra TEXT NOT NULL,
   leccion_id TEXT,
   fecha_guardado TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+  -- Columnas del Motor SRS (Algoritmo SM-2)
+  ease_factor NUMERIC(4,2) NOT NULL DEFAULT 2.50,
+  interval_dias INTEGER NOT NULL DEFAULT 0,
+  repeticiones INTEGER NOT NULL DEFAULT 0,
+  proximo_repaso TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT NOW(),
   UNIQUE(user_id, palabra)
 );
+
+-- Migración idempotente para bases de datos existentes
+DO $ 
+BEGIN
+  IF NOT EXISTS (SELECT 1 FROM information_schema.columns WHERE table_name = 'vocabulario_guardado' AND column_name = 'ease_factor') THEN
+    ALTER TABLE vocabulario_guardado ADD COLUMN ease_factor NUMERIC(4,2) NOT NULL DEFAULT 2.50;
+  END IF;
+  IF NOT EXISTS (SELECT 1 FROM information_schema.columns WHERE table_name = 'vocabulario_guardado' AND column_name = 'interval_dias') THEN
+    ALTER TABLE vocabulario_guardado ADD COLUMN interval_dias INTEGER NOT NULL DEFAULT 0;
+  END IF;
+  IF NOT EXISTS (SELECT 1 FROM information_schema.columns WHERE table_name = 'vocabulario_guardado' AND column_name = 'repeticiones') THEN
+    ALTER TABLE vocabulario_guardado ADD COLUMN repeticiones INTEGER NOT NULL DEFAULT 0;
+  END IF;
+  IF NOT EXISTS (SELECT 1 FROM information_schema.columns WHERE table_name = 'vocabulario_guardado' AND column_name = 'proximo_repaso') THEN
+    ALTER TABLE vocabulario_guardado ADD COLUMN proximo_repaso TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT NOW();
+  END IF;
+END $;
+
+CREATE INDEX IF NOT EXISTS idx_vocabulario_srs ON vocabulario_guardado(user_id, proximo_repaso);
 
 COMMENT ON TABLE vocabulario_guardado IS 'Contiene las palabras guardadas por el usuario para repaso en el inspector gramatical.';
 
@@ -187,25 +245,39 @@ FOR EACH ROW
 EXECUTE FUNCTION trigger_set_timestamp();
 
 -- Function to sync users profile on sign up in auth schema
+-- NOTA DE SEGURIDAD: Todo usuario registrado recibe por defecto rol = 'student'.
+-- Para otorgar permisos de administrador a una cuenta, ejecute manualmente en el SQL Editor:
+-- UPDATE public.users SET rol = 'admin' WHERE email = 'tu_correo@ejemplo.com';
 CREATE OR REPLACE FUNCTION public.handle_new_user()
-RETURNS TRIGGER AS $$
+RETURNS TRIGGER AS $
+DECLARE
+  assigned_role text := 'student';
 BEGIN
-  INSERT INTO public.users (id, email, nombre_usuario, nivel_actual, racha_dias, puntos_totales)
+  IF NEW.raw_app_meta_data->>'role' = 'admin' THEN
+    assigned_role := 'admin';
+  END IF;
+
+  INSERT INTO public.users (id, email, nombre_usuario, nivel_actual, racha_dias, puntos_totales, rol)
   VALUES (
     NEW.id,
     NEW.email,
     COALESCE(NEW.raw_user_meta_data->>'nombre_usuario', split_part(NEW.email, '@', 1)),
     'A1',
     0,
-    0
-  );
+    0,
+    assigned_role
+  )
+  ON CONFLICT (id) DO UPDATE
+  SET email = EXCLUDED.email,
+      nombre_usuario = EXCLUDED.nombre_usuario;
   
   INSERT INTO public.configuracion_usuario (user_id, tema, idioma_blog, notificaciones)
-  VALUES (NEW.id, 'dark', 'es', TRUE);
+  VALUES (NEW.id, 'dark', 'es', TRUE)
+  ON CONFLICT (user_id) DO NOTHING;
   
   RETURN NEW;
 END;
-$$ LANGUAGE plpgsql SECURITY DEFINER;
+$ LANGUAGE plpgsql SECURITY DEFINER;
 
 -- Trigger for automatic user sync
 CREATE OR REPLACE TRIGGER on_auth_user_created
@@ -423,35 +495,59 @@ CREATE OR REPLACE TRIGGER set_timestamp_lecciones
 -- ── RLS ──────────────────────────────────
 ALTER TABLE lecciones ENABLE ROW LEVEL SECURITY;
 
--- Usuarios autenticados pueden leer lecciones publicadas
+-- Estudiantes pueden leer únicamente lecciones publicadas
 DROP POLICY IF EXISTS "Authenticated users can read published lecciones" ON lecciones;
 CREATE POLICY "Authenticated users can read published lecciones"
   ON lecciones FOR SELECT
-  USING (auth.role() = 'authenticated' AND publicada = TRUE);
+  USING (publicada = TRUE);
 
--- El service_role puede leer TODAS (incluyendo borradores)
+-- Administradores pueden leer TODAS las lecciones (incluyendo borradores)
 DROP POLICY IF EXISTS "Service role can read all lecciones" ON lecciones;
-CREATE POLICY "Service role can read all lecciones"
+DROP POLICY IF EXISTS "Admins can read all lecciones" ON lecciones;
+CREATE POLICY "Admins can read all lecciones"
   ON lecciones FOR SELECT
-  USING (auth.role() = 'authenticated');
+  USING (
+    EXISTS (
+      SELECT 1 FROM public.users
+      WHERE users.id = auth.uid() AND users.rol = 'admin'
+    )
+  );
 
--- Solo service_role puede insertar
+-- Solo administradores pueden insertar lecciones
 DROP POLICY IF EXISTS "Service role can insert lecciones" ON lecciones;
-CREATE POLICY "Service role can insert lecciones"
+DROP POLICY IF EXISTS "Admins can insert lecciones" ON lecciones;
+CREATE POLICY "Admins can insert lecciones"
   ON lecciones FOR INSERT
-  WITH CHECK (auth.role() = 'authenticated');
+  WITH CHECK (
+    EXISTS (
+      SELECT 1 FROM public.users
+      WHERE users.id = auth.uid() AND users.rol = 'admin'
+    )
+  );
 
--- Solo service_role puede actualizar
+-- Solo administradores pueden actualizar lecciones
 DROP POLICY IF EXISTS "Service role can update lecciones" ON lecciones;
-CREATE POLICY "Service role can update lecciones"
+DROP POLICY IF EXISTS "Admins can update lecciones" ON lecciones;
+CREATE POLICY "Admins can update lecciones"
   ON lecciones FOR UPDATE
-  USING (auth.role() = 'authenticated');
+  USING (
+    EXISTS (
+      SELECT 1 FROM public.users
+      WHERE users.id = auth.uid() AND users.rol = 'admin'
+    )
+  );
 
--- Solo service_role puede eliminar
+-- Solo administradores pueden eliminar lecciones
 DROP POLICY IF EXISTS "Service role can delete lecciones" ON lecciones;
-CREATE POLICY "Service role can delete lecciones"
+DROP POLICY IF EXISTS "Admins can delete lecciones" ON lecciones;
+CREATE POLICY "Admins can delete lecciones"
   ON lecciones FOR DELETE
-  USING (auth.role() = 'authenticated');
+  USING (
+    EXISTS (
+      SELECT 1 FROM public.users
+      WHERE users.id = auth.uid() AND users.rol = 'admin'
+    )
+  );
 
 -- ── DATOS INICIALES (SEED) ───────────────
 -- 3 lecciones de demostración vinculadas al módulo "Saludos y Presentaciones"
@@ -2413,7 +2509,7 @@ ALTER TABLE ejercicios_cuaderno ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en ejercicios_cuaderno" ON ejercicios_cuaderno;
 CREATE POLICY "Permitir lectura general en ejercicios_cuaderno" ON ejercicios_cuaderno FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en ejercicios_cuaderno" ON ejercicios_cuaderno;
-CREATE POLICY "Permitir gestión completa service_role en ejercicios_cuaderno" ON ejercicios_cuaderno FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en ejercicios_cuaderno" ON ejercicios_cuaderno FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 -- ══════════════════════════════════════════════════════════════════════════
 -- TABLA 22: ejercicios_cuaderno_pool
@@ -2435,7 +2531,7 @@ ALTER TABLE ejercicios_cuaderno_pool ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en ejercicios_cuaderno_pool" ON ejercicios_cuaderno_pool;
 CREATE POLICY "Permitir lectura general en ejercicios_cuaderno_pool" ON ejercicios_cuaderno_pool FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en ejercicios_cuaderno_pool" ON ejercicios_cuaderno_pool;
-CREATE POLICY "Permitir gestión completa service_role en ejercicios_cuaderno_pool" ON ejercicios_cuaderno_pool FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en ejercicios_cuaderno_pool" ON ejercicios_cuaderno_pool FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 -- ══════════════════════════════════════════════════════════════════════════
 -- TABLA 23: practicas_interactivas
@@ -2460,7 +2556,7 @@ ALTER TABLE practicas_interactivas ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en practicas_interactivas" ON practicas_interactivas;
 CREATE POLICY "Permitir lectura general en practicas_interactivas" ON practicas_interactivas FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en practicas_interactivas" ON practicas_interactivas;
-CREATE POLICY "Permitir gestión completa service_role en practicas_interactivas" ON practicas_interactivas FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en practicas_interactivas" ON practicas_interactivas FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 -- ══════════════════════════════════════════════════════════════════════════
 -- TABLA 24: practicas_pool
@@ -2483,7 +2579,7 @@ ALTER TABLE practicas_pool ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en practicas_pool" ON practicas_pool;
 CREATE POLICY "Permitir lectura general en practicas_pool" ON practicas_pool FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en practicas_pool" ON practicas_pool;
-CREATE POLICY "Permitir gestión completa service_role en practicas_pool" ON practicas_pool FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en practicas_pool" ON practicas_pool FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 
 -- ╔══════════════════════════════════════════════════════════════════════════╗
@@ -2513,7 +2609,7 @@ ALTER TABLE examenes ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en examenes" ON examenes;
 CREATE POLICY "Permitir lectura general en examenes" ON examenes FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en examenes" ON examenes;
-CREATE POLICY "Permitir gestión completa service_role en examenes" ON examenes FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en examenes" ON examenes FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 -- ══════════════════════════════════════════════════════════════════════════
 -- TABLA 26: examenes_pool
@@ -2538,7 +2634,7 @@ ALTER TABLE examenes_pool ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en examenes_pool" ON examenes_pool;
 CREATE POLICY "Permitir lectura general en examenes_pool" ON examenes_pool FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en examenes_pool" ON examenes_pool;
-CREATE POLICY "Permitir gestión completa service_role en examenes_pool" ON examenes_pool FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en examenes_pool" ON examenes_pool FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 
 -- ╔══════════════════════════════════════════════════════════════════════════╗
@@ -2564,7 +2660,7 @@ ALTER TABLE dialogos ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en dialogos" ON dialogos;
 CREATE POLICY "Permitir lectura general en dialogos" ON dialogos FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en dialogos" ON dialogos;
-CREATE POLICY "Permitir gestión completa service_role en dialogos" ON dialogos FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en dialogos" ON dialogos FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 -- ══════════════════════════════════════════════════════════════════════════
 -- TABLA 28: lineas_dialogo
@@ -2584,7 +2680,7 @@ ALTER TABLE lineas_dialogo ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en lineas_dialogo" ON lineas_dialogo;
 CREATE POLICY "Permitir lectura general en lineas_dialogo" ON lineas_dialogo FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en lineas_dialogo" ON lineas_dialogo;
-CREATE POLICY "Permitir gestión completa service_role en lineas_dialogo" ON lineas_dialogo FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en lineas_dialogo" ON lineas_dialogo FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 -- ══════════════════════════════════════════════════════════════════════════
 -- TABLA 29: dialogos_lecciones
@@ -2601,7 +2697,7 @@ ALTER TABLE dialogos_lecciones ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en dialogos_lecciones" ON dialogos_lecciones;
 CREATE POLICY "Permitir lectura general en dialogos_lecciones" ON dialogos_lecciones FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en dialogos_lecciones" ON dialogos_lecciones;
-CREATE POLICY "Permitir gestión completa service_role en dialogos_lecciones" ON dialogos_lecciones FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en dialogos_lecciones" ON dialogos_lecciones FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 
 -- ╔══════════════════════════════════════════════════════════════════════════╗
@@ -2628,7 +2724,14 @@ ALTER TABLE reglas_gramaticales ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en reglas_gramaticales" ON reglas_gramaticales;
 CREATE POLICY "Permitir lectura general en reglas_gramaticales" ON reglas_gramaticales FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en reglas_gramaticales" ON reglas_gramaticales;
-CREATE POLICY "Permitir gestión completa service_role en reglas_gramaticales" ON reglas_gramaticales FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en reglas_gramaticales" ON reglas_gramaticales FOR ALL USING (is_admin()) WITH CHECK (is_admin());
+
+-- Columnas canónicas para sincronización interactiva de reglas y elementos clasificados
+ALTER TABLE reglas_gramaticales ADD COLUMN IF NOT EXISTS slug TEXT UNIQUE;
+ALTER TABLE reglas_gramaticales ADD COLUMN IF NOT EXISTS title TEXT;
+ALTER TABLE reglas_gramaticales ADD COLUMN IF NOT EXISTS summary TEXT;
+ALTER TABLE reglas_gramaticales ADD COLUMN IF NOT EXISTS tables JSONB;
+ALTER TABLE reglas_gramaticales ADD COLUMN IF NOT EXISTS updated_at TIMESTAMPTZ DEFAULT NOW();
 
 -- ══════════════════════════════════════════════════════════════════════════
 -- TABLA 31: reglas_lecciones
@@ -2645,7 +2748,7 @@ ALTER TABLE reglas_lecciones ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en reglas_lecciones" ON reglas_lecciones;
 CREATE POLICY "Permitir lectura general en reglas_lecciones" ON reglas_lecciones FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en reglas_lecciones" ON reglas_lecciones;
-CREATE POLICY "Permitir gestión completa service_role en reglas_lecciones" ON reglas_lecciones FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en reglas_lecciones" ON reglas_lecciones FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 -- ══════════════════════════════════════════════════════════════════════════
 -- TABLA 32: casos_gramaticales
@@ -2667,7 +2770,24 @@ ALTER TABLE casos_gramaticales ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en casos_gramaticales" ON casos_gramaticales;
 CREATE POLICY "Permitir lectura general en casos_gramaticales" ON casos_gramaticales FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en casos_gramaticales" ON casos_gramaticales;
-CREATE POLICY "Permitir gestión completa service_role en casos_gramaticales" ON casos_gramaticales FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en casos_gramaticales" ON casos_gramaticales FOR ALL USING (is_admin()) WITH CHECK (is_admin());
+
+-- Columnas canónicas para sincronización interactiva de casos gramaticales
+ALTER TABLE casos_gramaticales ADD COLUMN IF NOT EXISTS slug TEXT UNIQUE;
+ALTER TABLE casos_gramaticales ADD COLUMN IF NOT EXISTS numero INTEGER;
+ALTER TABLE casos_gramaticales ADD COLUMN IF NOT EXISTS nombre_estonio TEXT;
+ALTER TABLE casos_gramaticales ADD COLUMN IF NOT EXISTS nombre_espanol TEXT;
+ALTER TABLE casos_gramaticales ADD COLUMN IF NOT EXISTS terminacion TEXT;
+ALTER TABLE casos_gramaticales ADD COLUMN IF NOT EXISTS categoria TEXT;
+ALTER TABLE casos_gramaticales ADD COLUMN IF NOT EXISTS nivel TEXT;
+ALTER TABLE casos_gramaticales ADD COLUMN IF NOT EXISTS descripcion TEXT;
+ALTER TABLE casos_gramaticales ADD COLUMN IF NOT EXISTS regla TEXT;
+ALTER TABLE casos_gramaticales ADD COLUMN IF NOT EXISTS ejemplo_singular JSONB;
+ALTER TABLE casos_gramaticales ADD COLUMN IF NOT EXISTS ejemplo_plural JSONB;
+ALTER TABLE casos_gramaticales ADD COLUMN IF NOT EXISTS ejemplo_profesional JSONB;
+ALTER TABLE casos_gramaticales ADD COLUMN IF NOT EXISTS errores_frecuentes TEXT;
+ALTER TABLE casos_gramaticales ADD COLUMN IF NOT EXISTS imagen TEXT;
+ALTER TABLE casos_gramaticales ADD COLUMN IF NOT EXISTS updated_at TIMESTAMPTZ DEFAULT NOW();
 
 
 -- ╔══════════════════════════════════════════════════════════════════════════╗
@@ -2699,7 +2819,7 @@ ALTER TABLE recursos_multimedia ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en recursos_multimedia" ON recursos_multimedia;
 CREATE POLICY "Permitir lectura general en recursos_multimedia" ON recursos_multimedia FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en recursos_multimedia" ON recursos_multimedia;
-CREATE POLICY "Permitir gestión completa service_role en recursos_multimedia" ON recursos_multimedia FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en recursos_multimedia" ON recursos_multimedia FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 -- ══════════════════════════════════════════════════════════════════════════
 -- TABLA 34: imagenes_leccion
@@ -2721,7 +2841,7 @@ ALTER TABLE imagenes_leccion ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en imagenes_leccion" ON imagenes_leccion;
 CREATE POLICY "Permitir lectura general en imagenes_leccion" ON imagenes_leccion FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en imagenes_leccion" ON imagenes_leccion;
-CREATE POLICY "Permitir gestión completa service_role en imagenes_leccion" ON imagenes_leccion FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en imagenes_leccion" ON imagenes_leccion FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 -- ══════════════════════════════════════════════════════════════════════════
 -- TABLA 35: videos_leccion
@@ -2747,7 +2867,7 @@ ALTER TABLE videos_leccion ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en videos_leccion" ON videos_leccion;
 CREATE POLICY "Permitir lectura general en videos_leccion" ON videos_leccion FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en videos_leccion" ON videos_leccion;
-CREATE POLICY "Permitir gestión completa service_role en videos_leccion" ON videos_leccion FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en videos_leccion" ON videos_leccion FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 
 -- ╔══════════════════════════════════════════════════════════════════════════╗
@@ -2774,7 +2894,7 @@ ALTER TABLE listas_estudio ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en listas_estudio" ON listas_estudio;
 CREATE POLICY "Permitir lectura general en listas_estudio" ON listas_estudio FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en listas_estudio" ON listas_estudio;
-CREATE POLICY "Permitir gestión completa service_role en listas_estudio" ON listas_estudio FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en listas_estudio" ON listas_estudio FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 -- ══════════════════════════════════════════════════════════════════════════
 -- TABLA 37: listas_palabras
@@ -2793,7 +2913,7 @@ ALTER TABLE listas_palabras ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en listas_palabras" ON listas_palabras;
 CREATE POLICY "Permitir lectura general en listas_palabras" ON listas_palabras FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en listas_palabras" ON listas_palabras;
-CREATE POLICY "Permitir gestión completa service_role en listas_palabras" ON listas_palabras FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en listas_palabras" ON listas_palabras FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 
 -- ╔══════════════════════════════════════════════════════════════════════════╗
@@ -2819,7 +2939,7 @@ ALTER TABLE configuracion_app ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en configuracion_app" ON configuracion_app;
 CREATE POLICY "Permitir lectura general en configuracion_app" ON configuracion_app FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en configuracion_app" ON configuracion_app;
-CREATE POLICY "Permitir gestión completa service_role en configuracion_app" ON configuracion_app FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en configuracion_app" ON configuracion_app FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 -- ══════════════════════════════════════════════════════════════════════════
 -- TABLA 39: niveles_mcer
@@ -2843,8 +2963,397 @@ ALTER TABLE niveles_mcer ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en niveles_mcer" ON niveles_mcer;
 CREATE POLICY "Permitir lectura general en niveles_mcer" ON niveles_mcer FOR SELECT USING (true);
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en niveles_mcer" ON niveles_mcer;
-CREATE POLICY "Permitir gestión completa service_role en niveles_mcer" ON niveles_mcer FOR ALL USING (auth.role() = 'authenticated' OR auth.role() = 'service_role');
+CREATE POLICY "Permitir gestión completa service_role en niveles_mcer" ON niveles_mcer FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 
 -- Agregado en Fase 9 para soportar pronunciacion
 ALTER TABLE palabras ADD COLUMN IF NOT EXISTS audio_url TEXT;
+
+-- ╔══════════════════════════════════════════════════════════════════════════╗
+-- ║ SECCIÓN K — Academia de Gramática y Casos (Keeleleek Grammatika)         ║
+-- ╚══════════════════════════════════════════════════════════════════════════╝
+
+-- ══════════════════════════════════════════════════════════════════════════
+-- TABLA 40 & 41: casos_gramaticales & reglas_gramaticales
+-- NOTA: Sus definiciones canónicas unificadas se encuentran consolidadas en la SECCIÓN G
+-- (Tablas 30 y 32) para evitar colisiones de esquema y duplicación en PostgreSQL.
+
+-- ══════════════════════════════════════════════════════════════════════════
+-- TABLA 42: tablas_declinacion
+-- Sección: SECCIÓN K — Academia de Gramática y Casos
+-- ══════════════════════════════════════════════════════════════════════════
+CREATE TABLE IF NOT EXISTS tablas_declinacion (
+  id                 UUID        PRIMARY KEY DEFAULT gen_random_uuid(),
+  palabra_base       TEXT        NOT NULL,
+  traduccion_espanol TEXT        NOT NULL,
+  tipo_palabra       TEXT        NOT NULL DEFAULT 'sustantivo',
+  nivel              TEXT        NOT NULL DEFAULT 'A1',
+  declinaciones      JSONB       NOT NULL,
+  notas              TEXT,
+  created_at         TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  updated_at         TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+COMMENT ON TABLE tablas_declinacion IS 'Tablas completas de declinación a través de los 14 casos para palabras patrón del estonio.';
+
+ALTER TABLE tablas_declinacion ENABLE ROW LEVEL SECURITY;
+DROP POLICY IF EXISTS "Permitir lectura general en tablas_declinacion" ON tablas_declinacion;
+CREATE POLICY "Permitir lectura general en tablas_declinacion" ON tablas_declinacion FOR SELECT USING (true);
+DROP POLICY IF EXISTS "Permitir gestión completa service_role en tablas_declinacion" ON tablas_declinacion;
+CREATE POLICY "Permitir gestión completa service_role en tablas_declinacion" ON tablas_declinacion FOR ALL USING (is_admin()) WITH CHECK (is_admin());
+
+
+-- ╔══════════════════════════════════════════════════════════════════════════╗
+-- ║ SECCIÓN L — Cuaderno de Gramática y Hojas de Ejercicios (Töövihik)       ║
+-- ╚══════════════════════════════════════════════════════════════════════════╝
+
+-- ══════════════════════════════════════════════════════════════════════════
+-- TABLA 43: cuadernos_gramatica
+-- Sección: SECCIÓN L — Cuaderno de Gramática
+-- ══════════════════════════════════════════════════════════════════════════
+CREATE TABLE IF NOT EXISTS cuadernos_gramatica (
+  id                 UUID        PRIMARY KEY DEFAULT gen_random_uuid(),
+  slug               TEXT        NOT NULL UNIQUE,
+  titulo             TEXT        NOT NULL,
+  subtitulo          TEXT,
+  nivel              TEXT        NOT NULL DEFAULT 'A1' CHECK (nivel IN ('A1','A2','B1','B2','C1','PROG')),
+  categoria          TEXT        NOT NULL DEFAULT 'casos' CHECK (categoria IN ('casos','verbos','pronombres','objeto','sintaxis','vocabulario_it')),
+  tiempo_estimado_min INTEGER    NOT NULL DEFAULT 25,
+  descripcion        TEXT        NOT NULL,
+  icono              TEXT        DEFAULT 'BookOpen',
+  color              TEXT        DEFAULT '#0072CE',
+  orden              INTEGER     NOT NULL DEFAULT 0,
+  publicado          BOOLEAN     NOT NULL DEFAULT true,
+  tags               TEXT[]      DEFAULT '{}',
+  created_at         TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  updated_at         TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+COMMENT ON TABLE cuadernos_gramatica IS 'Catálogo de cuadernos y hojas de trabajo pedagógicas para la práctica escrita y digital.';
+
+ALTER TABLE cuadernos_gramatica ENABLE ROW LEVEL SECURITY;
+DROP POLICY IF EXISTS "Permitir lectura general en cuadernos_gramatica" ON cuadernos_gramatica;
+CREATE POLICY "Permitir lectura general en cuadernos_gramatica" ON cuadernos_gramatica FOR SELECT USING (true);
+DROP POLICY IF EXISTS "Permitir gestión completa service_role en cuadernos_gramatica" ON cuadernos_gramatica;
+CREATE POLICY "Permitir gestión completa service_role en cuadernos_gramatica" ON cuadernos_gramatica FOR ALL USING (is_admin()) WITH CHECK (is_admin());
+
+-- ══════════════════════════════════════════════════════════════════════════
+-- TABLA 44: secciones_cuaderno
+-- Sección: SECCIÓN L — Cuaderno de Gramática
+-- ══════════════════════════════════════════════════════════════════════════
+CREATE TABLE IF NOT EXISTS secciones_cuaderno (
+  id                 UUID        PRIMARY KEY DEFAULT gen_random_uuid(),
+  cuaderno_id        UUID        NOT NULL REFERENCES cuadernos_gramatica(id) ON DELETE CASCADE,
+  slug               TEXT        NOT NULL,
+  titulo             TEXT        NOT NULL,
+  instrucciones      TEXT        NOT NULL,
+  orden              INTEGER     NOT NULL DEFAULT 0,
+  created_at         TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  updated_at         TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  UNIQUE(cuaderno_id, slug)
+);
+
+COMMENT ON TABLE secciones_cuaderno IS 'Secciones temáticas y bloques de ejercicios dentro de cada cuaderno.';
+
+ALTER TABLE secciones_cuaderno ENABLE ROW LEVEL SECURITY;
+DROP POLICY IF EXISTS "Permitir lectura general en secciones_cuaderno" ON secciones_cuaderno;
+CREATE POLICY "Permitir lectura general en secciones_cuaderno" ON secciones_cuaderno FOR SELECT USING (true);
+DROP POLICY IF EXISTS "Permitir gestión completa service_role en secciones_cuaderno" ON secciones_cuaderno;
+CREATE POLICY "Permitir gestión completa service_role en secciones_cuaderno" ON secciones_cuaderno FOR ALL USING (is_admin()) WITH CHECK (is_admin());
+
+-- ══════════════════════════════════════════════════════════════════════════
+-- TABLA 45: items_ejercicios_cuaderno
+-- Sección: SECCIÓN L — Cuaderno de Gramática
+-- ══════════════════════════════════════════════════════════════════════════
+CREATE TABLE IF NOT EXISTS items_ejercicios_cuaderno (
+  id                 UUID        PRIMARY KEY DEFAULT gen_random_uuid(),
+  cuaderno_id        UUID        NOT NULL REFERENCES cuadernos_gramatica(id) ON DELETE CASCADE,
+  seccion_id         UUID        REFERENCES secciones_cuaderno(id) ON DELETE CASCADE,
+  tipo               TEXT        NOT NULL CHECK (tipo IN ('completar', 'declinar', 'corregir', 'traducir', 'opcion_multiple')),
+  instruccion        TEXT        NOT NULL,
+  palabra_base       TEXT,
+  contexto_oracion   TEXT,
+  respuesta_correcta TEXT        NOT NULL,
+  respuestas_aceptables TEXT[]   DEFAULT '{}',
+  pista              TEXT,
+  explicacion        TEXT,
+  opciones           JSONB       DEFAULT '[]'::jsonb,
+  tabla_datos        JSONB,
+  orden              INTEGER     NOT NULL DEFAULT 0,
+  puntos_xp          INTEGER     NOT NULL DEFAULT 10,
+  created_at         TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  updated_at         TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+COMMENT ON TABLE items_ejercicios_cuaderno IS 'Items individuales de ejercicios prácticos (rellenar huecos, declinaciones, corrección, traducción).';
+
+ALTER TABLE items_ejercicios_cuaderno ENABLE ROW LEVEL SECURITY;
+DROP POLICY IF EXISTS "Permitir lectura general en items_ejercicios_cuaderno" ON items_ejercicios_cuaderno;
+CREATE POLICY "Permitir lectura general en items_ejercicios_cuaderno" ON items_ejercicios_cuaderno FOR SELECT USING (true);
+DROP POLICY IF EXISTS "Permitir gestión completa service_role en items_ejercicios_cuaderno" ON items_ejercicios_cuaderno;
+CREATE POLICY "Permitir gestión completa service_role en items_ejercicios_cuaderno" ON items_ejercicios_cuaderno FOR ALL USING (is_admin()) WITH CHECK (is_admin());
+
+-- ══════════════════════════════════════════════════════════════════════════
+-- TABLA 46: progreso_cuaderno_usuario
+-- Sección: SECCIÓN L — Cuaderno de Gramática
+-- ══════════════════════════════════════════════════════════════════════════
+CREATE TABLE IF NOT EXISTS progreso_cuaderno_usuario (
+  id                 UUID        PRIMARY KEY DEFAULT gen_random_uuid(),
+  user_id            UUID        NOT NULL,
+  cuaderno_id        UUID        NOT NULL REFERENCES cuadernos_gramatica(id) ON DELETE CASCADE,
+  ejercicio_id       UUID        NOT NULL REFERENCES items_ejercicios_cuaderno(id) ON DELETE CASCADE,
+  respuesta_usuario  TEXT,
+  es_correcto        BOOLEAN     NOT NULL DEFAULT false,
+  pistas_vistas      BOOLEAN     NOT NULL DEFAULT false,
+  intentos           INTEGER     NOT NULL DEFAULT 1,
+  completado_at      TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  UNIQUE (user_id, ejercicio_id)
+);
+
+COMMENT ON TABLE progreso_cuaderno_usuario IS 'Respuestas, aciertos y progreso individual del estudiante en los cuadernos de gramática.';
+
+ALTER TABLE progreso_cuaderno_usuario ENABLE ROW LEVEL SECURITY;
+DROP POLICY IF EXISTS "Permitir a usuarios gestionar su propio progreso en cuadernos" ON progreso_cuaderno_usuario;
+CREATE POLICY "Permitir a usuarios gestionar su propio progreso en cuadernos" ON progreso_cuaderno_usuario FOR ALL USING (auth.uid() = user_id OR auth.role() = 'service_role');
+
+-- Índices de optimización
+CREATE INDEX IF NOT EXISTS idx_cuadernos_nivel ON cuadernos_gramatica(nivel);
+CREATE INDEX IF NOT EXISTS idx_cuadernos_categoria ON cuadernos_gramatica(categoria);
+CREATE INDEX IF NOT EXISTS idx_secciones_cuaderno_id ON secciones_cuaderno(cuaderno_id);
+CREATE INDEX IF NOT EXISTS idx_items_ejercicios_cuaderno_id ON items_ejercicios_cuaderno(cuaderno_id);
+CREATE INDEX IF NOT EXISTS idx_items_ejercicios_seccion_id ON items_ejercicios_cuaderno(seccion_id);
+CREATE INDEX IF NOT EXISTS idx_progreso_cuaderno_user ON progreso_cuaderno_usuario(user_id, cuaderno_id);
+
+-- ── SEED DATA INICIAL PARA CUADERNOS DE GRAMÁTICA ────────
+INSERT INTO cuadernos_gramatica (id, slug, titulo, subtitulo, nivel, categoria, tiempo_estimado_min, descripcion, icono, color, orden, tags)
+VALUES
+  (
+    'f1000000-0000-0000-0000-000000000001',
+    'casos-locales-interiores-a1',
+    'Casos Locales Interiores: Inesivo, Elativo e Ilativo',
+    'Kus? (-s), Kust? (-st) y Kuhu? (-sse / forma corta)',
+    'A1',
+    'casos',
+    25,
+    'Domina la trilogía interior: aprende a expresar estar dentro de un espacio, salir de él o ingresar hacia el interior.',
+    'MapPin',
+    '#0072CE',
+    1,
+    ARRAY['casos', 'locales', 'interior', 'A1', 'tallinn']
+  ),
+  (
+    'f1000000-0000-0000-0000-000000000002',
+    'casos-locales-exteriores-a1',
+    'Casos Locales Exteriores y la Posesión "Mul on"',
+    'Adesivo (-l), Ablativo (-lt) y Alativo (-le)',
+    'A1',
+    'casos',
+    25,
+    'Aprende a indicar ubicación sobre superficies abiertas, islas estonias (Saaremaa, Hiiumaa), eventos y la estructura de posesión.',
+    'Layers',
+    '#00A3E0',
+    2,
+    ARRAY['casos', 'exteriores', 'posesion', 'mul on', 'A1']
+  ),
+  (
+    'f1000000-0000-0000-0000-000000000003',
+    'verbos-infinitivos-tiempos-a1',
+    'El Verbo Estonio: Infinitivos -ma vs -da y Negación',
+    'Propósito vs Intención, presente regular y partículas ei/pole',
+    'A1',
+    'verbos',
+    30,
+    'Resuelve el dilema de los dos infinitivos y consolida la conjugación en tiempo presente junto a la negación invariable.',
+    'Zap',
+    '#F59E0B',
+    3,
+    ARRAY['verbos', 'ma-da', 'negacion', 'presente', 'olema']
+  ),
+  (
+    'f1000000-0000-0000-0000-000000000004',
+    'pronombres-posesivo-oma-a1',
+    'Pronombres Personales y el Posesivo Reflexivo "Oma"',
+    'Formas cortas (ma/sa/ta) vs largas y la regla de oro de oma',
+    'A1',
+    'pronombres',
+    20,
+    'Usa pronombres con naturalidad y evita el error común de hispanohablantes al confundir minu/tema con el reflexivo oma.',
+    'UserCheck',
+    '#10B981',
+    4,
+    ARRAY['pronombres', 'posesivos', 'oma', 'A1']
+  ),
+  (
+    'f1000000-0000-0000-0000-000000000005',
+    'objeto-total-parcial-a2',
+    'El Enigma del Objeto: ¿Täisobjekt o Osaobjekt?',
+    'Genitivo, Nominativo o Partitivo según el resultado de la acción',
+    'A2',
+    'objeto',
+    35,
+    'Aprende a diagnosticar con exactitud el caso del objeto directo con el árbol de decisión de 4 pasos.',
+    'Target',
+    '#8B5CF6',
+    5,
+    ARRAY['sintaxis', 'objeto', 'partitivo', 'genitivo', 'A2']
+  )
+ON CONFLICT (slug) DO NOTHING;
+
+-- Secciones para Cuaderno 1
+INSERT INTO secciones_cuaderno (id, cuaderno_id, slug, titulo, instrucciones, orden)
+VALUES
+  (
+    'f2000000-0000-0000-0000-000000000001',
+    'f1000000-0000-0000-0000-000000000001',
+    'sec-inesivo-ubicacion',
+    'Parte 1: Ubicación dentro de un lugar (Inesivo -s)',
+    'Añade la terminación adecuada a la palabra entre paréntesis para indicar que estás dentro del lugar.',
+    1
+  ),
+  (
+    'f2000000-0000-0000-0000-000000000002',
+    'f1000000-0000-0000-0000-000000000001',
+    'sec-elativo-origen',
+    'Parte 2: Procedencia u origen (Elativo -st)',
+    'Expresa origen o salida desde el interior de un lugar aplicando el caso Elativo.',
+    2
+  ),
+  (
+    'f2000000-0000-0000-0000-000000000003',
+    'f1000000-0000-0000-0000-000000000001',
+    'sec-ilativo-direccion',
+    'Parte 3: Movimiento hacia el interior (Illativo -sse / forma corta)',
+    'Expresa entrada o dirección hacia el interior del destino.',
+    3
+  )
+ON CONFLICT (cuaderno_id, slug) DO NOTHING;
+
+-- Ejercicios para Cuaderno 1
+INSERT INTO items_ejercicios_cuaderno (id, cuaderno_id, seccion_id, tipo, instruccion, palabra_base, contexto_oracion, respuesta_correcta, respuestas_aceptables, pista, explicacion, orden, puntos_xp)
+VALUES
+  (
+    'f3000000-0000-0000-0000-000000000001',
+    'f1000000-0000-0000-0000-000000000001',
+    'f2000000-0000-0000-0000-000000000001',
+    'completar',
+    'Ma elan ja töötan ________ (Tallinn).',
+    'Tallinn',
+    'Ma elan ja töötan ___ (Tallinn).',
+    'Tallinnas',
+    ARRAY['Tallinnas'],
+    'Añade el sufijo -s al genitivo de la capital.',
+    'En estonio, Tallinn añade vocal -a en genitivo y termina en -as: Tallinnas (en Tallin).',
+    1,
+    10
+  ),
+  (
+    'f3000000-0000-0000-0000-000000000002',
+    'f1000000-0000-0000-0000-000000000001',
+    'f2000000-0000-0000-0000-000000000001',
+    'completar',
+    'Minu sülearvuti on mustas ________ (kott).',
+    'kott',
+    'Minu sülearvuti on mustas ___ (kott).',
+    'kotis',
+    ARRAY['kotis'],
+    'Cuidado con la gradación: tt se debilita a t en genitivo antes de añadir -s.',
+    'Kott (nominativo) → koti (genitivo) → kotis (en la bolsa/mochila).',
+    2,
+    10
+  ),
+  (
+    'f3000000-0000-0000-0000-000000000003',
+    'f1000000-0000-0000-0000-000000000002',
+    'completar',
+    'Martin tuleb praegu ________ (kool).',
+    'kool',
+    'Martin tuleb praegu ___ (kool).',
+    'koolist',
+    ARRAY['koolist'],
+    'El genitivo de kool es kooli. Añade la terminación -st.',
+    'Kool → kooli → koolist (desde la escuela / saliendo de la escuela).',
+    3,
+    10
+  ),
+  (
+    'f3000000-0000-0000-0000-000000000004',
+    'f1000000-0000-0000-0000-000000000003',
+    'completar',
+    'Me läheme täna õhtul uude ________ (maja).',
+    'maja',
+    'Me läheme täna õhtul uude ___ (maja).',
+    'majja',
+    ARRAY['majja', 'majasse'],
+    'Maja tiene una forma corta muy común con doble j.',
+    'Majja es la forma corta preferida de ilativo para maja. Majasse también es correcta.',
+    4,
+    10
+  )
+ON CONFLICT (id) DO NOTHING;
+
+-- ══════════════════════════════════════════════════════════════════════════
+-- TABLA 47: contenido_diario (FASE 9: Gestión Pedagógica Diaria)
+-- Propósito: Palabras del día, proverbios estonios y frases IT gestionables por admin
+-- ══════════════════════════════════════════════════════════════════════════
+CREATE TABLE IF NOT EXISTS contenido_diario (
+  id                  UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  tipo                VARCHAR(30) NOT NULL CHECK (tipo IN ('palabra_dia', 'proverbio', 'frase_it')),
+  estonio             TEXT NOT NULL,
+  espanol             TEXT NOT NULL,
+  fonetica            TEXT,
+  contexto            TEXT,
+  leccion_relacionada TEXT,
+  audio_url           TEXT,
+  nivel               VARCHAR(10) DEFAULT 'A1',
+  orden               INTEGER NOT NULL DEFAULT 0,
+  activo              BOOLEAN NOT NULL DEFAULT true,
+  created_at          TIMESTAMPTZ DEFAULT NOW(),
+  updated_at          TIMESTAMPTZ DEFAULT NOW()
+);
+
+COMMENT ON TABLE contenido_diario IS 'Contenido pedagógico diario de Keeleleek: palabras del día, proverbios de Estonia y expresiones IT.';
+
+-- Índice optimizado para el panel diario: filtra tipo + activo y ordena
+CREATE INDEX IF NOT EXISTS idx_contenido_diario_lookup 
+  ON contenido_diario(tipo, activo, orden);
+
+-- Seguridad RLS
+ALTER TABLE contenido_diario ENABLE ROW LEVEL SECURITY;
+
+-- 1. Lectura pública para cualquier usuario (contenido activo)
+DROP POLICY IF EXISTS "Lectura publica de contenido diario activo" ON contenido_diario;
+CREATE POLICY "Lectura publica de contenido diario activo"
+  ON contenido_diario FOR SELECT
+  USING (activo = true);
+
+-- 2. Gestión total exclusiva para administradores autenticados o service_role
+DROP POLICY IF EXISTS "Gestion total de contenido diario para admin" ON contenido_diario;
+CREATE POLICY "Gestion total de contenido diario para admin"
+  ON contenido_diario FOR ALL
+  TO authenticated
+  USING (
+    auth.role() = 'service_role' OR EXISTS (
+      SELECT 1 FROM users
+      WHERE users.id = auth.uid()
+      AND users.role = 'admin'
+    )
+  )
+  WITH CHECK (
+    auth.role() = 'service_role' OR EXISTS (
+      SELECT 1 FROM users
+      WHERE users.id = auth.uid()
+      AND users.role = 'admin'
+    )
+  );
+
+-- ══════════════════════════════════════════════════════════════════════════
+-- FASE 9: LIMPIEZA DE TABLAS PINTEREST-LIKE
+-- Ejecutar manualmente si existieran rezagos históricos en el proyecto de producción:
+-- DROP TABLE IF EXISTS dashboard_pins CASCADE;
+-- DROP TABLE IF EXISTS pins CASCADE;
+-- DROP TABLE IF EXISTS tableros CASCADE;
+-- DROP TABLE IF EXISTS boards CASCADE;
+-- ══════════════════════════════════════════════════════════════════════════
+
+
+

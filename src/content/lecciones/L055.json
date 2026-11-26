@@ -1,213 +1,302 @@
 {
   "id_leccion": "L055",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Adverbios de modo y lugar: hästi, kiiresti, siin, seal",
+  "nivel": "A2",
+  "modulo": "A2: Los 14 Casos al Completo",
+  "titulo": "Dónde y Cómo: Adverbios de Modo y Ubicación",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Adverbios de modo y lugar: hästi, kiiresti, siin, seal"
+    "Dominar la formación y uso de los adverbios de modo con los sufijos -sti y -lt: hästi (bien), kiiresti (rápidamente), vaikselt (en silencio) y selgelt (claramente).",
+    "Dominar la tríada espacial de los adverbios de lugar: Kus? (¿Dónde? estado), Kuhu? (¿Adónde? dirección) y Kust? (¿De dónde? procedencia).",
+    "Aprender los pares de ubicación indispensables: siin/siia/siit (aquí), seal/sinna/sealt (allí), kodus/koju/kodust (en/a/de casa) y väljas/välja/väljast (afuera).",
+    "Expresar indicaciones espaciales y de movimiento cotidiano con fluidez y naturalidad."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (Módulos 4, 7 y L024)",
+    "resumen": "En los módulos anteriores dominamos los casos espaciales de los sustantivos (-s, -st, -sse, -l, -lt, -le). Ya sabes declinar ciudades y habitaciones.",
+    "conexion": "Pero no todo se dice con nombres de lugares: muchas veces necesitamos palabras ágiles como 'aquí', 'allí', 'a casa', 'rápidamente' o 'en silencio'. Hoy aprenderás los adverbios espaciales y de modo que le dan precisión y velocidad a tus oraciones."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nLos adverbios son palabras invariables que modifican la acción del verbo, describiendo las circunstancias de **cómo** (modo) o **dónde** (lugar) ocurre un evento.\n\nEn términos de compilación de código, los adverbios actúan como **parámetros de configuración o banderas de ejecución (Execution Flags / System Configuration)**: determinan las condiciones operativas de una función (`speed = fast`, `scope = local`).\n\n**1. Formación de Adverbios de Modo:**\nLa mayoría de los adverbios de modo en estonio se derivan directamente del Genitivo singular del adjetivo calificativo, agregando la terminación **`-sti`** o **`-lt`**:\n- *kiire* (rápido) -> *kiire* + **`-sti`** = **kiiresti** (rápidamente).\n- *aeglane* (lento) -> *aeglase* + **`-lt`** = **aeglaselt** (lentamente).\n- *hea* (bueno) -> **hästi** (bien - forma irregular muy común).\n\n**2. Adverbios de Lugar de Tres Direcciones:**\nEl estonio es sumamente estricto con las coordenadas espaciales. No podemos utilizar un único adverbio como *\"aquí\"* para todo. Debemos seleccionar el adverbio según el vector de movimiento:\n\n| Vector Espacial | Cercano (Aquí) | Lejano (Allí) |\n|---|---|---|\n| **¿Hacia dónde? (Kuhu?)** | **`siia`** (hacia aquí / ingresar) | **`sinna`** (hacia allá / egresar) |\n| **¿Dónde? (Kus?)** | **`siin`** (aquí / estático) | **`seal`** (allí / estático) |\n| **¿De dónde? (Kust?)** | **`siit`** (de aquí / salir) | **`sealt`** (de allí / salir) |\n\n- *Tule **siia** kontorisse.* (Ven aquí a la oficina. Movimiento -> *siia*).\n- *Ma olen **siin**.* (Estoy aquí. Estático -> *siin*).\n- *Võta laadija **sealt**.* (Saca el cargador de allí. Salida -> *sealt*).\n\n```\n  [ SIIT / SEALT ]  <─── (de aquí/allí) ───  [ SIIN / SEAL ]  <─── (hacia aquí/allí) ─── [ SIIA / SINNA ]\n```\n\n#### Vocabulario nuevo\n- **määrsõna** (adverbio): *määrsõna, määrsõna, määrsõna* (pronunciación: [mæːr-se-na])\n- **kiiresti** (rápidamente): *kiiresti* (pronunciación: [kiː-res-ti])\n- **aeglaselt** (lentamente): *aeglaselt* (pronunciación: [ɑeg-la-selt])\n- **siin / seal** (aquí / allí): *siin / seal* (pronunciación: [siːn / seɑl])\n- **siia / sinna** (hacia aquí / hacia allí): *siia / sinna* (pronunciación: [siː-a / sin-na])\n\n#### Ejemplos\n1. **Minu uus sülearvuti käivitub väga kiiresti.** (Mi portátil nuevo arranca muy rápido / rápidamente.)\n2. **Palun räägi koosolekul aeglaselt ja selgelt.** (Por favor, habla despacio y claro en la reunión.)\n3. **Me töötame praegu siin, teises ruumis.** (Estamos trabajando aquí ahora, en la otra habitación. *siin* = estático).\n4. **Viige need vanad seadmed sinna serveriruumi.** (Llevad estos dispositivos viejos a aquella sala de servidores. *sinna* = hacia allá).\n5. **Jaan teeb oma tööd alati väga hästi.** (Jaan hace su trabajo siempre muy bien. *hästi* = modo).\n6. **Andmebaas jooksis kokku, kopeeri andmed sealt ära.** (La base de datos crasheó, copia los datos de allí. *sealt* = de allí).\n\n#### Diálogo contextualizado\n* **Martin:** Tere! Kas sa oled juba siin (aquí) kontoris? (¡Hola! ¿Estás ya aquí en la oficina?)\n* **Laura:** Jah, ma olen siin (aquí) ja kirjutan kiiresti (rápidamente) uut koodi. (Sí, estoy aquí y escribiendo rápidamente el código nuevo.)\n* **Martin:** Suurepärane! Kas me saame failid sealt (de allí) vanast serverist kätte? (¡Excelente! ¿Podemos obtener los archivos de aquel servidor viejo?)\n* **Laura:** Jah, ma laadin need failid otse siia (hacia aquí) arvutisse. (Sí, descargaré esos archivos directamente a esta computadora.)\n\n---",
+    "texto": "### La Tríada Espacial de los Adverbios de Lugar\n\nEn estonio, los adverbios de lugar **no son estáticos**: cambian de forma exactamente como los casos locativos respondiendo a las tres grandes preguntas de orientación espacial:\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         LA MATRIZ ESPACIAL: KUS? KUHU? KUST?                │\n├──────────────┬──────────────────┬───────────────────────────┤\n│  Concepto    │  Kus? (¿Dónde?)  │  Kuhu? (¿Adónde?)         │\n│              │  Kust? (¿De dón?)│                           │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  Aquí        │  siin (aquí)     │  siia (hacia aquí)        │\n│              │  siit (de aquí)  │                           │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  Allí        │  seal (allí)     │  sinna (hacia allí)       │\n│              │  sealt (de allí) │                           │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  Casa        │  kodus (en casa) │  koju (a casa)            │\n│              │  kodust (de casa)│                           │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  Afuera      │  väljas (afuera) │  välja (hacia afuera)     │\n│              │  väljast (de af) │                           │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  Adentro     │  sees (adentro)  │  sisse (hacia adentro)    │\n│              │  seest (de adent)│                           │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  Arriba      │  üleval (arriba) │  üles (hacia arriba)      │\n│  Abajo       │  all (abajo)     │  alla (hacia abajo)       │\n└──────────────┴──────────────────┴───────────────────────────┘\n```\n\n*Contraste crucial:* \n- *Ma olen **siin**.* (Estoy aquí — reposo/estado)\n- *Tule **siia**!* (¡Ven hacia aquí! — movimiento hacia el hablante)\n- *Ma lähen **siit** ära.* (Me voy de aquí — procedencia/origen)\n\n### Adverbios de Modo: Los Sufijos `-sti` y `-lt`\nPara convertir un adjetivo en un adverbio de modo que responda a la pregunta **Kuidas? (¿Cómo?)**, se emplean dos terminaciones fundamentales:\n\n1. **Sufijo `-sti`:**\n   - *kiire* (rápido) -> **kiiresti** (rápidamente)\n   - *hea* (bueno) -> **hästi** (bien)\n   - *halb* (malo) -> **halvasti** (mal)\n   - *valus* (doloroso) -> **valusasti** (dolorosamente)\n   - *julge* (valiente) -> **julgesti** (con confianza / sin temor)\n\n2. **Sufijo `-lt` (ablativo abreviado):**\n   - *vaikne* (silencioso) -> **vaikselt** (en silencio / despacio)\n   - *aeglane* (lento) -> **aeglaselt** (lentamente)\n   - *selge* (claro) -> **selgelt** (claramente)\n   - *lihtne* (sencillo) -> **lihtsalt** (simplemente)",
     "ejemplos": [
       {
-        "estonio": "määrsõna",
-        "traduccion": "adverbio",
-        "nota_fonetica": "[määrsõna]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tule palun siia ja vaata seda ekraani!",
+        "traduccion": "¡Ven aquí por favor y mira esta pantalla!",
+        "nota_fonetica": "[tu-le pa-lun sii-a ya vaa-ta se-da ek-raa-ni]",
+        "contexto": "Llamando a un colega frente al ordenador",
+        "porque_cambia": "Adverbio direccional 'siia' (hacia aquí con verbo de movimiento 'tule')."
       },
       {
-        "estonio": "kiiresti",
-        "traduccion": "rápidamente",
-        "nota_fonetica": "[kiiresti]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Pärast tööd lähen ma kohe koju ja puhkan.",
+        "traduccion": "Después del trabajo voy enseguida a casa y descanso.",
+        "nota_fonetica": "[pae-rast teoe-d lae-hen ma ko-he ko-yu ya puh-kan]",
+        "contexto": "Planes al terminar la jornada laboral",
+        "porque_cambia": "Adverbio de dirección a casa: 'koju' (con verbo de movimiento 'lähen')."
       },
       {
-        "estonio": "aeglaselt",
-        "traduccion": "lentamente",
-        "nota_fonetica": "[aeglaselt]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ta räägib eesti keelt väga hästi ja puhtalt.",
+        "traduccion": "Él/Ella habla estonio muy bien y con claridad.",
+        "nota_fonetica": "[ta raea-gib ees-ti keelt vae-ga haes-ti ya puh-talt]",
+        "contexto": "Elogiando la pronunciación de un estudiante",
+        "porque_cambia": "Adverbios de modo: hästi (-sti) y puhtalt (-lt)."
       },
       {
-        "estonio": "siin / seal",
-        "traduccion": "aquí / allí",
-        "nota_fonetica": "[siin / seal]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Rääkige palun vaiksemalt, lapsed magavad teises toas.",
+        "traduccion": "Hablen más bajo por favor, los niños duermen en la otra habitación.",
+        "nota_fonetica": "[raea-ki-ge pa-lun vaik-se-malt lap-sed ma-ga-vad tei-ses to-as]",
+        "contexto": "Pidiendo silencio en casa de noche",
+        "porque_cambia": "Comparativo de adverbio de modo: vaiksemalt (más en silencio)."
       },
       {
-        "estonio": "siia / sinna",
-        "traduccion": "hacia aquí / hacia allí",
-        "nota_fonetica": "[siia / sinna]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Väljas on täna väga ilus ja soe päikesepaiste.",
+        "traduccion": "Afuera hay hoy un sol muy hermoso y cálido.",
+        "nota_fonetica": "[vael-yas on tae-na vae-ga i-lus ya soe paei-ke-se-pais-te]",
+        "contexto": "Mirando el buen tiempo por la ventana",
+        "porque_cambia": "Adverbio estático de lugar: 'väljas' (afuera)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Adverbios de modo y lugar: hästi, kiiresti, siin, seal",
+        "titulo": "Matriz de Navegación Espacial en Estonio",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Pregunta",
+          "¿Dónde? (Kus?)",
+          "¿Adónde? (Kuhu?)",
+          "¿De dónde? (Kust?)"
         ],
         "filas": [
           [
-            "määrsõna",
-            "määrsõna",
-            "adverbio"
+            "Aquí",
+            "siin (estoy aquí)",
+            "siia (ven aquí)",
+            "siit (vete de aquí)"
           ],
           [
-            "kiiresti",
-            "kiiresti",
-            "rápidamente"
+            "Allí",
+            "seal (está allí)",
+            "sinna (vamos allí)",
+            "sealt (vengo de allí)"
           ],
           [
-            "aeglaselt",
-            "aeglaselt",
-            "lentamente"
+            "Casa",
+            "kodus (estoy en casa)",
+            "koju (voy a casa)",
+            "kodust (salgo de casa)"
           ],
           [
-            "siin / seal",
-            "siin / seal",
-            "aquí / allí"
+            "Afuera",
+            "väljas (está afuera)",
+            "välja (sal afuera)",
+            "väljast (entra de afuera)"
           ],
           [
-            "siia / sinna",
-            "siia / sinna",
-            "hacia aquí / hacia allí"
+            "Adentro",
+            "sees (está adentro)",
+            "sisse (entra adentro)",
+            "seest (sale de adentro)"
+          ],
+          [
+            "Arriba",
+            "üleval (está arriba)",
+            "üles (sube arriba)",
+            "ülalt (baja de arriba)"
+          ],
+          [
+            "Abajo",
+            "all (está abajo)",
+            "alla (baja abajo)",
+            "alt (sube de abajo)"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "määrsõna",
-      "traduccion": "adverbio",
-      "pronunciacion_ipa": "[määrsõna]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "määrsõna",
-        "genitivo": "määrsõna",
-        "partitivo": "määrsõna"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "siin",
+      "traduccion": "aquí (en este lugar - reposo)",
+      "ejemplo": "Olen siin ja ootan sind.",
+      "audio": "siin"
+    },
+    {
+      "palabra": "siia",
+      "traduccion": "aquí / hacia acá (con movimiento)",
+      "ejemplo": "Istu palun siia laua äärde.",
+      "audio": "siia"
+    },
+    {
+      "palabra": "sinna",
+      "traduccion": "allí / hacia allá (con movimiento)",
+      "ejemplo": "Me sõidame homme sinna.",
+      "audio": "sinna"
+    },
+    {
+      "palabra": "koju",
+      "traduccion": "a casa (hacia casa)",
+      "ejemplo": "Lähme nüüd koju magama.",
+      "audio": "koju"
     },
     {
       "palabra": "kiiresti",
-      "traduccion": "rápidamente",
-      "pronunciacion_ipa": "[kiiresti]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kiiresti",
-        "genitivo": "kiiresti",
-        "partitivo": "kiiresti"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "rápidamente / deprisa",
+      "ejemplo": "Rong sõidab väga kiiresti.",
+      "audio": "kiiresti"
     },
     {
-      "palabra": "aeglaselt",
-      "traduccion": "lentamente",
-      "pronunciacion_ipa": "[aeglaselt]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "aeglaselt",
-        "genitivo": "aeglaselt",
-        "partitivo": "aeglaselt"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "siin / seal",
-      "traduccion": "aquí / allí",
-      "pronunciacion_ipa": "[siin / seal]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "siin / seal",
-        "genitivo": "siin / seal",
-        "partitivo": "siin / seal"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "siia / sinna",
-      "traduccion": "hacia aquí / hacia allí",
-      "pronunciacion_ipa": "[siia / sinna]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "siia / sinna",
-        "genitivo": "siia / sinna",
-        "partitivo": "siia / sinna"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "vaikselt",
+      "traduccion": "en silencio / despacio / bajito",
+      "ejemplo": "Räägime siin vaikselt.",
+      "audio": "vaikselt"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Tööpäeva lõpp ja kojuminek (Fin del día laboral e ida a casa)",
+      "contexto": "Urmas y Kristiina recogen sus cosas en la oficina al terminar la jornada.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Urmas",
+          "texto": "Kristiina, kas sa oled veel siin (siin)? Ma arvasin, et läksid juba ära.",
+          "traduccion": "Kristiina, ¿estás todavía aquí? Creí que ya te habías marchado.",
+          "audio": "Kristiina, kas sa oled veel siin? Ma arvasin, et läksid juba ära."
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Kristiina",
+          "texto": "Ma lõpetan veel kiiresti (kiiresti) ühe kirja ja siis lähen kohe koju (koju).",
+          "traduccion": "Termino rápidamente un correo y luego voy enseguida a casa.",
+          "audio": "Ma lõpetan veel kiiresti ühe kirja ja siis lähen kohe koju."
+        },
+        {
+          "hablante": "Urmas",
+          "texto": "Kuidas väljas (väljas) ilm on? Kas sajab vihma?",
+          "traduccion": "¿Cómo está el clima afuera? ¿Está lloviendo?",
+          "audio": "Kuidas väljas ilm on? Kas sajab vihma?"
+        },
+        {
+          "hablante": "Kristiina",
+          "texto": "Ei, väljas on tuuline, aga kuiv. Tule siia (siia) akna juurde ja vaata!",
+          "traduccion": "No, afuera hace viento, pero está seco. ¡Ven aquí a la ventana y mira!",
+          "audio": "Ei, väljas on tuuline, aga kuiv. Tule siia akna juurde ja vaata!"
+        },
+        {
+          "hablante": "Urmas",
+          "texto": "Väga tore! Siis kõnnin täna jaama jala, mitte ei sõida bussiga.",
+          "traduccion": "¡Qué bien! Entonces hoy caminaré hasta la estación a pie y no iré en autobús.",
+          "audio": "Väga tore! Siis kõnnin täna jaama jala, mitte ei sõida bussiga."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Compás de la Orientación y el Modo",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Dibuja una rosa de los vientos con las tres direcciones: 'KUS?' (Punto estático), 'KUHU?' (Flecha hacia adelante) y 'KUST?' (Flecha hacia atrás).",
+    "secciones": [
+      {
+        "seccion": "1. La Tríada Espacial de Adverbios",
+        "tipo": "analisis",
+        "instruccion": "Completa la tríada en tu cuaderno para cada uno de los conceptos de lugar.",
+        "items": [
+          "a) Aquí: Kus? _______ | Kuhu? _______ | Kust? _______",
+          "b) Allí: Kus? _______ | Kuhu? _______ | Kust? _______",
+          "c) Casa: Kus? _______ | Kuhu? _______ | Kust? _______",
+          "d) Afuera: Kus? _______ | Kuhu? _______ | Kust? _______",
+          "e) Adentro: Kus? _______ | Kuhu? _______ | Kust? _______"
+        ]
+      },
+      {
+        "seccion": "2. Fábrica de Adverbios de Modo con -STI y -LT",
+        "tipo": "transformacion",
+        "instruccion": "Convierte los siguientes adjetivos en adverbios de modo en tu cuaderno.",
+        "items": [
+          "1. kiire (rápido) -> ___________________ (rápidamente)",
+          "2. aeglane (lento) -> ___________________ (lentamente)",
+          "3. hea (bueno) -> ___________________ (bien)",
+          "4. vaikne (silencioso) -> ___________________ (en silencio)",
+          "5. selge (claro) -> ___________________ (claramente)"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Movimiento y Manera",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio eligiendo con precisión entre 'siin'/'siia', 'seal'/'sinna', 'kodus'/'koju'.",
+        "items": [
+          "1. Ven aquí y siéntate tranquilamente a mi lado.",
+          "2. Hoy descanso en casa porque terminé todo el trabajo rápidamente.",
+          "3. Vamos allí mañana por la mañana en tren.",
+          "4. Por favor, habla más despacio y más claramente."
+        ]
+      },
+      {
+        "seccion": "4. Mi Brújula Diaria de Movimientos",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno un párrafo de 4 oraciones detallando cómo te mueves en tu día usando al menos 4 adverbios aprendidos (siia, sinna, kodus, koju, kiiresti, hästi).",
+        "items": [
+          "Línea 1 (kodus/koju): Hommikul ärkan ma oma kodus ja ...",
+          "Línea 2 (kiiresti/hästi): Päeval töötan ma kiiresti, sest ...",
+          "Línea 3 (sinna/siia): Lõunaks lähen ma sinna ...",
+          "Línea 4 (koju): Õhtul jõuan ma koju ja puhkan ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Kus? = siin, seal, kodus, väljas (reposo). Kuhu? = siia, sinna, koju, välja (movimiento hacia). Kust? = siit, sealt, kodust, väljast (salida). Adverbios de modo = adjetivo + -sti (kiiresti, hästi) o -lt (vaikselt, aeglaselt).",
+      "errores_comunes": "Decir 'Tule siin' en vez de 'Tule siia'. Con verbos de movimiento hacia un destino, se debe usar siempre 'siia' (hacia aquí), 'sinna' (hacia allí) o 'koju' (hacia casa).",
+      "consejo_estudio": "Asocia 'koju' con 'voy a casa' (Lähen koju) y 'kodus' con 'estoy en casa' (Olen kodus). Es uno de los pares más usados y útiles de Estonia."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: El Tic-Tac del Reloj (L056)",
+    "descripcion": "Has aprendido a ubicar acciones en el espacio y a matizar cómo se ejecutan.",
+    "puente": "En la lección L056 dominaremos el tiempo y la frecuencia: aprenderás a decir cuándo ocurren las cosas (alati, tihti, vahel, harva, mitte kunagi) y a dominar los días y horas para cerrar con broche de oro el Módulo 8."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona el adverbio de modo correcto para completar la frase: \"El software carga lentamente\".",
-      "pregunta": "Frase: `Tarkvara laadib ________.` Opciones: `aeglane`, `aeglaselt`, `aeglasem`.",
+      "pregunta": "¿Qué adverbio de lugar debes usar si le dices a alguien '¡Ven aquí!' con movimiento?",
       "opciones": [
-        "aeglane",
-        "aeglaselt",
-        "aeglasem."
+        "siia",
+        "siin",
+        "siit",
+        "kodus"
       ],
-      "respuesta_correcta": "aeglaselt",
-      "feedback": "Opción `aeglaselt` es correcta. Feedback: *\"¡Excelente! El adverbio de modo 'aeglaselt' describe cómo se realiza la acción de cargar\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "'Siia' es el adverbio direccional que responde a la pregunta Kuhu? (¿adónde? / hacia aquí): 'Tule siia!'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el adverbio de lugar \"hacia aquí\" (*siia*) para completar la frase: \"Copia los archivos hacia aquí\".",
-      "pregunta": "Frase: `Kopeeri need failid ____________.`",
-      "respuesta_correcta": "siia",
-      "feedback": "Entrada esperada: `siia`. Feedback: *\"¡Correcto! 'siia' indica dirección de entrada hacia el lugar donde se encuentra el hablante\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige el adverbio correcto para 'voy a casa': 'Pärast tööd lähen ma kohe _____ (a casa)'.",
+      "opciones": [
+        "koju",
+        "kodus",
+        "kodust",
+        "kodu"
+      ],
+      "respuesta_correcta": "koju",
+      "explicacion": "Con verbos de movimiento se utiliza la forma direccional 'koju' (a casa): 'lähen koju'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se forma el adverbio de modo para 'rápidamente' a partir del adjetivo 'kiire'?",
+      "opciones": [
+        "kiiresti",
+        "kiirelt",
+        "kiirena",
+        "kiireks"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "El adverbio de modo estándar más común para rápido es 'kiiresti' (rápidamente)."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el adverbio de lugar en estonio con su vector de dirección en español.",
-      "pregunta": "- `siin` -> `Aquí (Ubicación estática)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las tres coordenadas espaciales de los adverbios locales\"*.-"
+      "pregunta": "¿Es correcto decir 'Ma olen praegu kodus' para expresar 'Estoy ahora en casa'?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. 'Kodus' es el adverbio de reposo para 'en casa' (responde a Kus?)."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "määrsõna [[määrsõna]]",
-      "kiiresti [[kiiresti]]",
-      "aeglaselt [[aeglaselt]]",
-      "siin / seal [[siin / seal]]",
-      "siia / sinna [[siia / sinna]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

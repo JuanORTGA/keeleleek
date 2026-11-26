@@ -1,778 +1,1039 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import {
+  Sparkles,
+  Play,
+  Volume2,
+  Bookmark,
+  ArrowUpRight,
+  Flame,
+  Check,
+  Compass,
+  BookmarkCheck,
+  MoreHorizontal,
+  Copy,
+  Share2,
+  ExternalLink
+} from 'lucide-react';
 import { useProgress } from '../hooks/useProgress';
 import { useLesson } from '../hooks/useLesson';
-import { 
-  Play, Lock, CheckCircle2, ChevronRight, Code, 
-  ArrowRight, Award, Sparkles, BookOpen, Layers,
-  List, X, Check, ArrowUpRight, Compass
-} from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
-import {
-  BalticCompassSwallow,
-  BalticStudyPlan,
-  BalticProgressChart,
-  BalticDictionary,
-  BalticCultureTree,
-  BalticChatBubbles,
-  BalticGrammarCode,
-  BalticFolkWriting,
-  BalticModules
-} from '../components/ui/BalticIcons';
+import { useSpeechSynthesis } from '../hooks/useSpeechSynthesis';
+import { useAuthContext } from '../context/AuthContext';
+import { useSaveVocabularyMutation } from '../queries/useLessonQueries';
+import { useUIStore } from '../stores/useUIStore';
+import { useTranslation } from '../stores/useLanguageStore';
 
-// Paths to assets
-const dashboardWelcomeImg = "/src/assets/images/dashboard-welcome.jpg";
+// Importación directa de activos para garantizar que Vite los empaquete y resuelva
+import alfabetoEstonioImg from '../assets/images/level-intro-bg.jpeg';
+import heroTallinnImg from '../assets/images/hero-tallinn.jpeg';
+import lifestyleImg from '../assets/images/lifestyle-balance.jpeg';
+import aboutDigitalImg from '../assets/images/about-digital.jpeg';
+import culturaImg from '../assets/images/comunicacion-y-cultura.jpg';
+import cotidianaImg from '../assets/images/la-vida-cotidiana.jpg';
+import hogarImg from '../assets/images/el-hogar-y-la-ciudad.jpg';
+
+const PINTEREST_CARDS_DATA = [
+  {
+    id: 'p1_tallinn',
+    type: 'photo',
+    image: heroTallinnImg,
+    category: 'dialogos',
+    categories: ['todo', 'dialogos', 'cultura'],
+    tag: 'Vanalinn · Tallin',
+    level: 'A1',
+    estonio: 'Tere tulemast Eestisse!',
+    fonetica: '[te-re tu-le-mast ees-tis-se]',
+    espanol: '¡Bienvenido a Estonia!',
+    contexto: 'Eesti adopta el caso ilativo (Eestisse) para indicar movimiento hacia el interior del país.',
+    imageAspect: 'aspect-[4/3]',
+    link: '/situaciones'
+  },
+  {
+    id: 'p2_inesivo',
+    type: 'editorial',
+    category: 'casos',
+    categories: ['todo', 'casos'],
+    tag: 'Inesivo (-s)',
+    level: 'A1',
+    estonio: 'Tallinnas',
+    fonetica: '[tal-lin-nas]',
+    espanol: 'En Tallin (dentro de la ciudad)',
+    contexto: 'Terminación -s para indicar ubicación interior ("dentro de"). Regla de gradación: Tallinna + s.',
+    palette: 'bg-[#FDFBF7] text-slate-900 border border-[#EFE8DC]',
+    accentColor: 'text-[#0072CE]',
+    badgeBg: 'bg-[#0072CE]/10 text-[#0072CE]',
+    link: '/gramatica'
+  },
+  {
+    id: 'p3_tech',
+    type: 'editorial',
+    category: 'it',
+    categories: ['todo', 'it'],
+    tag: 'IT & Startups',
+    level: 'B1',
+    estonio: 'Lähtekood',
+    fonetica: '[läh-te-kood]',
+    espanol: 'Código fuente',
+    contexto: 'Vocabulario tech usado a diario en unicornios estonios como Bolt, Wise y Veriff en Telliskivi.',
+    palette: 'bg-[#111111] text-white',
+    accentColor: 'text-blue-400',
+    badgeBg: 'bg-white/15 text-white',
+    link: '/it-estonio'
+  },
+  {
+    id: 'p4_cafe',
+    type: 'photo',
+    image: lifestyleImg,
+    category: 'dialogos',
+    categories: ['todo', 'dialogos', 'vocabulario'],
+    tag: 'Cafetería Telliskivi',
+    level: 'A1',
+    estonio: 'Üks kohv kaasa, palun!',
+    fonetica: '[üks kohv kaa-sa, pa-lun]',
+    espanol: '¡Un café para llevar, por favor!',
+    contexto: 'Fórmula cotidiana estándar: kaasa (consigo / para llevar) + palun (por favor).',
+    imageAspect: 'aspect-[16/10]',
+    link: '/situaciones'
+  },
+  {
+    id: 'p5_proverb',
+    type: 'editorial',
+    category: 'cultura',
+    categories: ['todo', 'cultura'],
+    tag: 'Cultura & Tradición',
+    level: 'A1–B1',
+    estonio: 'Tasa sõuad, kaugele jõuad',
+    fonetica: '[ta-sa sõu-ad, kau-ge-le jõu-ad]',
+    espanol: 'Remas despacio, llegas lejos',
+    contexto: 'El proverbio nacional estonio sobre la perseverancia nórdica y el progreso sereno.',
+    palette: 'bg-[#F5F2EB] text-[#111111] border border-[#E5E0D5]',
+    accentColor: 'text-[#0072CE]',
+    badgeBg: 'bg-[#E6E1D6] text-[#111111]',
+    link: '/blog'
+  },
+  {
+    id: 'p6_digital',
+    type: 'photo',
+    image: aboutDigitalImg,
+    category: 'it',
+    categories: ['todo', 'it'],
+    tag: 'e-Estonia Tech',
+    level: 'B1',
+    estonio: 'Digiallkiri',
+    fonetica: '[di-gi-all-ki-ri]',
+    espanol: 'Firma digital criptográfica',
+    contexto: 'El 99.8% de trámites en Estonia se firman con ID-kaart o Smart-ID desde el móvil.',
+    imageAspect: 'aspect-[4/3]',
+    link: '/it-estonio'
+  },
+  {
+    id: 'p7_cortesia',
+    type: 'editorial',
+    category: 'fundamentos',
+    categories: ['todo', 'fundamentos', 'vocabulario'],
+    tag: 'Cortesía A1',
+    level: 'A1',
+    estonio: 'Palun vabandust!',
+    fonetica: '[pa-lun va-ban-dust]',
+    espanol: '¡Disculpe! / ¡Perdón!',
+    contexto: 'Fórmula de cortesía formal imprescindible en transporte público o comercios.',
+    palette: 'bg-[#EBF3F9] text-[#0D233A] border border-[#D5E4F0]',
+    accentColor: 'text-[#0072CE]',
+    badgeBg: 'bg-[#D4E6F4] text-[#0072CE]',
+    link: '/vocabulario'
+  },
+  {
+    id: 'p8_comitativo',
+    type: 'editorial',
+    category: 'casos',
+    categories: ['todo', 'casos'],
+    tag: 'Comitativo (-ga)',
+    level: 'A1',
+    estonio: 'Sõbraga kohvikus',
+    fonetica: '[sõb-ra-ga koh-vi-kus]',
+    espanol: 'En la cafetería con un amigo',
+    contexto: 'Sõber (amigo) toma sufijo -ga para indicar compañía ("con"). Kohvik toma -us (inesivo).',
+    palette: 'bg-[#1A2E29] text-[#F4F7F5]',
+    accentColor: 'text-[#7CE0C3]',
+    badgeBg: 'bg-white/15 text-white',
+    link: '/gramatica'
+  },
+  {
+    id: 'p9_unesco',
+    type: 'photo',
+    image: culturaImg,
+    category: 'cultura',
+    categories: ['todo', 'cultura'],
+    tag: 'Patrimonio UNESCO',
+    level: 'A2',
+    estonio: 'Laulupidu',
+    fonetica: '[lau-lu-pi-du]',
+    espanol: 'Festival de la Canción Estonia',
+    contexto: 'Celebrado en Tallin cada 5 años con más de 30,000 cantantes corales reunidos.',
+    imageAspect: 'aspect-[16/10]',
+    link: '/blog'
+  },
+  {
+    id: 'p10_elativo',
+    type: 'editorial',
+    category: 'casos',
+    categories: ['todo', 'casos'],
+    tag: 'Elativo (-st)',
+    level: 'A1',
+    estonio: 'Ma räägin eesti keelest',
+    fonetica: '[ma rää-gin ees-ti kee-lest]',
+    espanol: 'Hablo del idioma estonio',
+    contexto: 'El verbo rääkima (hablar) rige el caso elativo (-st) para indicar el tema del que se habla.',
+    palette: 'bg-[#0072CE] text-white',
+    accentColor: 'text-white',
+    badgeBg: 'bg-white/20 text-white',
+    link: '/gramatica'
+  },
+  {
+    id: 'p11_cotidiana',
+    type: 'photo',
+    image: cotidianaImg,
+    category: 'dialogos',
+    categories: ['todo', 'dialogos', 'fundamentos'],
+    tag: 'Vida Cotidiana',
+    level: 'A1',
+    estonio: 'Kus on peatus?',
+    fonetica: '[kus on pea-tus]',
+    espanol: '¿Dónde está la parada?',
+    contexto: 'Peatus (parada de bus o tranvía). El transporte en Tallin es 100% verde y digital.',
+    imageAspect: 'aspect-[4/3]',
+    link: '/situaciones'
+  },
+  {
+    id: 'p12_allativo',
+    type: 'editorial',
+    category: 'casos',
+    categories: ['todo', 'casos'],
+    tag: 'Alativo (-le)',
+    level: 'A1',
+    estonio: 'Saada mulle sõnum',
+    fonetica: '[saa-da mul-le sõ-num]',
+    espanol: 'Envíame un mensaje',
+    contexto: 'Mulle es el alativo irregular de mina (yo): "a mí / para mí".',
+    palette: 'bg-[#2E1A47] text-[#FAF5FF]',
+    accentColor: 'text-purple-300',
+    badgeBg: 'bg-white/15 text-white',
+    link: '/gramatica'
+  },
+  {
+    id: 'p13_techui',
+    type: 'editorial',
+    category: 'it',
+    categories: ['it', 'todo'],
+    tag: 'IT & Startups',
+    level: 'B1',
+    estonio: 'Kasutajaliides',
+    fonetica: '[ka-su-ta-ja-lii-des]',
+    espanol: 'Interfaz de usuario (UI)',
+    contexto: 'Composición de kasutaja (usuario) y liides (interfaz o conector).',
+    palette: 'bg-[#111111] text-white',
+    accentColor: 'text-blue-300',
+    badgeBg: 'bg-white/15 text-white',
+    link: '/it-estonio'
+  },
+  {
+    id: 'p14_sauna',
+    type: 'photo',
+    image: hogarImg,
+    category: 'cultura',
+    categories: ['todo', 'cultura'],
+    tag: 'Tradición Estonia',
+    level: 'A2',
+    estonio: 'Saun ja viht',
+    fonetica: '[saun ja viht]',
+    espanol: 'Sauna y ramas de abedul',
+    contexto: 'La sauna de humo estonia es Patrimonio Inmaterial UNESCO. La viht reactiva la circulación en invierno.',
+    imageAspect: 'aspect-[16/10]',
+    link: '/blog'
+  },
+  {
+    id: 'p15_harno',
+    type: 'editorial',
+    category: 'tableros',
+    categories: ['tableros', 'todo'],
+    tag: 'Certificación HARNO',
+    level: 'A1–C1',
+    estonio: 'Harno Keeletase',
+    fonetica: '[har-no kee-le-ta-se]',
+    espanol: 'Marco Oficial de Niveles de Idioma',
+    contexto: 'Estructura estándar de certificación estatal en la República de Estonia (Haridus- ja Noorteamet).',
+    palette: 'bg-[#FDFBF7] text-slate-900 border border-[#EFE8DC]',
+    accentColor: 'text-[#0072CE]',
+    badgeBg: 'bg-[#0072CE]/10 text-[#0072CE]',
+    link: '/ruta'
+  }
+];
+
+const PINTEREST_CARD_TRANSLATIONS = {
+  p1_tallinn: {
+    en: { trans: 'Welcome to Estonia!', context: 'Eesti adopts the illative case (Eestisse) to indicate movement into the country.', tag: 'Old Town · Tallinn' },
+    et: { trans: 'Tere tulemast Eestisse!', context: 'Sõna Eesti võtab sisseütleva käände (Eestisse), väljendades liikumist riigi sisse.', tag: 'Vanalinn · Tallinn' }
+  },
+  p2_inesivo: {
+    en: { trans: 'In Tallinn (inside the city)', context: 'Ending -s indicates internal location ("inside"). Gradation rule: Tallinna + s.', tag: 'Inessive (-s)' },
+    et: { trans: 'Tallinnas (linna sees)', context: 'Lõpp -s väljendab siseasukohta ("sees"). Astmevahelduse tüvi: Tallinna + s.', tag: 'Seesütlev (-s)' }
+  },
+  p3_tech: {
+    en: { trans: 'Source code', context: 'Tech vocabulary used daily in Estonian unicorns like Bolt, Wise and Veriff in Telliskivi.', tag: 'IT & Startups' },
+    et: { trans: 'Lähtekood', context: 'Igapäevane IT-sõnavara Eesti ükssarvikutes nagu Bolt, Wise ja Veriff Telliskivis.', tag: 'IT ja idufirmad' }
+  },
+  p4_cafe: {
+    en: { trans: 'A takeaway coffee, please!', context: 'Standard everyday formula: kaasa (takeaway / along) + palun (please).', tag: 'Telliskivi Cafe' },
+    et: { trans: 'Üks kohv kaasa, palun!', context: 'Igapäevane viisakas väljend kohvikus: kaasa + palun.', tag: 'Telliskivi kohvik' }
+  },
+  p5_proverb: {
+    en: { trans: 'Row slowly, you go far', context: 'The national Estonian proverb about Nordic perseverance and steady progress.', tag: 'Culture & Tradition' },
+    et: { trans: 'Tasa sõuad, kaugele jõuad', context: 'Eesti tuntuim vanasõna rahuliku ja järjekindla edasiliikumise kohta.', tag: 'Kultuur ja traditsioon' }
+  },
+  p6_digital: {
+    en: { trans: 'Cryptographic digital signature', context: '99.8% of public services in Estonia are signed with ID-card or Smart-ID from mobile.', tag: 'e-Estonia Tech' },
+    et: { trans: 'Krüptograafiline digiallkiri', context: '99,8% Eesti avalikest teenustest allkirjastatakse digitaalselt ID-kaardi või Smart-ID-ga.', tag: 'e-Eesti tehnoloogia' }
+  },
+  p7_cortesia: {
+    en: { trans: 'Excuse me! / I am sorry!', context: 'Essential formal politeness phrase for public transit and shops.', tag: 'A1 Politeness' },
+    et: { trans: 'Palun vabandust! / Vabandage!', context: 'Igapäevane viisakusväljend ühistranspordis ja teeninduses.', tag: 'Viisakus A1' }
+  },
+  p8_comitativo: {
+    en: { trans: 'In the cafe with a friend', context: 'Sõber (friend) takes suffix -ga for companionship ("with"). Kohvik takes -us (inessive).', tag: 'Comitative (-ga)' },
+    et: { trans: 'Kohvikus koos sõbraga', context: 'Kaasaütlev kääne (-ga) väljendab koosolemist ("kellega?"). Kohvikus on seesütlev.', tag: 'Kaasaütlev (-ga)' }
+  },
+  p9_unesco: {
+    en: { trans: 'Estonian Song Celebration', context: 'Celebrated in Tallinn every 5 years with over 30,000 choir singers gathered.', tag: 'UNESCO Heritage' },
+    et: { trans: 'Üldlaulupidu', context: 'UNESCO vaimne pärand: toimub Tallinnas iga 5 aasta tagant enam kui 30 000 lauljaga.', tag: 'UNESCO pärand' }
+  },
+  p10_elativo: {
+    en: { trans: 'I speak about the Estonian language', context: 'The verb rääkima (to speak) governs the elative case (-st) for the topic discussed.', tag: 'Elative (-st)' },
+    et: { trans: 'Räägin eesti keelest', context: 'Tegusõna rääkima nõuab seestütlevat käänet (-st), tähistades teemat.', tag: 'Seestütlev (-st)' }
+  },
+  p11_cotidiana: {
+    en: { trans: 'Where is the bus stop?', context: 'Peatus (bus or tram stop). Public transport in Tallinn is 100% green and digital.', tag: 'Everyday Life' },
+    et: { trans: 'Kus asub peatus?', context: 'Bussi- või trammipeatus. Tallinna ühistransport on elanikele tasuta ja digitaalne.', tag: 'Igapäevane elu' }
+  },
+  p12_allativo: {
+    en: { trans: 'Send me a message', context: 'Mulle is the irregular allative of mina (I): "to me / for me".', tag: 'Allative (-le)' },
+    et: { trans: 'Saada mulle sõnum', context: 'Mulle on asesõna mina alaleütlev vorm: "kellele?".', tag: 'Alaleütlev (-le)' }
+  },
+  p13_techui: {
+    en: { trans: 'User interface (UI)', context: 'Compound of kasutaja (user) and liides (interface or connector).', tag: 'IT & Startups' },
+    et: { trans: 'Kasutajaliides (UI)', context: 'Liitsõna: kasutaja + liides. Oluline mõiste igapäevases tarkvaraarenduses.', tag: 'IT ja idufirmad' }
+  },
+  p14_sauna: {
+    en: { trans: 'Sauna and birch whisk', context: 'The Estonian smoke sauna is UNESCO Intangible Heritage. The viht boosts circulation in winter.', tag: 'Estonian Tradition' },
+    et: { trans: 'Eesti saun ja kaseviht', context: 'Suitsusaun on UNESCO kultuuripärand. Kaseviht ergutab talvel vereringet.', tag: 'Eesti traditsioon' }
+  },
+  p15_harno: {
+    en: { trans: 'Official Language Framework', context: 'Standard state certification framework in the Republic of Estonia (Haridus- ja Noorteamet).', tag: 'HARNO Certification' },
+    et: { trans: 'Ametlikud keeletasemed', context: 'Eesti Vabariigi ametlik riiklik keeleoskustasemete süsteem (Haridus- ja Noorteamet).', tag: 'HARNO tasemeeksamid' }
+  }
+};
+
+const getCardTranslation = (card, lang) => {
+  if (lang === 'en') {
+    const item = PINTEREST_CARD_TRANSLATIONS[card.id]?.en;
+    return {
+      tag: item?.tag || card.tag,
+      text: item?.trans || card.espanol,
+      context: item?.context || card.contexto
+    };
+  }
+  if (lang === 'et') {
+    const item = PINTEREST_CARD_TRANSLATIONS[card.id]?.et;
+    return {
+      tag: item?.tag || card.tag,
+      text: item?.trans || card.estonio,
+      context: item?.context || card.contexto
+    };
+  }
+  return {
+    tag: card.tag,
+    text: card.espanol,
+    context: card.contexto
+  };
+};
 
 export const Dashboard = () => {
   const navigate = useNavigate();
-  const { profile, completedLessons = [], completedModules = [], isModuleApproved, isModuleUnlocked } = useProgress();
-  const { modules = [], lessonLoading } = useLesson();
+  const { profile, completedLessons = [] } = useProgress();
+  const { modules = [] } = useLesson();
+  const { speak } = useSpeechSynthesis();
+  const { user } = useAuthContext();
+  const { currentLang, t } = useTranslation();
+  const saveVocabMutation = useSaveVocabularyMutation();
+  const showToast = useUIStore((s) => s.showToast);
 
-  const [activeModuleDrawer, setActiveModuleDrawer] = useState(null);
+  const [activeTab, setActiveTab] = useState('todo');
+  const [isSavedQuote, setIsSavedQuote] = useState(false);
+  const [savedCardIds, setSavedCardIds] = useState(new Set());
+  const [activeMenuId, setActiveMenuId] = useState(null);
 
-  const safeModules = useMemo(() => {
-    return Array.isArray(modules) ? modules : [];
-  }, [modules]);
+  const safeModules = Array.isArray(modules) ? modules : [];
+  const totalLessons = safeModules.reduce((acc, m) => acc + (m.lessons?.length || 0), 0);
+  const completedCount = completedLessons.length;
+  const progressPercent = totalLessons > 0 ? Math.round((completedCount / totalLessons) * 100) : 0;
 
-  const getModuleBalticIcon = (nivel) => {
-    switch (nivel) {
-      case 'INTRO': return <BalticCompassSwallow size={26} />;
-      case 'A1': return <BalticCompassSwallow size={26} />;
-      case 'A2': return <BalticStudyPlan size={26} />;
-      case 'B1': return <BalticChatBubbles size={26} />;
-      case 'B2': return <BalticFolkWriting size={26} />;
-      case 'C1': return <BalticCultureTree size={26} />;
-      case 'PROG': return <BalticGrammarCode size={26} />;
-      default: return <BalticModules size={26} />;
+  const categories = [
+    { id: 'todo', label: t('cat_todo') || (currentLang === 'en' ? 'All for you' : currentLang === 'et' ? 'Kõik sulle' : 'Todo para ti') },
+    { id: 'fundamentos', label: t('cat_fundamentos') || (currentLang === 'en' ? 'A1 Fundamentals' : currentLang === 'et' ? 'A1 Põhialused' : 'A1 Fundamentos') },
+    { id: 'casos', label: t('cat_casos') || (currentLang === 'en' ? 'The 14 Cases' : currentLang === 'et' ? '14 käänet' : 'Los 14 Casos') },
+    { id: 'vocabulario', label: t('cat_vocabulario') || (currentLang === 'en' ? 'Audio Vocabulary' : currentLang === 'et' ? 'Heliline sõnavara' : 'Vocabulario Sonoro') },
+    { id: 'dialogos', label: t('cat_dialogos') || (currentLang === 'en' ? 'Tallinn Dialogues' : currentLang === 'et' ? 'Tallinna dialoogid' : 'Diálogos en Tallin') },
+    { id: 'it', label: t('cat_it') || (currentLang === 'en' ? 'IT & Startups' : currentLang === 'et' ? 'IT ja idufirmad' : 'IT & Startups') },
+    { id: 'cultura', label: t('cat_cultura') || (currentLang === 'en' ? 'Estonian Culture' : currentLang === 'et' ? 'Eesti kultuur' : 'Cultura Estonia') },
+    { id: 'tableros', label: t('cat_tableros') || (currentLang === 'en' ? 'Course Boards' : currentLang === 'et' ? 'Kursuse tahvlid' : 'Tableros de Curso') },
+  ];
+
+  const handlePlayAudio = (e, text) => {
+    e.stopPropagation();
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+      try {
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'et-EE';
+        utterance.rate = 0.85;
+        window.speechSynthesis.speak(utterance);
+      } catch (err) {
+        speak(text);
+      }
+    } else {
+      speak(text);
     }
   };
 
-  // Map of specific custom module images
-  const customModuleImages = {
-    'mod-a1-fundamentos-esenciales': '/src/assets/images/fundamentos-esenciales.jpg',
-    'mod-a1-introducci-n-y-fundamentos': '/src/assets/images/saludos-y-presentaciones.jpg',
-    'mod-a1-la-estructura-de-la-oraci-n': '/src/assets/images/la-estructura-de-la-oracion.jpg',
-    'mod-a1-la-vida-cotidiana': '/src/assets/images/la-vida-cotidiana.jpg',
-    'mod-a1-mi-mundo': '/src/assets/images/familia-y-personas.jpg',
-    'mod-a1-presente-y-pasado': '/src/assets/images/presente-y-pasado.jpg',
-    'mod-a2-comunicaci-n-y-cultura': '/src/assets/images/comunicacion-y-cultura.jpg',
-    'mod-a2-descripciones-y-comparaciones': '/src/assets/images/descripciones-y-comparaciones.jpg',
-    'mod-a2-gustos-y-preferencias': '/src/assets/images/gustos-y-preferencias.jpg',
-    'mod-a2-pasado-y-futuro': '/src/assets/images/pasado-y-futuro.jpg',
-    'mod-b1-gram-tica-y-estructura': '/src/assets/images/gramatica-y-estructura.jpg',
-    'mod-b1-m-dulo-4-adjetivos-adverbios-y-pronombres': '/src/assets/images/modulo-4-adjetivos-adverbios-pronombres.jpg',
-    'mod-b1-opini-n-y-debate': '/src/assets/images/opinion-y-debate.jpg',
-    'mod-b1-oraciones-y-conexiones': '/src/assets/images/oraciones-y-conexiones.jpg',
-    'mod-b1-temas-actuales': '/src/assets/images/temas-actuales.jpg',
-    'mod-b2-estilo-y-registro': '/src/assets/images/estilo-y-registro.jpg',
-    'mod-b2-gram-tica-avanzada': '/src/assets/images/gramatica-avanzada.jpg',
-    'mod-b2-m-dulo-5-modos-voz-pasiva-y-otros-temas': '/src/assets/images/modulo-5-modos-voz-pasiva.jpg',
-    'mod-b2-sociedad-y-pol-tica': '/src/assets/images/sociedad-y-politica.jpg',
-    'mod-b2-temas-especializados': '/src/assets/images/temas-especializados.jpg',
-    'mod-c1-consolidaci-n-y-fluidez': '/src/assets/images/consolidacion-y-fluidez.jpg',
-    'mod-c1-maestr-a-gramatical': '/src/assets/images/maestria-gramatical.jpg',
-    'mod-c1-matices-y-estilo': '/src/assets/images/matices-y-estilo.jpg',
-    'mod-c1-m-dulo-10-cultura-modismos-y-expresi-n-avanzada': '/src/assets/images/modulo-10-cultura-modismos.jpg',
-    'mod-c1-m-dulo-11-consolidaci-n-y-certificaci-n-final-c1': '/src/assets/images/modulo-11-certificacion-final-c1.jpg',
-    'mod-c1-m-dulo-6-palabras-avanzadas-y-cultura': '/src/assets/images/modulo-6-palabras-avanzadas-cultura.jpg',
-    'mod-c1-m-dulo-9-pr-ctica-de-conversaci-n-y-negocios-en-tecnolog-a': '/src/assets/images/modulo-9-conversacion-negocios-tech.jpg',
-    'mod-c1-temas-avanzados': '/src/assets/images/temas-avanzados.jpg',
-    'mod-prog-especialidad-it-software-i-': '/src/assets/images/especialidad-it-software-1.jpg',
-    'mod-prog-especialidad-it-software-ii-': '/src/assets/images/especialidad-it-software-2.jpg',
-    'mod-prog-especialidad-it-software-iii-': '/src/assets/images/especialidad-it-software-3.jpg',
-    'la-vida-cotidiana': '/src/assets/images/la-vida-cotidiana.jpg',
-    'saludos-y-presentaciones': '/src/assets/images/saludos-y-presentaciones.jpg',
-    'familia-y-personas': '/src/assets/images/familia-y-personas.jpg',
-    'el-hogar-y-la-ciudad': '/src/assets/images/el-hogar-y-la-ciudad.jpg',
-    'el-hogar-y-vida-cotidiana': '/src/assets/images/el-hogar-y-la-ciudad.jpg',
-    'el-hogar': '/src/assets/images/el-hogar-y-la-ciudad.jpg',
-    'rutinas-y-tiempo-libre': '/src/assets/images/rutinas-y-tiempo-libre.jpg',
-    'tiempo-libre': '/src/assets/images/rutinas-y-tiempo-libre.jpg',
-    'trabajo-y-vida-social': '/src/assets/images/trabajo-y-vida-social.jpg',
-    'trabajo': '/src/assets/images/trabajo-y-vida-social.jpg',
-    'vida-social': '/src/assets/images/trabajo-y-vida-social.jpg',
-    'gustos-y-preferencias': '/src/assets/images/gustos-y-preferencias.jpg',
-    'descripciones-y-comparaciones': '/src/assets/images/descripciones-y-comparaciones.jpg',
-    'gramatica-y-estructura': '/src/assets/images/gramatica-y-estructura.jpg',
-    'temas-actuales': '/src/assets/images/temas-actuales.jpg',
-    'opinion-y-debate': '/src/assets/images/opinion-y-debate.jpg',
-    'estilo-y-registro': '/src/assets/images/estilo-y-registro.jpg',
-    'sociedad-y-politica': '/src/assets/images/sociedad-y-politica.jpg',
-    'temas-especializados': '/src/assets/images/temas-especializados.jpg',
-    'temas-avanzados': '/src/assets/images/temas-avanzados.jpg',
-    'la-estructura-de-la-oracion': '/src/assets/images/la-estructura-de-la-oracion.jpg',
-    'modulo-4-adjetivos-adverbios-pronombres': '/src/assets/images/modulo-4-adjetivos-adverbios-pronombres.jpg',
-    'consolidacion-y-fluidez': '/src/assets/images/consolidacion-y-fluidez.jpg',
-    'modulo-9-conversacion-negocios-tech': '/src/assets/images/modulo-9-conversacion-negocios-tech.jpg'
-  };
+  const handleToggleSaveCard = async (e, card) => {
+    e.stopPropagation();
+    const newSaved = new Set(savedCardIds);
+    const isCurrentlySaved = newSaved.has(card.id);
 
-  const getModuleBgImage = (mod) => {
-    if (!mod) return '/src/assets/images/level-a1-bg.jpeg';
-    
-    // 1. Direct explicit bgImage or imagen_url property on module
-    if (mod.bgImage) return mod.bgImage;
-    if (mod.imagen_url) return mod.imagen_url;
-
-    // 2. Specific module mapping by ID or clean ID
-    const modId = (mod.id || '').toLowerCase();
-    if (modId && customModuleImages[modId]) {
-      return customModuleImages[modId];
-    }
-    const cleanId = modId.replace(/^mod-[a-z0-9]+-/, '');
-    if (cleanId && customModuleImages[cleanId]) {
-      return customModuleImages[cleanId];
-    }
-
-    // 3. Match by name keywords
-    const normalizedName = (mod.nombre || '').toLowerCase();
-    if (normalizedName.includes('negocios en tecnología') || normalizedName.includes('negocios en tecnologia') || normalizedName.includes('módulo 9') || normalizedName.includes('modulo 9')) {
-      return '/src/assets/images/modulo-9-conversacion-negocios-tech.jpg';
-    }
-    if (normalizedName.includes('fluidez') || (normalizedName.includes('consolidaci') && !normalizedName.includes('certificaci') && !normalizedName.includes('módulo 11') && !normalizedName.includes('modulo 11'))) {
-      return '/src/assets/images/consolidacion-y-fluidez.jpg';
-    }
-    if (normalizedName.includes('adjetivos') || normalizedName.includes('adverbios') || normalizedName.includes('pronombres') || normalizedName.includes('módulo 4') || normalizedName.includes('modulo 4')) {
-      return '/src/assets/images/modulo-4-adjetivos-adverbios-pronombres.jpg';
-    }
-    if (normalizedName.includes('estructura de la oración') || normalizedName.includes('estructura de la oracion') || (normalizedName.includes('estructura') && !normalizedName.includes('gramática y estructura') && !normalizedName.includes('gramatica y estructura'))) {
-      return '/src/assets/images/la-estructura-de-la-oracion.jpg';
-    }
-    if (normalizedName.includes('temas avanzados') || (normalizedName.includes('avanzados') && !normalizedName.includes('palabras') && !normalizedName.includes('expresi'))) {
-      return '/src/assets/images/temas-avanzados.jpg';
-    }
-    if (normalizedName.includes('temas especializados') || (normalizedName.includes('especializados') && !normalizedName.includes('software'))) {
-      return '/src/assets/images/temas-especializados.jpg';
-    }
-    if (normalizedName.includes('sociedad') || normalizedName.includes('política') || normalizedName.includes('politica')) {
-      return '/src/assets/images/sociedad-y-politica.jpg';
-    }
-    if (normalizedName.includes('estilo') || normalizedName.includes('registro')) {
-      return '/src/assets/images/estilo-y-registro.jpg';
-    }
-    if (normalizedName.includes('debate') || normalizedName.includes('opinión') || normalizedName.includes('opinion')) {
-      return '/src/assets/images/opinion-y-debate.jpg';
-    }
-    if (normalizedName.includes('temas actuales') || normalizedName.includes('actuales')) {
-      return '/src/assets/images/temas-actuales.jpg';
-    }
-    if (normalizedName.includes('gramática y estructura') || normalizedName.includes('gramatica y estructura')) {
-      return '/src/assets/images/gramatica-y-estructura.jpg';
-    }
-    if (normalizedName.includes('gusto') || normalizedName.includes('preferencia')) {
-      return '/src/assets/images/gustos-y-preferencias.jpg';
-    }
-    if (normalizedName.includes('descripci') || normalizedName.includes('comparaci')) {
-      return '/src/assets/images/descripciones-y-comparaciones.jpg';
-    }
-    if (normalizedName.includes('comunicación') || normalizedName.includes('comunicacion') || (normalizedName.includes('cultura') && !normalizedName.includes('módulo 10') && !normalizedName.includes('módulo 6'))) {
-      return '/src/assets/images/comunicacion-y-cultura.jpg';
-    }
-    if (normalizedName.includes('trabajo') || normalizedName.includes('laboral') || normalizedName.includes('vida social')) {
-      return '/src/assets/images/trabajo-y-vida-social.jpg';
-    }
-    if (normalizedName.includes('tiempo libre') || normalizedName.includes('rutinas') || normalizedName.includes('ocio')) {
-      return '/src/assets/images/rutinas-y-tiempo-libre.jpg';
-    }
-    if (normalizedName.includes('hogar') || normalizedName.includes('ciudad') || normalizedName.includes('casa') || normalizedName.includes('mueble')) {
-      return '/src/assets/images/el-hogar-y-la-ciudad.jpg';
-    }
-    if (normalizedName.includes('cotidiana') || normalizedName.includes('vida')) {
-      return '/src/assets/images/la-vida-cotidiana.jpg';
-    }
-    if (normalizedName.includes('negocios en tecnología') || normalizedName.includes('módulo 9') || normalizedName.includes('modulo 9')) {
-      return '/src/assets/images/modulo-9-conversacion-negocios-tech.jpg';
-    }
-    if (normalizedName.includes('saludos') || normalizedName.includes('presentaciones') || normalizedName.includes('introducción') || normalizedName.includes('introduccion')) {
-      return '/src/assets/images/saludos-y-presentaciones.jpg';
-    }
-    if (normalizedName.includes('futuro') || (normalizedName.includes('pasado') && normalizedName.includes('futuro'))) {
-      return '/src/assets/images/pasado-y-futuro.jpg';
-    }
-    if (normalizedName.includes('presente') && normalizedName.includes('pasado')) {
-      return '/src/assets/images/presente-y-pasado.jpg';
-    }
-    if (normalizedName.includes('familia') || normalizedName.includes('persona') || normalizedName.includes('mi mundo')) {
-      return '/src/assets/images/familia-y-personas.jpg';
-    }
-
-    // 4. Stable default per level
-    const nivel = typeof mod === 'string' ? mod : (mod.nivel || 'A1');
-    const mapping = {
-      'INTRO': '/src/assets/images/level-intro-bg.jpeg',
-      'A1': '/src/assets/images/level-a1-bg.jpeg',
-      'A2': '/src/assets/images/level-a2-bg.jpeg',
-      'B1': '/src/assets/images/level-b1-bg.jpeg',
-      'B2': '/src/assets/images/level-b2-bg.jpeg',
-      'C1': '/src/assets/images/level-c1-bg.jpeg',
-      'PROG': '/src/assets/images/level-it-bg.jpeg'
-    };
-
-    return mapping[nivel] || '/src/assets/images/level-a1-bg.jpeg';
-  };
-
-  const handleOpenModuleLessons = (mod, e) => {
-    if (e) e.stopPropagation();
-    setActiveModuleDrawer(mod);
-  };
-
-  const handleStartFirstLesson = (mod, e) => {
-    if (e) e.stopPropagation();
-    const lessonsList = mod?.lessons || [];
-    if (lessonsList.length > 0) {
-      const firstUncompleted = lessonsList.find(l => !completedLessons.includes(l.id)) || lessonsList[0];
-      navigate(`/leccion/${firstUncompleted.id}`);
+    if (isCurrentlySaved) {
+      newSaved.delete(card.id);
+      setSavedCardIds(newSaved);
+      showToast?.(`Pin "${card.estonio}" retirado de guardados`);
+    } else {
+      newSaved.add(card.id);
+      setSavedCardIds(newSaved);
+      if (user?.id) {
+        try {
+          await saveVocabMutation.mutateAsync({
+            userId: user.id,
+            palabra: card.estonio,
+            traduccion: card.espanol,
+            caso: card.tag,
+            ejemplo: card.contexto
+          });
+        } catch {
+          // silent fallback
+        }
+      }
+      showToast?.(`"${card.estonio}" guardado en tu vocabulario SRS`);
     }
   };
 
-  if (lessonLoading && safeModules.length === 0) {
-    return (
-      <div className="flex flex-col items-center justify-center py-28 space-y-4 bg-white text-slate-800">
-        <div className="w-10 h-10 rounded-full border-4 border-[#0072CE]/20 border-t-[#0072CE] animate-spin"></div>
-        <span className="font-mono text-xs text-slate-500 font-bold tracking-wider">Cargando plan de estudios interactivo...</span>
-      </div>
-    );
-  }
+  const handleCopyText = (e, text) => {
+    e.stopPropagation();
+    if (typeof navigator !== 'undefined' && navigator.clipboard) {
+      navigator.clipboard.writeText(text);
+      showToast?.(`"${text}" copiado al portapapeles`);
+    }
+    setActiveMenuId(null);
+  };
 
-  // Bento Slots
-  const heroModule = safeModules[0] || null;
-  const tallDarkModule = safeModules[1] || null;
-  const tallLightModule = safeModules[2] || null;
-  const gridModules = safeModules.slice(3);
+  // Filtrado de tarjetas por categoría activa
+  const filteredCards = PINTEREST_CARDS_DATA.filter((c) =>
+    activeTab === 'todo' ? true : c.categories.includes(activeTab)
+  );
 
   return (
-    <div className="space-y-12 font-sans text-slate-900 bg-white min-h-screen pb-20 max-w-7xl mx-auto">
-      
-      {/* ========================================================= */}
-      {/* 1. WELCOME BANNER                                         */}
-      {/* ========================================================= */}
-      <div className="relative bg-gradient-to-br from-white via-slate-50/80 to-[#E3F5F7]/30 border border-[#CCE7EB] rounded-[36px] md:rounded-[44px] p-6 sm:p-8 md:p-10 flex flex-col md:flex-row items-center gap-8 shadow-xs overflow-hidden">
-        <div className="absolute top-0 right-0 w-72 h-72 bg-[#E3F5F7] rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none opacity-70"></div>
+    <div className="w-full font-sans text-left pb-24 select-none space-y-6 max-w-[1520px] mx-auto px-2 sm:px-6">
+      {/* ─────────────────────────────────────────────────────────────
+          1. FILTROS / PÍLDORAS HORIZONTALES (Exacto a Captura 3 y 4)
+          ───────────────────────────────────────────────────────────── */}
+      <div className="flex items-center gap-2 overflow-x-auto scrollbar-none py-1">
+        {categories.map((cat) => (
+          <button
+            key={cat.id}
+            type="button"
+            onClick={() => setActiveTab(cat.id)}
+            className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all whitespace-nowrap cursor-pointer shrink-0 ${activeTab === cat.id
+                ? 'bg-[#111111] text-white shadow-xs'
+                : 'bg-[#EFEFEF] hover:bg-[#E2E2E2] text-[#111111]'
+              }`}
+          >
+            {cat.label}
+          </button>
+        ))}
+      </div>
 
-        <div className="flex flex-col sm:flex-row gap-6 items-center flex-1 w-full relative z-10 text-center sm:text-left">
-          <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-[28px] overflow-hidden flex-shrink-0 bg-white border border-[#CCE7EB] shadow-xs flex items-center justify-center relative group">
-            <img 
-              src={dashboardWelcomeImg} 
-              alt="Welcome Illustration" 
-              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+      {/* ─────────────────────────────────────────────────────────────
+          2. FILA 1 RAC CON RAC: HERO BANNER (CHICA NÍTIDA) + FRASE DEL DÍA
+          ───────────────────────────────────────────────────────────── */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+        {/* CARD 1: HERO "EL ALFABETO ESTONIO" (Captura 3 y 4 con foto nítida de la niña) */}
+        <div className="lg:col-span-8 rounded-[28px] bg-[#001D3D] text-white p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden shadow-xs min-h-[250px] sm:min-h-[270px]">
+          {/* Imagen de fondo completa abarcando toda la tarjeta (level-intro-bg.jpeg) */}
+          <div className="absolute inset-0 w-full h-full overflow-hidden pointer-events-none">
+            <img
+              src={alfabetoEstonioImg}
+              alt="El Alfabeto Estonio"
+              onError={(e) => {
+                e.currentTarget.src = '/images/level-intro-bg.jpeg';
+              }}
+              className="w-full h-full object-cover object-[68%_center] sm:object-[center_right]"
             />
           </div>
- 
-          <div className="space-y-2">
-            <h2 className="text-2xl sm:text-3xl font-serif font-black text-[#002244] tracking-tight leading-tight">
-              Tere, <span className="text-[#0072CE] font-serif italic">{profile?.nombre_usuario || 'Desarrollador'}</span>!
+
+          {/* Gradiente translúcido sobre el lado izquierdo para resaltar el texto manteniendo visible la bandera completa de fondo */}
+          <div className="absolute inset-0 bg-gradient-to-r from-[#001D3D]/90 via-[#001D3D]/65 via-45% to-transparent pointer-events-none" />
+
+          {/* Badge superior e indicador de completado */}
+          <div className="relative z-10 flex items-center justify-between">
+            <span className="px-3 py-1 rounded-full bg-white/10 text-white font-sans text-[11px] font-bold backdrop-blur-xs flex items-center gap-1.5 border border-white/10">
+              <Sparkles size={12} className="text-blue-300" />
+              <span>{currentLang === 'en' ? 'Current level · A1' : currentLang === 'et' ? 'Praegune tase · A1' : 'Nivel actual · A1'}</span>
+            </span>
+
+            <span className="px-3 py-1 rounded-full bg-black/40 text-white font-mono text-[10px] font-bold backdrop-blur-xs">
+              {progressPercent}% {currentLang === 'en' ? 'completed' : currentLang === 'et' ? 'lõpetatud' : 'completado'}
+            </span>
+          </div>
+
+          {/* Título y descripción */}
+          <div className="relative z-10 space-y-1.5 max-w-md my-4">
+            <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight leading-snug">
+              {currentLang === 'en' ? 'The Estonian Alphabet' : currentLang === 'et' ? 'Eesti tähestik' : 'El Alfabeto Estonio'}
             </h2>
-            <p className="text-slate-600 text-xs sm:text-sm max-w-md font-normal leading-relaxed font-sans">
-              Avanza a tu propio ritmo en el plan de estudios interactivo inspirado en la metodología y estética de Estonia.
+            <p className="text-xs sm:text-sm text-slate-200/90 leading-relaxed">
+              {currentLang === 'en'
+                ? 'Learn the 27 letters of the Estonian alphabet and their unique pronunciation.'
+                : currentLang === 'et'
+                ? 'Õpi selgeks eesti tähestiku 27 tähte ja nende unikaalne hääldus.'
+                : 'Aprende las 27 letras del alfabeto estonio y su pronunciación única.'}
             </p>
           </div>
-        </div>
 
-        {/* Right Stats */}
-        <div className="flex gap-4 w-full md:w-auto relative z-10 flex-shrink-0 justify-center">
-          <div className="bg-white px-5 py-4 rounded-[28px] border border-[#CCE7EB] shadow-2xs flex flex-col items-center justify-center min-w-[110px] hover:-translate-y-1 transition-all duration-300">
-            <div className="mb-1.5"><BalticProgressChart size={36} /></div>
-            <span className="text-2xl font-black text-[#002244] font-mono leading-none mb-1">
-              {completedModules ? completedModules.filter(m => m.aprobado).length : 0}
-            </span>
-            <span className="text-[9px] text-slate-400 uppercase font-mono font-bold tracking-wider text-center">
-              exámenes aprobados
-            </span>
-          </div>
+          {/* Botones de acción y barra de progreso */}
+          <div className="relative z-10 flex flex-wrap items-center justify-between gap-4 pt-2">
+            <div className="flex items-center gap-2.5">
+              <button
+                type="button"
+                onClick={() => navigate('/leccion/L001')}
+                className="px-5 py-2.5 rounded-full bg-[#0072CE] hover:bg-[#0058A3] text-white text-xs font-bold flex items-center gap-2 transition-all cursor-pointer shadow-sm active:scale-95"
+              >
+                <Play size={12} fill="currentColor" />
+                <span>{t('btnContinueLearning') || (currentLang === 'en' ? 'Continue learning' : currentLang === 'et' ? 'Jätka õppimist' : 'Continuar aprendiendo')}</span>
+              </button>
 
-          <div className="bg-white px-5 py-4 rounded-[28px] border border-[#CCE7EB] shadow-2xs flex flex-col items-center justify-center min-w-[110px] hover:-translate-y-1 transition-all duration-300">
-            <div className="mb-1.5"><BalticStudyPlan size={36} /></div>
-            <span className="text-2xl font-black text-[#002244] font-mono leading-none mb-1">
-              {completedModules ? completedModules.filter(m => m.aprobado).length : 0}/{safeModules.length || 31}
-            </span>
-            <span className="text-[9px] text-slate-400 uppercase font-mono font-bold tracking-wider text-center">
-              módulos completados
-            </span>
-          </div>
-        </div>
-      </div>
-
-      {/* ========================================================= */}
-      {/* 2. COURSE MODULES BENTO GRID                              */}
-      {/* ========================================================= */}
-      <div className="space-y-8">
-        
-        {/* Clean Header without Filter Tabs */}
-        <div className="border-b border-[#CCE7EB]/80 pb-6 flex items-center justify-between">
-          <div>
-            <div className="flex items-center gap-2 text-[#0072CE] font-mono text-[10px] font-bold tracking-wider uppercase mb-1">
-              <Layers size={13} />
-              <span>PLAN DE ESTUDIOS</span>
-            </div>
-            <h3 className="text-2xl sm:text-3xl font-serif text-[#002244] font-bold tracking-tight">
-              Módulos del curso de Estonio
-            </h3>
-          </div>
-        </div>
-
-        {/* Bento Grid Container */}
-        {safeModules.length === 0 ? (
-          <div className="p-16 text-center bg-white border border-[#CCE7EB] rounded-[40px] space-y-3">
-            <BookOpen className="mx-auto text-slate-300" size={36} />
-            <p className="font-mono text-sm text-slate-500 font-bold">No hay módulos disponibles en este momento.</p>
-          </div>
-        ) : (
-          <div className="space-y-6">
-            
-            {/* ------------------------------------------------------- */}
-            {/* ROW 1: Hero (2-Col) + Tall Dark + Tall Light             */}
-            {/* ------------------------------------------------------- */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-              
-              {/* 1. HERO MODULE CARD (Spans 2 Columns) */}
-              {heroModule && (() => {
-                const isUnlocked = isModuleUnlocked(0, safeModules);
-                const isApproved = isModuleApproved(heroModule.id);
-                const moduleLessons = heroModule.lessons || [];
-                const moduleLessonIds = moduleLessons.map(l => l.id);
-                const completedCount = moduleLessonIds.filter(id => completedLessons.includes(id)).length;
-                const progressPercent = moduleLessonIds.length > 0 ? Math.round((completedCount / moduleLessonIds.length) * 100) : 0;
-                const bgImg = getModuleBgImage(heroModule);
-
-                return (
-                  <motion.div
-                    initial={{ opacity: 0, y: 15 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    onClick={() => handleOpenModuleLessons(heroModule)}
-                    className="lg:col-span-2 min-h-[380px] sm:min-h-[420px] rounded-[36px] overflow-hidden relative group border border-[#CCE7EB] shadow-xs flex flex-col justify-between p-8 sm:p-10 bg-[#526D82] text-white cursor-pointer hover:shadow-md transition-all"
-                  >
-                    {/* Photographic Background & Dark Gradient */}
-                    <div className="absolute inset-0 z-0">
-                      <img
-                        src={bgImg}
-                        alt={heroModule.nombre}
-                        className="w-full h-full object-cover group-hover:scale-104 transition-transform duration-700 ease-out opacity-80"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-r from-[#203A43]/95 via-[#2C5364]/85 to-transparent"></div>
-                    </div>
-
-                    {/* Top Content */}
-                    <div className="relative z-10 space-y-4 max-w-md">
-                      <div className="flex items-center gap-2.5 flex-wrap">
-                        <span className="font-mono text-[10px] font-black uppercase tracking-[2px] text-[#0072CE]">
-                          {heroModule.nivel} • MÓDULO PRINCIPAL
-                        </span>
-                        {isApproved && (
-                          <span className="flex items-center gap-1 font-mono text-[9px] font-bold text-emerald-300 bg-emerald-950/60 px-2.5 py-0.5 rounded-full border border-emerald-400/30">
-                            <CheckCircle2 size={11} /> Aprobado
-                          </span>
-                        )}
-                        <span className="font-mono text-[9px] text-slate-300">
-                          {moduleLessons.length} temas interactivos
-                        </span>
-                      </div>
-
-                      <div className="space-y-2">
-                        <h4 className="text-2xl sm:text-3xl lg:text-4xl font-serif leading-tight font-normal text-white">
-                          {heroModule.nombre}
-                        </h4>
-                        <p className="text-slate-200 text-xs sm:text-sm font-sans leading-relaxed line-clamp-2">
-                          {heroModule.descripcion || 'Estructura gramatical, vocabulario contextual y ejercicios interactivos.'}
-                        </p>
-                      </div>
-
-                      {/* Progress Bar */}
-                      <div className="space-y-1.5 w-full max-w-xs pt-1">
-                        <div className="flex items-center justify-between font-mono text-[9px] text-slate-300">
-                          <span>Completadas: {completedCount}/{moduleLessonIds.length}</span>
-                          <span className="font-bold text-[#0072CE]">{progressPercent}%</span>
-                        </div>
-                        <div className="w-full h-1.5 bg-white/20 rounded-full overflow-hidden">
-                          <div
-                            className="h-full bg-[#0072CE] transition-all duration-500 rounded-full"
-                            style={{ width: `${progressPercent}%` }}
-                          ></div>
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* Bottom Action Area */}
-                    <div className="relative z-10 pt-6 flex flex-wrap items-center justify-between gap-3">
-                      {isUnlocked ? (
-                        <div className="flex items-center gap-3">
-                          <button
-                            type="button"
-                            onClick={(e) => handleStartFirstLesson(heroModule, e)}
-                            className="px-6 py-2.5 rounded-full bg-white hover:bg-blue-50 text-[#002244] font-mono text-xs font-bold transition-all shadow-md flex items-center gap-2 hover:scale-105 active:scale-95 cursor-pointer"
-                          >
-                            <Play size={12} fill="currentColor" />
-                            <span>{progressPercent > 0 ? 'Continuar Lección' : 'Iniciar Tema 1'}</span>
-                          </button>
-
-                          <button
-                            type="button"
-                            onClick={(e) => handleOpenModuleLessons(heroModule, e)}
-                            className="px-4 py-2.5 rounded-full bg-white/15 hover:bg-white/30 text-white font-mono text-xs font-bold transition-all backdrop-blur-md flex items-center gap-1.5 border border-white/20 cursor-pointer"
-                          >
-                            <List size={13} />
-                            <span>Ver Todos los Temas ({moduleLessons.length})</span>
-                          </button>
-
-                          {(progressPercent === 100 || isApproved) && (
-                            <button
-                              type="button"
-                              onClick={(e) => {
-                                e.stopPropagation();
-                                navigate(`/examen/${heroModule.id}`);
-                              }}
-                              className="px-5 py-2.5 rounded-full bg-[#0072CE] hover:bg-[#005FA3] text-white font-mono text-xs font-bold transition-all shadow-md flex items-center gap-1.5 cursor-pointer"
-                            >
-                              <Award size={13} />
-                              <span>{isApproved ? 'Examen Aprobado' : 'Tomar Examen'}</span>
-                            </button>
-                          )}
-                        </div>
-                      ) : (
-                        <div className="flex items-center gap-2 text-xs font-mono font-bold text-slate-300 bg-black/40 px-4 py-2 rounded-full backdrop-blur-md">
-                          <Lock size={13} /> Módulo Bloqueado
-                        </div>
-                      )}
-
-                      <div className="w-10 h-10 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white hidden sm:flex">
-                        {getModuleBalticIcon(heroModule.nivel)}
-                      </div>
-                    </div>
-                  </motion.div>
-                );
-              })()}
-
-              {/* 2. TALL VERTICAL DARK PHOTO CARD (Module 2) */}
-              {tallDarkModule && (() => {
-                const isUnlocked = isModuleUnlocked(1, safeModules);
-                const isApproved = isModuleApproved(tallDarkModule.id);
-                const moduleLessons = tallDarkModule.lessons || [];
-                const moduleLessonIds = moduleLessons.map(l => l.id);
-                const completedCount = moduleLessonIds.filter(id => completedLessons.includes(id)).length;
-                const progressPercent = moduleLessonIds.length > 0 ? Math.round((completedCount / moduleLessonIds.length) * 100) : 0;
-                const bgImg = getModuleBgImage(tallDarkModule);
-
-                return (
-                  <motion.div
-                    initial={{ opacity: 0, y: 15 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.08 }}
-                    onClick={() => handleOpenModuleLessons(tallDarkModule)}
-                    className={`min-h-[380px] sm:min-h-[420px] rounded-[36px] overflow-hidden relative group border border-[#CCE7EB] shadow-xs flex flex-col justify-between p-6 sm:p-7 bg-slate-900 text-white cursor-pointer hover:shadow-md transition-all ${
-                      isUnlocked ? '' : 'opacity-85'
-                    }`}
-                  >
-                    <div className="absolute inset-0 z-0">
-                      <img
-                        src={bgImg}
-                        alt={tallDarkModule.nombre}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out opacity-80"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/60 to-transparent"></div>
-                    </div>
-
-                    {/* Card Top */}
-                    <div className="relative z-10 flex items-center justify-between">
-                      <span className="font-mono text-[9px] font-black uppercase tracking-[2px] text-slate-300">
-                        {tallDarkModule.nivel} • MÓDULO 2
-                      </span>
-                      {!isUnlocked ? (
-                        <div className="p-2 rounded-full bg-black/50 backdrop-blur-md text-slate-400">
-                          <Lock size={12} />
-                        </div>
-                      ) : isApproved ? (
-                        <CheckCircle2 size={16} className="text-emerald-400" />
-                      ) : null}
-                    </div>
-
-                    {/* Card Bottom */}
-                    <div className="relative z-10 space-y-2.5">
-                      <h4 className="text-lg sm:text-xl font-serif leading-snug font-normal text-white break-words pr-1">
-                        {tallDarkModule.nombre}
-                      </h4>
-
-                      <div className="space-y-1 w-full">
-                        <div className="flex items-center justify-between font-mono text-[8.5px] text-slate-300">
-                          <span>{moduleLessons.length} temas</span>
-                          <span className="text-[#0072CE] font-bold">{progressPercent}%</span>
-                        </div>
-                        <div className="w-full h-1 bg-white/20 rounded-full overflow-hidden">
-                          <div className="h-full bg-[#0072CE] rounded-full" style={{ width: `${progressPercent}%` }}></div>
-                        </div>
-                      </div>
-
-                      <div className="pt-1 flex items-center justify-between">
-                        <span className="inline-block text-[#0072CE] font-mono text-xs group-hover:translate-x-1 transition-transform font-bold">
-                          Ver temas y lecciones →
-                        </span>
-                      </div>
-                    </div>
-                  </motion.div>
-                );
-              })()}
-
-              {/* 3. TALL VERTICAL LIGHT CARD (Module 3 - Sand/Cream #EFEBE4) */}
-              {tallLightModule && (() => {
-                const isUnlocked = isModuleUnlocked(2, safeModules);
-                const isApproved = isModuleApproved(tallLightModule.id);
-                const moduleLessons = tallLightModule.lessons || [];
-                const moduleLessonIds = moduleLessons.map(l => l.id);
-                const completedCount = moduleLessonIds.filter(id => completedLessons.includes(id)).length;
-                const progressPercent = moduleLessonIds.length > 0 ? Math.round((completedCount / moduleLessonIds.length) * 100) : 0;
-                const bgImg = getModuleBgImage(tallLightModule);
-
-                return (
-                  <motion.div
-                    initial={{ opacity: 0, y: 15 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.12 }}
-                    onClick={() => handleOpenModuleLessons(tallLightModule)}
-                    className={`min-h-[380px] sm:min-h-[420px] rounded-[36px] overflow-hidden relative group border border-[#E0D8CC] shadow-xs flex flex-col justify-between p-6 sm:p-7 bg-[#EFEBE4] text-[#2C241E] cursor-pointer hover:shadow-md transition-all ${
-                      isUnlocked ? '' : 'opacity-85'
-                    }`}
-                  >
-                    {/* Photo Thumbnail on top */}
-                    <div className="h-36 sm:h-40 w-full rounded-2xl overflow-hidden relative mb-2 bg-stone-200 border border-stone-300/60">
-                      <img
-                        src={bgImg}
-                        alt={tallLightModule.nombre}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                      />
-                      {!isUnlocked && (
-                        <div className="absolute inset-0 bg-stone-900/40 backdrop-blur-xs flex items-center justify-center text-white">
-                          <Lock size={16} />
-                        </div>
-                      )}
-                    </div>
-
-                    <div className="space-y-2">
-                      <span className="font-mono text-[9px] font-black uppercase tracking-[2px] text-stone-500">
-                        {tallLightModule.nivel} • MÓDULO 3
-                      </span>
-                      <h4 className="text-lg sm:text-xl font-serif text-[#2C241E] leading-snug font-normal break-words pr-1">
-                        {tallLightModule.nombre}
-                      </h4>
-                    </div>
-
-                    <div className="pt-1 flex items-center justify-between">
-                      <span className="inline-block text-[#0072CE] font-mono text-xs group-hover:translate-x-1 transition-transform font-bold">
-                        {moduleLessons.length} temas disponibles →
-                      </span>
-                      {isApproved && <CheckCircle2 size={16} className="text-emerald-600" />}
-                    </div>
-                  </motion.div>
-                );
-              })()}
-
+              <button
+                type="button"
+                onClick={() => navigate('/ruta')}
+                className="px-4 py-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition-all cursor-pointer backdrop-blur-xs"
+              >
+                {t('btnViewRoute') || (currentLang === 'en' ? 'View my route' : currentLang === 'et' ? 'Vaata minu rada' : 'Ver mi ruta')}
+              </button>
             </div>
 
-            {/* ------------------------------------------------------- */}
-            {/* ROW 2+: 4-COLUMN BALANCED THEMATIC GRID CARDS            */}
-            {/* ------------------------------------------------------- */}
-            {gridModules.length > 0 && (
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-2">
-                {gridModules.map((mod, idx) => {
-                  const isUnlocked = isModuleUnlocked(idx + 3, safeModules);
-                  const isApproved = isModuleApproved(mod.id);
-                  const moduleLessons = mod?.lessons || [];
-                  const moduleLessonIds = moduleLessons.map(l => l.id);
-                  const completedCount = moduleLessonIds.filter(id => completedLessons.includes(id)).length;
-                  const progressPercent = moduleLessonIds.length > 0 ? Math.round((completedCount / moduleLessonIds.length) * 100) : 0;
-                  const bgImg = getModuleBgImage(mod);
-
-                  const cardThemes = [
-                    'bg-[#2C3E50] text-white', // Navy
-                    'bg-[#D8D2C2] text-[#2C241E]', // Sand / Coast
-                    'bg-[#1E3A2F] text-white', // Deep Forest Green
-                    'bg-[#8E979D] text-white'  // Muted Slate Blue
-                  ];
-                  const currentTheme = cardThemes[idx % cardThemes.length];
-
-                  return (
-                    <motion.div
-                      key={mod.id}
-                      initial={{ opacity: 0, y: 15 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      transition={{ delay: 0.16 + idx * 0.04 }}
-                      onClick={() => handleOpenModuleLessons(mod)}
-                      className={`min-h-[290px] sm:min-h-[320px] rounded-[36px] overflow-hidden relative group border border-[#CCE7EB] shadow-xs flex flex-col justify-between p-6 ${currentTheme} cursor-pointer hover:shadow-md transition-all ${
-                        isUnlocked ? '' : 'opacity-85'
-                      }`}
-                    >
-                      {/* Photographic Background */}
-                      <div className="absolute inset-0 z-0">
-                        <img
-                          src={bgImg}
-                          alt={mod.nombre}
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out opacity-80"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent"></div>
-                      </div>
-
-                      {/* Card Header */}
-                      <div className="relative z-10 flex items-center justify-between">
-                        <span className="font-mono text-[9px] font-black uppercase tracking-[2px] text-slate-300">
-                          {mod.nivel} • MÓDULO {idx + 4}
-                        </span>
-                        {!isUnlocked ? (
-                          <div className="p-1.5 rounded-full bg-black/50 backdrop-blur-md text-slate-400">
-                            <Lock size={12} />
-                          </div>
-                        ) : isApproved ? (
-                          <CheckCircle2 size={16} className="text-emerald-400" />
-                        ) : null}
-                      </div>
-
-                      {/* Card Bottom */}
-                      <div className="relative z-10 space-y-2">
-                        <h4 className="text-base sm:text-lg font-serif text-white leading-snug font-normal break-words line-clamp-2 pr-1">
-                          {mod.nombre}
-                        </h4>
-
-                        {isUnlocked && (
-                          <div className="w-full h-1 bg-white/20 rounded-full overflow-hidden my-1">
-                            <div className="h-full bg-[#0072CE] rounded-full" style={{ width: `${progressPercent}%` }}></div>
-                          </div>
-                        )}
-
-                        <div className="flex items-center justify-between pt-1">
-                          <span className="inline-block text-[#0072CE] font-mono text-xs group-hover:translate-x-1 transition-transform font-bold">
-                            {moduleLessons.length} temas →
-                          </span>
-                          
-                          {(progressPercent === 100 || isApproved) && isUnlocked && (
-                            <button
-                              type="button"
-                              onClick={(e) => {
-                                e.stopPropagation();
-                                navigate(`/examen/${mod.id}`);
-                              }}
-                              className="text-[10px] font-mono font-bold bg-[#0072CE] text-white px-2.5 py-1 rounded-full hover:bg-[#005FA3] transition-colors cursor-pointer"
-                            >
-                              Examen
-                            </button>
-                          )}
-                        </div>
-                      </div>
-                    </motion.div>
-                  );
-                })}
-              </div>
-            )}
-
+            <div className="w-32 sm:w-44 h-1.5 bg-white/20 rounded-full overflow-hidden">
+              <div
+                className="h-full bg-[#0072CE] rounded-full transition-all duration-500"
+                style={{ width: `${Math.max(progressPercent, 6)}%` }}
+              />
+            </div>
           </div>
-        )}
+        </div>
 
-      </div>
+        {/* CARD 2: PÄEVA PIN · FRASE DEL DÍA (Captura 3 y 4) */}
+        <div className="lg:col-span-4 rounded-[28px] bg-[#FDFBF7] border border-[#EFE8DC] p-6 sm:p-7 flex flex-col justify-between shadow-xs text-left">
+          {/* Header con botón Guardar */}
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-1.5 text-xs font-bold text-slate-700">
+              <Volume2 size={14} className="text-[#0072CE]" />
+              <span>{currentLang === 'en' ? 'Pin of the Day · Daily Phrase' : currentLang === 'et' ? 'Päeva pin · Päeva lause' : 'Päeva Pin · Frase del Día'}</span>
+            </div>
 
-      {/* ========================================================= */}
-      {/* 3. INTERACTIVE TOPICS / LESSONS EXPLORER MODAL             */}
-      {/* ========================================================= */}
-      <AnimatePresence>
-        {activeModuleDrawer && (
-          <div 
-            className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm"
-            onClick={() => setActiveModuleDrawer(null)}
-          >
-            <motion.div
-              initial={{ opacity: 0, scale: 0.95, y: 20 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.95, y: 20 }}
-              onClick={(e) => e.stopPropagation()}
-              className="bg-white rounded-[40px] border border-[#CCE7EB] shadow-2xl max-w-2xl w-full max-h-[85vh] flex flex-col overflow-hidden text-slate-900"
+            <button
+              type="button"
+              onClick={() => setIsSavedQuote(!isSavedQuote)}
+              className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer shadow-xs active:scale-95 ${isSavedQuote
+                  ? 'bg-emerald-600 text-white'
+                  : 'bg-[#0072CE] hover:bg-[#0058A3] text-white'
+                }`}
             >
-              {/* Modal Header */}
-              <div className="p-6 sm:p-8 bg-[#E3F5F7] border-b border-[#CCE7EB] flex items-start justify-between gap-4">
-                <div className="space-y-2">
-                  <div className="flex items-center gap-2">
-                    <span className="px-3 py-1 rounded-full bg-[#002244] text-white font-mono text-[9.5px] font-black uppercase tracking-wider">
-                      {activeModuleDrawer.nivel}
-                    </span>
-                    <span className="font-mono text-xs font-bold text-[#0072CE]">
-                      {(activeModuleDrawer.lessons || []).length} temas interactivos
-                    </span>
-                  </div>
-                  <h3 className="text-2xl sm:text-3xl font-serif font-black text-[#002244] leading-tight">
-                    {activeModuleDrawer.nombre}
-                  </h3>
-                  <p className="text-slate-600 text-xs sm:text-sm font-sans">
-                    Selecciona cualquier tema para entrar directamente a la lección.
-                  </p>
-                </div>
+              {isSavedQuote
+                ? (currentLang === 'en' ? 'Saved' : currentLang === 'et' ? 'Salvestatud' : 'Guardado')
+                : (currentLang === 'en' ? 'Save' : currentLang === 'et' ? 'Salvesta' : 'Guardar')}
+            </button>
+          </div>
 
-                <button
-                  type="button"
-                  onClick={() => setActiveModuleDrawer(null)}
-                  className="p-2 text-slate-500 hover:text-black hover:bg-white/80 rounded-full transition-colors cursor-pointer"
-                >
-                  <X size={20} />
-                </button>
-              </div>
+          {/* Cuerpo principal de la Frase */}
+          <div className="space-y-1.5 my-3">
+            <h3 className="text-2xl font-black text-slate-900 tracking-tight leading-tight">
+              “Üks samm korraga”
+            </h3>
+            <span className="text-xs font-bold text-[#0072CE] block">
+              {currentLang === 'en'
+                ? 'One step at a time · Step by step'
+                : currentLang === 'et'
+                ? 'Samm-sammult · Tasapisi edasi'
+                : 'Un paso a la vez · Paso a paso'}
+            </span>
+            <p className="text-xs text-slate-600 leading-relaxed mt-1">
+              {currentLang === 'en'
+                ? 'In Estonian, kord (time) takes the comitative case (korraga) to express simultaneous or gradual action.'
+                : currentLang === 'et'
+                ? 'Eesti keeles võtab sõna kord kaasaütleva käände (korraga), väljendades samaaegsust või järkjärgulist tegevust.'
+                : <>En estonio, <em>kord</em> (vez) adopta el caso comitativo (<em>korraga</em>) para indicar acción simultánea o gradual.</>}
+            </p>
+          </div>
 
-              {/* Topics / Lessons List */}
-              <div className="p-6 sm:p-8 overflow-y-auto space-y-3 flex-1">
-                {(activeModuleDrawer.lessons || []).map((lesson, idx) => {
-                  const isCompleted = completedLessons.includes(lesson.id);
+          {/* Footer interactivo de pronunciación y caso gramatical */}
+          <div className="flex items-center justify-between text-xs pt-3 border-t border-[#EFE8DC]">
+            <button
+              type="button"
+              onClick={(e) => handlePlayAudio(e, 'Üks samm korraga')}
+              className="flex items-center gap-1.5 font-bold text-slate-700 hover:text-[#0072CE] transition-colors cursor-pointer"
+            >
+              <Volume2 size={14} />
+              <span>{currentLang === 'en' ? 'Listen pronunciation' : currentLang === 'et' ? 'Kuula hääldust' : 'Escuchar pronunciación'}</span>
+            </button>
 
-                  return (
-                    <div
-                      key={lesson.id}
-                      onClick={() => {
-                        setActiveModuleDrawer(null);
-                        navigate(`/leccion/${lesson.id}`);
-                      }}
-                      className="p-4 sm:p-5 rounded-2xl border border-slate-200/90 hover:border-[#0072CE] bg-[#F8FCFD] hover:bg-white shadow-2xs hover:shadow-md transition-all flex items-center justify-between gap-4 cursor-pointer group"
-                    >
-                      <div className="flex items-center gap-3.5">
-                        <div className={`w-8 h-8 rounded-full flex items-center justify-center font-mono text-xs font-bold flex-shrink-0 ${
-                          isCompleted ? 'bg-emerald-500 text-white' : 'bg-slate-200 text-[#002244] group-hover:bg-[#0072CE] group-hover:text-white transition-colors'
-                        }`}>
-                          {isCompleted ? <Check size={14} /> : idx + 1}
-                        </div>
+            <button
+              type="button"
+              onClick={() => navigate('/gramatica')}
+              className="flex items-center gap-1 font-bold text-slate-700 hover:text-[#0072CE] transition-colors cursor-pointer"
+            >
+              <span>{currentLang === 'en' ? 'View case -ga' : currentLang === 'et' ? 'Vaata käänet -ga' : 'Ver caso -ga'}</span>
+              <ArrowUpRight size={13} />
+            </button>
+          </div>
+        </div>
+      </div>
 
-                        <div className="space-y-0.5">
-                          <h5 className="font-sans font-bold text-sm text-[#002244] group-hover:text-[#0072CE] transition-colors leading-snug">
-                            {lesson.title || `Tema ${idx + 1}`}
-                          </h5>
-                          {lesson.subtitulo && (
-                            <span className="font-mono text-[10.5px] text-slate-500 block">
-                              {lesson.subtitulo}
-                            </span>
-                          )}
-                        </div>
+      {/* ─────────────────────────────────────────────────────────────
+          3. FILA 2 RAC CON RAC: 3 TARJETAS VISUALES CON PALETAS EXACTAS
+          ───────────────────────────────────────────────────────────── */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        {/* CARD 3: SALUDO ESENCIAL (Azul Eléctrico Keeleleek) */}
+        <div
+          onClick={() => navigate('/vocabulario')}
+          className="rounded-[28px] bg-[#0072CE] text-white p-6 sm:p-7 min-h-[170px] flex flex-col justify-between shadow-xs cursor-pointer hover:scale-[1.01] transition-transform text-left group"
+        >
+          <span className="px-3 py-1 rounded-full bg-white/20 text-white text-[11px] font-bold self-start backdrop-blur-xs">
+            {currentLang === 'en' ? 'Essential Greeting · A1' : currentLang === 'et' ? 'Põhitervitus · A1' : 'Saludo Esencial · A1'}
+          </span>
+
+          <div className="my-2">
+            <h4 className="text-2xl font-black text-white tracking-tight">
+              Tere hommikust!
+            </h4>
+            <span className="text-xs font-mono text-blue-100 block mt-1">
+              [te-re hom-mi-kust]
+            </span>
+          </div>
+
+          <div className="flex items-center justify-between text-xs text-blue-100 pt-2 border-t border-white/10">
+            <span>
+              {currentLang === 'en'
+                ? 'Good morning (casual / formal)'
+                : currentLang === 'et'
+                ? 'Tere hommikust (ametlik ja igapäevane)'
+                : 'Buenos días (cotidiano / formal)'}
+            </span>
+            <button
+              type="button"
+              onClick={(e) => handlePlayAudio(e, 'Tere hommikust')}
+              className="p-1.5 rounded-full hover:bg-white/20 transition-colors"
+              title="Escuchar"
+            >
+              <Volume2 size={15} />
+            </button>
+          </div>
+        </div>
+
+        {/* CARD 4: IT & INGENIERÍA (Negro Profundo Tech) */}
+        <div
+          onClick={() => navigate('/it-estonio')}
+          className="rounded-[28px] bg-[#111111] text-white p-6 sm:p-7 min-h-[170px] flex flex-col justify-between shadow-xs cursor-pointer hover:scale-[1.01] transition-transform text-left group"
+        >
+          <span className="px-3 py-1 rounded-full bg-white/20 text-white text-[11px] font-bold self-start backdrop-blur-xs">
+            {currentLang === 'en' ? 'IT & Engineering · B1 · Tech' : currentLang === 'et' ? 'IT ja inseneeria · B1 · Tehnoloogia' : 'IT & Ingeniería · B1 · Tech'}
+          </span>
+
+          <div className="my-2">
+            <h4 className="text-2xl font-black text-white tracking-tight">
+              Koodi ülevaatus
+            </h4>
+            <span className="text-xs font-mono text-neutral-400 block mt-1">
+              [koo-di ü-le-vaa-tus]
+            </span>
+          </div>
+
+          <div className="flex items-center justify-between text-xs text-neutral-400 pt-2 border-t border-white/10">
+            <span>
+              {currentLang === 'en'
+                ? 'Code review / Pull request review'
+                : currentLang === 'et'
+                ? 'Koodi ülevaatus / Pull requesti kontroll'
+                : 'Code review / Revisión de pull request'}
+            </span>
+            <button
+              type="button"
+              onClick={(e) => handlePlayAudio(e, 'Koodi ülevaatus')}
+              className="p-1.5 rounded-full hover:bg-white/20 transition-colors"
+              title="Escuchar"
+            >
+              <Volume2 size={15} />
+            </button>
+          </div>
+        </div>
+
+        {/* CARD 5: CUADERNO PRÁCTICO (Crema Suave Editorial) */}
+        <div
+          onClick={() => navigate('/cuaderno')}
+          className="rounded-[28px] bg-[#FDFBF7] border border-[#EFE8DC] text-slate-900 p-6 sm:p-7 min-h-[170px] flex flex-col justify-between shadow-xs cursor-pointer hover:scale-[1.01] transition-transform text-left group"
+        >
+          <span className="px-3 py-1 rounded-full bg-slate-200/80 text-slate-700 text-[11px] font-bold self-start">
+            {currentLang === 'en' ? 'Practical Workbook · A1–A2' : currentLang === 'et' ? 'Praktiline töövihik · A1–A2' : 'Cuaderno Práctico · A1–A2'}
+          </span>
+
+          <div className="my-2">
+            <h4 className="text-2xl font-black text-slate-900 tracking-tight">
+              Mul on / Mul ei ole
+            </h4>
+            <span className="text-xs text-slate-500 block mt-1">
+              {currentLang === 'en'
+                ? 'Possession structure with Adessive case (-l)'
+                : currentLang === 'et'
+                ? 'Omamistarind alaleütleva käändega (-l)'
+                : 'Estructura de posesión con caso Adessiv (-l)'}
+            </span>
+          </div>
+
+          <div className="flex items-center justify-between text-xs text-slate-600 pt-2 border-t border-[#EFE8DC]">
+            <span className="font-bold text-[#0072CE]">
+              {currentLang === 'en' ? 'I have / I do not have' : currentLang === 'et' ? 'Mul on olemas / Mul ei ole' : 'Tengo / No tengo'}
+            </span>
+            <button
+              type="button"
+              onClick={(e) => handlePlayAudio(e, 'Mul on. Mul ei ole.')}
+              className="p-1.5 rounded-full hover:bg-slate-200 transition-colors"
+              title="Escuchar"
+            >
+              <Volume2 size={15} />
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* ─────────────────────────────────────────────────────────────
+          4. MOSAICO AUTÉNTICO TIPO PINTEREST (Directo sin títulos y separado de arriba a abajo)
+          ───────────────────────────────────────────────────────────── */}
+      <div className="columns-1 sm:columns-2 md:columns-3 lg:columns-4 gap-6 sm:gap-7 pt-2">
+        {filteredCards.map((card) => {
+          const isSaved = savedCardIds.has(card.id);
+          const isMenuOpen = activeMenuId === card.id;
+          const cardTrans = getCardTranslation(card, currentLang);
+
+          if (card.type === 'photo') {
+            return (
+              <div
+                key={card.id}
+                className="break-inside-avoid mb-6 sm:mb-8 group relative"
+                onClick={() => navigate(card.link)}
+              >
+                  <div className="rounded-[28px] overflow-hidden bg-white border border-slate-200/80 shadow-xs hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col">
+                    {/* Contenedor de la Imagen con badges y controles estilo Pinterest */}
+                    <div className={`relative w-full ${card.imageAspect || 'aspect-[4/3]'} overflow-hidden bg-slate-100`}>
+                      <img
+                        src={card.image}
+                        alt={card.estonio}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        loading="lazy"
+                      />
+
+                      {/* Gradiente sutil superior e inferior para botones flotantes */}
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30 opacity-70 group-hover:opacity-90 transition-opacity" />
+
+                      {/* Badge superior izquierdo */}
+                      <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/60 text-white text-[11px] font-bold backdrop-blur-md border border-white/10">
+                        {cardTrans.tag} · {card.level}
+                      </span>
+
+                      {/* Botón Guardar superior derecho estilo Pinterest */}
+                      <button
+                        type="button"
+                        onClick={(e) => handleToggleSaveCard(e, card)}
+                        className={`absolute top-3 right-3 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all shadow-md active:scale-95 cursor-pointer backdrop-blur-xs ${isSaved
+                            ? 'bg-emerald-600 text-white'
+                            : 'bg-[#0072CE] hover:bg-[#0058A3] text-white'
+                          }`}
+                      >
+                        {isSaved
+                          ? (currentLang === 'en' ? 'Saved' : currentLang === 'et' ? 'Salvestatud' : 'Guardado')
+                          : (currentLang === 'en' ? 'Save' : currentLang === 'et' ? 'Salvesta' : 'Guardar')}
+                      </button>
+
+                      {/* Botón de 3 puntos (...) en la esquina inferior derecha como en Pinterest */}
+                      <div className="absolute bottom-3 right-3">
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setActiveMenuId(isMenuOpen ? null : card.id);
+                          }}
+                          className="w-8 h-8 rounded-full bg-white/90 hover:bg-white text-slate-800 flex items-center justify-center shadow-md backdrop-blur-xs transition-transform active:scale-90 cursor-pointer"
+                          title="Más opciones"
+                        >
+                          <MoreHorizontal size={16} />
+                        </button>
+
+                        {/* Menú flotante de los 3 puntos */}
+                        {isMenuOpen && (
+                          <>
+                            <div
+                              className="fixed inset-0 z-40"
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                setActiveMenuId(null);
+                              }}
+                            />
+                            <div
+                              onClick={(e) => e.stopPropagation()}
+                              className="absolute right-0 bottom-10 w-48 bg-white rounded-2xl shadow-2xl border border-slate-200 py-2 z-50 text-left text-xs font-bold text-slate-800 animate-in fade-in zoom-in-95"
+                            >
+                              <button
+                                type="button"
+                                onClick={(e) => handleCopyText(e, card.estonio)}
+                                className="w-full px-3.5 py-2 hover:bg-slate-50 flex items-center gap-2 cursor-pointer"
+                              >
+                                <Copy size={13} className="text-slate-500" />
+                                <span>{currentLang === 'en' ? 'Copy Estonian' : currentLang === 'et' ? 'Kopeeri tekst' : 'Copiar estonio'}</span>
+                              </button>
+                              <button
+                                type="button"
+                                onClick={(e) => {
+                                  handlePlayAudio(e, card.estonio);
+                                  setActiveMenuId(null);
+                                }}
+                                className="w-full px-3.5 py-2 hover:bg-slate-50 flex items-center gap-2 cursor-pointer"
+                              >
+                                <Volume2 size={13} className="text-[#0072CE]" />
+                                <span>{currentLang === 'en' ? 'Pronunciation' : currentLang === 'et' ? 'Hääldus' : 'Pronunciación'}</span>
+                              </button>
+                              <button
+                                type="button"
+                                onClick={(e) => {
+                                  handleToggleSaveCard(e, card);
+                                  setActiveMenuId(null);
+                                }}
+                                className="w-full px-3.5 py-2 hover:bg-slate-50 flex items-center gap-2 cursor-pointer"
+                              >
+                                <Bookmark size={13} className="text-amber-500" />
+                                <span>
+                                  {isSaved
+                                    ? (currentLang === 'en' ? 'Remove from saved' : currentLang === 'et' ? 'Eemalda salvestustest' : 'Quitar guardado')
+                                    : (currentLang === 'en' ? 'Save to SRS' : currentLang === 'et' ? 'Salvesta kordamisse' : 'Guardar en SRS')}
+                                </span>
+                              </button>
+                              <div className="border-t border-slate-100 my-1" />
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setActiveMenuId(null);
+                                  navigate(card.link);
+                                }}
+                                className="w-full px-3.5 py-2 hover:bg-slate-50 flex items-center gap-2 text-[#0072CE] cursor-pointer"
+                              >
+                                <ExternalLink size={13} />
+                                <span>{currentLang === 'en' ? 'Open lesson' : currentLang === 'et' ? 'Ava tund' : 'Abrir lección'}</span>
+                              </button>
+                            </div>
+                          </>
+                        )}
                       </div>
 
-                      <div className="flex items-center gap-2 text-[#0072CE] font-mono text-xs font-bold opacity-80 group-hover:opacity-100 group-hover:translate-x-1 transition-all flex-shrink-0">
-                        <span>Entrar</span>
-                        <ChevronRight size={14} />
+                      {/* Botón flotante de audio sobre la foto */}
+                      <button
+                        type="button"
+                        onClick={(e) => handlePlayAudio(e, card.estonio)}
+                        className="absolute bottom-3 left-3 w-8 h-8 rounded-full bg-white/90 hover:bg-white text-slate-800 flex items-center justify-center shadow-md backdrop-blur-xs transition-transform active:scale-90 cursor-pointer"
+                        title="Escuchar audio"
+                      >
+                        <Volume2 size={15} />
+                      </button>
+                    </div>
+
+                    {/* Texto descriptivo debajo de la foto */}
+                    <div className="p-4 space-y-1 text-left">
+                      <h4 className="text-base font-black text-slate-900 tracking-tight leading-snug">
+                        {card.estonio}
+                      </h4>
+                      <span className="text-[11px] font-mono text-[#0072CE] font-bold block">
+                        {card.fonetica}
+                      </span>
+                      <p className="text-xs font-bold text-slate-700 pt-0.5">
+                        {cardTrans.text}
+                      </p>
+                      <p className="text-[11px] text-slate-500 leading-relaxed pt-0.5 line-clamp-2">
+                        {cardTrans.context}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              );
+            }
+
+            {/* PIN EDITORIAL TIPO TARJETA CROMÁTICA PINTEREST */}
+            return (
+              <div
+                key={card.id}
+                className="break-inside-avoid mb-6 sm:mb-8 group relative"
+                onClick={() => navigate(card.link)}
+              >
+                <div
+                  className={`rounded-[28px] ${card.palette} p-5 sm:p-6 min-h-[190px] flex flex-col justify-between shadow-xs hover:shadow-xl transition-all duration-300 cursor-pointer relative text-left`}
+                >
+                  {/* Header del Pin con Badge y Botón Guardar */}
+                  <div className="flex items-center justify-between">
+                    <span className={`px-3 py-1 rounded-full ${card.badgeBg} text-[11px] font-bold backdrop-blur-xs`}>
+                      {cardTrans.tag} · {card.level}
+                    </span>
+
+                    <button
+                      type="button"
+                      onClick={(e) => handleToggleSaveCard(e, card)}
+                      className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer shadow-xs active:scale-95 ${isSaved
+                          ? 'bg-emerald-600 text-white'
+                          : 'bg-[#0072CE] hover:bg-[#0058A3] text-white'
+                        }`}
+                    >
+                      {isSaved
+                        ? (currentLang === 'en' ? 'Saved' : currentLang === 'et' ? 'Salvestatud' : 'Guardado')
+                        : (currentLang === 'en' ? 'Save' : currentLang === 'et' ? 'Salvesta' : 'Guardar')}
+                    </button>
+                  </div>
+
+                  {/* Contenido Lingüístico */}
+                  <div className="my-3 space-y-1">
+                    <h4 className="text-2xl font-black tracking-tight leading-snug">
+                      {card.estonio}
+                    </h4>
+                    <span className={`text-xs font-mono block ${card.accentColor}`}>
+                      {card.fonetica}
+                    </span>
+                    <p className="text-xs font-bold opacity-90 pt-1">
+                      {cardTrans.text}
+                    </p>
+                    <p className="text-[11px] opacity-75 leading-relaxed pt-0.5 line-clamp-2">
+                      {cardTrans.context}
+                    </p>
+                  </div>
+
+                  {/* Footer Interactivo con Botón de Audio y 3 Puntos (...) */}
+                  <div className="flex items-center justify-between text-xs pt-3 border-t border-current/10">
+                    <button
+                      type="button"
+                      onClick={(e) => handlePlayAudio(e, card.estonio)}
+                      className="flex items-center gap-1.5 font-bold hover:opacity-80 transition-opacity cursor-pointer"
+                    >
+                      <Volume2 size={14} />
+                      <span>{currentLang === 'en' ? 'Pronunciation' : currentLang === 'et' ? 'Hääldus' : 'Pronunciación'}</span>
+                    </button>
+
+                    <div className="flex items-center gap-2">
+                      {/* Botón 3 puntos (...) de Pinterest */}
+                      <div className="relative">
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setActiveMenuId(isMenuOpen ? null : card.id);
+                          }}
+                          className="p-1 rounded-full hover:bg-current/10 transition-colors cursor-pointer"
+                          title="Más opciones"
+                        >
+                          <MoreHorizontal size={15} />
+                        </button>
+
+                        {/* Menú flotante de los 3 puntos para tarjetas editoriales */}
+                        {isMenuOpen && (
+                          <>
+                            <div
+                              className="fixed inset-0 z-40"
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                setActiveMenuId(null);
+                              }}
+                            />
+                            <div
+                              onClick={(e) => e.stopPropagation()}
+                              className="absolute right-0 bottom-8 w-48 bg-white rounded-2xl shadow-2xl border border-slate-200 py-2 z-50 text-left text-xs font-bold text-slate-800 animate-in fade-in zoom-in-95"
+                            >
+                              <button
+                                type="button"
+                                onClick={(e) => handleCopyText(e, card.estonio)}
+                                className="w-full px-3.5 py-2 hover:bg-slate-50 flex items-center gap-2 cursor-pointer"
+                              >
+                                <Copy size={13} className="text-slate-500" />
+                                <span>{currentLang === 'en' ? 'Copy Estonian' : currentLang === 'et' ? 'Kopeeri tekst' : 'Copiar estonio'}</span>
+                              </button>
+                              <button
+                                type="button"
+                                onClick={(e) => {
+                                  handlePlayAudio(e, card.estonio);
+                                  setActiveMenuId(null);
+                                }}
+                                className="w-full px-3.5 py-2 hover:bg-slate-50 flex items-center gap-2 cursor-pointer"
+                              >
+                                <Volume2 size={13} className="text-[#0072CE]" />
+                                <span>{currentLang === 'en' ? 'Pronunciation' : currentLang === 'et' ? 'Hääldus' : 'Pronunciación'}</span>
+                              </button>
+                              <button
+                                type="button"
+                                onClick={(e) => {
+                                  handleToggleSaveCard(e, card);
+                                  setActiveMenuId(null);
+                                }}
+                                className="w-full px-3.5 py-2 hover:bg-slate-50 flex items-center gap-2 cursor-pointer"
+                              >
+                                <Bookmark size={13} className="text-amber-500" />
+                                <span>
+                                  {isSaved
+                                    ? (currentLang === 'en' ? 'Remove from saved' : currentLang === 'et' ? 'Eemalda salvestustest' : 'Quitar guardado')
+                                    : (currentLang === 'en' ? 'Save to SRS' : currentLang === 'et' ? 'Salvesta kordamisse' : 'Guardar en SRS')}
+                                </span>
+                              </button>
+                              <div className="border-t border-slate-100 my-1" />
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setActiveMenuId(null);
+                                  navigate(card.link);
+                                }}
+                                className="w-full px-3.5 py-2 hover:bg-slate-50 flex items-center gap-2 text-[#0072CE] cursor-pointer"
+                              >
+                                <ExternalLink size={13} />
+                                <span>{currentLang === 'en' ? 'Open lesson' : currentLang === 'et' ? 'Ava tund' : 'Abrir lección'}</span>
+                              </button>
+                            </div>
+                          </>
+                        )}
+                      </div>
+
+                      <div className="flex items-center gap-1 font-bold group-hover:translate-x-0.5 transition-transform">
+                        <span>{currentLang === 'en' ? 'Study' : currentLang === 'et' ? 'Õpi' : 'Estudiar'}</span>
+                        <ArrowUpRight size={13} />
                       </div>
                     </div>
-                  );
-                })}
+                  </div>
+                </div>
               </div>
-
-              {/* Modal Footer with Direct Start */}
-              <div className="p-5 sm:p-6 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
-                <span className="text-xs font-mono text-slate-500">
-                  Progreso guardado automáticamente
-                </span>
-
-                <button
-                  type="button"
-                  onClick={() => {
-                    const first = (activeModuleDrawer.lessons || [])[0];
-                    setActiveModuleDrawer(null);
-                    if (first) navigate(`/leccion/${first.id}`);
-                  }}
-                  className="px-6 py-2.5 rounded-full bg-[#0072CE] hover:bg-[#005FA3] text-white font-mono text-xs font-bold transition-all shadow-md flex items-center gap-2 cursor-pointer"
-                >
-                  <Play size={12} fill="currentColor" />
-                  <span>Comenzar desde el Tema 1</span>
-                </button>
-              </div>
-            </motion.div>
-          </div>
-        )}
-      </AnimatePresence>
-
+            );
+          })}
+        </div>
     </div>
   );
 };

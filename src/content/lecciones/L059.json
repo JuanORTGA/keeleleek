@@ -1,211 +1,310 @@
 {
   "id_leccion": "L059",
-  "nivel": "B2",
-  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
-  "titulo": "Modo imperativo: formación y usos",
+  "nivel": "B1",
+  "modulo": "B1: Modos Verbales y Pasiva",
+  "titulo": "Dando Instrucciones: El Modo Imperativo (Käskiv kõneviis)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Modo imperativo: formación y usos"
+    "Comprender la formación del imperativo singular (2ª persona 'sina'): la raíz pura de presente (Kirjuta!, Tule!, Kuula!).",
+    "Dominar la negación del imperativo singular con la partícula invariable 'ära' (Ära kirjuta!, Ära karda!).",
+    "Formar el imperativo plural y de cortesía (2ª persona 'teie') con los sufijos '-ge / -ke' (Kirjutage!, Tehke!, Tulge!).",
+    "Dominar la negación del imperativo plural con la partícula invariable 'ärge' (Ärge kirjutage!, Ärge kartke!).",
+    "Aplicar fórmulas de cortesía como 'Palun' (por favor) y 'Ole hea' (sé bueno/a) para suavizar peticiones."
   ],
+  "ingrediente_anterior": {
+    "titulo": "El Salto a B1: Desde los 14 Casos (L056) al Poder de la Voluntad Verbal",
+    "resumen": "En L056 cerramos el Módulo 8 dominando la escala completa de tiempo y frecuencia (alati, tavaliselt, reedel, juba, enam). Ya dominamos el espacio y el tiempo de los sustantivos.",
+    "conexion": "¡Bienvenido al Nivel B1! En este nivel dejas de ser un observador que sólo describe lo que ve para convertirte en un protagonista activo que influye en los demás. El primer paso es el Modo Imperativo (Käskiv kõneviis): aprender a pedir favores, dar indicaciones en la calle o en el trabajo y formular instrucciones amables y firmes."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEl modo **Imperativo (käskiv kõneviis)** se utiliza para expresar órdenes directas, peticiones formales, consejos u hojas de ruta e instrucciones de software destinadas a un operario o usuario.\n\nEn términos de código, equivale a **invocar funciones imperativas o comandos directos del sistema (Executive Commands)**: le indicamos al procesador exactamente qué método ejecutar en el hilo de ejecución activo (`run()`, `save()`, `exit()`).\n\nEl imperativo se divide según el interlocutor de la siguiente manera:\n\n**1. Segunda Persona Singular (Tú):**\n- **Forma afirmativa:** Es sumamente sencilla. Se utiliza directamente la **raíz de presente** del verbo (la primera persona del singular sin la `-n` final). No lleva sufijo.\n  - *kirjutama* (escribir) -> raíz: *kirjuta-* -> **Kirjuta!** (¡Escribe!).\n  - *salvestama* (guardar) -> raíz: *salvesta-* -> **Salvesta!** (¡Guarda!).\n- **Forma negativa:** Se antepone la partícula invariable **ära** a la raíz de presente:\n  - **Ära kirjuta!** (¡No escribas!).\n  - **Ära salvesta!** (¡No guardes!).\n\n**2. Segunda Persona Plural / Cortesía (Vosotros / Usted):**\n- **Forma afirmativa:** Se forma añadiendo el sufijo **`-ge`** o **`-ke`** (según la consonante de la raíz) directamente a la raíz de infinitivo o raíz del verbo sin la terminación del infinitivo en `-da`:\n  - *kirjutada* -> **Kirjutage!** (¡Escribid! / ¡Escriba!).\n  - *teha* -> **Tehke!** (¡Haced! / ¡Haga! - la *h* de teha se conserva).\n  - *tulla* -> **Tulge!** (¡Venid! / ¡Venga!).\n- **Forma negativa:** Se antepone la partícula invariable **ärge** al verbo en imperativo plural:\n  - **Ärge kirjutage!** (¡No escribáis! / ¡No escriba!).\n  - **Ärge tehke!** (¡No hagáis! / ¡No haga!).\n\n```\nImperativo Singular (Tú):      Salvesta! (Guarda)     /   Ära salvesta! (No guardes)\nImperativo Plural (Ustedes):   Salvestage! (Guarden)  /   Ärge salvestage! (No guarden)\n```\n\n#### Vocabulario nuevo\n- **käskiv kõneviis** (modo imperativo): *käskiv kõneviis* (forma nominativa) (pronunciación: [cæs-kiv ke-ne-viːs])\n- **käsk** (orden / instrucción): *käsk, käsu, käsku* (pronunciación: [cæsk])\n- **salvestama** (guardar / archivar): *salvestama / salvestada* (presente: *salvestan*) (pronunciación: [sal-ves-ta-ma])\n- **käivitama** (ejecutar / arrancar / lanzar): *käivitama / käivitada* (presente: *käivitan*) (pronunciación: [cæi-vi-ta-ma])\n- **sulgema** (cerrar): *sulgema / sulgeda* (presente: *sulgen*) (pronunciación: [sul-ge-ma])\n\n#### Ejemplos\n1. **Salvesta see fail uude kausta kohe pärast muudatusi!** (¡Guarda este archivo en la carpeta nueva inmediatamente después de los cambios!)\n2. **Käivitage süsteemi test uuesti ja vaadake logisid.** (Ejecutad / ejecute la prueba del sistema de nuevo y mirad los registros. *vaadake* = imperativo pl. de *vaatama*).\n3. **Ära kustuta neid andmeid andmebaasist!** (¡No borres estos datos de la base de datos!)\n4. **Ärge sulgege seda veebilehte, andmed laadivad veel.** (¡No cerréis esta página web, los datos aún están cargando!)\n5. **Tule siia minu töölaua juurde ja kontrolli seda viga.** (Ven aquí al lado de mi mesa de trabajo y comprueba este error.)\n6. **Tehkem see projekt valmis enne reede koosolekut!** (¡Hagamos este proyecto [terminémoslo] antes de la reunión del viernes! *Tehkem* = Primera persona plural exhortativa).\n\n#### Diálogo contextualizado\n* **Jaan:** Jüri, käivita (Imperativo sg.) see uus testserver ja kontrolli logisid! (Jüri, ¡ejecuta este servidor de pruebas nuevo y comprueba los registros!)\n* **Jüri:** Kas ma salvestan vanad failid teise serverisse? (¿Guardo los archivos viejos en el otro servidor?)\n* **Jaan:** Jah, kindlasti salvesta. Aga ära kustuta (Imperativo sg. neg.) mitte midagi andmebaasist! (Sí, guarda sin falta. ¡Pero no borres absolutamente nada de la base de datos!)\n* **Jüri:** Selge, ma teen seda kohe. (Entendido, lo haré de inmediato.)\n\n---",
+    "texto": "### El Modo Imperativo (Käskiv kõneviis): Dar Órdenes, Consejos e Instrucciones\n\nEl modo imperativo en estonio se utiliza para guiar acciones ajenas: desde una receta de cocina hasta instrucciones en software, pasando por favores amables en el trabajo y consejos entre amigos.\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     ARQUITECTURA DEL IMPERATIVO                          │\n├─────────────┬───────────────────────────────┬────────────────────────────┤\n│  Persona    │  Afirmativo                   │  Negativo                  │\n├─────────────┼───────────────────────────────┼────────────────────────────┤\n│  Sina (Tú)  │  Raíz pura de presente        │  ÄRA + raíz de presente    │\n│             │  (sin -n final)               │                            │\n│             │  • Kirjuta! (¡Escribe!)       │  • Ära kirjuta! (¡No...!)  │\n│             │  • Oota! (¡Espera!)           │  • Ära oota! (¡No...!)     │\n│             │  • Tule! (¡Ven!)              │  • Ära tule! (¡No...!)     │\n├─────────────┼───────────────────────────────┼────────────────────────────┤\n│  Teie       │  Raíz de DA-infinitivo        │  ÄRGE + verbo en -ge/-ke   │\n│  (Vosotros  │  + -GE / -KE                  │                            │\n│  / Usted)   │  • Kirjutage! (¡Escribid!)    │  • Ärge kirjutage!         │\n│             │  • Oodake! (¡Esperad!)        │  • Ärge oodake!            │\n│             │  • Tulge! (¡Venid!)           │  • Ärge tulge!             │\n└─────────────┴───────────────────────────────┴────────────────────────────┘\n```\n\n### 1. El Imperativo Singular (Sina - Tú)\nPara hablarle a un amigo, familiar o colega de confianza:\n- **Afirmativo:** Toma la 1ª persona singular del presente (*ma kirjutan, ma loen, ma ootan*) y quita la **`-n`** final:\n  - *kirjutama* -> *ma kirjutan* -> **Kirjuta!** (¡Escribe!)\n  - *lugema* -> *ma loen* -> **Loe!** (¡Lee!)\n  - *ootama* -> *ma ootan* -> **Oota!** (¡Espera!)\n  - *tulema* -> *ma tulen* -> **Tule!** (¡Ven!)\n- **Negativo:** Usa la palabra **ära** seguida de esa misma raíz:\n  - **Ära tee!** (¡No lo hagas!)\n  - **Ära unusta!** (¡No te olvides!)\n  - **Ära muretse!** (¡No te preocupes!)\n\n### 2. El Imperativo Plural y Formal (Teie - Vosotros / Usted)\nPara hablarle a un grupo de personas o a alguien con respeto formal:\n- **Afirmativo:** Se añade **`-ge`** tras vocal o consonante sonora, y **`-ke`** tras consonantes sordas (*k, p, t, s, h*):\n  - *kirjutada* -> **Kirjutage!** (¡Escriban! / ¡Escribid!)\n  - *tulla* -> **Tulge!** (¡Vengan! / ¡Venid!)\n  - *oodata* (raíz ooda-) -> **Oodake!** (¡Esperen! / ¡Esperad!)\n  - *teha* (raíz teh-) -> **Tehke!** (¡Hagan! / ¡Haced!)\n  - *vaadata* (raíz vaada-) -> **Vaadake!** (¡Miren! / ¡Mirad!)\n- **Negativo:** Se antepone **ärge** al verbo con su sufijo `-ge/-ke`:\n  - **Ärge kartke!** (¡No teman! / ¡No tengan miedo!)\n  - **Ärge unustage!** (¡No olviden!)\n\n### Fórmulas de Cortesía y Suavizadores\nPara no sonar brusco, los estonios suelen anteponer o posponer:\n- **Palun...** (Por favor...): *Palun istuge!* (Por favor, tomen asiento).\n- **Ole hea / Olge head...** (Sé tan amable / Sean tan amables): *Ole hea, anna mulle soola.* (Sé tan amable de pasarme la sal).",
     "ejemplos": [
       {
-        "estonio": "käskiv kõneviis",
-        "traduccion": "modo imperativo",
-        "nota_fonetica": "[käskiv kõneviis]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ole hea, ava aken ja lase värsket õhku tuppa!",
+        "traduccion": "Sé tan amable, ¡abre la ventana y deja entrar aire fresco a la habitación!",
+        "nota_fonetica": "[o-le he-a a-va ak-ken ya la-se vaers-ket eoh-ku tup-pa]",
+        "contexto": "Petición cordial entre compañeros de habitación",
+        "porque_cambia": "Imperativo singular 'ava' (avama) y 'lase' (laskma)."
       },
       {
-        "estonio": "käsk",
-        "traduccion": "orden / instrucción",
-        "nota_fonetica": "[käsk]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ära muretse, kõik saab korda!",
+        "traduccion": "¡No te preocupes, todo se solucionará!",
+        "nota_fonetica": "[ae-ra mu-ret-se keoyk saab kor-da]",
+        "contexto": "Consolando y animando a un amigo",
+        "porque_cambia": "Negación singular: 'ära' + raíz presente 'muretse'."
       },
       {
-        "estonio": "salvestama",
-        "traduccion": "guardar / archivar",
-        "nota_fonetica": "[salvestama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Palun astuge sisse ja võtke mantel ära!",
+        "traduccion": "¡Por favor, pasen adentro y quítense el abrigo!",
+        "nota_fonetica": "[pa-lun as-tu-ge sis-se ya veot-ke man-tel ae-ra]",
+        "contexto": "Recibiendo invitados formalmente en casa o consulta",
+        "porque_cambia": "Imperativo plural/formal con sufijos -ge ('astuge') y -ke ('võtke')."
       },
       {
-        "estonio": "käivitama",
-        "traduccion": "ejecutar / arrancar / lanzar",
-        "nota_fonetica": "[käivitama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ärge hilinege homsele tähtsale koosolekule!",
+        "traduccion": "¡No lleguen tarde a la importante reunión de mañana!",
+        "nota_fonetica": "[aer-ge hi-li-ne-ge hom-se-le taeht-sa-le koos-o-le-ku-le]",
+        "contexto": "Instrucción de un director a su equipo de trabajo",
+        "porque_cambia": "Negación plural: 'ärge' + verbo con -ge 'hilinege'."
       },
       {
-        "estonio": "sulgema",
-        "traduccion": "cerrar",
-        "nota_fonetica": "[sulgema]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kuula hoolega seda eesti laulu ja pane tähele sõnu!",
+        "traduccion": "¡Escucha con atención esta canción estonia y fíjate en las palabras!",
+        "nota_fonetica": "[kuu-la hoo-le-ga se-da ees-ti lau-lu ya pa-ne tae-he-le seoe-nu]",
+        "contexto": "Consejo pedagógico del profesor de idiomas",
+        "porque_cambia": "Imperativo singular: 'kuula' (kuulama) y expresión 'pane tähele'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Modo imperativo: formación y usos",
+        "titulo": "Comparativa de Verbos Frecuentes en Imperativo",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Infinitivo (-ma)",
+          "Tú (Sina afirmativo)",
+          "Tú (Sina negativo)",
+          "Vosotros/Usted (Teie afir.)",
+          "Vosotros/Usted (Teie neg.)"
         ],
         "filas": [
           [
-            "käskiv kõneviis",
-            "käskiv kõneviis",
-            "modo imperativo"
+            "kirjutama (escribir)",
+            "Kirjuta!",
+            "Ära kirjuta!",
+            "Kirjutage!",
+            "Ärge kirjutage!"
           ],
           [
-            "käsk",
-            "käsk",
-            "orden / instrucción"
+            "tegema (hacer)",
+            "Tee!",
+            "Ära tee!",
+            "Tehke!",
+            "Ärge tehke!"
           ],
           [
-            "salvestama",
-            "salvestama / salvestada",
-            "guardar / archivar"
+            "tulema (venir)",
+            "Tule!",
+            "Ära tule!",
+            "Tulge!",
+            "Ärge tulge!"
           ],
           [
-            "käivitama",
-            "käivitama / käivitada",
-            "ejecutar / arrancar / lanzar"
+            "ootama (esperar)",
+            "Oota!",
+            "Ära oota!",
+            "Oodake!",
+            "Ärge oodake!"
           ],
           [
-            "sulgema",
-            "sulgema / sulgeda",
-            "cerrar"
+            "minema (ir)",
+            "Mine!",
+            "Ära mine!",
+            "Minge!",
+            "Ärge minge!"
+          ],
+          [
+            "olema (ser/estar)",
+            "Ole!",
+            "Ära ole!",
+            "Olge!",
+            "Ärge olge!"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
       "palabra": "käskiv kõneviis",
       "traduccion": "modo imperativo",
-      "pronunciacion_ipa": "[käskiv kõneviis]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "käskiv kõneviis",
-        "genitivo": "käskiv kõneviis",
-        "partitivo": "käskiv kõneviis"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "ejemplo": "Käskiv kõneviis väljendab soove ja käske.",
+      "audio": "kaskiv_koneviis"
     },
     {
-      "palabra": "käsk",
-      "traduccion": "orden / instrucción",
-      "pronunciacion_ipa": "[käsk]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "käsk",
-        "genitivo": "käsu",
-        "partitivo": "käsku"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "palun",
+      "traduccion": "por favor / de nada",
+      "ejemplo": "Palun ava see uks.",
+      "audio": "palun"
     },
     {
-      "palabra": "salvestama",
-      "traduccion": "guardar / archivar",
-      "pronunciacion_ipa": "[salvestama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "salvestama / salvestada",
-        "genitivo": "salvestama / salvestada",
-        "partitivo": "salvestama / salvestada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "ära",
+      "traduccion": "no (para imperativo singular)",
+      "ejemplo": "Ära karda!",
+      "audio": "ara"
     },
     {
-      "palabra": "käivitama",
-      "traduccion": "ejecutar / arrancar / lanzar",
-      "pronunciacion_ipa": "[käivitama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "käivitama / käivitada",
-        "genitivo": "käivitama / käivitada",
-        "partitivo": "käivitama / käivitada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "ärge",
+      "traduccion": "no (para imperativo plural / formal)",
+      "ejemplo": "Ärge muretsege!",
+      "audio": "arge"
     },
     {
-      "palabra": "sulgema",
-      "traduccion": "cerrar",
-      "pronunciacion_ipa": "[sulgema]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "sulgema / sulgeda",
-        "genitivo": "sulgema / sulgeda",
-        "partitivo": "sulgema / sulgeda"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "ole hea",
+      "traduccion": "sé tan amable / por favor (tú)",
+      "ejemplo": "Ole hea ja aita mind.",
+      "audio": "ole_hea"
+    },
+    {
+      "palabra": "olge head",
+      "traduccion": "sean tan amables (ustedes)",
+      "ejemplo": "Olge head ja istuge.",
+      "audio": "olge_head"
+    },
+    {
+      "palabra": "ettevaatust",
+      "traduccion": "¡cuidado! / ¡atención!",
+      "ejemplo": "Ettevaatust, trepp on libe!",
+      "audio": "ettevaatust"
+    },
+    {
+      "palabra": "kuulama",
+      "traduccion": "escuchar",
+      "ejemplo": "Kuula seda uudist!",
+      "audio": "kuulama"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Preparando la Cena de Bienvenida",
+      "contexto": "Dos amigos cocinan juntos en la cocina y uno da instrucciones al otro.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Marta",
+          "texto": "Peeter, ole hea, lõika see leib viiludeks ja pane taldrikule!",
+          "traduccion": "¡Peeter, sé tan amable de cortar este pan en rebanadas y ponerlo en el plato!"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Peeter",
+          "texto": "Kohe teen! Kas ma panen või ka lauale?",
+          "traduccion": "¡Lo hago enseguida! ¿Pongo también mantequilla en la mesa?"
+        },
+        {
+          "personaje": "Marta",
+          "texto": "Jah, pane! Aga ära ava veel seda mahla, ootame külalisi.",
+          "traduccion": "¡Sí, ponla! Pero no abras todavía este zumo, esperemos a los invitados."
+        },
+        {
+          "personaje": "Peeter",
+          "texto": "Hästi, ma ootan. Kuule, uksikell heliseb!",
+          "traduccion": "Bien, espero. ¡Oye, suena el timbre!"
+        },
+        {
+          "personaje": "Marta",
+          "texto": "Mine ava uks ja ütle neile: 'Tere tulemast, astuge sisse!'",
+          "traduccion": "¡Ve a abrir la puerta y diles: 'Bienvenidos, pasen adentro!'!"
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Modo Imperativo (Käskiv kõneviis)",
+    "instrucciones": "Realiza estos 4 ejercicios a mano en tu cuaderno para fijar las formas directas y de cortesía del imperativo.",
+    "secciones": [
+      {
+        "seccion": "1. Identificación y Análisis de Imperativos",
+        "tipo": "analisis",
+        "instruccion": "Copia las oraciones, subraya el verbo en imperativo e indica si se dirige a 'sina' (tú) o a 'teie' (vosotros/formal) y si es afirmativo o negativo.",
+        "items": [
+          "1. 'Palun tulge homme hommikul kell üheksa!' -> Verbo: ______, Sujeto: ______, Tipo: ______",
+          "2. 'Ära jäta oma võtmeid lauale!' -> Verbo: ______, Sujeto: ______, Tipo: ______",
+          "3. 'Võtke need dokumendid kaasa!' -> Verbo: ______, Sujeto: ______, Tipo: ______",
+          "4. 'Ärge rääkige valjult raamatukogus!' -> Verbo: ______, Sujeto: ______, Tipo: ______"
+        ]
+      },
+      {
+        "seccion": "2. Conversión Singular a Plural / Formal",
+        "tipo": "transformacion",
+        "instruccion": "Transforma cada instrucción informal en singular (sina) a su forma formal o grupal en plural (teie).",
+        "items": [
+          "1. 'Kirjuta oma nimi siia!' -> Plural/Formal: ___________________________________",
+          "2. 'Ära unusta passi koju!' -> Plural/Formal: ___________________________________",
+          "3. 'Tule minu juurde kontorisse!' -> Plural/Formal: _____________________________",
+          "4. 'Ära joo külma vett!' -> Plural/Formal: _____________________________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Peticiones y Consejos",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio usando la forma imperativa adecuada con fórmulas de cortesía.",
+        "items": [
+          "1. ¡Por favor, toma asiento y espera aquí! (Formal / Teie)",
+          "2. ¡No tengas miedo, todo va a salir bien! (Informal / Sina)",
+          "3. ¡Sé tan amable y ayúdame con esta maleta! (Informal / Sina)",
+          "4. ¡No lleguéis tarde al tren de Tartu! (Plural / Teie)"
+        ]
+      },
+      {
+        "seccion": "4. Una Guía de Instrucciones de Mi Rutina",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno una lista de 5 consejos para un nuevo estudiante de estonio utilizando al menos 3 imperativos afirmativos y 2 negativos.",
+        "items": [
+          "Consejo 1 (afirmativo tú): Õpi iga päev ...",
+          "Consejo 2 (afirmativo tú): Kuula palju ...",
+          "Consejo 3 (negativo tú): Ära karda ...",
+          "Consejo 4 (negativo tú): Ära unusta ...",
+          "Consejo 5 (cortés plural): Harjutage alati ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Singular: raíz de presente sin -n (Kirjuta!), negativo con 'ära' (Ära kirjuta!). Plural/Formal: infinitivo DA sin -da + -ge/-ke (Kirjutage!, Tehke!), negativo con 'ärge' (Ärge kirjutage!).",
+      "errores_comunes": "Confundir 'ära' con 'ärge'. 'Ära' es solo para tú (singular). Para ustedes o usted siempre es 'ärge' seguido de la forma con -ge/-ke ('ärge unustage').",
+      "consejo_estudio": "Pon post-its en casa con imperativos en estonio: 'Kustuta tuli!' (¡Apaga la luz!), 'Sulge uks!' (¡Cierra la puerta!)."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Soñando con Hipótesis con el Condicional -KS (L060)",
+    "descripcion": "Ahora ya sabes cómo dar instrucciones directas y educadas (Kirjuta! / Kirjutage!).",
+    "puente": "En L060 aprenderás el modo más diplomático y reflexivo del estonio: el Modo Condicional en -KS ('Ma teeksin' = yo haría, 'Kui mul oleks aega...' = si tuviera tiempo)."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la instrucción correcta que le darías a un colega: \"¡Prueba el software!\"",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Cómo se dice '¡No te preocupes!' dirigiéndote a un amigo en estonio?",
       "opciones": [
-        "- a) *Testi tarkvara!* (raíz de presente de testima)"
+        "Ära muretse!",
+        "Ärge muretsege!",
+        "Ei muretse!",
+        "Mitte muretsema!"
       ],
-      "respuesta_correcta": "a",
-      "feedback": "Opción a es correcta. Feedback: *\"¡Excelente! 'Testi' es la raíz de presente pura de testima y sirve para el imperativo singular\"*.-"
+      "respuesta_correcta": 0,
+      "explicacion": "Para la 2ª persona singular informal se utiliza 'ära' + la raíz de presente: 'Ära muretse!'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la partícula de imperativo negativo plural (*Ärge*) para completar: \"No cierren el servidor\".",
-      "pregunta": "Frase: `____________ sulgege serverit!`",
-      "respuesta_correcta": "Ärge",
-      "feedback": "Entrada esperada: `Ärge` (o `ärge`). Feedback: *\"¡Perfecto! 'Ärge' acompaña a las formas en -ge/-ke para estructurar la prohibición en plural\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la forma correcta de imperativo plural/formal: 'Palun _____ (vengan) homme koosolekule!'.",
+      "opciones": [
+        "tulge",
+        "tule",
+        "tulla",
+        "tulete"
+      ],
+      "respuesta_correcta": "tulge",
+      "explicacion": "La forma de 2ª persona plural/formal del verbo 'tulema' es 'tulge' (tulla -> tul- + -ge)."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué partícula negativa se utiliza para dar órdenes negativas a un grupo o formalmente (Teie)?",
+      "opciones": [
+        "ärge",
+        "ära",
+        "ei",
+        "pole"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "'Ärge' es la partícula negativa exclusiva del imperativo plural y formal (ej. 'Ärge muretsege!')."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el infinitivo con el comando imperativo afirmativo en plural.",
-      "pregunta": "- `tegema` -> `Tehke!` (¡Hagan!)",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado las firmas imperativas en plural\"*.-"
+      "pregunta": "¿El imperativo singular afirmativo (tú) se forma quitando la '-n' de la 1ª persona presente (ej. Ma loen -> Loe!)?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. La regla de oro del imperativo singular es usar la raíz de presente idéntica a 'mina' sin la terminación '-n'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "käskiv kõneviis [[käskiv kõneviis]]",
-      "käsk [[käsk]]",
-      "salvestama [[salvestama]]",
-      "käivitama [[käivitama]]",
-      "sulgema [[sulgema]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

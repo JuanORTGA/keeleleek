@@ -4,7 +4,7 @@
 
 @layer base {
   html {
-    font-size: 15px;
+    font-size: 13px;
     -webkit-text-size-adjust: 100%;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
@@ -13,7 +13,13 @@
 
   @media (min-width: 1280px) {
     html {
-      font-size: 16px;
+      font-size: 13.25px;
+    }
+  }
+
+  @media (min-width: 1680px) {
+    html {
+      font-size: 13.75px;
     }
   }
 
@@ -27,7 +33,7 @@
   h4,
   h5,
   h6 {
-    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-family: 'Space Grotesk', 'Outfit', sans-serif;
     @apply tracking-tight;
   }
 
@@ -52,13 +58,45 @@
   @apply bg-slate-700/50 rounded-full hover:bg-slate-600/50;
 }
 
+/* Hide scrollbars completely on containers marked with .no-scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
+
+/* Custom Scrollbar Azul para paneles Keeleleek */
+.custom-scrollbar-blue {
+  scrollbar-width: thin;
+  scrollbar-color: #0072CE transparent;
+}
+
+.custom-scrollbar-blue::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.custom-scrollbar-blue::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar-blue::-webkit-scrollbar-thumb {
+  background-color: #0072CE;
+  border-radius: 9999px;
+}
+
+.custom-scrollbar-blue::-webkit-scrollbar-thumb:hover {
+  background-color: #005bb0;
+}
+
 /* Grammar terminal design headers */
 .terminal-header {
   @apply flex items-center gap-1.5 px-3 py-1.5 bg-slate-950/80 border-b border-slate-700/80 rounded-t-lg select-none;
-}
-
-.terminal-dot {
-  @apply w-2.5 h-2.5 rounded-full;
 }
 
 /* Button style with specific bottom border and 3D hover scale */
@@ -109,4 +147,74 @@
 
 .animate-marquee:hover {
   animation-play-state: paused;
+}
+
+/* ══════════════════════════════════════════════════════
+   ESTILOS DE IMPRESIÓN EDITORIAL (TÖÖVIHIK / WORKBOOK)
+   ══════════════════════════════════════════════════════ */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 15mm 15mm 20mm 15mm;
+  }
+
+  body {
+    background: white !important;
+    color: black !important;
+    font-size: 11pt !important;
+    line-height: 1.4 !important;
+  }
+
+  /* Ocultar elementos no imprimibles */
+  nav,
+  aside,
+  header,
+  footer,
+  .print-hidden,
+  button,
+  input[type="button"],
+  .no-print {
+    display: none !important;
+  }
+
+  /* Ajustar contenedor principal al 100% */
+  main,
+  .max-w-5xl,
+  .container {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  /* Evitar saltos de página dentro de un mismo ejercicio */
+  .print-exercise-item {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    border-bottom: 1px dashed #bbb !important;
+    padding-bottom: 12pt !important;
+    margin-bottom: 12pt !important;
+  }
+
+  /* Salto de página forzado para la clave de respuestas */
+  .print-page-break,
+  .page-break-before {
+    page-break-before: always !important;
+    break-before: page !important;
+  }
+
+  /* Renglón pautado para escritura a mano */
+  .handwriting-line {
+    display: block !important;
+    width: 100% !important;
+    height: 18pt !important;
+    border-bottom: 1px dotted #666 !important;
+    margin-top: 8pt !important;
+  }
+
+  .handwriting-line-wide {
+    height: 26pt !important;
+    border-bottom: 1.5px dotted #555 !important;
+  }
 }

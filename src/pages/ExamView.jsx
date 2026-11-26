@@ -1,6 +1,7 @@
 import React from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { useExam } from '../hooks/useExam';
+import { useTranslation } from '../stores/useLanguageStore';
 import ModuleExam from '../components/lesson/ModuleExam';
 import { ArrowLeft } from 'lucide-react';
 import { motion } from 'framer-motion';
@@ -30,6 +31,7 @@ class ExamViewBoundary extends React.Component {
 export const ExamViewContent = () => {
   const { moduleId } = useParams();
   const navigate = useNavigate();
+  const { t } = useTranslation();
   
   const { currentExam, examLoading, examError, startExam, submitExam, exitExam } = useExam();
 
@@ -60,7 +62,7 @@ export const ExamViewContent = () => {
           <div className="absolute w-6 h-6 bg-[#0072CE]/10 rounded-full animate-pulse"></div>
         </div>
         <h2 className="text-[#0072CE] font-extrabold text-2xl tracking-tight mb-2">KeeleLeek</h2>
-        <span className="text-slate-500 text-sm font-medium uppercase tracking-widest">Cargando examen...</span>
+        <span className="text-slate-500 text-sm font-medium uppercase tracking-widest">{t('examLoading')}</span>
       </div>
     );
   }
@@ -68,12 +70,12 @@ export const ExamViewContent = () => {
   if (examError || !currentExam) {
     return (
       <div className="p-6 rounded-2xl bg-red-50 border border-red-200 text-red-600 font-sans text-sm text-center space-y-4 shadow-sm">
-        <p className="font-bold">Error de carga: El examen del módulo '{moduleId}' no existe. Asegúrate de ejecutar 'npm run generate' para inicializar el contenido.</p>
+        <p className="font-bold">Error: El examen del módulo '{moduleId}' no está disponible.</p>
         <button
           onClick={() => navigate('/dashboard')}
           className="px-5 py-2.5 bg-red-100 hover:bg-red-200 border border-red-200 rounded-xl text-red-700 text-xs font-bold transition-colors"
         >
-          Volver al panel
+          {t('examReturnDashboard')}
         </button>
       </div>
     );
@@ -90,7 +92,7 @@ export const ExamViewContent = () => {
           onClick={handleExit}
           className="font-sans font-bold text-xs text-[#0072CE] hover:text-[#005ba4] flex items-center gap-1.5 transition-colors bg-[#0072CE]/10 px-4 py-2 rounded-full border border-[#0072CE]/20 hover:bg-[#0072CE]/20"
         >
-          <ArrowLeft size={14} /> Volver al panel principal
+          <ArrowLeft size={14} /> {t('examReturnDashboard')}
         </button>
       </div>
 

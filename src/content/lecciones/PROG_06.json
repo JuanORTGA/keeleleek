@@ -1,194 +1,279 @@
 {
   "id_leccion": "PROG_06",
-  "nivel": "B2-C1 (IT)",
-  "modulo": "Especialidad: IT & Software (I)",
-  "titulo": "Estructuras de control y bucles",
+  "nivel": "PROG (IT & Startups)",
+  "modulo": "Módulo 13: IT Tech: Estonio para Startups",
+  "titulo": "Ciberseguridad y e-Residency: El Modelo e-Estonia",
   "objetivos": [
-    "Comprender los fundamentos de Estructuras de control y bucles.",
-    "Aprender el vocabulario representativo relacionado con el tema.",
-    "Practicar las declinaciones gramaticales asociadas."
+    "Comprender la terminología de ciberseguridad, criptografía y gobernanza de datos en estonio.",
+    "Dominar los conceptos de la sociedad digital estonia: digi-ID, Mobiil-ID, Smart-ID y e-Residency.",
+    "Aprender a discutir sobre la firma digital (digiallkiri), el cifrado de datos y los certificados criptográficos.",
+    "Conocer el funcionamiento del bus de datos seguro de Estonia: el protocolo X-Road (X-tee).",
+    "Expresar políticas de seguridad de la información, autenticación de dos factores (2FA) y gestión de vulnerabilidades."
   ],
+  "ingrediente_anterior": {
+    "titulo": "IT_05: Frontend, UI/UX y Accesibilidad en Tallinn Tech",
+    "resumen": "Aprendiste a discutir sobre diseño adaptativo, componentes de interfaz y directrices de accesibilidad digital WCAG.",
+    "conexion": "Toda aplicación frontend y servicio digital en Estonia debe integrarse de forma segura con la infraestructura nacional de identidad digital y los estándares de ciberseguridad más avanzados del planeta."
+  },
   "explicacion": {
-    "texto": "\n# Lección PROG_06: Estructuras de control y bucles (B2-C1 (IT))\n\nBienvenido a la lección de **Estructuras de control y bucles**. En esta unidad abordamos conceptos lingüísticos esenciales del estonio, estructurados para lograr un progreso óptimo y una comprensión lógica, muy similar a la estructura de un algoritmo de programación.\n\n## 1. Fundamento Teórico y Gramatical\n\nEl estonio posee un sistema de 14 casos que determinan la función del sustantivo en la oración. A diferencia del español o del inglés, las preposiciones son poco comunes; en su lugar, se utilizan declinaciones al final de la palabra.\n\nPor ejemplo, la palabra **haru** (rama/condicional) se declina de distintas formas según su caso:\n* **Nominativo (Nimetav):** Sin sufijos, representa el sujeto. Ej. *Tere!*\n* **Genitivo (Omastav):** Indica posesión. Generalmente añade una vocal al final de la raíz.\n* **Partitivo (Osastav):** Indica objetos parciales, cantidades o negaciones.\n\n## 2. Aplicación Práctica del Caso Gramatical\n\nAl interactuar con el entorno informático, usaremos expresiones como:\n* *Ma kasutan protsessorit* (Uso el procesador - Caso partitivo).\n* *Andmed on andmebaasis* (Los datos están en la base de datos - Caso inesivo).\n\nLa gradación consonántica (tugev/nõrk aste) altera las consonantes dobles o fuertes (como k, p, t) al pasar del nominativo al genitivo. Es un proceso sistemático que analizaremos detenidamente.\n\n### Resumen de Reglas Clave:\n1. **Regla de Cantidad:** La duración de vocales y consonantes se divide en tres niveles de cantidad (largo, muy largo, corto).\n2. **Gradación Consonántica:** El cambio de grado consonántico ocurre en consonantes oclusivas cuando se cierra la sílaba en el genitivo.\n3. **Casos Locativos:** Los sufijos *-s, -st, -sse* indican dentro/fuera/hacia el interior, mientras que *-l, -lt, -le* indican encima/desde la superficie/hacia la superficie.\n",
+    "texto": "Estonia es pionera global en gobernanza digital y ciberseguridad, sede del Centro de Excelencia de Ciberdefensa Cooperativa de la OTAN (*NATO CCDCOE*) en Tallin. Prácticamente el 99% de los trámites públicos y bancarios se realizan en línea con firma digital jurídicamente vinculante.\n\n### 1. Pilares de la Identidad Digital en Estonia\n\n* **ID-kaart:** Tarjeta nacional de identidad electrónica con chip criptográfico.\n* **Digi-ID ja e-Residentsus:** Identidad digital para trámites en línea y el programa de e-Residency que permite a emprendedores de todo el mundo gestionar empresas estonias a distancia.\n* **Smart-ID ja Mobiil-ID:** Métodos de autenticación y firma basados en aplicaciones móviles y tarjetas SIM seguras con códigos PIN1 (autenticación) y PIN2 (firma digital).\n* **Digiallkiri (digitaalallkiri):** Firma digital con valor legal idéntico a la manuscrita en toda la Unión Europea (reglamento eIDAS).\n\n### 2. El Protocolo X-tee (X-Road)\n\nEl sistema nervioso digital de Estonia se llama **X-tee**. Es una capa de intercambio de datos distribuida, segura y cifrada entre bases de datos del estado y empresas privadas:\n* Cada intercambio de datos está firmado digitalmente y sellado en el tiempo (*ajatemplitud*).\n* Principio de una sola vez (*once-only principle*): el estado nunca pide dos veces el mismo dato a un ciudadano.\n\n### 3. Vocabulario de Ciberseguridad e Ingeniería Defensiva\n\n* **Küberturvalisus:** Ciberseguridad.\n* **Krüpteerimine ja dekrüpteerimine:** Cifrado y descifrado de datos.\n* **Haavatavus:** Vulnerabilidad de seguridad (*turvaauk / haavatavus*).\n* **Kaheastmeline autentimine (2FA):** Autenticación de doble factor.\n* **Õngitusrünnak:** Ataque de phishing.\n* **Teenusetõkestusrünnak (DDoS):** Ataque de denegación de servicio distribuido.",
     "ejemplos": [
       {
-        "estonio": "haru on siin.",
-        "traduccion": "rama/condicional está aquí.",
-        "nota_fonetica": "[ˈhɑru]",
-        "contexto": "Uso cotidiano y conversación práctica",
-        "porque_cambia": "Declinación estándar del término 'haru'"
+        "estonio": "Kõik lepingud allkirjastatakse digitaalselt Smart-ID või ID-kaardi abil.",
+        "traduccion": "Todos los contratos se firman digitalmente mediante Smart-ID o tarjeta de identidad.",
+        "nota_fonetica": "[kɤik ˈle.piŋ.gud ˌɑlː.kir.jɑsˈtɑk.se ˌdi.giˈtɑːl.selt ˈsmɑrt.iːˌdeː vɤi ˈiːˌdeːˌkɑːr.di ˈɑ.bil]",
+        "contexto": "Explicación del proceso formal de contratación en una empresa estonia.",
+        "porque_cambia": "'Allkirjastatakse' es la voz pasiva de presente; 'abil' rige caso genitivo."
       },
       {
-        "estonio": "tsükkel on siin.",
-        "traduccion": "bucle está aquí.",
-        "nota_fonetica": "[ˈtsykːel]",
-        "contexto": "Uso cotidiano y conversación práctica",
-        "porque_cambia": "Declinación estándar del término 'tsükkel'"
+        "estonio": "X-tee tagab turvalise ja krüpteeritud andmevahetuse erinevate infosüsteemide vahel.",
+        "traduccion": "X-Road garantiza un intercambio de datos seguro y cifrado entre diferentes sistemas de información.",
+        "nota_fonetica": "[ˈiksˌteː tɑˈgɑb ˈtur.vɑ.li.se jɑ ˈkryp.teː.ri.tud ˈɑnd.meˌvɑ.he.tu.se ˈe.ri.ne.vɑ.te ˈin.foˌsys.teː.mi.de ˈvɑ.hel]",
+        "contexto": "Presentación técnica de arquitectura de interoperabilidad nacional.",
+        "porque_cambia": "La posposición 'vahel' rige genitivo plural ('erinevate infosüsteemide vahel')."
       },
       {
-        "estonio": "kordus on siin.",
-        "traduccion": "iteración está aquí.",
-        "nota_fonetica": "[ˈkordus]",
-        "contexto": "Uso cotidiano y conversación práctica",
-        "porque_cambia": "Declinación estándar del término 'kordus'"
-      },
-      {
-        "estonio": "katkestama on siin.",
-        "traduccion": "interrumpir (break) está aquí.",
-        "nota_fonetica": "[ˈkɑtkes.tɑmɑ]",
-        "contexto": "Uso cotidiano y conversación práctica",
-        "porque_cambia": "Declinación estándar del término 'katkestama'"
+        "estonio": "Tuvastasime süsteemis kriitilise haavatavuse ja paigaldasime turvapaiga koheselt.",
+        "traduccion": "Identificamos una vulnerabilidad crítica en el sistema e instalamos el parche de seguridad de inmediato.",
+        "nota_fonetica": "[ˈtu.vɑs.tɑ.si.me ˈsys.teː.mis ˈkriː.ti.li.se ˈhɑː.vɑ.tɑ.vu.se jɑ ˈpɑi.gɑl.dɑ.si.me ˈtur.vɑˌpɑi.gɑ ˈko.he.selt]",
+        "contexto": "Comunicado del equipo de seguridad tras resolver una alerta de ciberdefensa.",
+        "porque_cambia": "Uso del genitivo singular ('kriitilise haavatavuse' y 'turvapaiga') como objetos directos totales."
       }
     ],
     "tablas": [
       {
-        "titulo": "Casos básicos de la palabra 'haru'",
+        "titulo": "Ecosistema e-Estonia y Conceptos de Ciberseguridad",
         "encabezados": [
-          "Caso",
-          "Singular",
-          "Función"
+          "Concepto Digital",
+          "Término en Estonio",
+          "Función Operativa",
+          "Relevancia Práctica"
         ],
         "filas": [
           [
-            "Nominativo",
-            "haru",
-            "Sujeto / Quién"
+            "Firma digital",
+            "Digiallkiri / Digiallkirjastamine",
+            "Criptografía asimétrica PKI",
+            "Validez legal plena en la UE"
           ],
           [
-            "Genitivo",
-            "haru",
-            "Posesión / De quién"
+            "X-Road",
+            "X-tee",
+            "Bus de datos federado",
+            "Conecta banca, salud, policía y hacienda"
           ],
           [
-            "Partitivo",
-            "haru",
-            "Objeto parcial / Cantidad"
+            "PIN 1",
+            "PIN1 kood (isikutuvastus)",
+            "Autenticación de identidad",
+            "Demuestra quién eres"
+          ],
+          [
+            "PIN 2",
+            "PIN2 kood (allkirjastamine)",
+            "Autorización y firma vinculante",
+            "Equivale a tu firma en papel"
+          ],
+          [
+            "Phishing",
+            "Õngitsemine / Õngitusrünnak",
+            "Ingeniería social maliciosa",
+            "Intento de robo de credenciales"
+          ],
+          [
+            "Parche de seguridad",
+            "Turvapaik / Turvavärskendus",
+            "Actualización correctiva",
+            "Cierra vulnerabilidades conocidas"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el lenguaje formal e informal difieren sutilmente. El uso del pronombre 'Teie' es común con personas de respeto o desconocidos, mientras que 'Sina' se reserva para amigos, familiares y la vibrante comunidad tecnológica."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "haru",
-      "traduccion": "rama/condicional",
-      "pronunciacion_ipa": "[ˈhɑru]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "haru",
-        "genitivo": "haru",
-        "partitivo": "haru"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "küberturvalisus",
+      "traduccion": "ciberseguridad",
+      "ejemplo": "Eesti on rahvusvaheliselt tunnustatud küberturvalisuse liider.",
+      "audio": "kuberturvalisus.mp3"
     },
     {
-      "palabra": "tsükkel",
-      "traduccion": "bucle",
-      "pronunciacion_ipa": "[ˈtsykːel]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tsükkel",
-        "genitivo": "tsükli",
-        "partitivo": "tsüklit"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "digiallkiri",
+      "traduccion": "firma digital",
+      "ejemplo": "Digiallkiri säästab igal aastal miljoneid lehti paberit ja tuhandeid töötunde.",
+      "audio": "digiallkiri.mp3"
     },
     {
-      "palabra": "kordus",
-      "traduccion": "iteración",
-      "pronunciacion_ipa": "[ˈkordus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kordus",
-        "genitivo": "korduse",
-        "partitivo": "kordust"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "haavatavus",
+      "traduccion": "vulnerabilidad de seguridad",
+      "ejemplo": "Turvaeksperdid kontrollivad koodi, et leida võimalikke haavatavusi.",
+      "audio": "haavatavus.mp3"
     },
     {
-      "palabra": "katkestama",
-      "traduccion": "interrumpir (break)",
-      "pronunciacion_ipa": "[ˈkɑtkes.tɑmɑ]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "katkestada",
-        "genitivo": "katkestan",
-        "partitivo": "katkestab"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "krüpteerimine",
+      "traduccion": "cifrado / encriptación",
+      "ejemplo": "Kõik tundlikud andmed salvestatakse tugeva krüpteerimisega.",
+      "audio": "krupteerimine.mp3"
+    },
+    {
+      "palabra": "autentimine",
+      "traduccion": "autenticación",
+      "ejemplo": "Kaheastmeline autentimine kaitseb kasutajakontot volitamata ligipääsu eest.",
+      "audio": "autentimine.mp3"
+    },
+    {
+      "palabra": "andmekaitse",
+      "traduccion": "protección de datos (GDPR / isikuandmed)",
+      "ejemplo": "Isikuandmete kaitse seadus määrab rangelt kindlaks andmete töötlemise reeglid.",
+      "audio": "andmekaitse.mp3"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Discusión en el entorno de desarrollo",
-      "contexto": "Intercambio de opiniones sobre la arquitectura",
+      "titulo": "Reunión de Seguridad: Integración de Autenticación con Smart-ID",
+      "contexto": "Siim (Security Engineer) y Kaspar (Backend Dev) discuten el flujo de firma digital.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kas see protsessor on uus?",
-          "traduccion": "¡Hola! ¿Este procesador es nuevo?",
-          "tiempo": "presente"
+          "hablante": "Siim (Security Engineer)",
+          "texto": "Tere Kaspar! Kuidas edeneb uue kliendiportaali Smart-ID ja Mobiil-ID integratsioon?",
+          "traduccion": "¡Hola Kaspar! ¿Cómo avanza la integración de Smart-ID y Mobiil-ID del nuevo portal de clientes?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Jah, see töötab väga hästi.",
-          "traduccion": "Sí, funciona muy bien.",
-          "tiempo": "presente"
+          "hablante": "Kaspar (Backend Dev)",
+          "texto": "Tere Siim! Autentimine (PIN1) töötab juba suurepäraselt. Nüüd tegelen maksejuhiste digiallkirjastamise (PIN2) valideerimisega.",
+          "traduccion": "¡Hola Siim! La autenticación (PIN1) ya funciona a la perfección. Ahora me ocupo de la validación de la firma digital (PIN2) de las órdenes de pago."
         },
         {
-          "personaje": "Martin",
-          "estonio": "Suurepärane! Ma teen päringu andmebaasi.",
-          "traduccion": "¡Excelente! Haré una consulta a la base de datos.",
-          "tiempo": "futuro"
+          "hablante": "Siim (Security Engineer)",
+          "texto": "Väga hea. Pea meeles, et me peame kontrollima sertifikaatide kehtivust OCSP päringuga reaalajas.",
+          "traduccion": "Muy bien. Recuerda que debemos comprobar la validez de los certificados mediante una consulta OCSP en tiempo real."
+        },
+        {
+          "hablante": "Kaspar (Backend Dev)",
+          "texto": "Jah, kindlasti. Lisaks logime kõik allkirjastatud ASiC-E konteinerid turvalisse krüpteeritud andmelattu.",
+          "traduccion": "Sí, sin duda. Además registraremos todos los contenedores ASiC-E firmados en un almacén de datos seguro y cifrado."
+        },
+        {
+          "hablante": "Siim (Security Engineer)",
+          "texto": "Suurepärane töö. See tagab meie süsteemi vastavuse rangetele e-Eesti turvastandarditele.",
+          "traduccion": "Excelente trabajo. Eso asegura el cumplimiento de nuestro sistema con los estrictos estándares de seguridad de e-Estonia."
         }
-      ],
-      "notas_gramaticales": "Obsérvese la conjugación de 'töötab' (de töötama) en tercera persona y 'andmebaasi' en caso ilativo directo."
+      ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Ciberseguridad y la Sociedad Digital Estonia",
+    "instrucciones": "Desarrolla en tu cuaderno los ejercicios sobre seguridad de la información y servicios digitales de Estonia.",
+    "secciones": [
+      {
+        "seccion": "Sección 1: Distinción Crítica: PIN1 vs PIN2 en la Identidad Estonia",
+        "tipo": "analisis",
+        "instruccion": "Explica detalladamente por escrito en estonio la diferencia legal y operativa entre el código PIN1 y el código PIN2 en los sistemas de identidad electrónica (ID-kaart, Smart-ID, Mobiil-ID).",
+        "items": [
+          "1. 'PIN1 (Isikutuvastus):' Define qué prueba criptográfica realiza y cuándo se solicita al usuario.",
+          "2. 'PIN2 (Allkirjastamine):' Explica su validez jurídica conforme a la legislación estonia y europea.",
+          "3. Explica qué ocurre cuando un usuario introduce el código erróneo tres veces consecutivas ('PIN lukustub').",
+          "4. Describe el formato de contenedor de firma digital estonio (.asice o .bdoc)."
+        ]
+      },
+      {
+        "seccion": "Sección 2: Familias de Palabras de Seguridad en Estonio",
+        "tipo": "transformacion",
+        "instruccion": "Deriva y escribe en tu libreta las formas verbales, sustantivas y adjetivales de las siguientes raíces de seguridad.",
+        "items": [
+          "1. Raíz 'turv-' (seguridad): turvaline (adj.), turvalisus (sust.), turvama (verbo), turvaauk (sust. comp.).",
+          "2. Raíz 'krüpt-' (cifrado): krüpteerima (verbo), krüpteerimine (sust.), krüpteeritud (participio), dekrüpteerima (antónimo).",
+          "3. Raíz 'autent-' (autenticación): autentima (verbo), autentimine (sust.), kaheastmeline autentimine (expresión).",
+          "4. Raíz 'allkiri' (firma): allkirjastama (verbo), allkirjastamine (sust.), digiallkirjastatud (participio pasivo)."
+        ]
+      },
+      {
+        "seccion": "Sección 3: Traducción Activa de Protocolos de Seguridad",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio estas directivas de ciberseguridad corporativa.",
+        "items": [
+          "1. 'Todos los empleados deben habilitar la autenticación de dos factores en sus cuentas de correo y repositorios.'",
+          "2. 'Los datos de los ciudadanos están protegidos y ninguna entidad puede acceder a ellos sin una base legal justificada.'",
+          "3. 'El intercambio de datos a través de X-Road utiliza canales cifrados con certificados verificados.'",
+          "4. 'Se detectó un intento de phishing dirigido al departamento de finanzas y se bloquearon los dominios maliciosos.'"
+        ]
+      },
+      {
+        "seccion": "Sección 4: Redacción Guiada: Política de Seguridad de una Startup",
+        "tipo": "redaccion",
+        "instruccion": "Redacta un decálogo resumido de 5 oraciones en estonio describiendo la postura de ciberseguridad de tu equipo de desarrollo.",
+        "items": [
+          "Oración 1 (Compromiso central): 'Meie ettevõttes on küberturvalisus esmatähtis prioriteet...'",
+          "Oración 2 (Gestión de accesos): 'Kõik ligipääsud serveritele nõuavad kaheastmelist autentimist ja SSH-võtmeid...'",
+          "Oración 3 (Protección de datos): 'Kliendiandmed krüpteeritakse nii edastamisel kui ka salvestamisel...'",
+          "Oración 4 (Actualización constante): 'Paigaldame turvapaigad hiljemalt 24 tunni jooksul pärast avaldamist...'",
+          "Oración 5 (Cultura de firma digital): 'Kõik lepingud ja volitused allkirjastatakse eranditult digitaalselt.'"
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Seguridad estonia: digiallkiri (firma digital), autentimine (autenticación), haavatavus (vulnerabilidad), krüpteerimine (cifrado), X-tee (bus seguro nacional), turvapaik (parche de seguridad).",
+      "errores_comunes": "No confunda 'isikutuvastus' (identificación/PIN1) con 'allkirjastamine' (firma/PIN2). PIN1 solo dice quién eres; PIN2 contrae una obligación legal o autoriza una transacción monetaria.",
+      "consejo_estudio": "Descarga la aplicación oficial RIA DigiDoc o examina documentos con formato .asice para ver cómo se estructuran los metadatos de una firma digital europea."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "IT_07: Entrevistas Técnicas y Negociación de Salario en IT",
+    "descripcion": "Aprenderás a responder preguntas habituales en entrevistas de ingeniería en Tallin, defender decisiones arquitectónicas y negociar salario bruto vs neto y stock options.",
+    "puente": "Conociendo el código, la nube, las bases de datos y la ciberseguridad estonia, ha llegado el momento de superar el proceso de selección y conseguir el trabajo de tus sueños en el sector tecnológico."
+  },
   "ejercicios": [
     {
-      "tipo": "opcion_multiple",
-      "instruccion": "Elige la traducción correcta de 'haru'",
-      "pregunta": "¿Qué significa 'haru'?",
+      "id": "it06_ex1",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Qué diferencia legal fundamental existe entre el código PIN1 y el código PIN2 en la identidad digital estonia?",
       "opciones": [
-        "rama/condicional",
-        "libro",
-        "estudiante",
-        "servidor"
+        "PIN1 sirve para autenticarse (isikutuvastus) y PIN2 equivale a la firma manuscrita legal (allkiri).",
+        "PIN1 es para abrir la puerta del edificio y PIN2 para comprar comida.",
+        "PIN1 se usa en verano y PIN2 se usa en invierno.",
+        "No hay diferencia, son códigos intercambiables."
       ],
-      "respuesta_correcta": "rama/condicional",
-      "feedback": "¡Excelente! 'haru' significa 'rama/condicional'."
+      "respuesta_correcta": "PIN1 sirve para autenticarse (isikutuvastus) y PIN2 equivale a la firma manuscrita legal (allkiri).",
+      "explicacion": "PIN1 autentica la identidad del usuario, mientras que PIN2 emite una firma digital jurídicamente vinculante bajo el marco eIDAS de la Unión Europea."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Completa la frase con la forma correcta del verbo olema (olen/oled/on)",
-      "pregunta": "Mina _____ arendaja. (Yo soy desarrollador/a)",
-      "respuesta_correcta": "olen",
-      "feedback": "Para la primera persona del singular (mina/ma), la forma conjugada de 'olema' es 'olen'."
+      "id": "it06_ex2",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cómo se llama la autopista o bus digital seguro que conecta todas las bases de datos públicas y privadas en Estonia?",
+      "opciones": [
+        "X-tee (X-Road)",
+        "Tallinn-Net",
+        "Balti Kaabel",
+        "E-Buss"
+      ],
+      "respuesta_correcta": "X-tee (X-Road)",
+      "explicacion": "'X-tee' (conocido internacionalmente como X-Road) es el protocolo descentralizado y cifrado que interconecta los servicios digitales estonios."
     },
     {
-      "tipo": "verdadero_falso",
-      "instruccion": "Responde si la siguiente afirmación es correcta",
-      "pregunta": "En estonio, el caso genitivo (omastav) indica posesión y sirve como base para construir los demás casos de la declinación.",
+      "id": "it06_ex3",
+      "tipo": "fill_in",
+      "pregunta": "Completa la frase técnica: 'Kasutajakonto kaitsmiseks peame sisse lülitama _______.'",
       "opciones": [
-        "Verdadero",
-        "Falso"
+        "kaheastmelise autentimise",
+        "uue arvutimängu",
+        "laualambi",
+        "vana kõvaketta"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "¡Exacto! El genitivo es crucial porque a partir de su raíz se forman 11 de los 14 casos del idioma."
+      "respuesta_correcta": "kaheastmelise autentimise",
+      "explicacion": "'Kaheastmelise autentimise' (caso genitivo de 'kaheastmeline autentimine'): autenticación de doble factor (2FA)."
+    },
+    {
+      "id": "it06_ex4",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cómo se dice en estonio técnico 'Instalar inmediatamente un parche para solucionar una vulnerabilidad crítica'?",
+      "opciones": [
+        "Paigaldasime turvapaiga, et lahendada kriitiline haavatavus.",
+        "Panime ukse lukku ja läksime kohvikusse.",
+        "Kustutasime kõik arvutid kontorist ära.",
+        "Turvalisus ei ole meie mure täna."
+      ],
+      "respuesta_correcta": "Paigaldasime turvapaiga, et lahendada kriitiline haavatavus.",
+      "explicacion": "Esta frase utiliza con precisión el vocabulario de ciberdefensa: 'turvapaik' (parche de seguridad) y 'kriitiline haavatavus' (vulnerabilidad crítica)."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La letra Ä representa una vocal abierta anterior no redondeada. La letra Õ es una vocal posterior alta no redondeada propia del estonio.",
-    "ejemplos_audio": [
-      "haru [[ˈhɑru]]",
-      "eesti keel [ˈeːsti ˈkeːl]"
-    ]
-  },
-  "referencias": "Diccionario Sõnaveeb / Keeletee - Ministerio de Educación de Estonia"
+  ]
 }

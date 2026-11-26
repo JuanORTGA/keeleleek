@@ -5,12 +5,16 @@ import { useLessonStore } from './useLessonStore';
 
 // Retrieve initial speech rate from LocalStorage or default to 1.0
 const getInitialSpeechRate = () => {
-  const saved = localStorage.getItem('keeleleek_speech_rate');
-  if (saved) {
-    const parsed = parseFloat(saved);
-    if (!isNaN(parsed) && parsed >= 0.5 && parsed <= 2.0) {
-      return parsed;
-    }
+  if (typeof window !== 'undefined' && typeof localStorage !== 'undefined') {
+    try {
+      const saved = localStorage.getItem('keeleleek_speech_rate');
+      if (saved) {
+        const parsed = parseFloat(saved);
+        if (!isNaN(parsed) && parsed >= 0.5 && parsed <= 2.0) {
+          return parsed;
+        }
+      }
+    } catch (e) { }
   }
   return 1.0;
 };
@@ -20,30 +24,42 @@ export const useUIStore = create((set, get) => ({
   inspectorOpen: false,
   inspectedWord: null,
   speechRate: getInitialSpeechRate(),
+  toastMessage: null,
+
+  showToast: (msg) => {
+    set({ toastMessage: msg });
+    setTimeout(() => {
+      set((state) => (state.toastMessage === msg ? { toastMessage: null } : state));
+    }, 2600);
+  },
 
   toggleSidebar: () => set((state) => ({ sidebarOpen: !state.sidebarOpen })),
   setSidebarOpen: (isOpen) => set({ sidebarOpen: isOpen }),
-  
+
   setSpeechRate: (rate) => {
     const cleanRate = Math.min(Math.max(rate, 0.5), 2.0);
-    localStorage.setItem('keeleleek_speech_rate', cleanRate.toString());
+    if (typeof window !== 'undefined' && typeof localStorage !== 'undefined') {
+      try {
+        localStorage.setItem('keeleleek_speech_rate', cleanRate.toString());
+      } catch (e) { }
+    }
     set({ speechRate: cleanRate });
   },
 
   inspectWord: (word) => {
     if (!word) return;
     const cleanWord = word.trim().replace(/[.,/#!$%^&*;:{}=\-_`~()?¿¡]/g, "").toLowerCase();
-    
+
     // Level 1: Check compiled morphology database
     let details = morphology[cleanWord];
-    
+
     // Level 2: Check current active lesson vocabulary
     if (!details) {
       const currentLesson = useLessonStore.getState().currentLesson;
       if (currentLesson && currentLesson.vocabulario) {
         const lessonVocabItem = currentLesson.vocabulario.find(
-          v => v.palabra.toLowerCase() === cleanWord || 
-          (v.casos_relevantes && Object.values(v.casos_relevantes).some(c => c.toLowerCase() === cleanWord))
+          v => v.palabra.toLowerCase() === cleanWord ||
+            (v.casos_relevantes && Object.values(v.casos_relevantes).some(c => c.toLowerCase() === cleanWord))
         );
         if (lessonVocabItem) {
           let casesDesc = '';
@@ -62,7 +78,7 @@ export const useUIStore = create((set, get) => ({
         }
       }
     }
-    
+
     // Level 3: Check global dictionary
     if (!details) {
       const dictItem = dictionary[cleanWord];
@@ -72,13 +88,13 @@ export const useUIStore = create((set, get) => ({
           traduccion: dictItem.translation,
           caso: dictItem.type || 'Diccionario General',
           raiz: dictItem.word,
-          explicacion: dictItem.example 
+          explicacion: dictItem.example
             ? `Encontrado en el diccionario general de Keeleleek.\n\n**Ejemplo:**\n"${dictItem.example}" (${dictItem.exampleTranslation})`
             : 'Encontrado en el diccionario general de Keeleleek.'
         };
       }
     }
-    
+
     // Fallback: Word not registered
     if (!details) {
       details = {
@@ -89,7 +105,7 @@ export const useUIStore = create((set, get) => ({
         explicacion: 'Este término no está registrado en el glosario de la lección ni en el diccionario. Puedes usar la síntesis de voz abajo para oír cómo se pronuncia.'
       };
     }
-    
+
     set({
       inspectedWord: details,
       inspectorOpen: true

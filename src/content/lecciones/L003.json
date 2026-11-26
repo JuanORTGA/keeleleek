@@ -1,169 +1,286 @@
 {
   "id_leccion": "L003",
-  "nivel": "INTRO",
-  "modulo": "Fundamentos Esenciales",
-  "titulo": "El alfabeto y el uso de mayúsculas",
+  "nivel": "A1",
+  "modulo": "A1: ¡Tere! Primeros Pasos",
+  "titulo": "La Negación con EI y Preguntas con KAS",
   "objetivos": [
-    "Estudiar los fundamentos de la clase: El alfabeto y el uso de mayúsculas.",
-    "Aprender el vocabulario y términos específicos relacionados.",
-    "Completar la práctica escrita para el cuaderno y las pruebas interactivas."
+    "Aprender a negar cualquier verbo en estonio usando la partícula invariable EI.",
+    "Dominar la forma negativa del verbo OLEMA ('ei ole') para todas las personas gramaticales.",
+    "Formular preguntas de sí o no usando la partícula KAS al inicio de la oración.",
+    "Responder de forma natural y fluida: 'Jah, ma olen' o 'Ei, ma ei ole'."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Acumulados de la Sopa (L001 + L002)",
+    "resumen": "En la Lección 1 cocinamos la base: vocales nórdicas, acento en la primera sílaba y saludos ('Tere!', 'Aitäh!'). En la Lección 2 agregamos los pronombres ('ma', 'sa', 'ta') y el verbo OLEMA en afirmativo ('ma olen', 'sa oled', 'ta on').",
+    "conexion": "Hoy le añadimos el sabor del contraste: la negación universal con 'EI' ('ma ei ole') y la partícula interrogativa 'KAS' para poder preguntar y responder a cualquiera en Estonia."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "La Belleza y Simplicidad de la Negación Estonia",
+      "texto": "En muchos idiomas, conjugar la negación es complejo. En estonio es increíblemente simple y elegante: se utiliza la palabra 'ei' seguida de la forma base del verbo. En el caso del verbo OLEMA, para TODAS las personas gramaticales se dice exactamente igual: 'ei ole'."
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "La Negación de OLEMA (¡La misma forma para todos!)",
+      "encabezados": [
+        "Pronombre",
+        "Afirmativo (L002)",
+        "Negativo (L003)",
+        "Significado en Español"
+      ],
+      "filas": [
+        [
+          "ma",
+          "olen",
+          "ei ole",
+          "yo no soy / no estoy"
+        ],
+        [
+          "sa",
+          "oled",
+          "ei ole",
+          "tú no eres / no estás"
+        ],
+        [
+          "ta",
+          "on",
+          "ei ole",
+          "él/ella no es / no está"
+        ],
+        [
+          "me",
+          "oleme",
+          "ei ole",
+          "nosotros no somos / no estamos"
+        ],
+        [
+          "te",
+          "olete",
+          "ei ole",
+          "ustedes no son / no están"
+        ],
+        [
+          "nad",
+          "on",
+          "ei ole",
+          "ellos/ellas no son / no están"
+        ]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "Regla de Oro: Preguntas Directas con KAS",
+      "texto": "En estonio no existe el signo de apertura (¿). Para convertir cualquier frase afirmativa en una pregunta de sí/no, basta con poner la palabra mágica KAS al principio sin alterar el orden del resto de la frase:\n• Afirmación: Sa oled tudeng. (Tú eres estudiante.)\n• Pregunta: Kas sa oled tudeng? (¿Eres tú estudiante?)"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Respuestas Cortas Naturales",
+      "texto": "En un diálogo real estonio no se suele responder con un seco 'Jah' o 'Ei'. Lo cortés y natural es reutilizar el pronombre y el verbo:\n• ¿Afirmativo? -> 'Jah, ma olen.' (Sí, lo soy / Sí, estoy.)\n• ¿Negativo? -> 'Ei, ma ei ole.' (No, no lo soy / No, no estoy.)"
+    }
   ],
   "explicacion": {
-    "texto": "# Clase L003: El Alfabeto, Letras Extranjeras y Reglas de Mayúsculas\n\nHoy estudiaremos el comportamiento de las letras prestadas y las reglas ortográficas de las mayúsculas en el estonio escrito.\n\n## 1. Letras Extranjeras (Võõrtähed)\nLetras como f, š, z, ž ocurren casi exclusivamente en palabras de origen extranjero (préstamos). \n* *šokolaad* (chocolate), *žanr* (género), *taks* (tarifa).\n\n## 2. Reglas de Mayúsculas (Suur algustäht)\nA diferencia del español:\n* Los nombres de países van en mayúsculas (*Eesti*), pero los idiomas y nacionalidades van estrictamente en minúsculas (*eesti keel* - idioma estonio, *eestlane* - persona estonia).\n* Los meses y días de la semana se escriben siempre en minúsculas (*esmaspäev* - lunes, *juuli* - julio).\n\n---\n\n### Ejercicios para el Cuaderno\n1. Copia y corrige las mayúsculas de este texto: \"Ma elan eesti riigis ja räägin Eesti Keelt.\"\n2. Escribe los días de la semana en estonio en minúsculas en tu cuaderno.\n3. Copia 3 palabras de origen extranjero que usen la letra `š` o `ž`.\n",
+    "texto": "Para negar se usa 'ei ole' para todas las personas. Para preguntar se pone 'Kas' al principio de la oración.",
     "ejemplos": [
       {
-        "estonio": "Lause algab suurtähega.",
-        "traduccion": "La oración comienza con mayúscula.",
-        "nota_fonetica": "[suːrtæht]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'suurtäht'"
+        "estonio": "Kas sa oled Kaspar? — Jah, ma olen.",
+        "traduccion": "¿Eres tú Kaspar? — Sí, lo soy.",
+        "nota_fonetica": "[kas sa O-led KAS-par — yah ma O-len]",
+        "porque_cambia": "Fórmula: Pregunta con Kas + Respuesta con Jah y forma afirmativa."
       },
       {
-        "estonio": "See on võõrsõna.",
-        "traduccion": "Esta es una palabra extranjera.",
-        "nota_fonetica": "[vɤːrsɤnɑ]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'võõrsõna'"
+        "estonio": "Kas ta on arst? — Ei, ta ei ole arst.",
+        "traduccion": "¿Él/Ella es médico? — No, no es médico.",
+        "nota_fonetica": "[kas ta on ARST — ei ta ei O-le ARST]",
+        "porque_cambia": "Uso de la forma negativa 'ei ole'."
       },
       {
-        "estonio": "See on tähtis reegel.",
-        "traduccion": "Esta es una regla importante.",
-        "nota_fonetica": "[reːgel]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'reegel'"
-      }
-    ],
-    "tablas": [
+        "estonio": "Tere! Kas te olete valmis?",
+        "traduccion": "¡Hola! ¿Están ustedes listos?",
+        "nota_fonetica": "[TE-re kas te O-le-te VAL-mis]",
+        "porque_cambia": "Combina el saludo de L001 con la pregunta de L003."
+      },
       {
-        "titulo": "Muestrario de Casos: 'suurtäht'",
-        "encabezados": [
-          "Caso",
-          "Singular",
-          "Significado"
-        ],
-        "filas": [
-          [
-            "Nominativo (Nimetav)",
-            "suurtäht",
-            "letra mayúscula"
-          ],
-          [
-            "Genitivo (Omastav)",
-            "suurtähe",
-            "de letra mayúscula"
-          ],
-          [
-            "Partitivo (Osastav)",
-            "suurtähte",
-            "a/con/de letra mayúscula"
-          ]
-        ]
+        "estonio": "Me ei ole Tallinnas, me oleme Tartus.",
+        "traduccion": "Nosotros no estamos en Tallin, estamos en Tartu.",
+        "nota_fonetica": "[me ei O-le TAL-lin-nas, me O-le-me TAR-tus]",
+        "porque_cambia": "Contraste entre 'me ei ole' (negativo) y 'me oleme' (afirmativo de L002)."
       }
-    ],
-    "notes_culturales": "En Estonia, el lenguaje técnico e informático convive de forma cotidiana debido a la completa digitalización de la administración pública y su fuerte ecosistema de startups tecnológicas."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "suurtäht",
-      "traduccion": "letra mayúscula",
-      "pronunciacion_ipa": "[suːrtæht]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "suurtäht",
-        "genitivo": "suurtähe",
-        "partitivo": "suurtähte"
-      },
-      "frase_ejemplo": "Lause algab suurtähega.",
-      "traduccion_ejemplo": "La oración comienza con mayúscula."
+      "palabra": "kas",
+      "traduccion": "¿acaso? / partícula para preguntas de sí/no",
+      "pronunciacion_ipa": "[kas]",
+      "tipo": "partícula",
+      "ejemplo": "Kas see on kohv? (¿Esto es café?)"
     },
     {
-      "palabra": "võõrsõna",
-      "traduccion": "palabra extranjera / préstamo",
-      "pronunciacion_ipa": "[vɤːrsɤnɑ]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "võõrsõna",
-        "genitivo": "võõrsõna",
-        "partitivo": "võõrsõna"
-      },
-      "frase_ejemplo": "See on võõrsõna.",
-      "traduccion_ejemplo": "Esta es una palabra extranjera."
+      "palabra": "ei ole",
+      "traduccion": "no soy / no estoy / no hay",
+      "pronunciacion_ipa": "[ei o-le]",
+      "tipo": "verbo",
+      "ejemplo": "Ma ei ole kodus. (No estoy en casa.)"
     },
     {
-      "palabra": "reegel",
-      "traduccion": "regla",
-      "pronunciacion_ipa": "[reːgel]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "reegel",
-        "genitivo": "reegli",
-        "partitivo": "reeglit"
-      },
-      "frase_ejemplo": "See on tähtis reegel.",
-      "traduccion_ejemplo": "Esta es una regla importante."
+      "palabra": "kodus",
+      "traduccion": "en casa",
+      "pronunciacion_ipa": "[ko-dus]",
+      "tipo": "adverbio",
+      "ejemplo": "Isa on kodus. (Papá está en casa.)"
+    },
+    {
+      "palabra": "väsinud",
+      "traduccion": "cansado / cansada",
+      "pronunciacion_ipa": "[væ-si-nud]",
+      "tipo": "adjetivo",
+      "ejemplo": "Ma ei ole väsinud. (No estoy cansado.)"
+    },
+    {
+      "palabra": "hõivatud",
+      "traduccion": "ocupado / ocupada",
+      "pronunciacion_ipa": "[hɤi-va-tud]",
+      "tipo": "adjetivo",
+      "ejemplo": "See koht on hõivatud. (Este asiento está ocupado.)"
+    },
+    {
+      "palabra": "valmis",
+      "traduccion": "listo / preparada",
+      "pronunciacion_ipa": "[val-mis]",
+      "tipo": "adjetivo",
+      "ejemplo": "Kas toit on valmis? (¿La comida está lista?)"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación práctica sobre El alfabeto y el uso de mayúsculas",
-      "contexto": "Dos profesionales hablan en su oficina en Tallin",
+      "contexto": "Preguntando por alguien en la oficina o biblioteca",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas see kood töötab?",
-          "traduccion": "¡Hola! ¿Cómo funciona este código?",
-          "tiempo": "presente"
+          "personaje": "Laura",
+          "estonio": "Tere! Vabanda, kas see koht on vaba?",
+          "espanol": "¡Hola! Disculpa, ¿este lugar está libre?",
+          "nota": "Pregunta con 'kas' y saludo de L001."
+        },
+        {
+          "personaje": "Kaspar",
+          "estonio": "Tere! Jah, see on vaba. Palun istu!",
+          "espanol": "¡Hola! Sí, está libre. ¡Por favor toma asiento!",
+          "nota": "Palun de L001."
         },
         {
           "personaje": "Laura",
-          "estonio": "See töötab hästi. Kontrollime koos.",
-          "traduccion": "Funciona bien. Revisemos juntos.",
-          "tiempo": "presente"
+          "estonio": "Suur aitäh! Kas sa oled siin üksi?",
+          "espanol": "¡Muchas gracias! ¿Estás aquí solo?",
+          "nota": "Aitäh de L001 + Kas sa oled de hoy."
+        },
+        {
+          "personaje": "Kaspar",
+          "estonio": "Ei, ma ei ole üksi. Sõber on ka siin.",
+          "espanol": "No, no estoy solo. Un amigo también está aquí.",
+          "nota": "Negación 'ei, ma ei ole' + 'sõber' de L001."
         }
-      ],
-      "notes_gramaticales": "El verbo 'töötama' (trabajar/funcionar) se conjuga en tercera persona singular como 'töötab'."
+      ]
     }
   ],
-  "ejercicios": [
-    {
-      "tipo": "opcion_multiple",
-      "instruccion": "Elige la traducción correcta para la palabra de esta lección: 'suurtäht'",
-      "pregunta": "¿Cuál es el significado de 'suurtäht'?",
-      "opciones": [
-        "letra mayúscula",
-        "computadora",
-        "perro",
-        "libro"
-      ],
-      "respuesta_correcta": "letra mayúscula",
-      "feedback": "¡Excelente! 'suurtäht' significa 'letra mayúscula'."
-    },
-    {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la palabra 'suurtäht' en el espacio en blanco.",
-      "pregunta": "En estonio se escribe: ________ (suurtäht).",
-      "respuesta_correcta": "suurtäht",
-      "feedback": "¡Muy bien escrito! La palabra es 'suurtäht'."
-    },
-    {
-      "tipo": "verdadero_falso",
-      "instruccion": "Responde si la afirmación es correcta.",
-      "pregunta": "¿La traducción de 'suurtäht' es 'letra mayúscula'?",
-      "opciones": [
-        "Verdadero",
-        "Falso"
-      ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "¡Correcto! 'suurtäht' se traduce exactamente como 'letra mayúscula'."
-    }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "Recuerda que en estonio la primera sílaba siempre lleva el acento tónico principal y la duración de las letras cambia el significado de la palabra.",
-    "examples_audio": [
-      "suurtäht [[suːrtæht]]",
-      "võõrsõna [[vɤːrsɤnɑ]]",
-      "reegel [[reːgel]]"
+  "tarea_cuaderno": {
+    "titulo": "Töövihik L003 · Ficha Práctica de Cuaderno",
+    "instrucciones": "Realiza estos ejercicios a mano en tu cuaderno. Escribir preguntas con KAS y transformaciones negativas afianza la sintaxis estonia.",
+    "secciones": [
+      {
+        "titulo": "Ejercicio 1: Transformación Afirmativo a Negativo",
+        "descripcion": "Copia las siguientes oraciones en tu libreta y transfórmalas a forma negativa usando 'ei ole':",
+        "ejercicios": [
+          "a) Ma olen arst. -> (Transforma a negativo: Ma _____ arst.)",
+          "b) Sa oled siin. -> (Transforma: Sa _____ siin.)",
+          "c) Ta on väsinud. -> (Transforma: Ta _____ väsinud.)",
+          "d) Me oleme Tallinnas. -> (Transforma: Me _____ Tallinnas.)",
+          "e) Nad on valmis. -> (Transforma: Nad _____ valmis.)"
+        ]
+      },
+      {
+        "titulo": "Ejercicio 2: Creación de Preguntas con KAS",
+        "descripcion": "Convierte cada una de estas afirmaciones en una pregunta de sí o no agregando la partícula KAS al inicio:",
+        "ejercicios": [
+          "a) 'Sa oled tudeng.' -> 'Kas sa oled tudeng?'",
+          "b) 'See on kohv.' -> 'Kas _____ ?'",
+          "c) 'Te olete valmis.' -> 'Kas _____ ?'",
+          "d) 'Kaspar on kodus.' -> 'Kas _____ ?'"
+        ]
+      },
+      {
+        "titulo": "Ejercicio 3: Diálogo Completo Acumulativo (L001 + L002 + L003)",
+        "descripcion": "Escribe en tu cuaderno un mini diálogo de 4 líneas entre dos personajes (A y B) integrando los 3 ingredientes:",
+        "ejercicios": [
+          "Línea 1 (A): Saluda y pregunta si la otra persona es estudiante ('Tere! Kas sa oled tudeng?').",
+          "Línea 2 (B): Responde que no, que es médico ('Ei, ma ei ole tudeng. Ma olen arst.').",
+          "Línea 3 (A): Pregunta si está en Tallin ('Kas sa oled Tallinnas?').",
+          "Línea 4 (B): Responde afirmativamente y agradece ('Jah, ma olen Tallinnas. Aitäh!')."
+        ]
+      },
+      {
+        "seccion": "Sección 4: Redacción Guiada: Diálogo Breve de Presentación",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno un diálogo de 4 líneas entre dos personas que se conocen por primera vez.",
+        "items": [
+          "Línea 1: Saludo cordial y pregunta de nombre ('Tere! Mis sinu nimi on?').",
+          "Línea 2: Respuesta con el nombre propio ('Minu nimi on...').",
+          "Línea 3: Pregunta de origen ('Kust sa pärit oled?').",
+          "Línea 4: Respuesta de país ('Ma olen pärit Hispaaniast. Meeldiv tutvuda!')."
+        ]
+      }
     ]
   },
-  "referencias": "EIS / Keeleleek Educational Guide for IT Professionals"
+  "siguiente_ingrediente": {
+    "titulo": "Lección L004: ¿Dónde estás? Preguntas con KUS y Lugares Básicos",
+    "descripcion": "En la siguiente lección sumaremos a la sopa la pregunta de ubicación KUS (¿Dónde?) y aprenderemos las terminaciones de lugar para decir 'en la tienda', 'en la oficina', 'en el trabajo' o 'en la ciudad'."
+  },
+  "ejercicios": [
+    {
+      "id": "e1",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se dice 'Yo no soy' o 'Yo no estoy' en estonio?",
+      "opciones": [
+        "Ma ei ole",
+        "Ma mitte olen",
+        "Ma ole ei",
+        "Ma olen no"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "La negación del verbo olema siempre es 'ei ole' para todas las personas gramaticales."
+    },
+    {
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Para convertir la frase 'Sa oled siin' en una pregunta, agregamos al inicio: '_____ sa oled siin?'",
+      "respuesta_correcta": "Kas",
+      "pista": "Partícula interrogativa estonia que se coloca al principio de preguntas de sí o no."
+    },
+    {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué ocurre con la forma 'ei ole' cuando cambia de 'ma' (yo) a 'nad' (ellos)?",
+      "opciones": [
+        "Se mantiene exactamente igual: 'nad ei ole'",
+        "Cambia a 'nad ei on'",
+        "Cambia a 'nad ei olete'",
+        "Se le añade una terminación en plural"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "La forma negativa del verbo olema es invariable para todas las personas gramaticales: ma/sa/ta/me/te/nad ei ole."
+    },
+    {
+      "id": "l003_ex4",
+      "tipo": "fill_in",
+      "pregunta": "Completa la frase de presentación formal: 'Väga _______ tutvuda!'",
+      "opciones": [
+        "meeldiv",
+        "kurb",
+        "aeglane",
+        "külm"
+      ],
+      "respuesta_correcta": "meeldiv",
+      "explicacion": "'Meeldiv tutvuda' significa 'Encantado/a de conocerte'."
+    }
+  ]
 }

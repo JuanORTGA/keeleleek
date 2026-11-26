@@ -1,0 +1,279 @@
+{
+  "id_leccion": "IT_04",
+  "nivel": "PROG (IT & Startups)",
+  "modulo": "Módulo 13: IT Tech: Estonio para Startups",
+  "titulo": "Bases de Datos, SQL y Optimización de Rendimiento",
+  "objetivos": [
+    "Dominar el vocabulario estonio de bases de datos relacionales (PostgreSQL) y no relacionales (NoSQL).",
+    "Aprender a formular y discutir consultas (päringud), tablas (tabelid), claves primarias/foráneas e índices (indeksid).",
+    "Expresar problemas de concurrencia, transacciones, bloqueos (lukud) y consistencia de datos.",
+    "Manejar la terminología de migraciones de esquemas (skeemide migratsioonid) sin interrupción de servicio.",
+    "Comunicar métricas de rendimiento: tiempo de ejecución de consulta, uso de memoria y planes de ejecución (päringuplaanid)."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "IT_03: Arquitectura en la Nube y Microservicios en Estonio",
+    "resumen": "Aprendiste a discutir sobre servidores cloud, contenedores, balanceadores de carga y ambientes de despliegue continuo.",
+    "conexion": "Cualquier infraestructura de microservicios depende críticamente de la capa de persistencia: las bases de datos y la optimización de consultas SQL."
+  },
+  "explicacion": {
+    "texto": "En el ecosistema tecnológico estonio, las bases de datos relacionales (especialmente **PostgreSQL**) son el pilar de plataformas de pagos y servicios financieros. La habilidad de diagnosticar cuellos de botella en consultas SQL (*aeglased päringud*) y colaborar con administradores de bases de datos (*andmebaasi administraatorid*) en estonio es altamente cotizada.\n\n### 1. Elementos Fundamentales de la Base de Datos\n\n* **Andmebaas:** Base de datos.\n* **Tabel ja kirje:** Tabla y registro (fila/row).\n* **Veerg ja väli:** Columna y campo.\n* **Päring:** Consulta / query (nt *SELECT päring*).\n* **Primaarvõti ja välisvõti:** Clave primaria (*primary key*) y clave foránea (*foreign key*).\n* **Indeks:** Índice (plural: *indeksid*).\n* **Tehing (või transaktsioon):** Transacción con propiedades ACID.\n\n### 2. Cuellos de Botella y Optimización (*Jõudluse optimeerimine*)\n\nCuando una base de datos se ralentiza, los ingenieros estonios emplean expresiones técnicas precisas:\n* *Päring teeb tabeli täisskaneerimise (full table scan)*: La consulta escanea toda la tabla porque falta un índice.\n* *Tekkis tupikseis (deadlock)*: Ocurrió un bloqueo mutuo o interbloqueo entre dos transacciones concurrentes.\n* *Päringuplaan näitab, et liitmine (JOIN) võtab liiga palju aega*: El plan de ejecución muestra que el JOIN consume demasiado tiempo.\n\n### 3. Migraciones Seguras (*Skeemide migratsioonid*)\n\nModificar la estructura de una base de datos en producción requiere extrema cautela:\n* *Lisame uue veeru ilma vaikimisi väärtuseta, et vältida tabeli lukustamist* (Añadimos una nueva columna sin valor por defecto para evitar bloquear la tabla).\n* *Migratsioon tuleb läbi viia samm-sammult* (La migración debe ejecutarse paso a paso).",
+    "ejemplos": [
+      {
+        "estonio": "Aeglane päring koormas andmebaasi protsessorit üle 90 protsendi.",
+        "traduccion": "La consulta lenta sobrecargó la CPU de la base de datos a más del 90 por ciento.",
+        "nota_fonetica": "[ˈɑeg.lɑ.ne ˈpæ.riŋ ˈkoːr.mɑs ˈɑnd.meˌbɑː.si protˈses.so.rit ˈy.le ˈy.hek.sɑ.kyt.se ˈprot.sen.di]",
+        "contexto": "Análisis de telemetría durante una revisión de rendimiento matutina.",
+        "porque_cambia": "'Koormama' rige objeto directo partitivo ('protsessorit')."
+      },
+      {
+        "estonio": "Lisasime liitindeksi kasutaja identifikaatori ja loomise kuupäeva veergudele.",
+        "traduccion": "Añadimos un índice compuesto a las columnas de identificador de usuario y fecha de creación.",
+        "nota_fonetica": "[ˈli.sɑ.si.me ˈliːtˌin.dek.si ˈkɑ.su.tɑ.jɑ i.den.ti.fiˈkɑː.to.ri jɑ ˈloː.mi.se ˈkuː.pæe.vɑ ˈveːr.gu.de.le]",
+        "contexto": "Explicación de la optimización realizada en el PR de backend.",
+        "porque_cambia": "Uso del alativo plural (-dele) para indicar el destino donde se aplicó el índice."
+      },
+      {
+        "estonio": "Transaktsioon tühistati automaatselt andmete vastuolu tõttu.",
+        "traduccion": "La transacción fue revertida automáticamente debido a una inconsistencia de datos.",
+        "nota_fonetica": "[trɑn.sɑkt.siˈoːn ˈty.his.tɑ.ti ˌɑu.toˈmɑːt.selt ˈɑnd.me.te ˈvɑs.tu.o.lu ˈtɤt.tu]",
+        "contexto": "Mensaje de log en un servicio de transferencias de fondos.",
+        "porque_cambia": "'Tõttu' es una posposición causal que rige caso genitivo ('vastuolu tõttu')."
+      }
+    ],
+    "tablas": [
+      {
+        "titulo": "Operaciones SQL y Conceptos de Bases de Datos",
+        "encabezados": [
+          "Operación SQL / Concepto",
+          "Término en Estonio",
+          "Explicación Técnica",
+          "Ejemplo en Contexto"
+        ],
+        "filas": [
+          [
+            "SELECT / Query",
+            "Päring",
+            "Lectura de datos de tablas",
+            "Teeme optimeeritud päringu"
+          ],
+          [
+            "INDEX",
+            "Indeks",
+            "Estructura de búsqueda rápida B-Tree",
+            "Loome uue liitindeksi"
+          ],
+          [
+            "JOIN",
+            "Tabelite liitmine",
+            "Combinación de dos o más tablas por clave",
+            "Sisemine liitmine (INNER JOIN)"
+          ],
+          [
+            "TRANSACTION",
+            "Tehing / Transaktsioon",
+            "Conjunto de operaciones atómicas",
+            "Alustame tehingut (BEGIN)"
+          ],
+          [
+            "LOCK",
+            "Lukk / Lukustamine",
+            "Control de concurrencia sobre filas/tablas",
+            "Ridade lukustamine (row lock)"
+          ],
+          [
+            "MIGRATION",
+            "Andmemigratsioon",
+            "Cambio de esquema controlado por código",
+            "Käivitame migratsiooni skripti"
+          ]
+        ]
+      }
+    ]
+  },
+  "vocabulario": [
+    {
+      "palabra": "andmebaas",
+      "traduccion": "base de datos",
+      "ejemplo": "PostgreSQL on usaldusväärne relatsiooniline andmebaas.",
+      "audio": "andmebaas.mp3"
+    },
+    {
+      "palabra": "päring",
+      "traduccion": "consulta (query)",
+      "ejemplo": "Päringu täitmise aeg vähenes pärast indekseerimist kolmelt sekundilt kümnele millisekundile.",
+      "audio": "paring.mp3"
+    },
+    {
+      "palabra": "indeks",
+      "traduccion": "índice de base de datos",
+      "ejemplo": "Liiga palju indekseid võib aeglustada andmete kirjutamist.",
+      "audio": "indeks.mp3"
+    },
+    {
+      "palabra": "kirje",
+      "traduccion": "registro / fila (row / record)",
+      "ejemplo": "Tabelis on üle kümne miljoni kirje.",
+      "audio": "kirje.mp3"
+    },
+    {
+      "palabra": "tehing",
+      "traduccion": "transacción (en BD o finanzas)",
+      "ejemplo": "Kõik operatsioonid peavad toimuma ühe tehingu sees.",
+      "audio": "tehing.mp3"
+    },
+    {
+      "palabra": "tupikseis",
+      "traduccion": "bloqueo mutuo / interbloqueo (deadlock)",
+      "ejemplo": "Andmebaas lahendas tupikseisu ühe transaktsiooni katkestamisega.",
+      "audio": "tupikseis.mp3"
+    }
+  ],
+  "dialogos": [
+    {
+      "titulo": "Optimizando Consultas Lentas en Producción",
+      "contexto": "Kaspar (Backend Dev) consulta a Mihkel (DBA / Database Specialist) sobre picos de CPU.",
+      "lineas": [
+        {
+          "hablante": "Kaspar (Backend Dev)",
+          "texto": "Tere Mihkel! Me märkasime, et arveldusteenuse andmebaasi protsessor on pidevalt ülekoormatud. Kas sa saaksid vaadata aeglaste päringute logi?",
+          "traduccion": "¡Hola Mihkel! Notamos que la CPU de la base de datos del servicio de facturación está constantemente sobrecargada. ¿Podrías mirar el registro de consultas lentas?"
+        },
+        {
+          "hablante": "Mihkel (DBA)",
+          "texto": "Tere Kaspar! Jah, vaatasin just päringuplaani (EXPLAIN ANALYZE). Arvete otsingu päring teeb iga kord tabeli täisskaneerimise.",
+          "traduccion": "¡Hola Kaspar! Sí, acabo de mirar el plan de ejecución (EXPLAIN ANALYZE). La consulta de búsqueda de facturas hace cada vez un escaneo completo de la tabla."
+        },
+        {
+          "hablante": "Kaspar (Backend Dev)",
+          "texto": "Kas meil puudub seal indeks kliendi ID ja arve kuupäeva peal?",
+          "traduccion": "¿Nos falta un índice sobre el ID de cliente y la fecha de factura?"
+        },
+        {
+          "hablante": "Mihkel (DBA)",
+          "texto": "Täpselt nii. Kui me loome liitindeksi, loetakse andmed otse puust ja päringu kiirus paraneb sajakordselt.",
+          "traduccion": "Exactamente. Si creamos un índice compuesto, los datos se leen directamente del árbol y la velocidad de la consulta mejorará cien veces."
+        },
+        {
+          "hablante": "Kaspar (Backend Dev)",
+          "texto": "Suurepärane, kirjutan kohe migratsiooni ja lisan indeksi taustal (CREATE INDEX CONCURRENTLY), et vältida tabeli lukustamist.",
+          "traduccion": "Excelente, escribiré de inmediato la migración y añadiré el índice en segundo plano (CONCURRENTLY) para evitar bloquear la tabla."
+        }
+      ]
+    }
+  ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Consultas SQL, Índices y Rendimiento",
+    "instrucciones": "Completa a mano las actividades de diseño de bases de datos y optimización en tu cuaderno de estudio.",
+    "secciones": [
+      {
+        "seccion": "Sección 1: Anatomía de una Tabla de Base de Datos",
+        "tipo": "analisis",
+        "instruccion": "Dibuja en tu libreta el esquema de una tabla relacional de usuarios ('kasutajad') en estonio, rotulando claramente cada elemento con su término técnico en estonio.",
+        "items": [
+          "1. Rótulo para la tabla: 'Tabel: kasutajad'.",
+          "2. Rótulos para columnas y tipos: 'id (primaarvõti)', 'e_post (unikaalne indeks)', 'loodud_aeg (ajapempel)'.",
+          "3. Rótulo para las filas de datos: 'Kirjed (read)'.",
+          "4. Explica en estonio por qué 'e_post' debe tener un 'unikaalne indeks' (índice único)."
+        ]
+      },
+      {
+        "seccion": "Sección 2: Declinación de Sustantivos Técnicos de Bases de Datos",
+        "tipo": "transformacion",
+        "instruccion": "Declina los siguientes sustantivos técnicos en los tres casos base (nimetav, omastav, osastav) y su plural correspondiente.",
+        "items": [
+          "1. 'päring' (consulta) → Genitivo singular: päringu, Partitivo singular: päringut, Nominativo plural: päringud.",
+          "2. 'indeks' (índice) → Genitivo singular: indeksi, Partitivo singular: indeksit, Nominativo plural: indeksid.",
+          "3. 'tehing' (transacción) → Genitivo singular: tehingu, Partitivo singular: tehingut, Nominativo plural: tehingud.",
+          "4. 'kirje' (registro) → Genitivo singular: kirje, Partitivo singular: kirjet, Nominativo plural: kirjed."
+        ]
+      },
+      {
+        "seccion": "Sección 3: Traducción Activa de Consultas y Problemas de Rendimiento",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio las siguientes situaciones reales de diagnóstico de bases de datos.",
+        "items": [
+          "1. 'El plan de ejecución muestra que la consulta tarda más de dos segundos debido a la falta de un índice.'",
+          "2. 'Debemos asegurarnos de que la migración no bloquee la tabla de pagos durante el horario comercial.'",
+          "3. 'Dos transacciones concurrentes intentaron actualizar la misma fila simultáneamente, causando un interbloqueo (deadlock).'",
+          "4. 'Las réplicas de lectura procesan todas las consultas analíticas pesadas sin afectar a los usuarios en vivo.'"
+        ]
+      },
+      {
+        "seccion": "Sección 4: Redacción Guiada: Justificación de una Migración de Base de Datos",
+        "tipo": "redaccion",
+        "instruccion": "Redacta un párrafo continuo de 5 oraciones en estonio justificando una optimización de base de datos para el equipo de arquitectura.",
+        "items": [
+          "Oración 1 (Problema detectado): 'Viimase nädala jooksul kasvas andmebaasi CPU kasutus kriitilise piirini...'",
+          "Oración 2 (Causa analítica): 'Analüüs näitas, et tehingute ajalugu otsitakse ilma indeksita...'",
+          "Oración 3 (Propuesta de índice): 'Loome liitindeksi veergudele kasutaja_id ja tehingu_aeg...'",
+          "Oración 4 (Seguridad de ejecución): 'Käivitame indekseerimise öösel taustarežiimis, et vältida tabeli lukustamist...'",
+          "Oración 5 (Beneficio esperado): 'Ootame päringute reageerimisaja vähenemist 95% võrra.'"
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Bases de datos: andmebaas, päring (query), kirje (registro), tabel (tabla), indeks (índice), tehing (transacción). Deadlock es 'tupikseis'. Full table scan es 'tabeli täisskaneerimine'.",
+      "errores_comunes": "No confundas 'kirje' (registro de base de datos) con 'kiri' (carta o fuente tipográfica). Tampoco digas *'päringu aeglustumine teeb probleemi'* de manera vaga; usa términos precisos como 'koormab protsessorit' o 'põhjustab tupikseisu'.",
+      "consejo_estudio": "Cuando escribas código SQL, prueba a comentar en estonio el objetivo de cada bloque o procedimiento almacenado para afianzar el bilingüismo técnico."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "IT_05: Frontend, UI/UX y Accesibilidad en Tallinn Tech",
+    "descripcion": "Aprenderás a discutir sobre componentes de interfaz, diseño adaptativo, accesibilidad web (WCAG) y experiencia de usuario en estonio.",
+    "puente": "Con el backend y las bases de datos optimizadas para una respuesta ultraveloz, pasamos a la capa que interactúa directamente con las personas: la interfaz de usuario frontend."
+  },
+  "ejercicios": [
+    {
+      "id": "it04_ex1",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cómo se llama en estonio el fenómeno en el que dos transacciones se bloquean mutuamente de forma irreversible?",
+      "opciones": [
+        "Tupikseis",
+        "Kiirustõus",
+        "Vabaolek",
+        "Koodirike"
+      ],
+      "respuesta_correcta": "Tupikseis",
+      "explicacion": "'Tupikseis' (literalmente 'estado de callejón sin salida') es el término estonio estándar para deadlock o interbloqueo."
+    },
+    {
+      "id": "it04_ex2",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cuál es la función primordial de un índice (indeks) en una tabla con millones de registros?",
+      "opciones": [
+        "Kiirendada andmete otsimist ja päringute täitmist.",
+        "Vähendada kõvaketta mahtu miinimumini.",
+        "Kustutada vanad kirjed automaatselt.",
+        "Värvida kasutajaliides siniseks."
+      ],
+      "respuesta_correcta": "Kiirendada andmete otsimist ja päringute täitmist.",
+      "explicacion": "Los índices tienen como objetivo acelerar la búsqueda de datos y la ejecución de consultas sin necesidad de recorrer toda la tabla."
+    },
+    {
+      "id": "it04_ex3",
+      "tipo": "fill_in",
+      "pregunta": "Completa la frase técnica: 'Päringu optimeerimiseks uurisime EXPLAIN ANALYZE abil _______.'",
+      "opciones": [
+        "päringuplaani",
+        "arvutiekraani",
+        "klaviatuuri",
+        "veebilehte"
+      ],
+      "respuesta_correcta": "päringuplaani",
+      "explicacion": "'Päringuplaan' (caso genitivo / acusativo 'päringuplaani') es el plan de ejecución que genera el motor de base de datos."
+    },
+    {
+      "id": "it04_ex4",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cómo se dice en estonio técnico 'Añadir un índice en segundo plano para evitar bloquear la tabla'?",
+      "opciones": [
+        "Lisasime indeksi taustal, et vältida tabeli lukustamist.",
+        "Panime indeksi magama, et tabel ei nutaks.",
+        "Indeks on keelatud igasugusele tabelile.",
+        "Tabeli lukustamine on parim viis koodi parandada."
+      ],
+      "respuesta_correcta": "Lisasime indeksi taustal, et vältida tabeli lukustamist.",
+      "explicacion": "Esta frase formula con exactitud profesional la operación 'CREATE INDEX CONCURRENTLY' evitando 'tabeli lukustamist' (bloqueo de la tabla)."
+    }
+  ]
+}

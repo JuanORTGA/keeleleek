@@ -1,211 +1,290 @@
 {
   "id_leccion": "L080",
-  "nivel": "C1",
-  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
-  "titulo": "Repaso de palabras avanzadas",
+  "nivel": "B1",
+  "modulo": "B1: Fábrica de Palabras y Números",
+  "titulo": "Las Estaciones, Días y el Clima en el Báltico",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Repaso de palabras avanzadas"
+    "Dominar las cuatro estaciones del año (aastaajad): kevad (primavera), suvi (verano), sügis (otoño) y talv (invierno) en todos sus casos temporales.",
+    "Comprender el fenómeno de las 'Noches Blancas' (valged ööd) del verano báltico y la noche polar invernal.",
+    "Aprender el vocabulario de las transiciones meteorológicas: sulama (descongelarse/derretirse), jäätuma (congelarse), lehed langevad (caen las hojas), pungad puhkevad (brotan las yemas).",
+    "Dominar los términos de temperatura: soojakraadid (grados sobre cero) vs. külmakraadid / miinuskraadid (grados bajo cero).",
+    "Expresar planes y sentimientos vinculados al ciclo natural estonio: 'Suvel meeldib mulle...', 'Talvel naudin ma...'."
   ],
+  "ingrediente_anterior": {
+    "titulo": "De la Medición del Tiempo (L079) a las Cuatro Estaciones Nórdicas",
+    "resumen": "En L079 dominamos las horas del reloj ('pool kolm', 'veerand viis') y las fechas con numerales ordinales.",
+    "conexion": "En Estonia, las estaciones no son solo fechas en un almanaque; transforman por completo el paisaje, el ánimo y las costumbres de la gente: desde las mágicas 'noches blancas' (valged ööd) de verano hasta los inviernos de nieve crujiente y los bosques dorados de otoño. En esta lección dominarás el léxico estacional profundo, las expresiones de temperatura y las actividades tradicionales asociadas a cada época del año."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEn la ingeniería de sistemas, antes de realizar el despliegue de una versión de producción estable (Stable Release), ejecutamos un **análisis estático y pruebas de integración globales (Static Analysis & Integration Testing)** para certificar que todas las variables, APIs y dependencias de tipos de datos funcionen en perfecta consistencia y sin conflictos de compatibilidad.\n\nEsta lección de repaso funciona como ese analizador y depurador final del bloque léxico de nivel avanzado.\n\nHagamos una auditoría rápida de las reglas sintácticas clave que debes verificar en tu código:\n\n1. **Régimen de Posposiciones:**\n   Las posposiciones espaciales (*taga*, *ees*, *all*, *peal*) exigen siempre que el sustantivo precedente vaya en caso **Genitivo** (ej. *laua taga*, *arvuti peal*).\n2. **Régimen de Cantidades:**\n   - La palabra **mitu** (varios) exige obligatoriamente **Partitivo singular** (ej. *mitu serverit*).\n   - Las palabras **palju** (mucho) y **hulk** (gran cantidad) se acompañan de **Partitivo singular** para no contables y **Partitivo plural** para contables (ej. *palju andmeid*).\n3. **Puntuación de Conjunciones y Relativos:**\n   - Las conjunciones subordinantes **, et** (que) y **, sest** (porque) llevan **siempre** coma antes.\n   - Las cláusulas de relativo con **kes** y **mis** deben aislarse estrictamente mediante comas.\n4. **Colocación de Partículas Verbales:**\n   En oraciones afirmativas en presente o pasado, la partícula direccional (*sisse*, *välja*, *ära*, *üle*) se desplaza al **final de la oración** (ej. *Ma logisin süsteemi sisse*).\n\n#### Vocabulario nuevo\n- **kordamine** (repaso / repetición): *kordamine, kordamise, kordamist* (pronunciación: [kor-da-mi-ne])\n- **sidesõnad** (conjunciones): *sidesõna* (Nom. pl: *sidesõnad*) (pronunciación: [side-se-nat])\n- **kaassõnad** (posposiciones / preposiciones): *kaassõna* (Nom. pl: *kaassõnad*) (pronunciación: [kɑːs-se-nat])\n- **ühendverbid** (verbos compuestos): *ühendverb* (Nom. pl: *ühendverbid*) (pronunciación: [y-hent-ver-pit])\n- **tuletised** (derivados): *tuletis* (Nom. pl: *tuletised*) (pronunciación: [tu-le-ti-set])\n\n#### Ejemplos\n1. **Täna me alustame selle mooduli sõnavara süsteemset kordamist.** (Hoy empezamos el repaso sistemático del vocabulario de este módulo.)\n2. **Palun kontrolli selle lause sidesõnu ja komasid uuesti.** (Por favor, comprueba las conjunciones y las comas de esta frase de nuevo.)\n3. **Selles keerulises tekstis on palju uusi kaassõnu.** (En este texto complejo hay muchas posposiciones nuevas. *kaassõnu* = Partitivo plural).\n4. **Ühendverbid muudavad täielikult tavaliste verbide tähendust.** (Los verbos compuestos cambian por completo el significado de los verbos normales.)\n5. **Me analüüsime koosolekul erinevaid keelelisi tuletisi.** (Analizamos en la reunión los diferentes derivados lingüísticos.)\n6. **Kas sa oled valmis selle mooduli suureks eksamiks?** (¿Estás listo para el gran examen de este módulo? *suureks* = Esivo de cambio).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas me teeme täna uue mooduli kordamist (repaso)? (Laura, ¿hacemos hoy el repaso del nuevo módulo?)\n* **Laura:** Jah, me kontrollime kõiki sidesõnu, kaassõnu ja uusi idioome harjutuste abil. (Sí, comprobamos todas las conjunciones, posposiciones e idioms nuevos con la ayuda de ejercicios.)\n* **Martin:** Minu jaoks on ühendverbid ja nende asukoht lauses kõige raskem osa. (Para mí los verbos compuestos y su ubicación en la frase son la parte más difícil.)\n* **Laura:** Harjutame neid koos logifailide abil, see teeb reeglid selgeks. (Practiquémoslos juntos con la ayuda de archivos de registro, eso aclarará las reglas.)\n\n---",
+    "texto": "### El Ciclo Nórdico: Las Cuatro Estaciones (Aastaajad)\n\nEn Estonia las estaciones están marcadamente diferenciadas. Pasar del invierno al verano no es simplemente un cambio de temperatura, sino una transformación cósmica de la luz:\n- En junio, la noche prácticamente no existe: son las famosas **valged ööd (noches blancas)**, donde el sol se oculta apenas rozando el horizonte antes de volver a ascender.\n- En diciembre, los días son breves y acogedores, iluminados por velas, saunas y el resplandor de la nieve blanca (**lumi**).\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│                     LAS CUATRO ESTACIONES EN ESTONIO                     │\n├──────────────┬──────────────────┬──────────────────┬─────────────────────┤\n│  Estación    │  Nominativo      │  ¿Cuándo? (En...)│  Rasgo Principal    │\n├──────────────┼──────────────────┼──────────────────┼─────────────────────┤\n│  Primavera   │  kevad           │  kevadel         │  Lumi sulab, loodus │\n│              │                  │  (en primavera)  │  ärkab (deshielo).  │\n├──────────────┼──────────────────┼──────────────────┼─────────────────────┤\n│  Verano      │  suvi            │  suvel           │  Valged ööd, soe    │\n│              │                  │  (en verano)     │  merevesi ja marjad.│\n├──────────────┼──────────────────┼──────────────────┼─────────────────────┤\n│  Otoño       │  sügis           │  sügisel         │  Kuldne loodus,     │\n│              │                  │  (en otoño)      │  vihm ja seened.    │\n├──────────────┼──────────────────┼──────────────────┼─────────────────────┤\n│  Invierno    │  talv            │  talvel          │  Paks lumi, suusat. │\n│              │                  │  (en invierno)   │  ja külmakraadid.   │\n└──────────────┴──────────────────┴──────────────────┴─────────────────────┘\n```\n\n### 1. La Temperatura en Estonio: Soojakraadid vs. Külmakraadid\nEn español decimos *'diez grados'* o *'diez bajo cero'*. En estonio existen dos palabras compuestas sumamente gráficas:\n- **soojakraadid** (grados de calor = sobre cero):\n  - *Täna on kakskümmend kraadi sooja.* (Hoy hace 20 grados sobre cero).\n- **külmakraadid / miinuskraadid** (grados de frío = bajo cero):\n  - *Talvel võib olla kakskümmend kraadi külma.* (En invierno puede haber 20 grados bajo cero).\n  - *Termomeeter näitab miinuskraade.* (El termómetro marca bajo cero).\n\n### 2. Los Verbos de la Naturaleza en Transformación\n- **sulama** (derretirse / deshielo): *Kevadel lumi sulab ja jõed tõusevad.* (En primavera la nieve se derrite y los ríos crecen).\n- **jäätuma** (congelarse): *Järve vesi jäätub talvel ära.* (El agua del lago se congela del todo en invierno).\n- **õitsema** (florecer): *Puu õitseb kevadel.* (El árbol florece en primavera).\n- **lehed langevad** (caen las hojas): *Sügisel muutuvad lehed kollaseks ja langevad maha.* (En otoño las hojas se vuelven amarillas y caen).\n\n### 3. Actividades Estacionales y Tradiciones\n- **Kevadel:** *Käiakse looduses matkamas ja kuulatakse linnulaulu.* (En primavera se va de excursión a la naturaleza y se escuchan los pájaros).\n- **Suvel:** *Puhkame rannas, korjame metsas mustikaid ja tähistame jaanipäeva.* (En verano descansamos en la playa, recogemos arándanos en el bosque y celebramos San Juan).\n- **Sügisel:** *Käiakse metsas seenel ja algab uus kooliaasta.* (En otoño se va al bosque a por setas y comienza el nuevo curso escolar).\n- **Talvel:** *Suusatatakse, uisutatakse ja käiakse kuumas suitsusaunas.* (En invierno se esquía, se patina sobre hielo y se va a la sauna de humo caliente).",
     "ejemplos": [
       {
-        "estonio": "kordamine",
-        "traduccion": "repaso / repetición",
-        "nota_fonetica": "[kordamine]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Suvel on Eestis ööd nii valged, et saab õues ilma lambita raamatut lugeda.",
+        "traduccion": "En verano las noches en Estonia son tan blancas [luminosas] que se puede leer un libro afuera sin lámpara.",
+        "nota_fonetica": "[su-vel on ees-tis eoeod nii val-ged et saab eou-es il-ma lam-pi-ta raa-ma-tut lu-ge-da]",
+        "contexto": "Describiendo el sol de medianoche a un visitante foráneo",
+        "porque_cambia": "Caso temporal 'suvel' + expresión cultural 'valged ööd'."
       },
       {
-        "estonio": "sidesõnad",
-        "traduccion": "conjunciones",
-        "nota_fonetica": "[sidesõnad]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kevadel sulab paks talvine lumi ja metsas hakkavad õitsema sinililled.",
+        "traduccion": "En primavera la gruesa nieve invernal se derrite y en el bosque empiezan a florecer las hepáticas [flores azules].",
+        "nota_fonetica": "[ke-va-del su-lab paks tal-vi-ne lu-mi ya met-sas hak-ka-vad eoyt-se-ma si-ni-lil-led]",
+        "contexto": "Celebrando la llegada del deshielo y las primeras flores",
+        "porque_cambia": "Verbo de deshielo 'sulab' + infinitivo -ma con hakata: 'õitsema'."
       },
       {
-        "estonio": "kaassõnad",
-        "traduccion": "posposiciones / preposiciones",
-        "nota_fonetica": "[kaassõnad]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Sügisel muutuvad Eesti metsad imeilusaks: puud on kuldsed ja punased.",
+        "traduccion": "En otoño los bosques de Estonia se vuelven hermosísimos: los árboles están dorados y rojos.",
+        "nota_fonetica": "[sue-gi-sel muu-tu-vad ees-ti met-sad im-ei-lu-saks puud on kuld-sed ya pu-na-sed]",
+        "contexto": "Descripción paisajística del otoño nórdico",
+        "porque_cambia": "Caso Traslativo de cambio de estado: 'imeilusaks' (de muutuma)."
       },
       {
-        "estonio": "ühendverbid",
-        "traduccion": "verbos compuestos",
-        "nota_fonetica": "[ühendverbid]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Eile oli väljas viisteist kraadi külma ja meri hakkas jäätuma.",
+        "traduccion": "Ayer hacía afuera quince grados bajo cero y el mar empezó a congelarse.",
+        "nota_fonetica": "[ei-le o-li vael-yas viis-teist kraa-di kuel-ma ya me-ri hak-kas yaea-tu-ma]",
+        "contexto": "Noticia sobre una ola de frío invernal en el Báltico",
+        "porque_cambia": "Expresión de grados bajo cero: 'viisteist kraadi külma' + 'jäätuma'."
       },
       {
-        "estonio": "tuletised",
-        "traduccion": "derivados",
-        "nota_fonetica": "[tuletised]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Mulle meeldib talvel pärast suusatamist kuumas saunas käia.",
+        "traduccion": "En invierno me gusta ir a la sauna caliente después de esquiar.",
+        "nota_fonetica": "[mul-le meel-dib tal-vel pae-rast suu-sa-ta-mist kuu-mas sau-nas kaei-a]",
+        "contexto": "Costumbre arraigada de bienestar báltico",
+        "porque_cambia": "Caso temporal 'talvel' + posposición 'pärast suusatamist'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Repaso de palabras avanzadas",
+        "titulo": "Las Cuatro Estaciones y su Fraseología Temporal",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Estación",
+          "Sustantivo Base",
+          "¿Cuándo? (Adesivo)",
+          "Adjetivo Relacionado",
+          "Actividad Típica"
         ],
         "filas": [
           [
-            "kordamine",
-            "kordamine",
-            "repaso / repetición"
+            "Primavera",
+            "kevad",
+            "kevadel (en primavera)",
+            "kevadine",
+            "looduse tärkamine (renacer natural)"
           ],
           [
-            "sidesõnad",
-            "sidesõna",
-            "conjunciones"
+            "Verano",
+            "suvi",
+            "suvel (en verano)",
+            "suvine",
+            "ujumine ja jaanipäev (baños y San Juan)"
           ],
           [
-            "kaassõnad",
-            "kaassõna",
-            "posposiciones / preposiciones"
+            "Otoño",
+            "sügis",
+            "sügisel (en otoño)",
+            "sügisene",
+            "seenelkäik (recogida de setas)"
           ],
           [
-            "ühendverbid",
-            "ühendverb",
-            "verbos compuestos"
-          ],
-          [
-            "tuletised",
-            "tuletis",
-            "derivados"
+            "Invierno",
+            "talv",
+            "talvel (en invierno)",
+            "talvine",
+            "suusatamine ja saun (esquí y sauna)"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "kordamine",
-      "traduccion": "repaso / repetición",
-      "pronunciacion_ipa": "[kordamine]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kordamine",
-        "genitivo": "kordamise",
-        "partitivo": "kordamist"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "aastaaeg",
+      "traduccion": "estación del año",
+      "ejemplo": "Eestis on neli erinevat aastaaega.",
+      "audio": "aastaaeg"
     },
     {
-      "palabra": "sidesõnad",
-      "traduccion": "conjunciones",
-      "pronunciacion_ipa": "[sidesõnad]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "sidesõna",
-        "genitivo": "sidesõna",
-        "partitivo": "sidesõna"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kevad",
+      "traduccion": "primavera",
+      "ejemplo": "Kevadel muutub ilm soojaks.",
+      "audio": "kevad"
     },
     {
-      "palabra": "kaassõnad",
-      "traduccion": "posposiciones / preposiciones",
-      "pronunciacion_ipa": "[kaassõnad]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kaassõna",
-        "genitivo": "kaassõna",
-        "partitivo": "kaassõna"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "suvi",
+      "traduccion": "verano",
+      "ejemplo": "Suvel puhkame Saaremaal.",
+      "audio": "suvi"
     },
     {
-      "palabra": "ühendverbid",
-      "traduccion": "verbos compuestos",
-      "pronunciacion_ipa": "[ühendverbid]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "ühendverb",
-        "genitivo": "ühendverb",
-        "partitivo": "ühendverb"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "sügis",
+      "traduccion": "otoño",
+      "ejemplo": "Sügisel sajab tihti vihma.",
+      "audio": "sugis"
     },
     {
-      "palabra": "tuletised",
-      "traduccion": "derivados",
-      "pronunciacion_ipa": "[tuletised]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tuletis",
-        "genitivo": "tuletis",
-        "partitivo": "tuletis"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "talv",
+      "traduccion": "invierno",
+      "ejemplo": "Talvel on maa valge.",
+      "audio": "talv"
+    },
+    {
+      "palabra": "valged ööd",
+      "traduccion": "noches blancas (verano nórdico)",
+      "ejemplo": "Juunis naudime valgeid öid.",
+      "audio": "valged_ood"
+    },
+    {
+      "palabra": "sulama",
+      "traduccion": "derretirse / deshielo",
+      "ejemplo": "Lumi sulab kiiresti päikese käes.",
+      "audio": "sulama"
+    },
+    {
+      "palabra": "külmakraadid",
+      "traduccion": "grados bajo cero",
+      "ejemplo": "Täna on kümme kraadi külma.",
+      "audio": "kulmakraadid"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "¿Cuál es tu Estación Favorita en Estonia?",
+      "contexto": "Dos amigos conversan junto a la chimenea sobre las bellezas del clima báltico.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Kärt",
+          "texto": "Indrek, milline aastaaeg sulle Eestis kõige rohkem meeldib?",
+          "traduccion": "Indrek, ¿qué estación del año te gusta más en Estonia?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Indrek",
+          "texto": "Minu lemmik on kindlasti suvi. Mulle meeldivad valged ööd ja see, et saab mere ääres puhata.",
+          "traduccion": "Mi favorita es sin duda el verano. Me gustan las noches blancas y el poder descansar junto al mar."
+        },
+        {
+          "personaje": "Kärt",
+          "texto": "Suvi on tore küll, aga minu arvates on talv veelgi maagilisem, eriti kui mets on paksu lume all.",
+          "traduccion": "El verano es genial, sí, pero en mi opinión el invierno es todavía más mágico, en especial cuando el bosque está bajo nieve gruesa."
+        },
+        {
+          "personaje": "Indrek",
+          "texto": "Tõsi, talvisel rabamatkal ja kuumas saunas on oma võrratu võlu!",
+          "traduccion": "¡Es verdad, una excursión invernal por la ciénaga y la sauna caliente tienen un encanto inigualable!"
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Las Estaciones y el Clima en el Báltico",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios para dominar el vocabulario estacional y climático estonio.",
+    "secciones": [
+      {
+        "seccion": "1. Identificación y Casos Temporales de las Estaciones",
+        "tipo": "analisis",
+        "instruccion": "Completa el cuadro en tu cuaderno escribiendo la estación en nominativo y su forma temporal para 'en primavera', 'en verano', etc.",
+        "items": [
+          "1. Primavera -> Nominativo: ___________ / ¿Cuándo? (en primavera): ___________",
+          "2. Verano -> Nominativo: ___________ / ¿Cuándo? (en verano): ___________",
+          "3. Otoño -> Nominativo: ___________ / ¿Cuándo? (en otoño): ___________",
+          "4. Invierno -> Nominativo: ___________ / ¿Cuándo? (en invierno): ___________"
+        ]
+      },
+      {
+        "seccion": "2. Transformación Térmica (Sooja vs. Külma)",
+        "tipo": "transformacion",
+        "instruccion": "Escribe en estonio la temperatura dada utilizando la fórmula 'kraadi sooja' (sobre cero) o 'kraadi külma' (bajo cero).",
+        "items": [
+          "1. +22 °C -> Estonio: Väljas on kakskümmend kaks ___________________________.",
+          "2. -10 °C -> Estonio: Väljas on kümme ______________________________________.",
+          "3. +5 °C -> Estonio: Termomeeter näitab viis _______________________________.",
+          "4. -18 °C -> Estonio: Talvel oli kaheksateist _______________________________."
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Tradiciones Estacionales",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando el vocabulario meteorológico y de costumbres aprendido.",
+        "items": [
+          "1. En verano en Estonia las noches son completamente blancas y luminosas.",
+          "2. En primavera la nieve se derrite y los árboles empiezan a florecer.",
+          "3. En otoño nos gusta ir al bosque a recoger setas y bayas.",
+          "4. En invierno hace mucho frío, pero la sauna caliente es maravillosa."
+        ]
+      },
+      {
+        "seccion": "4. Mi Estación del Año Favorita y Por Qué",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno un párrafo de 4 oraciones describiendo tu estación del año preferida y lo que sueles hacer en ella.",
+        "items": [
+          "Línea 1 (lemmikaastaaeg): Minu lemmikaastaaeg on ..., sest ...",
+          "Línea 2 (ilm ja temperatuur): Sel ajal on ilm tavaliselt ...",
+          "Línea 3 (loodus): Looduses meeldib mulle vaadata, kuidas ...",
+          "Línea 4 (tegevus): Mulle meeldib sel ajal alati ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Las 4 estaciones: kevad (kevadel), suvi (suvel), sügis (sügisel), talv (talvel). Temperatura: kraadi sooja (grados sobre cero), kraadi külma (grados bajo cero). Fenómeno: valged ööd (noches blancas de verano).",
+      "errores_comunes": "Decir *'invernos'* o usar preposiciones como *'in suvi'*. En estonio para responder a '¿Cuándo?' se usa la terminación Adesivo: 'suvel', 'talvel', 'kevadel', 'sügisel'.",
+      "consejo_estudio": "Memoriza la frase 'Suvel on valged ööd' (En verano hay noches blancas): es una de las señas de identidad cultural más bonitas de Estonia."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "¡Módulo 11 Conquistado! Siguiente Ingrediente: Rumbo a la Certificación Oficial HARNO (Módulo 12)",
+    "descripcion": "Has conquistado la derivación de palabras (-ja, -us, -lik), las palabras compuestas, la declinación de los números, el reloj exacto y el ciclo de las estaciones.",
+    "puente": "En el Módulo 12 (Rumbo a la Certificación Oficial HARNO) nos prepararemos estratégicamente para el examen estatal oficial Tasemeeksam B1: cofre de resúmenes sintácticos de A1, A2 y B1, simulación de pruebas escritas y orales, y destrezas para obtener el certificado oficial con solvencia."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la opción que contenga el régimen de casos e interconexión correcta para: \"Detrás de estos servidores\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Cómo se dice 'en verano' en estonio para indicar el momento en que ocurre una acción?",
       "opciones": [
-        "- a) *nende serverite taga* (Genitivo pl. + posposición)"
+        "suvel",
+        "suvisel",
+        "suvele",
+        "suves"
       ],
-      "respuesta_correcta": "a",
-      "feedback": "Opción a es correcta. Feedback: *\"¡Excelente linter! La posposición 'taga' exige obligatoriamente Genitivo plural ('nende serverite')\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "'Suvel' (caso Adesivo de suvi) es la forma temporal estándar para 'en verano'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el posesivo \"tuyo\" (*sinu*) para completar la frase: \"Detrás de tu monitor\". (monitor: *kuvari* - Gen.).",
-      "pregunta": "Frase: `Sinu kuvari ____________ (taga).` Let's write the target: `____________ kuvari taga.`",
-      "respuesta_correcta": "Sinu",
-      "feedback": "Entrada esperada: `Sinu` (o `sinu`). Feedback: *\"¡Correcto! Los pronombres posesivos se colocan fijos en Genitivo ('sinu') ante las posposiciones\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la expresión para decir '10 grados bajo cero': 'Väljas on kümme kraadi _____'.",
+      "opciones": [
+        "külma",
+        "sooja",
+        "päikest",
+        "lund"
+      ],
+      "respuesta_correcta": "külma",
+      "explicacion": "'Kümme kraadi külma' (literalmente 'diez grados de frío') es la forma canónica para 'diez grados bajo cero'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué fenómeno natural veraniego describen los estonios con la expresión 'valged ööd'?",
+      "opciones": [
+        "Las noches blancas de junio donde casi no oscurece",
+        "Las tormentas de granizo de verano",
+        "La niebla matutina del mar",
+        "Las auroras boreales"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "'Valged ööd' (noches blancas) describe las noches estivales nórdicas donde la luz solar permanece durante la medianoche."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une la estructura en estonio con la regla sintáctica que audita.",
-      "pregunta": "- `mitu veateadet` -> `Régimen de mitu (Partitivo Singular)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has completado con éxito la auditoría estática de firmas C1\"*.-"
+      "pregunta": "¿El verbo 'sulama' describe el deshielo o descongelación de la nieve y el hielo en primavera?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. 'Sulama' es el verbo específico para 'derretirse / deshielo' (ej. 'Kevadel lumi sulab')."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "kordamine [[kordamine]]",
-      "sidesõnad [[sidesõnad]]",
-      "kaassõnad [[kaassõnad]]",
-      "ühendverbid [[ühendverbid]]",
-      "tuletised [[tuletised]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

@@ -1,211 +1,294 @@
 {
   "id_leccion": "L036",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Verbos con infinitivo en -ma: rääkima, elama, õppima",
+  "nivel": "A1",
+  "modulo": "A1: Verbos en Presente (-ma / -da)",
+  "titulo": "Ruta -MA: Verbos con Infinitivo en -ma (Rääkima, Minema)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Verbos con infinitivo en -ma: rääkima, elama, õppima"
+    "Dominar a fondo el infinitivo en -MA y comprender por qué los lingüistas lo llaman 'el verbo espacial'.",
+    "Aprender a declinar la forma en -ma con los tres casos locativos ya dominados: -ma (hacia la acción), -mas (en la acción) y -mast (saliendo de la acción).",
+    "Descubrir la forma abesiva '-mata' para expresar que algo se hace 'sin hacer' o que una tarea está 'pendiente'.",
+    "Expresar con total soltura situaciones como 'estoy comiendo', 'vengo de entrenar' o 'voy a comprar'."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (Módulo 4 y L035)",
+    "resumen": "En el Módulo 4 aprendiste los tres casos locativos interiores: -sse (adónde), -s (dónde) y -st (de dónde). Y en la lección anterior (L035) descubriste que los verbos de movimiento hacia un objetivo exigen el infinitivo en -MA.",
+    "conexion": "¡Prepárate para presenciar la magia de la lengua estonia! Esos mismos tres casos locativos (-sse/-ma, -s, -st) se fusionan directamente con el infinitivo en -ma. En estonio, una acción puede tratarse exactamente como un lugar: puedes ir HACIA ella (-ma), estar DENTRO de ella (-mas) o regresar DE ella (-mast)."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEn esta lección profundizaremos en la conjugación y uso práctico de tres verbos fundamentales en estonio que pertenecen a la familia que rige el **infinitivo en -ma**: *elama* (vivir), *õppima* (estudiar/aprender) y *rääkima* (hablar).\n\nAl conjugarlos en presente afirmativo, debes prestar especial atención a la raíz de la palabra, ya que algunos verbos experimentan **gradación consonántica (astmevaheldus)**:\n\n1. **elama** (vivir): Es un verbo completamente regular. Su raíz de presente es **`ela-`**.\n   - Conjugación: *elan, elad, elab, elame, elate, elavad*.\n2. **õppima** (aprender): Experimenta gradación de consonante doble a simple (`pp -> p`). El infinitivo en -ma es fuerte (*õppima*), pero la conjugación de presente es débil, usando la raíz **`õpi-`**.\n   - Conjugación: *õpin, õpid, õpib, õpime, õpite, õpivad*.\n3. **rääkima** (hablar): Experimenta gradación oclusiva (`k -> g`). El infinitivo en -ma es fuerte (*rääkima*), pero el presente es débil, con raíz **`räägi-`**.\n   - Conjugación: *räägin, räägid, räägib, räägime, räägite, räägivad*.\n\n```\nInfinitivo (Fuerte):   [õppima]     /     [rääkima]\nPresente (Débil):      [õpin]       /     [räägin]\n                       (pp -> p)          (k -> g)\n```\n\nEstos verbos actúan como el segundo bloque en oraciones coordinadas cuando el verbo principal de la oración exige el infinitivo en `-ma` (como *hakkama* - empezar a, *pidama* - tener que, o *minema* - ir):\n- *Ma hakkan eesti keelt **õppima**.* (Empiezo a estudiar estonio).\n- *Ma pean Tallinnas **elama**.* (Tengo que vivir en Tallin).\n\n#### Vocabulario nuevo\n- **elama** (vivir): *elama / elada* (presente: *elan*) (pronunciación: [e-la-ma])\n- **õppima** (aprender / estudiar): *õppima / õppida* (presente: *õpin*) (pronunciación: [ep-pi-ma])\n- **hakkama** (comenzar a / empezar a): *hakkama / hakata* (presente: *hakan*) (pronunciación: [hak-ka-ma])\n- **minema** (ir): *minema / minna* (presente: *lähen*) (pronunciación: [mi-ne-ma])\n- **rääkima** (hablar): *rääkima / rääkida* (presente: *räägin*) (pronunciación: [ræː-ki-ma])\n\n#### Ejemplos\n1. **Ma hakkan täna eesti keelt õppima.** (Hoy empiezo a estudiar estonio.)\n2. **Minu kolleegid elavad Tallinna linnas.** (Mis colegas viven en la ciudad de Tallin.)\n3. **Me läheme kontorisse uuest projektist rääkima.** (Vamos a la oficina a hablar del nuevo proyecto.)\n4. **Kas sa hakkad uut koodi testima?** (¿Vas a empezar a testear el código?)\n5. **Arendajad peavad uusi tehnoloogiaid õppima.** (Los desarrolladores deben aprender nuevas tecnologías.)\n6. **Ta läheb välismaale elama.** (Él/Ella va a vivir al extranjero.)\n\n#### Diálogo contextualizado\n* **Jaan:** Kus sa tahad tulevikus elada? (¿Dónde quieres vivir en el futuro?)\n* **Mari:** Ma pean elama (ma-inf) Tallinnas, sest ma töötan seal firmas. (Tengo que vivir en Tallin, porque trabajo en una empresa allí.)\n* **Jaan:** Kas sa õpid juba eesti keelt? (¿Estudias ya estonio?)\n* **Mari:** Jah, ma õpin iga päev. Ma tahan eesti keeles hästi rääkida. (Sí, estudio todos los días. Quiero hablar bien en estonio.)\n\n---",
+    "texto": "### El Infinitivo Espacial: La Tríada Locativa del Verbo\n\nEn español decimos *'voy a comer'*, *'estoy comiendo'* y *'vengo de comer'* usando tres construcciones completamente distintas (infinitivo, gerundio y participio). En estonio, el sistema es asombrosamente simétrico y arquitectónico:\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         LA FAMILIA LOCATIVA DEL INFINITIVO EN -MA           │\n├──────────────┬──────────────────┬───────────────────────────┤\n│  Terminación │ Caso equivalente │ Significado y Uso         │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  1. -MA      │ Ilativo (-sse)   │ HACIA la acción / A hacer │\n│              │ (Kuhu minna?)    │ Lähen sööma (Voy a comer) │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  2. -MAS     │ Inesivo (-s)     │ DENTRO de la acción       │\n│              │ (Kus olla?)      │ Olen söömas (Estoy comien)│\n├──────────────┼──────────────────┼───────────────────────────┤\n│  3. -MAST    │ Elativo (-st)    │ SALIENDO de la acción     │\n│              │ (Kust tulla?)    │ Tulen söömast (Vengo de c)│\n├──────────────┼──────────────────┼───────────────────────────┤\n│  4. -MATA    │ Abesivo (-ta)    │ SIN hacer la acción       │\n│              │ (Ilma milleta?)  │ Söömata (Sin haber comido)│\n└──────────────┴──────────────────┴───────────────────────────┘\n```\n\n### 1. La Forma en -MA (Hacia la acción / Propósito)\nSe utiliza con verbos de movimiento físico o dirección mental:\n- *Ma lähen poodi piima **ostma**.* (Voy a la tienda a comprar leche).\n- *Sõbrad kutsuvad mind kohvikusse juttu **rääkima**.* (Los amigos me invitan al café a charlar).\n- *Laps jookseb õue **mängima**.* (El niño corre al patio a jugar).\n\n### 2. La Forma en -MAS (Estar ocupado haciendo algo en este instante)\nSe combina con el verbo *olema* (estar) para expresar que alguien se encuentra inmerso en una actividad:\n- *Kus isa on? — Ta on garaažis autot **parandamas**.* (¿Dónde está papá? — Está en el garaje reparando el coche).\n- *Mari on raamatukogus eksamiks **õppimas**.* (Mari está en la biblioteca estudiando para el examen).\n\n### 3. La Forma en -MAST (Volver de haber hecho algo)\nSe combina con verbos como *tulema* (venir), *saabuma* (llegar) o *naasma* (regresar):\n- *Peeter tuleb trennist **jooksmast**.* (Peeter viene de correr en el entrenamiento).\n- *Me tuleme linnast oste **tegemast**.* (Venimos de hacer compras en la ciudad).\n\n### 4. La Forma en -MATA (Hacer algo sin haber completado la acción)\n- *Kiri on veel **saatmata**.* (La carta aún está sin enviar / pendiente de envío).\n- *Ta tegi eksami **õppimata** ära.* (Aprobó el examen sin estudiar).",
     "ejemplos": [
       {
-        "estonio": "elama",
-        "traduccion": "vivir",
-        "nota_fonetica": "[elama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ma lähen kööki lõunat sööma.",
+        "traduccion": "Voy a la cocina a almorzar.",
+        "nota_fonetica": "[ma lae-hen keoe-ki leoe-nat seoe-ma]",
+        "contexto": "Pausa de mediodía en la oficina",
+        "porque_cambia": "Forma en -ma con verbo de movimiento 'lähen' indicando objetivo."
       },
       {
-        "estonio": "õppima",
-        "traduccion": "aprender / estudiar",
-        "nota_fonetica": "[õppima]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas sa oled praegu tööd tegemas?",
+        "traduccion": "¿Estás ahora mismo ocupado trabajando?",
+        "nota_fonetica": "[kas sa o-led prae-gu teoe-d te-ge-mas]",
+        "contexto": "Llamada telefónica para no interrumpir",
+        "porque_cambia": "Forma en -mas con 'oled' indicando estar inmerso en la acción."
       },
       {
-        "estonio": "hakkama",
-        "traduccion": "comenzar a / empezar a",
-        "nota_fonetica": "[hakkama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ta tuleb just praegu trennist ujumast.",
+        "traduccion": "Él/Ella viene justo ahora de nadar en el entrenamiento.",
+        "nota_fonetica": "[ta tu-leb yust prae-gu tren-nist u-yu-mast]",
+        "contexto": "Llegando a casa con la mochila de deporte",
+        "porque_cambia": "Forma en -mast con 'tuleb' indicando procedencia de una actividad."
       },
       {
-        "estonio": "minema",
-        "traduccion": "ir",
-        "nota_fonetica": "[minema]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "See arve on veel maksmata.",
+        "traduccion": "Esta factura aún está sin pagar.",
+        "nota_fonetica": "[see ar-ve on veel maks-ma-ta]",
+        "contexto": "Revisión de finanzas y contabilidad",
+        "porque_cambia": "Forma abesiva -mata indicando estado pendiente (sin pagar)."
       },
       {
-        "estonio": "rääkima",
-        "traduccion": "hablar",
-        "nota_fonetica": "[rääkima]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Me läheme nädalavahetusel Pärnusse puhkama.",
+        "traduccion": "Nosotros vamos a Pärnu el fin de semana a descansar.",
+        "nota_fonetica": "[me lae-he-me nae-da-la-va-he-tu-sel paer-nus-se puh-ka-ma]",
+        "contexto": "Planes de descanso de verano",
+        "porque_cambia": "Forma en -ma complementando al movimiento a Pärnu."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Verbos con infinitivo en -ma: rääkima, elama, õppima",
+        "titulo": "El Ciclo Completo de la Familia -MA en Verbos Clave",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Verbo Base",
+          "-MA (Adónde va / A qué)",
+          "-MAS (Dónde está / En qué)",
+          "-MAST (De dónde viene)",
+          "-MATA (Sin haber hecho)"
         ],
         "filas": [
           [
-            "elama",
-            "elama / elada",
-            "vivir"
+            "sööma (comer)",
+            "lähen sööma (a comer)",
+            "olen söömas (comiendo)",
+            "tulen söömast (de comer)",
+            "söömata (sin comer)"
           ],
           [
-            "õppima",
-            "õppima / õppida",
-            "aprender / estudiar"
+            "magama (dormir)",
+            "lähen magama (a dormir)",
+            "olen magamas (durmiendo)",
+            "tulen magamast (de dormir)",
+            "magamata (sin dormir)"
           ],
           [
-            "hakkama",
-            "hakkama / hakata",
-            "comenzar a / empezar a"
+            "ujuma (nadar)",
+            "lähen ujuma (a nadar)",
+            "olen ujumas (nadando)",
+            "tulen ujumast (de nadar)",
+            "ujumata (sin nadar)"
           ],
           [
-            "minema",
-            "minema / minna",
-            "ir"
+            "töötama (trabajar)",
+            "lähen töötama (a trabajar)",
+            "olen töötamas (trabajando)",
+            "tulen töötamast (de trabajar)",
+            "töötamata (sin trabajar)"
           ],
           [
-            "rääkima",
-            "rääkima / rääkida",
-            "hablar"
+            "õppima (estudiar)",
+            "lähen õppima (a estudiar)",
+            "olen õppimas (estudiando)",
+            "tulen õppimast (de estudiar)",
+            "õppimata (sin estudiar)"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "elama",
-      "traduccion": "vivir",
-      "pronunciacion_ipa": "[elama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "elama / elada",
-        "genitivo": "elama / elada",
-        "partitivo": "elama / elada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "ujuma",
+      "traduccion": "nadar",
+      "ejemplo": "Suvel käime meres ujumas.",
+      "audio": "ujuma"
     },
     {
-      "palabra": "õppima",
-      "traduccion": "aprender / estudiar",
-      "pronunciacion_ipa": "[õppima]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "õppima / õppida",
-        "genitivo": "õppima / õppida",
-        "partitivo": "õppima / õppida"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "puhkama",
+      "traduccion": "descansar / tomar vacaciones",
+      "ejemplo": "Lähen suvel maale puhkama.",
+      "audio": "puhkama"
     },
     {
-      "palabra": "hakkama",
-      "traduccion": "comenzar a / empezar a",
-      "pronunciacion_ipa": "[hakkama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "hakkama / hakata",
-        "genitivo": "hakkama / hakata",
-        "partitivo": "hakkama / hakata"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "parandama",
+      "traduccion": "reparar / arreglar / corregir",
+      "ejemplo": "Isa on keldris ratast parandamas.",
+      "audio": "parandama"
     },
     {
-      "palabra": "minema",
-      "traduccion": "ir",
-      "pronunciacion_ipa": "[minema]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "minema / minna",
-        "genitivo": "minema / minna",
-        "partitivo": "minema / minna"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "maksmata",
+      "traduccion": "sin pagar / impagado",
+      "ejemplo": "Arve ei tohi jääda maksmata.",
+      "audio": "maksmata"
     },
     {
-      "palabra": "rääkima",
-      "traduccion": "hablar",
-      "pronunciacion_ipa": "[rääkima]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "rääkima / rääkida",
-        "genitivo": "rääkima / rääkida",
-        "partitivo": "rääkima / rääkida"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "magamata",
+      "traduccion": "desvelado / sin dormir",
+      "ejemplo": "Olen täna väsinud ja magamata.",
+      "audio": "magamata"
+    },
+    {
+      "palabra": "kutsuma",
+      "traduccion": "invitar / llamar (+ MA)",
+      "ejemplo": "Kutsun sind kohvi jooma.",
+      "audio": "kutsuma"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Kus kõik on? (¿Dónde está todo el mundo?)",
+      "contexto": "Markus llega a la oficina y no encuentra a sus compañeros habituales.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Markus",
+          "texto": "Tere, sekretär! Kus meie meeskond täna on?",
+          "traduccion": "¡Hola, secretaria! ¿Dónde está nuestro equipo hoy?",
+          "audio": "Tere, sekretär! Kus meie meeskond täna on?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Sekretär",
+          "texto": "Jaan läks just teisele korrusele kohvi jooma. Ta oli enne koosolekul.",
+          "traduccion": "Jaan acaba de ir al segundo piso a tomar café. Antes estuvo en una reunión.",
+          "audio": "Jaan läks just teisele korrusele kohvi jooma. Ta oli enne koosolekul."
+        },
+        {
+          "hablante": "Markus",
+          "texto": "Ja kus Helen on? Kas ta on ka köögis?",
+          "traduccion": "¿Y dónde está Helen? ¿También está en la cocina?",
+          "audio": "Ja kus Helen on? Kas ta on ka köögis?"
+        },
+        {
+          "hablante": "Sekretär",
+          "texto": "Ei, Helen on laos uusi kaupu vastu võtmas ja kontrollimas.",
+          "traduccion": "No, Helen está en el almacén recibiendo y revisando mercancías nuevas. (-mas)",
+          "audio": "Ei, Helen on laos uusi kaupu vastu võtmas ja kontrollimas."
+        },
+        {
+          "hablante": "Markus",
+          "texto": "Selge! Ja Toomas tuleb ilmselt varsti lõunalt söömast tagasi.",
+          "traduccion": "¡Entendido! Y Toomas probablemente regresará pronto de almorzar. (-mast)",
+          "audio": "Selge! Ja Toomas tuleb ilmselt varsti lõunalt söömast tagasi."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: La Brújula Espacial de la Forma -MA",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Dibuja un diagrama con tres flechas: una que entra (Kuhu? -> -ma), un círculo en el centro (Kus? -> -mas) y una flecha que sale (Kust? -> -mast).",
+    "secciones": [
+      {
+        "seccion": "1. Derivación del Cuarteto Espacial",
+        "tipo": "analisis",
+        "instruccion": "Completa la tabla en tu cuaderno para los verbos 'lugema' (leer), 'jooksma' (correr) y 'kirjutama' (escribir).",
+        "items": [
+          "a) lugema -> -MA: _______, -MAS: _______, -MAST: _______, -MATA: _______",
+          "b) jooksma -> -MA: _______, -MAS: _______, -MAST: _______, -MATA: _______",
+          "c) kirjutama -> -MA: _______, -MAS: _______, -MAST: _______, -MATA: _______",
+          "d) ¿Qué significa literalmente 'töö on tegemata'? Explícalo en tu cuaderno."
+        ]
+      },
+      {
+        "seccion": "2. Transformación Espacial de Acciones",
+        "tipo": "transformacion",
+        "instruccion": "Reescribe la oración cambiando la perspectiva del movimiento al estado o la procedencia.",
+        "items": [
+          "1. Ma lähen magama (Voy a dormir) -> Olen voodis _________________ (Estoy durmiendo) -> Tulen hommikul _________________ (Vengo de dormir).",
+          "2. Ta läheb ujuma (Va a nadar) -> Ta on basseinis _________________ (Está nadando) -> Ta tuleb basseinist _________________ (Viene de nadar).",
+          "3. Me läheme sööma (Vamos a comer) -> Me oleme kohvikus _________________ -> Me tuleme kohvikust _________________.",
+          "4. Ta läks tööle hommikusööki (sööma) -> Ta läks tööle _________________ (sin haber desayunado)."
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Situaciones Reales",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio utilizando con precisión las formas -ma, -mas, -mast o -mata.",
+        "items": [
+          "1. ¿Dónde estás? — Estoy en el gimnasio entrenando.",
+          "2. Vengo ahora mismo de descansar en la playa.",
+          "3. Vamos a la biblioteca a estudiar para el examen.",
+          "4. Mi tarea todavía está sin hacer (tegemata)."
+        ]
+      },
+      {
+        "seccion": "4. Crónica Espacial de mi Tarde",
+        "tipo": "redaccion",
+        "instruccion": "Escribe un párrafo continuo de 4 oraciones describiendo un movimiento a hacer algo, un momento en que estás ocupado haciéndolo, tu regreso y algo que no hiciste.",
+        "items": [
+          "Línea 1 (-ma): Pärast tööd lähen ma ... (adónde vas y a qué en -ma).",
+          "Línea 2 (-mas): Seal olen ma ... (en qué actividad estás inmerso en -mas).",
+          "Línea 3 (-mast): Kell seitse tulen ma ... (de qué actividad regresas a casa en -mast).",
+          "Línea 4 (-mata): Kuid see e-kiri jääb täna ... (algo que se queda sin hacer en -mata)."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "La familia de -MA es la gemela verbal de los casos de lugar: -MA = Ilativo (adónde/a qué), -MAS = Inesivo (dónde/haciendo qué), -MAST = Elativo (de dónde/de qué actividad), -MATA = Abesivo (sin haber hecho).",
+      "errores_comunes": "Decir 'Ma olen sööma' para 'estoy comiendo'. Recuerda: para decir que estás en el acto de comer debes usar -mas: 'Ma olen söömas'.",
+      "consejo_estudio": "Observa carteles en Estonia: 'Ruum on koristamata' (Habitación sin limpiar) o 'Arve maksmata' (Factura sin pagar). Es una forma sumamente común y económica del idioma."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Ruta -DA a Fondo (L037)",
+    "descripcion": "Has conquistado el mundo espacial de -MA. Ahora nos adentraremos en el reino de la voluntad, los sentimientos y las habilidades: el infinitivo en -DA.",
+    "puente": "En la lección L037 aprenderás a construir el infinitivo en -da / -ta / -a (tahan magada, oskan laulda, on vaja teada), culminando con honores el Módulo 5 de Verbos en Presente."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la forma verbal conjugada correcta en presente para \"Yo estudio\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Qué forma del infinitivo utilizas si quieres decir 'Él está en la cocina preparando la cena'?",
       "opciones": [
-        "- a) *Ma õppib*"
+        "Ta on köögis õhtusööki tegemas.",
+        "Ta on köögis õhtusööki tegema.",
+        "Ta on köögis õhtusööki tegemast.",
+        "Ta on köögis õhtusööki tegemata."
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Correcto! En presente, la raíz de õppima experimenta gradación a 'õpi' y la primera persona añade -n\"*.-"
+      "respuesta_correcta": 0,
+      "explicacion": "La forma en '-mas' (inesivo verbal) indica que el sujeto se encuentra en este momento inmerso en la realización de la actividad: 'tegemas'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el infinitivo del verbo \"hablar\" (*rääkima*) para completar la oración de movimiento: \"Voy a hablar\".",
-      "pregunta": "Frase: `Ma lähen ____________ (rääkima).`",
-      "respuesta_correcta": "rääkima",
-      "feedback": "Entrada esperada: `rääkima`. Feedback: *\"¡Perfecto! 'lähen' exige la forma en infinitivo -ma\"*."
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Completa con la forma adecuada para 'vengo de nadar': 'Ma tulen just praegu merest _____'.",
+      "opciones": [
+        "ujumast",
+        "ujuma",
+        "ujumas",
+        "ujumata"
+      ],
+      "respuesta_correcta": "ujumast",
+      "explicacion": "El verbo de procedencia 'tulen' rige la forma en '-mast' (elativo verbal): 'tulen ujumast'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué expresa la palabra 'maksmata' en la frase 'See arve on veel maksmata'?",
+      "opciones": [
+        "Que la factura todavía está SIN PAGAR (acción no realizada)",
+        "Que la factura ya fue pagada dos veces",
+        "Que la factura tiene un gran descuento",
+        "Que la persona va camino al banco a pagar"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "El sufijo abesivo '-mata' significa 'sin hacer la acción', por lo que 'maksmata' indica que la factura no se ha pagado aún."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el infinitivo con su forma conjugada en 1ª persona singular.",
-      "pregunta": "- `elama` -> `elan`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Has dominado los cambios de raíz de los verbos -ma\"*.-"
+      "pregunta": "¿Es correcto decir 'Lähen parki jooksma' para indicar que vas al parque con la intención de correr?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. Los verbos de desplazamiento hacia un lugar exigen la forma en '-ma' para expresar propósito: 'jooksma'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "elama [[elama]]",
-      "õppima [[õppima]]",
-      "hakkama [[hakkama]]",
-      "minema [[minema]]",
-      "rääkima [[rääkima]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

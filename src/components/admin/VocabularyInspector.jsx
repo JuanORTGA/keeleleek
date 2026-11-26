@@ -207,7 +207,7 @@ export const VocabularyInspector = ({ word, onClose }) => {
             <button 
               onClick={handleSave} 
               disabled={saving || fetching}
-              className="px-8 py-3 rounded-xl text-xs font-bold uppercase tracking-wider bg-[#0072CE] hover:bg-[#005ba4] text-white flex items-center justify-center transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-md hover:shadow-lg min-w-[180px]"
+              className="px-8 py-3 rounded-xl text-xs font-bold uppercase tracking-wider bg-[#0072CE] hover:bg-[#005ba4] text-white flex items-center justify-center transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-md hover:shadow-2xs border border-slate-200/70 min-w-[180px]"
             >
               {saving ? <Loader2 className="animate-spin mr-2" size={16} /> : <Save size={16} className="mr-2" />}
               {saving ? 'Guardando...' : 'Guardar Casos'}

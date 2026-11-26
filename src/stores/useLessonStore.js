@@ -1,61 +1,29 @@
 import { create } from 'zustand';
-import { lessonService } from '../services/lessonService';
-import { storageService } from '../services/storageService';
 
-export const useLessonStore = create((set, get) => ({
+/**
+ * Zustand Store exclusivo para estado local de UI en lecciones.
+ * El fetching y caché de datos de Supabase se maneja mediante React Query (useLessonQueries).
+ */
+export const useLessonStore = create((set) => ({
+  activeTab: 'theory', // 'theory' | 'vocab' | 'exercises'
+  activeAudioPlaying: null,
+  isRecording: false,
+
+  setActiveTab: (tab) => set({ activeTab: tab }),
+  setActiveAudioPlaying: (audio) => set({ activeAudioPlaying: audio }),
+  setIsRecording: (recording) => set({ isRecording: recording }),
+
+  // Helpers de compatibilidad retroactiva sin llamadas a red
   modules: [],
   currentLesson: null,
   savedVocabulary: [],
   isLoading: false,
   error: null,
-
-  fetchModules: async () => {
-    set({ isLoading: true, error: null });
-    try {
-      const structure = await lessonService.getModulesStructure();
-      set({ modules: structure, isLoading: false });
-    } catch (err) {
-      set({ error: err.message, isLoading: false });
-    }
-  },
-
-  setCurrentLesson: async (lessonId) => {
-    set({ isLoading: true, error: null });
-    try {
-      const lesson = await lessonService.getLessonById(lessonId);
-      set({ currentLesson: lesson, isLoading: false });
-    } catch (err) {
-      set({ error: err.message, isLoading: false });
-    }
-  },
-
-  fetchSavedVocabulary: async (userId) => {
-    const uid = userId || 'demo-user-123';
-    try {
-      const vocab = await storageService.getSavedVocabulary(uid);
-      set({ savedVocabulary: vocab });
-    } catch (err) {
-      console.error(err);
-    }
-  },
-
-  saveWord: async (userId, word, lessonId) => {
-    const uid = userId || 'demo-user-123';
-    try {
-      await storageService.saveVocabulary(uid, { palabra: word, leccion_id: lessonId });
-      await get().fetchSavedVocabulary(uid);
-    } catch (err) {
-      console.error(err);
-    }
-  },
-
-  removeWord: async (userId, word) => {
-    const uid = userId || 'demo-user-123';
-    try {
-      await storageService.removeVocabulary(uid, word);
-      await get().fetchSavedVocabulary(uid);
-    } catch (err) {
-      console.error(err);
-    }
-  }
+  fetchModules: async () => {},
+  setCurrentLesson: async () => {},
+  fetchSavedVocabulary: async () => {},
+  saveWord: async () => {},
+  removeWord: async () => {},
 }));
+
+export default useLessonStore;

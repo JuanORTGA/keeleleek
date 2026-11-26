@@ -276,7 +276,7 @@ export const AdminEjercicioModal = ({ onClose, onSave, ejercicioToEdit }) => {
             <button 
               onClick={handleSave} 
               disabled={saving || parsedChunks.length === 0}
-              className="px-8 py-3 rounded-xl text-xs font-bold uppercase tracking-wider bg-[#0072CE] hover:bg-[#005CAD] text-white flex items-center transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-md hover:shadow-lg"
+              className="px-8 py-3 rounded-xl text-xs font-bold uppercase tracking-wider bg-[#0072CE] hover:bg-[#005CAD] text-white flex items-center transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-md hover:shadow-2xs border border-slate-200/70"
             >
               {saving ? 'Guardando...' : 'Guardar Ejercicio'}
             </button>

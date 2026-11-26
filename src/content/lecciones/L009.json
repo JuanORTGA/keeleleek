@@ -1,183 +1,269 @@
 {
   "id_leccion": "L009",
   "nivel": "A1",
-  "modulo": "La Estructura de la Oración",
-  "titulo": "El verbo olema",
+  "modulo": "A1: ¡Tere! Primeros Pasos",
+  "titulo": "El Camaleón del Idioma: Verbo OLEMA (Ser o Estar)",
   "objetivos": [
-    "Estudiar los fundamentos de la clase: El verbo olema.",
-    "Aprender el vocabulario y términos específicos relacionados.",
-    "Completar la práctica escrita para el cuaderno y las pruebas interactivas."
+    "Dominar la conjugación en presente del verbo más importante del estonio: OLEMA.",
+    "Entender que en estonio 'ser' y 'estar' son exactamente el mismo verbo.",
+    "Aprender a negar con 'ei ole' de forma invariable para todas las personas.",
+    "Formular preguntas directas combinando 'Kas' con el verbo OLEMA.",
+    "Consolidar la base del Módulo 1 uniendo saludos, pronombres y verbo."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L001, L002, L003, L008)",
+    "resumen": "Ya dominamos las 9 vocales (Õ, Ä, Ö, Ü), el acento fijo en la primera sílaba, los saludos 'Tere' y 'Aitäh', y los pronombres personales tanto largos como cortos (mina/ma, sina/sa, tema/ta...).",
+    "conexion": "Ahora agregamos el ingrediente central que une al sujeto con el resto de la frase: el verbo OLEMA. Con él ya podrás presentarte y decir quién eres y dónde estás."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "Dos Verbos en Uno: Ser y Estar",
+      "texto": "En español distinguimos entre 'ser' (esencia o identidad) y 'estar' (ubicación o estado temporal). En estonio no existe esa distinción: el verbo OLEMA cubre ambos significados. Decir 'Ma olen arst' (Soy médico) y 'Ma olen kodus' (Estoy en casa) utiliza exactamente la misma forma verbal."
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "Conjugación en Presente: Afirmativo vs Negativo",
+      "encabezados": ["Pronombre", "Presente Afirmativo", "Presente Negativo", "Significado"],
+      "filas": [
+        ["ma / mina", "olen", "ei ole", "yo soy / estoy — yo no soy / no estoy"],
+        ["sa / sina", "oled", "ei ole", "tú eres / estás — tú no eres / no estás"],
+        ["ta / tema", "on", "ei ole", "él/ella es / está — él/ella no es / no está"],
+        ["me / meie", "oleme", "ei ole", "nosotros somos / estamos — no somos / no estamos"],
+        ["te / teie", "olete", "ei ole", "ustedes son / están — no son / no están"],
+        ["nad / nemad", "on", "ei ole", "ellos/ellas son / están — no son / no están"]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "Regla de Oro de la Negación Estonia",
+      "texto": "¡Fíjate bien en la tabla! En el negativo, la partícula 'ei' absorbe toda la negación y el verbo se queda en su raíz desnuda 'ole' para TODAS las personas gramaticales. 'Ma ei ole', 'sa ei ole', 'nad ei ole'. ¡No cambia nunca!"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Preguntas Rápidas con 'Kas'",
+      "texto": "Para convertir cualquier oración con 'olema' en una pregunta de sí o no, simplemente coloca la palabra mágica 'Kas' al principio:\n• Sa oled valmis. (Estás listo.) → Kas sa oled valmis? (¿Estás listo?)\n• Ta on kodus. (Él/Ella está en casa.) → Kas ta on kodus? (¿Está en casa?)"
+    }
   ],
   "explicacion": {
-    "texto": "# Clase L009: El Verbo \"Olema\" (Ser / Estar) y su Negación\n\nEl verbo *olema* es el pilar de la conjugación estonia.\n\n## 1. Conjugación en Presente (Olema)\n* *Mina olen* (Yo soy/estoy)\n* *Sina oled* (Tú eres/estás)\n* *Tema on* (Él/Ella es/está)\n* *Meie oleme* (Nosotros somos/estamos)\n* *Teie olete* (Vosotros sois/estáis)\n* *Nemad on* (Ellos/Ellas son/están)\n\n## 2. Negación (ei ole)\nPara negar en presente, se usa la partícula invariable **ei** seguida de la raíz **ole** para todas las personas:\n* *Ma ei ole* (Yo no soy/no estoy)\n* *Nad ei ole* (Ellos no son/no están)\n\n---\n\n### Ejercicios para el Cuaderno\n1. Escribe la conjugación completa del verbo *olema* en afirmativo y negativo en tu cuaderno.\n2. Traduce al estonio: \"Nosotros estamos en Tallin, pero ellos no están aquí.\"\n",
+    "texto": "El verbo OLEMA equivale tanto a 'ser' como a 'estar'. En presente sus formas son: ma olen, sa oled, ta on, me oleme, te olete, nad on. La negación es invariable: pronombre + ei ole.",
     "ejemplos": [
       {
-        "estonio": "Tere hommikust!",
-        "traduccion": "¡Buenos días!",
-        "nota_fonetica": "[ˈtere]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'tere'"
+        "estonio": "Tere! Mina olen Edgar ja ma olen siin.",
+        "traduccion": "¡Hola! Yo soy Edgar y yo estoy aquí.",
+        "nota_fonetica": "[TE-re MI-na O-len ED-gar ja ma O-len siin]",
+        "porque_cambia": "Usa 'olen' tanto para identidad (ser Edgar) como para lugar (estar aquí)."
       },
       {
-        "estonio": "Ma õpin eesti keelt.",
-        "traduccion": "Estudio estonio.",
-        "nota_fonetica": "[ˈøppimɑ]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'õppima'"
+        "estonio": "Kas sa oled tallinlane? — Ei, ma ei ole.",
+        "traduccion": "¿Eres de Tallin? — No, no lo soy.",
+        "nota_fonetica": "[kas sa O-led TAL-lin-la-ne — ei ma ei O-le]",
+        "porque_cambia": "Pregunta con 'kas' y respuesta negativa corta con 'ei ole'."
       },
       {
-        "estonio": "Eesti keel on ilus.",
-        "traduccion": "El estonio es hermoso.",
-        "nota_fonetica": "[keːl]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'keel'"
+        "estonio": "Me oleme väga rõõmsad, aitäh!",
+        "traduccion": "¡Nosotros estamos muy contentos, gracias!",
+        "nota_fonetica": "[me O-le-me VÆ-ga RÕÕM-sad ai-tæh]",
+        "porque_cambia": "Combina el pronombre plural 'me', la forma 'oleme' y el agradecimiento 'aitäh' de L001."
+      },
+      {
+        "estonio": "Tema on tööl, aga nemad ei ole kontoris.",
+        "traduccion": "Él/Ella está en el trabajo, pero ellos no están en la oficina.",
+        "nota_fonetica": "[TE-ma on tööl A-ga NE-mad ei O-le KON-to-ris]",
+        "porque_cambia": "Contraste directo entre 3ª persona afirmativa ('on') y 3ª plural negativa ('ei ole')."
       }
     ],
     "tablas": [
       {
-        "titulo": "Muestrario de Casos: 'tere'",
-        "encabezados": [
-          "Caso",
-          "Singular",
-          "Significado"
-        ],
+        "titulo": "Resumen Rápido: Verbo OLEMA",
+        "encabezados": ["Persona", "Afirmativo", "Negativo"],
         "filas": [
-          [
-            "Nominativo (Nimetav)",
-            "tere",
-            "hola"
-          ],
-          [
-            "Genitivo (Omastav)",
-            "tere",
-            "de hola"
-          ],
-          [
-            "Partitivo (Osastav)",
-            "teret",
-            "a/con/de hola"
-          ]
+          ["ma", "olen", "ei ole"],
+          ["sa", "oled", "ei ole"],
+          ["ta", "on", "ei ole"],
+          ["me", "oleme", "ei ole"],
+          ["te", "olete", "ei ole"],
+          ["nad", "on", "ei ole"]
         ]
       }
     ],
-    "notes_culturales": "En Estonia, el lenguaje técnico e informático convive de forma cotidiana debido a la completa digitalización de la administración pública y su fuerte ecosistema de startups tecnológicas."
+    "notes_culturales": "En Estonia, las presentaciones suelen ser directas y sin rodeos. En el ámbito profesional y digital, decir simplemente 'Tere, mina olen [Nombre]' con una sonrisa y apretón de manos firme es la norma de cortesía estándar."
   },
   "vocabulario": [
     {
-      "palabra": "tere",
-      "traduccion": "hola",
-      "pronunciacion_ipa": "[ˈtere]",
-      "tipo": "interjección",
-      "casos_relevantes": {
-        "nominativo": "tere",
-        "genitivo": "tere",
-        "partitivo": "teret"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
-    },
-    {
-      "palabra": "õppima",
-      "traduccion": "aprender / estudiar",
-      "pronunciacion_ipa": "[ˈøppimɑ]",
+      "palabra": "olema",
+      "traduccion": "ser / estar",
+      "pronunciacion_ipa": "[ˈo.le.mɑ]",
       "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "õppida",
-        "genitivo": "õpin",
-        "partitivo": "õpib"
-      },
-      "frase_ejemplo": "Ma õpin eesti keelt.",
-      "traduccion_ejemplo": "Estudio estonio."
+      "frase_ejemplo": "Ma tahan siin olla.",
+      "traduccion_ejemplo": "Quiero estar aquí."
     },
     {
-      "palabra": "keel",
-      "traduccion": "idioma / lengua",
-      "pronunciacion_ipa": "[keːl]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "keel",
-        "genitivo": "keele",
-        "partitivo": "keelt"
-      },
-      "frase_ejemplo": "Eesti keel on ilus.",
-      "traduccion_ejemplo": "El estonio es hermoso."
+      "palabra": "olen",
+      "traduccion": "soy / estoy (yo)",
+      "pronunciacion_ipa": "[ˈo.len]",
+      "tipo": "verbo (1ª persona singular)",
+      "frase_ejemplo": "Ma olen valmis.",
+      "traduccion_ejemplo": "Estoy listo/a."
     },
     {
-      "palabra": "raamat",
-      "traduccion": "libro",
-      "pronunciacion_ipa": "[ˈrɑːmɑt]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "raamat",
-        "genitivo": "raamatu",
-        "partitivo": "raamatut"
-      },
-      "frase_ejemplo": "Mul on uus raamat.",
-      "traduccion_ejemplo": "Tengo un libro nuevo."
+      "palabra": "on",
+      "traduccion": "es / está / son / están (3ª persona sing/plural)",
+      "pronunciacion_ipa": "[on]",
+      "tipo": "verbo (3ª persona)",
+      "frase_ejemplo": "Ilm on ilus.",
+      "traduccion_ejemplo": "El tiempo está bonito."
+    },
+    {
+      "palabra": "valmis",
+      "traduccion": "listo / preparado",
+      "pronunciacion_ipa": "[ˈvɑl.mis]",
+      "tipo": "adjetivo",
+      "frase_ejemplo": "Kas olete valmis?",
+      "traduccion_ejemplo": "¿Están listos?"
+    },
+    {
+      "palabra": "kodus",
+      "traduccion": "en casa",
+      "pronunciacion_ipa": "[ˈko.dus]",
+      "tipo": "adverbio de lugar",
+      "frase_ejemplo": "Ta ei ole kodus.",
+      "traduccion_ejemplo": "Él/Ella no está en casa."
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación práctica sobre El verbo olema",
-      "contexto": "Dos profesionales hablan en su oficina en Tallin",
+      "titulo": "Encuentro en el Espacio de Coworking (Tallinn)",
+      "contexto": "Dos profesionales se encuentran en la cafetería del hub tecnológico.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas see kood töötab?",
-          "traduccion": "¡Hola! ¿Cómo funciona este código?",
-          "tiempo": "presente"
+          "personaje": "Kadi",
+          "estonio": "Tere! Kas sa oled uus tarkvaraarendaja?",
+          "traduccion": "¡Hola! ¿Eres el nuevo desarrollador de software?",
+          "audio_url": null
         },
         {
-          "personaje": "Laura",
-          "estonio": "See töötab hästi. Kontrollime koos.",
-          "traduccion": "Funciona bien. Revisemos juntos.",
-          "tiempo": "presente"
+          "personaje": "Carlos",
+          "estonio": "Tere! Jah, mina olen Carlos. Ja sina oled Kadi, eks?",
+          "traduccion": "¡Hola! Sí, yo soy Carlos. Y tú eres Kadi, ¿verdad?",
+          "audio_url": null
+        },
+        {
+          "personaje": "Kadi",
+          "estonio": "Täpselt nii! Me oleme samas tiimis. Väga meeldiv!",
+          "traduccion": "¡Exactamente! Estamos en el mismo equipo. ¡Mucho gusto!",
+          "audio_url": null
+        },
+        {
+          "personaje": "Carlos",
+          "estonio": "Väga meeldiv! Kas teised on juba kontoris?",
+          "traduccion": "¡Mucho gusto! ¿Los demás ya están en la oficina?",
+          "audio_url": null
+        },
+        {
+          "personaje": "Kadi",
+          "estonio": "Ei, nad ei ole veel siin. Nad on teel.",
+          "traduccion": "No, ellos no están aquí todavía. Están en camino.",
+          "audio_url": null
         }
-      ],
-      "notes_gramaticales": "El verbo 'töötama' (trabajar/funcionar) se conjuga en tercera persona singular como 'töötab'."
+      ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Töövihik: Tarea Escrita para el Cuaderno",
+    "instrucciones": "Toma tu cuaderno de estonio y tu bolígrafo. Escribe la fecha en la parte superior y completa los siguientes ejercicios a mano. Escribir a mano consolida la memoria muscular de las terminaciones verbales.",
+    "secciones": [
+      {
+        "titulo": "1. Cuadro de Doble Entrada: El Verbo OLEMA",
+        "descripcion": "Dibuja en tu cuaderno una tabla con 3 columnas: Pronombre, Presente Afirmativo y Presente Negativo. Escribe de memoria las 6 personas gramaticales sin mirar la pantalla.",
+        "tipo": "tabla_escritura",
+        "items": [
+          "Columna 1: mina / ma, sina / sa, tema / ta, meie / me, teie / te, nemad / nad",
+          "Columna 2: olen, oled, on, oleme, olete, on",
+          "Columna 3: ei ole, ei ole, ei ole, ei ole, ei ole, ei ole"
+        ]
+      },
+      {
+        "titulo": "2. Rellenar los Huecos (Täida lüngad)",
+        "descripcion": "Copia las siguientes 5 oraciones en tu cuaderno completando el espacio en blanco con la forma correcta de 'olema' (afirmativo o negativo según se indique):",
+        "tipo": "completar",
+        "items": [
+          "a) Ma ________ (olema, +) siin Tallinnas.",
+          "b) Kas sa ________ (olema, ?) valmis?",
+          "c) Tema ________ (olema, -) kontoris täna.",
+          "d) Meie ________ (olema, +) väga rõõmsad.",
+          "e) Nemad ________ (olema, -) kodus, nad ________ (olema, +) tööl."
+        ]
+      },
+      {
+        "titulo": "3. Traducción Activa al Estonio",
+        "descripcion": "Traduce las siguientes frases a tu cuaderno integrando los ingredientes de L001 a L009:",
+        "tipo": "traduccion_escrita",
+        "items": [
+          "a) '¡Hola! Yo soy estudiante y estoy en casa.'",
+          "b) '¿Ustedes son amigos? — Sí, somos amigos, gracias.'",
+          "c) 'Ella no está lista todavía.'",
+          "d) 'Ellos están en Estonia pero yo no estoy allí.'"
+        ]
+      },
+      {
+        "titulo": "4. Tu Presentación Personal Oficial",
+        "descripcion": "Escribe en tu cuaderno un párrafo de 4 oraciones reales sobre ti usando 'Ma olen... / Ma ei ole... / Minu nimi on...'. Léelo en voz alta 3 veces.",
+        "tipo": "redaccion_personal",
+        "items": [
+          "Línea 1: Saludo inicial nórdico (Tere!).",
+          "Línea 2: Tu nombre e identidad (Mina olen...).",
+          "Línea 3: Dónde estás ahora (Ma olen...).",
+          "Línea 4: Una frase en negativo sobre lo que no eres (Ma ei ole...)."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "• OLEMA = ser y estar a la vez.\n• ma olen, sa oled, ta on, me oleme, te olete, nad on.\n• Negativo: siempre 'ei ole' para cualquier persona.\n• Preguntas: añade 'Kas' al inicio de la frase.",
+      "consejo_estudio": "Copia las oraciones pronunciando en voz alta cada palabra con el acento en la primera sílaba (ingrediente L002)."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Próximo Ingrediente: El Esqueleto de la Frase (Módulo 2 · L004)",
+    "resumen": "¡Felicidades! Has completado el Módulo 1 y tienes todos los ingredientes básicos en la olla: vocales, ritmo, saludos, pronombres y el verbo OLEMA.",
+    "conexion": "En el Módulo 2 arrancamos con la lección L004, donde aprenderás a construir la estructura canónica SVO (Sujeto + Verbo + Objeto) para crear cualquier frase cotidiana en estonio."
+  },
   "ejercicios": [
     {
       "tipo": "opcion_multiple",
-      "instruccion": "Elige la traducción correcta para la palabra de esta lección: 'tere'",
-      "pregunta": "¿Cuál es el significado de 'tere'?",
+      "pregunta": "¿Cuál es la forma correcta de 'yo soy / yo estoy' en estonio?",
       "opciones": [
-        "hola",
-        "computadora",
-        "perro",
-        "libro"
+        "Ma on",
+        "Ma olen",
+        "Ma oled",
+        "Ma oleme"
       ],
-      "respuesta_correcta": "hola",
-      "feedback": "¡Excelente! 'tere' significa 'hola'."
+      "respuesta_correcta": 1,
+      "explicacion": "Para la primera persona del singular ('ma' o 'mina'), la terminación verbal es -n: 'ma olen'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la palabra 'tere' en el espacio en blanco.",
-      "pregunta": "En estonio se escribe: ________ (tere).",
-      "respuesta_correcta": "tere",
-      "feedback": "¡Muy bien escrito! La palabra es 'tere'."
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se dice 'Nosotros no estamos en casa'?",
+      "opciones": [
+        "Meie ei oleme kodus",
+        "Meie ei ole kodus",
+        "Meie poleme kodus",
+        "Meie ei on kodus"
+      ],
+      "respuesta_correcta": 1,
+      "explicacion": "En la negación en presente, el verbo siempre es 'ei ole' de forma invariable para todas las personas: 'Meie ei ole kodus'."
+    },
+    {
+      "tipo": "completar_espacio",
+      "pregunta": "Kas sa _____ valmis? (¿Estás listo?)",
+      "respuesta_correcta": "oled",
+      "explicacion": "Con la segunda persona del singular ('sa'), la forma correcta de 'olema' es 'oled'."
     },
     {
       "tipo": "verdadero_falso",
-      "instruccion": "Responde si la afirmación es correcta.",
-      "pregunta": "¿La traducción de 'tere' es 'hola'?",
-      "opciones": [
-        "Verdadero",
-        "Falso"
-      ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "¡Correcto! 'tere' se traduce exactamente como 'hola'."
+      "pregunta": "En estonio existen dos verbos diferentes para 'ser' y 'estar', igual que en español.",
+      "respuesta_correcta": false,
+      "explicacion": "¡Falso! En estonio un único verbo, 'olema', cumple ambas funciones: ser y estar."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "Recuerda que en estonio la primera sílaba siempre lleva el acento tónico principal y la duración de las letras cambia el significado de la palabra.",
-    "examples_audio": [
-      "tere [[ˈtere]]",
-      "õppima [[ˈøppimɑ]]",
-      "keel [[keːl]]",
-      "raamat [[ˈrɑːmɑt]]"
-    ]
-  },
-  "referencias": "EIS / Keeleleek Educational Guide for IT Professionals"
+  ]
 }

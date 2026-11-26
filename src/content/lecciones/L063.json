@@ -1,211 +1,314 @@
 {
   "id_leccion": "L063",
-  "nivel": "B2",
-  "modulo": "Módulo 5 – Modos, Voz Pasiva y Otros Temas",
-  "titulo": "Voz pasiva (umbisikuline tegumood): -takse/-dakse",
+  "nivel": "B1",
+  "modulo": "B1: Modos Verbales y Pasiva",
+  "titulo": "El Famoso 'Se Dice': La Voz Pasiva Impersonal (-takse / -dakse)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Voz pasiva (umbisikuline tegumood): -takse/-dakse"
+    "Comprender la naturaleza del 'Umbisikuline tegumood' (Voz Pasiva Impersonal): una acción realizada por personas sin mencionar a un sujeto específico.",
+    "Dominar las terminaciones del presente impersonal: '-takse' (tras vocal o consonante sorda) y '-dakse' (tras vocal larga o consonante sonora).",
+    "Aprender la negación impersonal: la partícula 'ei' + la raíz impersonal en '-ta' o '-da' (ei räägita, ei tehta).",
+    "Aprender el pretérito impersonal: '-ti' y '-di' (räägiti, tehti) y su negación 'ei' + '-tud / -dud' (ei räägitud, ei tehtud).",
+    "Aplicar la pasiva impersonal en contextos públicos: carteles, normativas, recetas y vida ciudadana."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Del Testimonio Citativo (L062) a la Acción Colectiva Universal",
+    "resumen": "En L062 aprendimos a citar fuentes con el modo citativo en -vat (Ta tulevat, Ta olevat haige).",
+    "conexion": "¿Cómo decimos en estonio 'Se habla estonio', 'Se venden billetes' o 'Aquí se trabaja duro'? A diferencia del español que usa el pronombre reflexivo 'se', el estonio tiene una forma verbal completa dedicada a la acción sin agente concreto: el Umbisikuline tegumood (pasiva impersonal) en `-takse / -dakse`."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEn el idioma estonio, la voz pasiva se define morfológicamente como **impersonal (umbisikuline tegumood)**. Se utiliza cuando el sujeto de la acción (el agente que realiza el trabajo) no es relevante, no se conoce, o se desea describir un proceso operativo estándar de carácter general (*\"se hace\"*, *\"se escribe\"*, *\"se ejecuta\"*).\n\nEn el desarrollo de aplicaciones, equivale a un **servicio en segundo plano o daemon (Background Worker / Daemon Process)**: la acción se ejecuta de manera global en el backend de la app, sin importar qué usuario o cliente instanció la llamada. Es un proceso global del sistema.\n\n**Formación del Presente Pasivo (Afirmativo):**\nPara construir la forma pasiva en presente, añadimos los sufijos **`-takse`** o **`-dakse`** a la raíz de infinitivo de la palabra:\n\n1. **Sufijo `-takse`:** Se aplica a la gran mayoría de los verbos regulares cuya raíz termina en consonante o vocal larga:\n   - *kirjutada* -> *kirjuta-* + *takse* = **kirjutatakse** (se escribe).\n   - *testida* -> *testi-* + *takse* = **testitakse** (se prueba / se testea).\n2. **Sufijo `-dakse`:** Se aplica a verbos de raíz monosílaba corta terminados en vocal en su infinitivo `-da`:\n   - *teha* (hacer) -> **tehakse** (se hace / irregular).\n   - *tulla* (venir) -> **tullakse** (se viene / la gente viene).\n   - *süüa* (comer) -> **süüakse** (se come).\n   - *juua* (beber) -> **juuakse** (se bebe).\n\n**La Negación en Voz Pasiva:**\nPara construir la forma negativa impersonal, colocamos la partícula invariable **ei** seguida del verbo pasivo desprovisto del sufijo `-kse` (terminando en **`-ta`** o **`-da`**):\n- *Koodi **ei kirjutata**.* (No se escribe el código / El código no se escribe).\n- *Seda tööd **ei tehta**.* (Este trabajo no se hace).\n\n#### Vocabulario nuevo\n- **umbisikuline tegumood** (voz impersonal / pasiva): *umbisikuline tegumood* (pronunciación: [umb-i-si-ku-li-ne te-gu-moːd])\n- **kirjutatakse** (se escribe / es escrito): *kirjutatakse* (pronunciación: [kir-ju-ta-tak-se])\n- **tehakse** (se hace / es hecho): *tehakse* (pronunciación: [te-hak-se])\n- **testitakse** (se prueba / se testea): *testitakse* (pronunciación: [tes-ti-tak-se])\n- **luuakse** (se crea / es creado): *luuakse* (pronunciación: [luː-ak-se])\n\n#### Ejemplos\n1. **Meie ettevõttes kirjutatakse puhast koodi.** (En nuestra empresa se escribe código limpio.)\n2. **Uut tarkvara testitakse uues serveris.** (El software nuevo se prueba en el servidor nuevo.)\n3. **Logifailid luuakse automaatselt pärast testi.** (Los archivos de registro se crean automáticamente después de la prueba. *luuakse* = Pasiva de *looma*).\n4. **Seda andmebaasi viga ei parandata täna.** (Este error de la base de datos no se corregirá hoy. *ei parandata* = Pasiva negativa).\n5. **Eestis juuakse igal hommikul palju kohvi.** (En Estonia se bebe mucho café. *juuakse* = Pasiva de *jooma*).\n6. **Kuidas seda uut rakendust käivitatakse?** (¿Cómo se ejecuta esta nueva aplicación? *käivitatakse* = Pasiva).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kuidas selles uues projektis koodi testitakse (Pasiva)? (Laura, ¿cómo se prueba el código en este nuevo proyecto?)\n* **Laura:** Koodi testitakse (Pasiva) automaatselt serveris iga kord, kui andmed salvestatakse (Pasiva). (El código se prueba automáticamente en el servidor cada vez que se guardan los datos.)\n* **Martin:** Ja kus kõik testi tulemused kuvatakse? (¿And where are all the test results shown?)\n* **Laura:** Tulemused kuvatakse (Pasiva) meie meeskonna ühises kanalis. (Los resultados se muestran en el canal común de nuestro equipo.)\n\n---",
+    "texto": "### La Voz Pasiva Impersonal (Umbisikuline tegumood)\n\nEn español decimos: *'Aquí se come bien'*, *'Se habla estonio'*, *'Se cerraron las puertas'*. En estas frases no hay un sujeto concreto (*ni yo, ni tú, ni Juan*); la acción la realizan seres humanos en general.\n\nEn estonio no existe el pronombre reflexivo *'se'* para este fin. En su lugar, el verbo mismo se transforma en su forma **impersonal (umbisikuline)** mediante los sufijos **`-takse`** o **`-dakse`**.\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│               ARQUITECTURA DE LA PASIVA IMPERSONAL                       │\n├──────────────┬───────────────────────────────┬───────────────────────────┤\n│  Infinitivo  │  Presente Afirmativo          │  Presente Negativo        │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  rääkima     │  räägitakse (se habla)        │  ei räägita (no se habla) │\n│  (hablar)    │                               │                           │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  tegema      │  tehakse (se hace)            │  ei tehta (no se hace)    │\n│  (hacer)     │                               │                           │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  sööma       │  süüakse (se come)            │  ei süüa (no se come)     │\n│  (comer)     │                               │                           │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  müüma       │  müüakse (se vende)           │  ei müüda (no se vende)   │\n│  (vender)    │                               │                           │\n├──────────────┼───────────────────────────────┼───────────────────────────┤\n│  jooma       │  juuakse (se bebe)            │  ei juua (no se bebe)     │\n│  (beber)     │                               │                           │\n└──────────────┴───────────────────────────────┴───────────────────────────┘\n```\n\n### 1. ¿Cómo se Forma el Presente Impersonal?\nPartimos de la raíz de infinitivo en `-da` o de la raíz consonántica:\n- Si la raíz termina en consonante o vocal breve, se añade **`-takse`**:\n  - *elama* (vivir) -> **elatakse** (se vive)\n  - *ootama* (esperar) -> **oodatakse** (se espera)\n  - *kirjutama* (escribir) -> **kirjutatakse** (se escribe)\n- Si la raíz es corta o irregular:\n  - *tegema* (teha) -> **tehakse** (se hace)\n  - *nägema* (näha) -> **nähakse** (se ve)\n  - *tulema* (tulla) -> **tullakse** (se viene / la gente viene)\n  - *minema* (minna) -> **minnakse** (se va / la gente va)\n- Con verbos monosílabos en vocal larga (*sööma, jooma*):\n  - *sööma* -> **süüakse** (se come)\n  - *jooma* -> **juuakse** (se bebe)\n  - *müüma* -> **müüakse** (se vende)\n\n### 2. La Negación en Presente Impersonal: EI + Raíz en -ta / -da\nPara la forma negativa, usamos **ei** seguido de la forma sin el *-kse* final:\n- *Siin **ei räägita** vene keelt.* (Aquí no se habla ruso).\n- *Seda tööd **ei tehta** ühe päevaga.* (Ese trabajo no se hace en un día).\n- *Muuseumis **ei tohi** pildistada.* (En el museo no se puede fotografiar).\n\n### 3. El Pasado Impersonal: -TI / -DI\nPara decir que algo *se hizo* o *se dijo* en el pasado:\n- **Afirmativo:** Sufijo **`-ti`** o **`-di`**:\n  - *räägiti* (se habló)\n  - *tehti* (se hizo)\n  - *müüdi* (se vendió)\n  - *kirjutati* (se escribió)\n- **Negativo de Pasado:** **ei** + participio en **`-tud / -dud`**:\n  - *ei räägitud* (no se habló)\n  - *ei tehtud* (no se hizo)\n  - *ei müüdud* (no se vendió)\n\n### Contextos Clave: Carteles y Normas Públicas\n- *Uks **avatakse** kell 8:00.* (La puerta se abre a las 8:00).\n- *Pileteid **müüakse** kassas ja veebis.* (Los billetes se venden en taquilla y en la web).\n- *Eestis **väärtustatakse** puhast loodust ja IT-lahendusi.* (En Estonia se valora la naturaleza limpia y las soluciones de IT).",
     "ejemplos": [
       {
-        "estonio": "umbisikuline tegumood",
-        "traduccion": "voz impersonal / pasiva",
-        "nota_fonetica": "[umbisikuline tegumood]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Eestis räägitakse riigikeelena eesti keelt.",
+        "traduccion": "En Estonia se habla estonio como lengua oficial del estado.",
+        "nota_fonetica": "[ees-tis raea-gi-tak-se rii-gi-kee-le-na ees-ti keelt]",
+        "contexto": "Dato cívico y lingüístico fundamental",
+        "porque_cambia": "Pasiva impersonal presente: 'räägitakse' (se habla)."
       },
       {
-        "estonio": "kirjutatakse",
-        "traduccion": "se escribe / es escrito",
-        "nota_fonetica": "[kirjutatakse]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Selles hubases kohvikus küpsetatakse igal hommikul värskeid pirukaid.",
+        "traduccion": "En esta acogedora cafetería se hornean empanadillas frescas cada mañana.",
+        "nota_fonetica": "[sel-les hu-ba-ses koh-vi-kus kuep-se-ta-tak-se i-gal hom-mi-kul vaers-keid pi-ru-kaid]",
+        "contexto": "Descripción gastronómica de un local de barrio",
+        "porque_cambia": "Pasiva impersonal de küpsetama -> 'küpsetatakse' (se hornean)."
       },
       {
-        "estonio": "tehakse",
-        "traduccion": "se hace / es hecho",
-        "nota_fonetica": "[tehakse]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Haiglas ei tohi valjusti räägita ja seal peetakse alati vaikust.",
+        "traduccion": "En el hospital no se debe hablar en voz alta y allí siempre se guarda silencio.",
+        "nota_fonetica": "[haig-las ey to-hi val-yus-ti raea-gi-ta ya seal pee-tak-se a-la-ti vai-kust]",
+        "contexto": "Norma hospitalaria de conducta",
+        "porque_cambia": "Pasiva afirmativa: 'peetakse' (se guarda/mantiene)."
       },
       {
-        "estonio": "testitakse",
-        "traduccion": "se prueba / se testea",
-        "nota_fonetica": "[testitakse]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Eile tehti koosolekul mitu väga tähtsat otsust.",
+        "traduccion": "Ayer se tomaron varias decisiones muy importantes en la reunión.",
+        "nota_fonetica": "[ei-le teh-ti koos-o-le-kul mi-tu vae-ga taeht-sat ot-sust]",
+        "contexto": "Resumen corporativo del día anterior",
+        "porque_cambia": "Pretérito impersonal: 'tehti' (se hicieron/se tomaron)."
       },
       {
-        "estonio": "luuakse",
-        "traduccion": "se crea / es creado",
-        "nota_fonetica": "[luuakse]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tallinna vanalinnas jalutatakse meeleldi igal aastaajal.",
+        "traduccion": "En el casco antiguo de Tallinn se pasea con gusto en cualquier estación del año.",
+        "nota_fonetica": "[tal-lin-na va-na-lin-nas ya-lu-ta-tak-se mee-lel-di i-gal aas-ta-a-yal]",
+        "contexto": "Comentario cultural sobre el turismo y ocio local",
+        "porque_cambia": "Pasiva impersonal de jalutama -> 'jalutatakse' (se pasea)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Voz pasiva (umbisikuline tegumood): -takse/-dakse",
+        "titulo": "Resumen Completo de la Voz Pasiva Impersonal",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Infinitivo (-ma)",
+          "Presente Afirmativo",
+          "Presente Negativo",
+          "Pretérito Afirmativo",
+          "Pretérito Negativo"
         ],
         "filas": [
           [
-            "umbisikuline tegumood",
-            "umbisikuline tegumood",
-            "voz impersonal / pasiva"
+            "rääkima (hablar)",
+            "räägitakse (se habla)",
+            "ei räägita",
+            "räägiti (se habló)",
+            "ei räägitud"
           ],
           [
-            "kirjutatakse",
-            "kirjutatakse",
-            "se escribe / es escrito"
+            "tegema (hacer)",
+            "tehakse (se hace)",
+            "ei tehta",
+            "tehti (se hizo)",
+            "ei tehtud"
           ],
           [
-            "tehakse",
-            "tehakse",
-            "se hace / es hecho"
+            "müüma (vender)",
+            "müüakse (se vende)",
+            "ei müüda",
+            "müüdi (se vendió)",
+            "ei müüdud"
           ],
           [
-            "testitakse",
-            "testitakse",
-            "se prueba / se testea"
+            "ehitama (construir)",
+            "ehitatakse (se construye)",
+            "ei ehitata",
+            "ehitati (se construyó)",
+            "ei ehitatud"
           ],
           [
-            "luuakse",
-            "luuakse",
-            "se crea / es creado"
+            "minema (ir)",
+            "minnakse (se va)",
+            "ei minda",
+            "mindi (se fue)",
+            "ei mindud"
+          ],
+          [
+            "jooma (beber)",
+            "juuakse (se bebe)",
+            "ei juua",
+            "joodi (se bebió)",
+            "ei joodud"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "umbisikuline tegumood",
-      "traduccion": "voz impersonal / pasiva",
-      "pronunciacion_ipa": "[umbisikuline tegumood]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "umbisikuline tegumood",
-        "genitivo": "umbisikuline tegumood",
-        "partitivo": "umbisikuline tegumood"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "umbisikuline",
+      "traduccion": "impersonal (forma verbal pasiva)",
+      "ejemplo": "Umbisikuline tegumood väljendab üldist tegevust.",
+      "audio": "umbisikuline"
     },
     {
-      "palabra": "kirjutatakse",
-      "traduccion": "se escribe / es escrito",
-      "pronunciacion_ipa": "[kirjutatakse]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kirjutatakse",
-        "genitivo": "kirjutatakse",
-        "partitivo": "kirjutatakse"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "räägitakse",
+      "traduccion": "se habla",
+      "ejemplo": "Eestis räägitakse eesti ja inglise keelt.",
+      "audio": "raagitakse"
     },
     {
       "palabra": "tehakse",
-      "traduccion": "se hace / es hecho",
-      "pronunciacion_ipa": "[tehakse]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tehakse",
-        "genitivo": "tehakse",
-        "partitivo": "tehakse"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "se hace",
+      "ejemplo": "Siin tehakse head tööd.",
+      "audio": "tehakse"
     },
     {
-      "palabra": "testitakse",
-      "traduccion": "se prueba / se testea",
-      "pronunciacion_ipa": "[testitakse]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "testitakse",
-        "genitivo": "testitakse",
-        "partitivo": "testitakse"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "müüakse",
+      "traduccion": "se vende / se venden",
+      "ejemplo": "Kassas müüakse teatripileteid.",
+      "audio": "muuakse"
     },
     {
-      "palabra": "luuakse",
-      "traduccion": "se crea / es creado",
-      "pronunciacion_ipa": "[luuakse]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "luuakse",
-        "genitivo": "luuakse",
-        "partitivo": "luuakse"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "süüakse",
+      "traduccion": "se come / se comen",
+      "ejemplo": "Hommikul süüakse putru.",
+      "audio": "suuakse"
+    },
+    {
+      "palabra": "tehti",
+      "traduccion": "se hizo (pasado)",
+      "ejemplo": "See otsus tehti eile.",
+      "audio": "tehti"
+    },
+    {
+      "palabra": "avatakse",
+      "traduccion": "se abre",
+      "ejemplo": "Pood avatakse kell üheksa.",
+      "audio": "avatakse"
+    },
+    {
+      "palabra": "väärtustatakse",
+      "traduccion": "se valora / se aprecia",
+      "ejemplo": "Meie firmas väärtustatakse ausust.",
+      "audio": "vaartustatakse"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Costumbres y Tradiciones en San Juan (Jaanipäev)",
+      "contexto": "Un estudiante extranjero le pregunta a su tutora cómo celebran los estonios la fiesta de San Juan.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Carlos",
+          "texto": "Kuidas Eestis jaanipäeva tähistatakse?",
+          "traduccion": "¿Cómo se celebra el día de San Juan en Estonia?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Anneli",
+          "texto": "Jaanipäeval sõidetakse tavaliselt maale või loodusesse ja süüdatakse suur lõke.",
+          "traduccion": "En San Juan se viaja habitualmente al campo o a la naturaleza y se enciende una gran hoguera."
+        },
+        {
+          "personaje": "Carlos",
+          "texto": "Mida seal tavaliselt süüakse ja juuakse?",
+          "traduccion": "¿Qué se suele comer y beber allí?"
+        },
+        {
+          "personaje": "Anneli",
+          "texto": "Grillitakse šašlõkki, süüakse värskeid kartuleid ja juuakse kalja või õlut.",
+          "traduccion": "Se asa carne (shashlik), se comen patatas nuevas y se bebe kali (kvas) o cerveza."
+        },
+        {
+          "personaje": "Carlos",
+          "texto": "Ja kas öösel magatakse ka?",
+          "traduccion": "¿Y por la noche también se duerme?"
+        },
+        {
+          "personaje": "Anneli",
+          "texto": "Ei, jaaniööl ei magata üldse! Tantsitakse ja lauldakse hommikuni.",
+          "traduccion": "¡No, en la noche de San Juan no se duerme en absoluto! Se baila y se canta hasta la mañana."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: La Voz Pasiva Impersonal (-takse / -dakse)",
+    "instrucciones": "Realiza estos 4 ejercicios a mano en tu cuaderno para asimilar la estructura pasiva impersonal más utilizada de la vida cotidiana en Estonia.",
+    "secciones": [
+      {
+        "seccion": "1. Análisis Morfológico de la Pasiva",
+        "tipo": "analisis",
+        "instruccion": "Copia las oraciones, subraya el verbo en pasiva impersonal e indica si está en presente o pasado, y si es afirmativo o negativo.",
+        "items": [
+          "1. 'Siin majas räägitakse nelja erinevat keelt.' -> Verbo: _______, Tiempo: _______, Forma: _______",
+          "2. 'Eile õhtul ei tehtud ühtegi viga.' -> Verbo: _______, Tiempo: _______, Forma: _______",
+          "3. 'Uus raamatukogu avati eelmisel nädalal.' -> Verbo: _______, Tiempo: _______, Forma: _______",
+          "4. 'Seda probleemi ei arutata täna.' -> Verbo: _______, Tiempo: _______, Forma: _______"
+        ]
+      },
+      {
+        "seccion": "2. Conversión Activa a Pasiva Impersonal",
+        "tipo": "transformacion",
+        "instruccion": "Transforma cada oración con sujeto personal activo ('Inimesed söövad...') en una oración impersonal en pasiva.",
+        "items": [
+          "1. 'Inimesed söövad hommikul putru.' -> Pasiva: Hommikul ______________________.",
+          "2. 'Me müüme siin värsket leiba.' -> Pasiva: Siin ______________________________.",
+          "3. 'Töötajad ehitavad uut silda.' -> Pasiva: Praegu ____________________________.",
+          "4. 'Nad rääkisid sellest palju.' -> Pretérito Pasivo: Sellest ___________________."
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Carteles y Costumbres Públicas",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando con exactitud los sufijos '-takse', '-dakse', '-ti' o sus negaciones.",
+        "items": [
+          "1. En Estonia se viaja mucho en tren.",
+          "2. En esta biblioteca no se habla en voz alta.",
+          "3. Ayer se vendieron todas las entradas para el concierto.",
+          "4. Los fines de semana se descansa y se pasa tiempo con la familia."
+        ]
+      },
+      {
+        "seccion": "4. Tradiciones de Mi País Explicadas en Pasiva",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones explicando cómo se celebra una festividad típica en tu país usando la pasiva impersonal estonia.",
+        "items": [
+          "Línea 1 (comida típica): Peol süüakse ...",
+          "Línea 2 (bebida o música): Seal juuakse ... ja kuulatakse ...",
+          "Línea 3 (actividades): Õhtul tantsitakse ja ...",
+          "Línea 4 (lo que no se hace): Sel päeval ei ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Presente afirmativo: -takse / -dakse (räägitakse, tehakse, müüakse). Presente negativo: 'ei' + forma en -ta/-da (ei räägita, ei tehta). Pretérito: -ti / -di (räägiti, tehti). Pretérito negativo: 'ei' + -tud/-dud (ei räägitud, ei tehtud).",
+      "errores_comunes": "Intentar traducir literalmente el 'se' español con pronombres reflexivos (*'Ise räägib'*). ¡En estonio 'se' no existe! Todo el significado lo asume el sufijo verbal '-takse'.",
+      "consejo_estudio": "Cuando visites Estonia, observa los letreros en tiendas y transportes: 'Avatakse kell 10', 'Suletud', 'Piletid ostetakse ette'. Reconocerás la pasiva en cada rincón."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Participio Activo Presente en -V (L064)",
+    "descripcion": "Dominas la pasiva impersonal presente y pasada ('tehakse', 'räägitakse', 'ei tehta', 'tehti').",
+    "puente": "En L064 aprenderás a convertir verbos en adjetivos en plena acción mediante el participio presente en `-v` ('töötav inimene' = persona trabajadora, 'huvitav raamat' = libro interesante)."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la opción que traduzca correctamente la instrucción pasiva: \"Se crean archivos\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Cómo se dice 'En Estonia se habla estonio' utilizando la pasiva impersonal?",
       "opciones": [
-        "- a) *Failid loovad.* (ellos crean)"
+        "Eestis räägitakse eesti keelt.",
+        "Eestis räägib eesti keelt.",
+        "Eestis räägime eesti keelt.",
+        "Eestis ise räägib eesti keelt."
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! 'luuakse' es la forma pasiva presente del verbo looma (crear)\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "'Räägitakse' es la forma de pasiva impersonal (umbisikuline) del verbo rääkima para expresar 'se habla'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el verbo \"probar\" en presente pasivo negativo (*ei testita*) para completar: \"No se prueba la aplicación\".",
-      "pregunta": "Frase: `Rakendust ____________ täna serveris.`",
-      "respuesta_correcta": "ei testita",
-      "feedback": "Entrada esperada: `ei testita`. Feedback: *\"¡Correcto! La negación de pasiva remueve el sufijo -kse, dejando la raíz 'testita'\"*."
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la forma negativa correcta para 'En este museo no se fuma': 'Selles muuseumis ei _____ (fumar)'.",
+      "opciones": [
+        "suitsetata",
+        "suitsetatakse",
+        "suitsetatud",
+        "suitsetati"
+      ],
+      "respuesta_correcta": "suitsetata",
+      "explicacion": "La negación del presente impersonal se construye con 'ei' + la raíz en -ta: 'ei suitsetata' (no se fuma)."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la forma del pretérito impersonal (pasado) de 'tegema' (hacer) que significa 'se hizo'?",
+      "opciones": [
+        "tehti",
+        "tehakse",
+        "tegi",
+        "tehtud"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "'Tehti' es el pretérito pasivo impersonal de tegema: 'See töö tehti eile' (Este trabajo se hizo ayer)."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une el infinitivo del verbo con su correspondiente forma pasiva afirmativa en presente.",
-      "pregunta": "- `tegema` -> `tehakse` (se hace)",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas los cambios de raíz de la voz impersonal en B2\"*.-"
+      "pregunta": "¿En estonio existe un pronombre idéntico al 'se' español para formar la pasiva?",
+      "opciones": [
+        "Falso",
+        "Verdadero"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Falso. El estonio no utiliza un pronombre como 'se', sino que conjuga el propio verbo con las terminaciones impersonales '-takse' / '-dakse'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "umbisikuline tegumood [[umbisikuline tegumood]]",
-      "kirjutatakse [[kirjutatakse]]",
-      "tehakse [[tehakse]]",
-      "testitakse [[testitakse]]",
-      "luuakse [[luuakse]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

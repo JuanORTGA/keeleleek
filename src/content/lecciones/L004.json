@@ -1,183 +1,266 @@
 {
   "id_leccion": "L004",
   "nivel": "A1",
-  "modulo": "La Estructura de la Oración",
-  "titulo": "Orden básico SVO",
+  "modulo": "A1: La Oración Básica",
+  "titulo": "El Esqueleto de la Frase: Sujeto, Verbo y Acción (SVO)",
   "objetivos": [
-    "Estudiar los fundamentos de la clase: Orden básico SVO.",
-    "Aprender el vocabulario y términos específicos relacionados.",
-    "Completar la práctica escrita para el cuaderno y las pruebas interactivas."
+    "Comprender la estructura neutra estándar del estonio: SVO (Sujeto + Verbo + Objeto).",
+    "Aprender a combinar los pronombres del Módulo 1 (ma, sa, ta...) con verbos de acción cotidianos.",
+    "Observar cómo el objeto directo responde a la acción del verbo (pan, café, estonio).",
+    "Practicar la escritura a mano en el cuaderno de oraciones completas y funcionales."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (Módulo 1: L001 - L009)",
+    "resumen": "En el Módulo 1 añadimos los ingredientes fundamentales a nuestra olla: la pronunciación correcta de las vocales (Õ, Ä, Ö, Ü), el saludo 'Tere', el agradecimiento 'Aitäh', los pronombres (ma, sa, ta, me, te, nad) y el verbo todoterreno OLEMA (olen, oled, on).",
+    "conexion": "Ahora pasamos de decir solo 'quién soy' a expresar 'qué hago'. En esta lección añadimos a la sopa los verbos de acción cotidiana y aprendemos a colocarlos en orden con el Sujeto y el Objeto."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "La Fórmula Maestra: SVO",
+      "texto": "Al igual que en español, el estonio utiliza por defecto el orden SVO cuando comunicamos una idea neutral:\n\n1. **S** (Sujeto / Alus): ¿Quién hace la acción? (Ma, Sa, Ta, Markus...)\n2. **V** (Verbo / Öeldis): ¿Qué acción hace? (söön = como, joon = bebo, õpin = estudio)\n3. **O** (Objeto / Sihitis): ¿Sobre qué recae la acción? (leiba = pan, kohvi = café, eesti keelt = estonio)"
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "Desglose de Oraciones Canónicas SVO",
+      "encabezados": ["Sujeto (S)", "Verbo (V)", "Objeto (O)", "Oración Completa", "Significado en Español"],
+      "filas": [
+        ["Ma (yo)", "söön (como)", "leiba (pan)", "Ma söön leiba.", "Yo como pan."],
+        ["Sa (tú)", "jood (bebes)", "kohvi (café)", "Sa jood kohvi.", "Tú bebes café."],
+        ["Ta (él/ella)", "õpib (estudia)", "eesti keelt (estonio)", "Ta õpib eesti keelt.", "Él/Ella estudia estonio."],
+        ["Me (nosotros)", "loeme (leemos)", "raamatut (libro)", "Me loeme raamatut.", "Nosotros leemos un libro."],
+        ["Nad (ellos)", "ostavad (compran)", "piletit (boleto)", "Nad ostavad piletit.", "Ellos compran un boleto."]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "Regla de Oro: El Verbo siempre manda en 2ª Posición",
+      "texto": "En una oración afirmativa estándar, el verbo conjugado busca ocupar la segunda posición sintáctica. Si pones el sujeto al inicio, el verbo va inmediatamente después: 'Ma (1) söön (2) õuna (3)'."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "¿Y qué pasa con el Objeto?",
+      "texto": "Fíjate en las palabras finales: 'leiba', 'kohvi', 'raamatut'. En estonio el objeto directo cambia de forma según si la acción está en proceso, o si se trata de una cantidad no terminada (caso partitivo). No te asustes por los casos todavía: en este módulo aprende la estructura y repite las frases completas como bloques naturales."
+    }
   ],
   "explicacion": {
-    "texto": "# Clase L004: Orden Básico SVO (Sujeto - Verbo - Objeto)\n\nAprenderemos la estructura predeterminada de las oraciones afirmativas en estonio.\n\n## 1. El Orden Estándar SVO\nEn oraciones afirmativas simples y neutrales, el orden sigue la estructura clásica:\nSujeto (S) + Verbo (V) + Objeto (O).\n* *Ma (S) söön (V) õuna (O).* -> Yo como una manzana.\n* *Arendaja (S) kirjutab (V) koodi (O).* -> El desarrollador escribe código.\n\nEl objeto en estonio suele ir en caso partitivo cuando representa una acción incompleta o cantidad no determinada.\n\n---\n\n### Ejercicios para el Cuaderno\n1. Escribe 3 oraciones en tu cuaderno con la estructura SVO usando los verbos *õppima* (estudiar) y *kirjutama* (escribir).\n2. Traduce al estonio: \"El profesor lee un libro.\"\n3. Identifica el Sujeto, Verbo y Objeto en la oración: *Laura joob kohvi.*\n",
+    "texto": "El orden estándar para formar oraciones en estonio es SVO (Sujeto + Verbo + Objeto). El verbo siempre ocupa la segunda posición en oraciones declarativas neutrales.",
     "ejemplos": [
       {
-        "estonio": "Kirjuta üks lause.",
-        "traduccion": "Escribe una oración.",
-        "nota_fonetica": "[lɑuse]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'lause'"
+        "estonio": "Tere! Ma joon hommikul kohvi.",
+        "traduccion": "¡Hola! Por la mañana bebo café.",
+        "nota_fonetica": "[TE-re ma joon HOM-mi-kul KOH-vi]",
+        "porque_cambia": "Reutiliza el saludo 'Tere' (L001) y el pronombre 'ma' (L008) seguido del verbo 'joon' (bebo)."
       },
       {
-        "estonio": "Lause alus on mina.",
-        "traduccion": "El sujeto de la oración es yo.",
-        "nota_fonetica": "[%C4%81lus]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'alus'"
+        "estonio": "Ta õpib iga päev eesti keelt.",
+        "traduccion": "Él/Ella estudia estonio todos los días.",
+        "nota_fonetica": "[ta Õ-pib I-ga pæev EES-ti keelt]",
+        "porque_cambia": "Estructura S (Ta) + V (õpib) + Tiempo + O (eesti keelt). Recuerda que 'ta' sirve para él o ella."
       },
       {
-        "estonio": "Tegusõna on lause öeldis.",
-        "traduccion": "El verbo es el predicado de la oración.",
-        "nota_fonetica": "[%C4%98eldis]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'öeldis'"
+        "estonio": "Kaspar sööb värsket leiba.",
+        "traduccion": "Kaspar come pan fresco.",
+        "nota_fonetica": "[KAS-par sööb VÆRS-ket LEI-ba]",
+        "porque_cambia": "Sujeto con nombre propio estonio, verbo en 3ª persona (-b) y objeto directo."
+      },
+      {
+        "estonio": "Meie loeme seda head raamatut, aitäh!",
+        "traduccion": "Nosotros leemos este buen libro, ¡gracias!",
+        "nota_fonetica": "[MEI-e LOE-me SE-da head RAA-ma-tut ai-tæh]",
+        "porque_cambia": "Pronombre largo de énfasis 'meie' (L008) + verbo en -me + agradecimiento 'aitäh' (L001)."
       }
     ],
     "tablas": [
       {
-        "titulo": "Muestrario de Casos: 'lause'",
-        "encabezados": [
-          "Caso",
-          "Singular",
-          "Significado"
-        ],
+        "titulo": "Verbos de Acción Cotidiana Frecuentes",
+        "encabezados": ["Infinitivo", "Yo (Ma ...)", "Él / Ella (Ta ...)", "Acción"],
         "filas": [
-          [
-            "Nominativo (Nimetav)",
-            "lause",
-            "oración"
-          ],
-          [
-            "Genitivo (Omastav)",
-            "lause",
-            "de oración"
-          ],
-          [
-            "Partitivo (Osastav)",
-            "lauset",
-            "a/con/de oración"
-          ]
+          ["sööma", "ma söön", "ta sööb", "comer"],
+          ["jooma", "ma joon", "ta joob", "beber"],
+          ["õppima", "ma õpin", "ta õpib", "estudiar / aprender"],
+          ["lugema", "ma loen", "ta loeb", "leer"],
+          ["kirjutama", "ma kirjutan", "ta kirjutab", "escribir"]
         ]
       }
     ],
-    "notes_culturales": "En Estonia, el lenguaje técnico e informático convive de forma cotidiana debido a la completa digitalización de la administración pública y su fuerte ecosistema de startups tecnológicas."
+    "notes_culturales": "En Estonia, el café ('kohv') y el pan negro de centeno ('rukkileib') son pilares de la vida diaria. Saludar con 'Tere!', pedir un café diciendo 'Üks kohv, palun' y dar las gracias con 'Aitäh!' es la interacción más clásica de cualquier cafetería en Tallinn o Tartu."
   },
   "vocabulario": [
     {
-      "palabra": "lause",
-      "traduccion": "oración",
-      "pronunciacion_ipa": "[lɑuse]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "lause",
-        "genitivo": "lause",
-        "partitivo": "lauset"
-      },
-      "frase_ejemplo": "Kirjuta üks lause.",
-      "traduccion_ejemplo": "Escribe una oración."
+      "palabra": "sööma",
+      "traduccion": "comer",
+      "pronunciacion_ipa": "[ˈsøː.mɑ]",
+      "tipo": "verbo",
+      "frase_ejemplo": "Ma söön leiba.",
+      "traduccion_ejemplo": "Como pan."
     },
     {
-      "palabra": "alus",
-      "traduccion": "sujeto",
-      "pronunciacion_ipa": "[%C4%81lus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "alus",
-        "genitivo": "aluse",
-        "partitivo": "alust"
-      },
-      "frase_ejemplo": "Lause alus on mina.",
-      "traduccion_ejemplo": "El sujeto de la oración es yo."
+      "palabra": "jooma",
+      "traduccion": "beber",
+      "pronunciacion_ipa": "[ˈjoː.mɑ]",
+      "tipo": "verbo",
+      "frase_ejemplo": "Sa jood kuuma teed.",
+      "traduccion_ejemplo": "Bebes té caliente."
     },
     {
-      "palabra": "öeldis",
-      "traduccion": "verbo / predicado",
-      "pronunciacion_ipa": "[%C4%98eldis]",
+      "palabra": "leib",
+      "traduccion": "pan negro (de centeno)",
+      "pronunciacion_ipa": "[leip]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "öeldis",
-        "genitivo": "öeldise",
-        "partitivo": "öeldist"
-      },
-      "frase_ejemplo": "Tegusõna on lause öeldis.",
-      "traduccion_ejemplo": "El verbo es el predicado de la oración."
+      "frase_ejemplo": "Eesti leib on väga maitsev.",
+      "traduccion_ejemplo": "El pan estonio es muy sabroso."
     },
     {
-      "palabra": "sihitis",
-      "traduccion": "objeto directo",
-      "pronunciacion_ipa": "[sihitis]",
+      "palabra": "kohv",
+      "traduccion": "café",
+      "pronunciacion_ipa": "[kohv]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "sihitis",
-        "genitivo": "sihitise",
-        "partitivo": "sihitist"
-      },
-      "frase_ejemplo": "Sihitis on partitiivis.",
-      "traduccion_ejemplo": "El objeto directo está en partitivo."
+      "frase_ejemplo": "Ma joon hommikul musta kohvi.",
+      "traduccion_ejemplo": "Bebo café solo por la mañana."
+    },
+    {
+      "palabra": "raamat",
+      "traduccion": "libro",
+      "pronunciacion_ipa": "[ˈrɑː.mɑt]",
+      "tipo": "sustantivo",
+      "frase_ejemplo": "See raamat on huvitav.",
+      "traduccion_ejemplo": "Este libro es interesante."
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación práctica sobre Orden básico SVO",
-      "contexto": "Dos profesionales hablan en su oficina en Tallin",
+      "titulo": "Desayuno en el Café de Telliskivi",
+      "contexto": "Dos amigos piden desayuno y comentan lo que están haciendo.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas see kood töötab?",
-          "traduccion": "¡Hola! ¿Cómo funciona este código?",
-          "tiempo": "presente"
+          "personaje": "Laura",
+          "estonio": "Tere hommikust! Mida sa hommikul sööd?",
+          "traduccion": "¡Buenos días! ¿Qué comes por la mañana?",
+          "audio_url": null
+        },
+        {
+          "personaje": "Marten",
+          "estonio": "Tere! Ma söön leiba ja joon kohvi. Ja sina?",
+          "traduccion": "¡Hola! Como pan y bebo café. ¿Y tú?",
+          "audio_url": null
         },
         {
           "personaje": "Laura",
-          "estonio": "See töötab hästi. Kontrollime koos.",
-          "traduccion": "Funciona bien. Revisemos juntos.",
-          "tiempo": "presente"
+          "estonio": "Mina joon rohelist teed ja loen uut raamatut.",
+          "traduccion": "Yo bebo té verde y leo un nuevo libro.",
+          "audio_url": null
+        },
+        {
+          "personaje": "Marten",
+          "estonio": "Väga tore! Kas see raamat on eesti keeles?",
+          "traduccion": "¡Muy bien! ¿Ese libro está en estonio?",
+          "audio_url": null
+        },
+        {
+          "personaje": "Laura",
+          "estonio": "Jah, on küll. Ma õpin iga päev uusi sõnu, aitäh!",
+          "traduccion": "Sí, lo está. Estudio nuevas palabras todos los días, ¡gracias!",
+          "audio_url": null
         }
-      ],
-      "notes_gramaticales": "El verbo 'töötama' (trabajar/funcionar) se conjuga en tercera persona singular como 'töötab'."
+      ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Töövihik: Tarea Escrita para el Cuaderno",
+    "instrucciones": "Abre tu cuaderno de notas de estonio. Completa los siguientes ejercicios a mano para afianzar el orden SVO y tus primeros verbos activos.",
+    "secciones": [
+      {
+        "titulo": "1. Análisis Sintáctico: Identifica S - V - O",
+        "descripcion": "Copia las siguientes 4 oraciones en tu cuaderno. Subraya el Sujeto (S) con una línea, encierra el Verbo (V) en un círculo y subraya el Objeto (O) con doble línea:",
+        "tipo": "analisis_sintactico",
+        "items": [
+          "a) Ma söön värsket leiba.",
+          "b) Ta joob kuuma kohvi.",
+          "c) Meie õpime eesti keelt.",
+          "d) Nemad loevad huvitavat raamatut."
+        ]
+      },
+      {
+        "titulo": "2. Ordenar las Palabras (SVO)",
+        "descripcion": "Las siguientes oraciones están desordenadas. Escríbelas en tu cuaderno en el orden correcto estándar Sujeto + Verbo + Objeto:",
+        "tipo": "ordenar_oracion",
+        "items": [
+          "a) [kohvi / joon / ma] → ___________________________________",
+          "b) [õpib / ta / keelt / eesti] → ____________________________",
+          "c) [sööme / leiba / me] → __________________________________",
+          "d) [raamatut / Nemad / loevad] → ___________________________"
+        ]
+      },
+      {
+        "titulo": "3. Traducción y Conexión de Ingredientes",
+        "descripcion": "Traduce al estonio usando los ingredientes de las lecciones L001 a L004:",
+        "tipo": "traduccion_escrita",
+        "items": [
+          "a) 'Hola, yo como pan y bebo agua, gracias.'",
+          "b) 'Tú estudias estonio todos los días.'",
+          "c) 'Nosotros leemos un libro interesante.'",
+          "d) 'Él no está en casa, él come en la cafetería.'"
+        ]
+      },
+      {
+        "titulo": "4. Crea tus Propias 3 Oraciones SVO",
+        "descripcion": "Escribe en tu cuaderno 3 oraciones reales sobre tu rutina diaria usando 'Ma söön...', 'Ma joon...' y 'Ma õpin...'. Léelas en voz alta prestando atención al acento en la 1ª sílaba.",
+        "tipo": "creacion_oraciones",
+        "items": [
+          "Oración 1 (sööma): Ma söön ...",
+          "Oración 2 (jooma): Ma joon ...",
+          "Oración 3 (õppima): Ma õpin ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "• Estructura neutra: Sujeto (1º) + Verbo (2º) + Objeto (3º).\n• Terminaciones verbales del presente: ma -n, sa -d, ta -b, me -me, te -te, nad -vad.\n• Recuerda: 'ta' sirve para él y para ella por igual.",
+      "consejo_estudio": "Al escribir en tu cuaderno, pronuncia cada sílaba en voz alta marcando con firmeza la primera sílaba (ingrediente L002)."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Próximo Ingrediente: Flexibilidad y Énfasis (L005)",
+    "resumen": "Ya dominas el orden estándar SVO para oraciones directas y cotidianas.",
+    "conexion": "En la lección L005 veremos cómo los estonios cambian el orden (por ejemplo a OVS o VSO) cuando quieren poner énfasis o sorpresa en un elemento, manteniendo siempre el verbo como ancla."
+  },
   "ejercicios": [
     {
       "tipo": "opcion_multiple",
-      "instruccion": "Elige la traducción correcta para la palabra de esta lección: 'lause'",
-      "pregunta": "¿Cuál es el significado de 'lause'?",
+      "pregunta": "¿Cuál es el orden neutro estándar para formular una oración afirmativa en estonio?",
       "opciones": [
-        "oración",
-        "computadora",
-        "perro",
-        "libro"
+        "VSO (Verbo + Sujeto + Objeto)",
+        "SVO (Sujeto + Verbo + Objeto)",
+        "SOV (Sujeto + Objeto + Verbo)",
+        "OSV (Objeto + Sujeto + Verbo)"
       ],
-      "respuesta_correcta": "oración",
-      "feedback": "¡Excelente! 'lause' significa 'oración'."
+      "respuesta_correcta": 1,
+      "explicacion": "En oraciones neutrales afirmativas, el orden estándar es SVO (Sujeto + Verbo + Objeto), igual que en español."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la palabra 'lause' en el espacio en blanco.",
-      "pregunta": "En estonio se escribe: ________ (lause).",
-      "respuesta_correcta": "lause",
-      "feedback": "¡Muy bien escrito! La palabra es 'lause'."
+      "tipo": "ordenar_palabras",
+      "pregunta": "Ordena las palabras para formar la oración 'Yo bebo café':",
+      "palabras": ["kohvi", "joon", "Ma"],
+      "respuesta_correcta": ["Ma", "joon", "kohvi"],
+      "explicacion": "Sujeto (Ma) + Verbo (joon) + Objeto (kohvi)."
+    },
+    {
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué terminación verbal corresponde a la primera persona 'ma' (yo) en presente?",
+      "opciones": [
+        "-b (ma sööb)",
+        "-d (ma sööd)",
+        "-n (ma söön)",
+        "-me (ma sööme)"
+      ],
+      "respuesta_correcta": 2,
+      "explicacion": "La primera persona del singular ('ma') siempre toma la terminación -n en presente: ma söön, ma joon, ma õpin, ma olen."
     },
     {
       "tipo": "verdadero_falso",
-      "instruccion": "Responde si la afirmación es correcta.",
-      "pregunta": "¿La traducción de 'lause' es 'oración'?",
-      "opciones": [
-        "Verdadero",
-        "Falso"
-      ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "¡Correcto! 'lause' se traduce exactamente como 'oración'."
+      "pregunta": "En la oración 'Ta õpib eesti keelt', la palabra 'ta' solo puede significar 'él'.",
+      "respuesta_correcta": false,
+      "explicacion": "¡Falso! En estonio no hay género gramatical: 'ta' (o 'tema') significa tanto 'él' como 'ella'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "Recuerda que en estonio la primera sílaba siempre lleva el acento tónico principal y la duración de las letras cambia el significado de la palabra.",
-    "examples_audio": [
-      "lause [[lɑuse]]",
-      "alus [[%C4%81lus]]",
-      "öeldis [[%C4%98eldis]]",
-      "sihitis [[sihitis]]"
-    ]
-  },
-  "referencias": "EIS / Keeleleek Educational Guide for IT Professionals"
+  ]
 }

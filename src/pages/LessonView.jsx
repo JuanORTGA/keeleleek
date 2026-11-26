@@ -1,9 +1,11 @@
-import React, { useEffect, Component } from 'react';
+import React, { useEffect, useMemo, Component } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { useLesson } from '../hooks/useLesson';
 import { useProgress } from '../hooks/useProgress';
+import { useTranslation } from '../stores/useLanguageStore';
+import { courseModules } from '../data/modulesData';
 import LessonViewer from '../components/lesson/LessonViewer';
-import { ArrowLeft, AlertCircle, RefreshCw } from 'lucide-react';
+import { ArrowLeft, ArrowRight, AlertCircle, RefreshCw } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 // Robust React Error Boundary to prevent any blank white screen
@@ -64,9 +66,29 @@ class LessonErrorBoundary extends Component {
 export const LessonView = () => {
   const { lessonId } = useParams();
   const navigate = useNavigate();
-  
+  const { t } = useTranslation();
+
   const { currentLesson, lessonLoading, lessonError } = useLesson(lessonId);
   const { isLessonCompleted, completeLesson } = useProgress();
+
+  // Lista plana de lecciones del catálogo curricular para navegación consecutiva (siempre al inicio para cumplir las Reglas de Hooks)
+  const allCatalogLessons = useMemo(() => {
+    return (courseModules || []).flatMap((m) =>
+      (m.lessons || []).map((l) => ({
+        id: l.id || l.id_leccion,
+        title: l.title || l.titulo || 'Lección',
+        modulo: m.nombre,
+        nivel: m.nivel
+      }))
+    );
+  }, []);
+
+  const currentIndex = allCatalogLessons.findIndex(
+    (l) => String(l.id).toLowerCase() === String(lessonId).toLowerCase()
+  );
+
+  const prevLesson = currentIndex > 0 ? allCatalogLessons[currentIndex - 1] : null;
+  const nextLesson = currentIndex >= 0 && currentIndex < allCatalogLessons.length - 1 ? allCatalogLessons[currentIndex + 1] : null;
 
   const handleLessonComplete = async (score) => {
     if (lessonId) {
@@ -78,7 +100,7 @@ export const LessonView = () => {
     return (
       <div className="flex flex-col items-center justify-center py-24 space-y-3">
         <div className="w-8 h-8 rounded-full border-2 border-t-[#0072CE] border-slate-200 animate-spin"></div>
-        <span className="font-mono text-xs text-slate-500">Cargando lección...</span>
+        <span className="font-mono text-xs text-slate-500">{t('lessonLoading')}</span>
       </div>
     );
   }
@@ -90,9 +112,9 @@ export const LessonView = () => {
           <AlertCircle size={22} />
         </div>
         <div className="space-y-1">
-          <h3 className="text-lg font-bold text-slate-900">Lección no disponible</h3>
+          <h3 className="text-lg font-bold text-slate-900">{t('lessonUnavailable')}</h3>
           <p className="text-xs text-slate-600 font-medium">
-            La lección '{lessonId}' no se encontró en Supabase ni en el catálogo local.
+            {t('lessonNotFoundDesc')}
           </p>
         </div>
         <div className="pt-2">
@@ -100,7 +122,7 @@ export const LessonView = () => {
             onClick={() => navigate('/dashboard')}
             className="px-5 py-2.5 bg-[#0072CE] hover:bg-[#005A9C] text-white rounded-full text-xs font-bold font-mono transition-colors shadow-sm"
           >
-            Volver al Explorador
+            {t('lessonReturnExplorer')}
           </button>
         </div>
       </div>
@@ -118,13 +140,19 @@ export const LessonView = () => {
       {/* Return link */}
       <div className="mb-2 text-left">
         <button
-          onClick={() => navigate('/dashboard')}
-          className="font-sans font-bold text-xs text-slate-500 hover:text-black flex items-center gap-2 transition-all px-1 py-1"
+          onClick={() => {
+            if (window.history.length > 1) {
+              navigate(-1);
+            } else {
+              navigate('/ruta');
+            }
+          }}
+          className="font-sans font-bold text-xs text-slate-500 hover:text-black flex items-center gap-2 transition-all px-1 py-1 cursor-pointer"
         >
-          <div className="w-8 h-8 rounded-full bg-white flex items-center justify-center border border-slate-200 shadow-sm hover:shadow hover:bg-slate-50 transition-all">
-             <ArrowLeft size={14} className="text-slate-700" /> 
+          <div className="w-8 h-8 rounded-full bg-white flex items-center justify-center border border-slate-200 shadow-2xs hover:bg-slate-50 transition-all">
+            <ArrowLeft size={14} className="text-slate-700" />
           </div>
-          <span className="uppercase tracking-widest text-[9px] font-mono">Volver al Explorador</span>
+          <span className="uppercase tracking-widest text-[10px] font-mono font-bold">Volver a la Hoja de Ruta</span>
         </button>
       </div>
 
@@ -135,6 +163,43 @@ export const LessonView = () => {
           onComplete={handleLessonComplete}
         />
       </LessonErrorBoundary>
+
+      {/* Navegación consecutiva entre lecciones (Cadena de Aprendizaje en Espiral) */}
+      <div className="pt-6 border-t border-slate-200/80 flex flex-col sm:flex-row items-center justify-between gap-4 select-none">
+        {prevLesson ? (
+          <button
+            type="button"
+            onClick={() => {
+              navigate(`/leccion/${prevLesson.id}`);
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            className="w-full sm:w-auto px-5 py-3 rounded-2xl bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 text-xs font-bold transition-all flex items-center gap-3 cursor-pointer shadow-2xs hover:border-[#0072CE] group"
+          >
+            <ArrowLeft size={16} className="text-slate-400 group-hover:text-[#0072CE] transition-colors shrink-0" />
+            <div className="text-left">
+              <span className="text-[10px] uppercase font-mono text-slate-400 block font-bold">Ingrediente anterior</span>
+              <span className="font-bold text-slate-800 line-clamp-1">{prevLesson.id} · {prevLesson.title}</span>
+            </div>
+          </button>
+        ) : <div />}
+
+        {nextLesson ? (
+          <button
+            type="button"
+            onClick={() => {
+              navigate(`/leccion/${nextLesson.id}`);
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            className="w-full sm:w-auto px-6 py-3 rounded-2xl bg-[#0072CE] hover:bg-[#005A9C] text-white text-xs font-bold transition-all flex items-center justify-between sm:justify-end gap-3 cursor-pointer shadow-md shadow-[#0072CE]/20 active:scale-98 group"
+          >
+            <div className="text-right">
+              <span className="text-[10px] uppercase font-mono text-white/80 block font-bold">Siguiente ingrediente</span>
+              <span className="font-bold text-white line-clamp-1">{nextLesson.id} · {nextLesson.title}</span>
+            </div>
+            <ArrowRight size={16} className="text-white group-hover:translate-x-1 transition-transform shrink-0" />
+          </button>
+        ) : <div />}
+      </div>
     </motion.div>
   );
 };

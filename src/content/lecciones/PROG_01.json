@@ -1,254 +1,279 @@
 {
   "id_leccion": "PROG_01",
-  "nivel": "B2-C1 (IT)",
-  "modulo": "Especialidad: IT & Software (I)",
-  "titulo": "El ordenador y sus componentes",
+  "nivel": "PROG (IT & Startups)",
+  "modulo": "Módulo 13: IT Tech: Estonio para Startups",
+  "titulo": "Daily Stand-up & Sprints en Skype, Wise y Bolt",
   "objetivos": [
-    "Comprender los fundamentos de El ordenador y sus componentes.",
-    "Aprender el vocabulario representativo relacionado con el tema.",
-    "Practicar las declinaciones gramaticales asociadas."
+    "Dominar las tres preguntas fundamentales del stand-up ágil en estonio: qué hiciste ayer, qué harás hoy y qué bloqueos tienes.",
+    "Utilizar con precisión el pretérito simple (lihtminevik) para reportar tickets cerrados y tareas completadas.",
+    "Emplear el presente con valor de futuro para detallar la planificación de tareas del sprint en curso.",
+    "Aprender a reportar bloqueos técnicos (takistused) y pedir asistencia técnica sin vacilaciones de forma cordial.",
+    "Familiarizarse con la jerga de desarrollo ágil en startups líderes de Tallin y Tartu (Bolt, Wise, Skype, Pipedrive)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Módulo 12: Certificación Oficial HARNO B1",
+    "resumen": "Has consolidado la fluidez discursiva, el uso de conectores formales, la defensa de puntos de vista y la comprensión auditiva y escrita de nivel B1.",
+    "conexion": "Con esa base sólida de comunicación, damos el salto al entorno profesional de alta tecnología e ingeniería de software en Estonia, donde la precisión técnica y la agilidad comunicativa son clave."
+  },
   "explicacion": {
-    "texto": "\n# Lección PROG_01: El ordenador y sus componentes (B2-C1 (IT))\n\nBienvenido a la lección de **El ordenador y sus componentes**. En esta unidad abordamos conceptos lingüísticos esenciales del estonio, estructurados para lograr un progreso óptimo y una comprensión lógica, muy similar a la estructura de un algoritmo de programación.\n\n## 1. Fundamento Teórico y Gramatical\n\nEl estonio posee un sistema de 14 casos que determinan la función del sustantivo en la oración. A diferencia del español o del inglés, las preposiciones son poco comunes; en su lugar, se utilizan declinaciones al final de la palabra.\n\nPor ejemplo, la palabra **arvuti** (ordenador) se declina de distintas formas según su caso:\n* **Nominativo (Nimetav):** Sin sufijos, representa el sujeto. Ej. *Tere!*\n* **Genitivo (Omastav):** Indica posesión. Generalmente añade una vocal al final de la raíz.\n* **Partitivo (Osastav):** Indica objetos parciales, cantidades o negaciones.\n\n## 2. Aplicación Práctica del Caso Gramatical\n\nAl interactuar con el entorno informático, usaremos expresiones como:\n* *Ma kasutan protsessorit* (Uso el procesador - Caso partitivo).\n* *Andmed on andmebaasis* (Los datos están en la base de datos - Caso inesivo).\n\nLa gradación consonántica (tugev/nõrk aste) altera las consonantes dobles o fuertes (como k, p, t) al pasar del nominativo al genitivo. Es un proceso sistemático que analizaremos detenidamente.\n\n### Resumen de Reglas Clave:\n1. **Regla de Cantidad:** La duración de vocales y consonantes se divide en tres niveles de cantidad (largo, muy largo, corto).\n2. **Gradación Consonántica:** El cambio de grado consonántico ocurre en consonantes oclusivas cuando se cierra la sílaba en el genitivo.\n3. **Casos Locativos:** Los sufijos *-s, -st, -sse* indican dentro/fuera/hacia el interior, mientras que *-l, -lt, -le* indican encima/desde la superficie/hacia la superficie.\n",
+    "texto": "En el ecosistema tecnológico estonio (cuna de unicornios como Skype, Playtech, Wise, Bolt y Pipedrive), la reunión diaria de sincronización o *daily stand-up* se conoce popularmente como **püstijala-koosolek** (literalmente: reunión de pie) o simplemente *stand-up*.\n\n### 1. Las Tres Preguntas Canónicas del Stand-up\n\nToda intervención concisa y profesional se estructura en tres ejes temporales y lógicos:\n\n1. **¿Qué hiciste ayer? (*Mida sa eile tegid?*):**\n   - Se utiliza el pretérito simple (*lihtminevik*): *Eile ma lõpetasin...* (Ayer terminé...), *Töötasin pileti kallal...* (Trabajé en el ticket...).\n   - Nota el régimen del verbo: *töötama mille kallal* (trabajar sobre/en algo) exige el caso genitivo seguido de la posposición *kallal* (*pileti kallal, funktsiooni kallal*).\n\n2. **¿Qué harás hoy? (*Mida sa täna teed?*):**\n   - En estonio no existe tiempo futuro morfológico; se usa el presente de indicativo: *Täna ma alustan...* (Hoy comienzo...), *Keskendun koodi refaktoreerimisele* (Me enfoco en el refactor del código).\n   - El verbo *keskenduma* (enfocarse/concentrarse) rige caso ilativo (*kuhu?*): *keskendun optimeerimisele* (a la optimización).\n\n3. **¿Tienes algún bloqueo o impedimento? (*Kas sul on takistusi?*):**\n   - Expresión de posesión en adesivo: *Mul on üks takistus* (Tengo un bloqueo), o bien *Takistusi pole, kõik sujub* (No hay bloqueos, todo fluye).\n\n### 2. Vocabulario Técnico Esencial y Declinaciones",
     "ejemplos": [
       {
-        "estonio": "arvuti on siin.",
-        "traduccion": "ordenador está aquí.",
-        "nota_fonetica": "[ˈɑrvuti]",
-        "contexto": "Uso cotidiano y conversación práctica",
-        "porque_cambia": "Declinación estándar del término 'arvuti'"
+        "estonio": "Eile ma lõpetasin autoriseerimise mikroteenuse testimise.",
+        "traduccion": "Ayer terminé las pruebas del microservicio de autorización.",
+        "nota_fonetica": "[ˈei.le mɑ ˈlɤ.pe.tɑ.sin ˌɑu.to.ri.seː.ri.mi.se ˈmi.kro.teː.nu.se ˈtes.ti.mi.se]",
+        "contexto": "Reportando trabajo completado en el stand-up matutino de las 10:00 AM.",
+        "porque_cambia": "'Lõpetasin' rige genitivo para el objeto total terminado ('testimise')."
       },
       {
-        "estonio": "riistvara on siin.",
-        "traduccion": "hardware está aquí.",
-        "nota_fonetica": "[ˈriːstˌvɑrɑ]",
-        "contexto": "Uso cotidiano y conversación práctica",
-        "porque_cambia": "Declinación estándar del término 'riistvara'"
+        "estonio": "Täna ma tegelen makseliidese veaparandusega.",
+        "traduccion": "Hoy me ocupo de la corrección de errores de la pasarela de pagos.",
+        "nota_fonetica": "[ˈtæ.nɑ mɑ ˈte.ge.len ˈmɑk.seˌliː.de.se ˈveɑˌpɑ.rɑn.du.se.gɑ]",
+        "contexto": "Plan de acción del día en una fintech como Wise.",
+        "porque_cambia": "'Tegelema' exige comitativo (-ga): 'veaparandusega' (ocuparse con...)."
       },
       {
-        "estonio": "tarkvara on siin.",
-        "traduccion": "software está aquí.",
-        "nota_fonetica": "[ˈtɑrkˌvɑrɑ]",
-        "contexto": "Uso cotidiano y conversación práctica",
-        "porque_cambia": "Declinación estándar del término 'tarkvara'"
-      },
-      {
-        "estonio": "protsessor on siin.",
-        "traduccion": "procesador está aquí.",
-        "nota_fonetica": "[proˈtessːor]",
-        "contexto": "Uso cotidiano y conversación práctica",
-        "porque_cambia": "Declinación estándar del término 'protsessor'"
-      },
-      {
-        "estonio": "mälu on siin.",
-        "traduccion": "memoria está aquí.",
-        "nota_fonetica": "[ˈmælu]",
-        "contexto": "Uso cotidiano y conversación práctica",
-        "porque_cambia": "Declinación estándar del término 'mälu'"
-      },
-      {
-        "estonio": "ketas on siin.",
-        "traduccion": "disco está aquí.",
-        "nota_fonetica": "[ˈketɑs]",
-        "contexto": "Uso cotidiano y conversación práctica",
-        "porque_cambia": "Declinación estándar del término 'ketas'"
-      },
-      {
-        "estonio": "võrgukaart on siin.",
-        "traduccion": "tarjeta de red está aquí.",
-        "nota_fonetica": "[ˈvørguˌkɑːrt]",
-        "contexto": "Uso cotidiano y conversación práctica",
-        "porque_cambia": "Declinación estándar del término 'võrgukaart'"
+        "estonio": "Mul on üks takistus: ma ootan ligipääsu toodanguserverile.",
+        "traduccion": "Tengo un bloqueo: estoy esperando acceso al servidor de producción.",
+        "nota_fonetica": "[mul on yks ˈtɑ.kis.tus mɑ ˈoː.tɑn ˈli.giˌpæː.su ˈtoː.dɑŋ.guˌser.ve.ri.le]",
+        "contexto": "Señalando un bloqueo de infraestructura al Scrum Master.",
+        "porque_cambia": "'Ligipääs' (acceso) rige alativo (-le): 'toodanguserverile'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Casos básicos de la palabra 'arvuti'",
+        "titulo": "Estructuras Fundamentales del Püstijala-koosolek",
         "encabezados": [
-          "Caso",
-          "Singular",
-          "Función"
+          "Fase del Stand-up",
+          "Frase en Estonio",
+          "Traducción",
+          "Régimen Gramatical"
         ],
         "filas": [
           [
-            "Nominativo",
-            "arvuti",
-            "Sujeto / Quién"
+            "Ayer (Pasado)",
+            "Eile ma töötasin pileti #402 kallal",
+            "Ayer estuve trabajando en el ticket #402",
+            "töötama + Genitivo + kallal"
           ],
           [
-            "Genitivo",
-            "arvuti",
-            "Posesión / De quién"
+            "Ayer (Completado)",
+            "Sain andmebaasi migratsiooni valmis",
+            "Dejé lista la migración de base de datos",
+            "saama + Objeto Gen. + valmis"
           ],
           [
-            "Partitivo",
-            "arvutit",
-            "Objeto parcial / Cantidad"
+            "Hoy (Enfoque)",
+            "Täna ma keskendun API dokumentatsioonile",
+            "Hoy me concentro en la documentación de la API",
+            "keskenduma + Ilativo / Alativo"
+          ],
+          [
+            "Hoy (Ocuparse)",
+            "Tegelen koodi refaktoreerimisega",
+            "Me ocupo del refactorizado de código",
+            "tegelema + Comitativo (-ga)"
+          ],
+          [
+            "Bloqueo (Takistus)",
+            "Mul on takistus klastri ligipääsuga",
+            "Tengo un bloqueo con el acceso al clúster",
+            "Mul on takistus + Comitativo"
+          ],
+          [
+            "Sin bloqueos",
+            "Minu poolt takistusi ei ole, kõik liigub",
+            "Por mi parte no hay bloqueos, todo avanza",
+            "Partitivo de negación (takistusi)"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el lenguaje formal e informal difieren sutilmente. El uso del pronombre 'Teie' es común con personas de respeto o desconocidos, mientras que 'Sina' se reserva para amigos, familiares y la vibrante comunidad tecnológica."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "arvuti",
-      "traduccion": "ordenador",
-      "pronunciacion_ipa": "[ˈɑrvuti]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "arvuti",
-        "genitivo": "arvuti",
-        "partitivo": "arvutit"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "püstijala-koosolek",
+      "traduccion": "reunión diaria de pie / daily stand-up",
+      "ejemplo": "Püstijala-koosolek algab täpselt kell 10:00.",
+      "audio": "pustijala_koosolek.mp3"
     },
     {
-      "palabra": "riistvara",
-      "traduccion": "hardware",
-      "pronunciacion_ipa": "[ˈriːstˌvɑrɑ]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "riistvara",
-        "genitivo": "riistvara",
-        "partitivo": "riistvara"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "takistus",
+      "traduccion": "bloqueo / impedimento / obstáculo",
+      "ejemplo": "Kas kellelgi on tänases sprindis takistusi?",
+      "audio": "takistus.mp3"
     },
     {
-      "palabra": "tarkvara",
-      "traduccion": "software",
-      "pronunciacion_ipa": "[ˈtɑrkˌvɑrɑ]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tarkvara",
-        "genitivo": "tarkvara",
-        "partitivo": "tarkvara"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "pilet",
+      "traduccion": "ticket de Jira / issue de tarea",
+      "ejemplo": "Ma võtsin järgmise pileti sprindi tagavarast (backlogist).",
+      "audio": "pilet.mp3"
     },
     {
-      "palabra": "protsessor",
-      "traduccion": "procesador",
-      "pronunciacion_ipa": "[proˈtessːor]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "protsessor",
-        "genitivo": "protsessori",
-        "partitivo": "protsessorit"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "toodangukeskkond",
+      "traduccion": "entorno de producción (prod)",
+      "ejemplo": "Uus versioon läheb toodangukeskkonda täna õhtul.",
+      "audio": "toodangukeskkond.mp3"
     },
     {
-      "palabra": "mälu",
-      "traduccion": "memoria",
-      "pronunciacion_ipa": "[ˈmælu]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "mälu",
-        "genitivo": "mälu",
-        "partitivo": "mälu"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "arenduskeskkond",
+      "traduccion": "entorno de desarrollo (dev)",
+      "ejemplo": "Kõik töötab arenduskeskkonnas korrektselt.",
+      "audio": "arenduskeskkond.mp3"
     },
     {
-      "palabra": "ketas",
-      "traduccion": "disco",
-      "pronunciacion_ipa": "[ˈketɑs]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "ketas",
-        "genitivo": "ketta",
-        "partitivo": "ketast"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
-    },
-    {
-      "palabra": "võrgukaart",
-      "traduccion": "tarjeta de red",
-      "pronunciacion_ipa": "[ˈvørguˌkɑːrt]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "võrgukaart",
-        "genitivo": "võrgukaardi",
-        "partitivo": "võrgukaarti"
-      },
-      "frase_ejemplo": "Tere hommikust!",
-      "traduccion_ejemplo": "¡Buenos días!"
+      "palabra": "haru",
+      "traduccion": "rama de Git (branch)",
+      "ejemplo": "Loo uus haru funktsiooni arendamiseks.",
+      "audio": "haru.mp3"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Discusión en el entorno de desarrollo",
-      "contexto": "Intercambio de opiniones sobre la arquitectura",
+      "titulo": "Daily Stand-up en un Equipo de Startups en Tallin",
+      "contexto": "El Scrum Master (Liis) modera el stand-up matutino del equipo de pagos.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kas see protsessor on uus?",
-          "traduccion": "¡Hola! ¿Este procesador es nuevo?",
-          "tiempo": "presente"
+          "hablante": "Liis (Scrum Master)",
+          "texto": "Tere hommikust kõigile! Alustame stand-upiga. Kaspar, mis sul eile tehtud sai ja mis täna plaanis on?",
+          "traduccion": "¡Buenos días a todos! Comencemos con el stand-up. Kaspar, ¿qué lograste hacer ayer y qué tienes planeado para hoy?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Jah, see töötab väga hästi.",
-          "traduccion": "Sí, funciona muy bien.",
-          "tiempo": "presente"
+          "hablante": "Kaspar (Backend Dev)",
+          "texto": "Tere! Eile ma lõpetasin Stripe veebikonksude (webhooks) paranduse ja saatsin pull requesti ülevaatusele.",
+          "traduccion": "¡Hola! Ayer terminé el arreglo de los webhooks de Stripe y envié el pull request a revisión."
         },
         {
-          "personaje": "Martin",
-          "estonio": "Suurepärane! Ma teen päringu andmebaasi.",
-          "traduccion": "¡Excelente! Haré una consulta a la base de datos.",
-          "tiempo": "futuro"
+          "hablante": "Liis (Scrum Master)",
+          "texto": "Väga hea! Kas sul tänaseks takistusi on?",
+          "traduccion": "¡Muy bien! ¿Tienes algún bloqueo para hoy?"
+        },
+        {
+          "hablante": "Kaspar (Backend Dev)",
+          "texto": "Jah, mul on üks väike takistus. Ootan testimiskeskkonna andmebaasi parooli DevOps tiimilt. Täna tegelen piletiga #312.",
+          "traduccion": "Sí, tengo un pequeño bloqueo. Estoy esperando la contraseña de la base de datos de test del equipo DevOps. Hoy me ocuparé del ticket #312."
+        },
+        {
+          "hablante": "Liis (Scrum Master)",
+          "texto": "Selge, ma kirjutan DevOps tiimile kohe pärast koosolekut.",
+          "traduccion": "Entendido, le escribiré al equipo DevOps inmediatamente después de la reunión."
         }
-      ],
-      "notas_gramaticales": "Obsérvese la conjugación de 'töötab' (de töötama) en tercera persona y 'andmebaasi' en caso ilativo directo."
+      ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Comunicación Ágil y Stand-up de Ingeniería",
+    "instrucciones": "Copia cada consigna a mano con bolígrafo azul o negro en tu libreta técnica. Formula tus propias respuestas en estonio para fijar la fluidez profesional.",
+    "secciones": [
+      {
+        "seccion": "Sección 1: Análisis Sintáctico y Regímenes de Verbos Técnicos",
+        "tipo": "analisis",
+        "instruccion": "Analiza el régimen verbal de las siguientes oraciones del stand-up. Identifica el verbo, el caso exigido a su complemento (genitivo, ilativo, comitativo, posposición) y explica por qué se usa.",
+        "items": [
+          "1. 'Ma tegelen täna maksemooduli veaparandusega.' (Identifica el caso de 'veaparandusega' y el régimen de 'tegelema').",
+          "2. 'Arendaja töötab uue funktsiooni kallal.' (Identifica el caso de 'funktsiooni' y la posposición empleada).",
+          "3. 'Me keskendume mobiilirakenduse kiiruse optimeerimisele.' (Explica por qué 'optimeerimisele' lleva la terminación de ilativo/alativo).",
+          "4. 'Kaspar sai kriitilise turvavea parandatud.' (Explica la estructura pasiva de resultado con 'saama + participio')."
+        ]
+      },
+      {
+        "seccion": "Sección 2: Transformación Temporal (Eile → Täna)",
+        "tipo": "transformacion",
+        "instruccion": "Transforma cada reporte de tarea completada en pasado (eile) a una intención activa en presente para el día de hoy (täna), adaptando el verbo y su régimen.",
+        "items": [
+          "1. 'Eile ma lõpetasin API dokumentatsiooni kirjutamise.' → Transforma a: 'Täna ma tegelen...' (con comitativo).",
+          "2. 'Eile ma parandasin sisselogimise vea.' → Transforma a: 'Täna ma keskendun...' (con ilativo/alativo).",
+          "3. 'Eile ma testisin maksete mikroteenust.' → Transforma a: 'Täna ma võtan ette...' (tomar a cargo, con objeto genitivo).",
+          "4. 'Eile ma analüüsisin serveri logisid.' → Transforma a: 'Täna ma töötan logide analüüsimise...' (con posposición kallal)."
+        ]
+      },
+      {
+        "seccion": "Sección 3: Traducción Activa de Expresiones de Bloqueos e Impedimentos",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio profesional las siguientes declaraciones de bloqueo técnico utilizando el vocabulario formal de ingeniería.",
+        "items": [
+          "1. 'Tengo un bloqueo: la clave de la API de pruebas no funciona.'",
+          "2. 'Por mi parte no hay ningún obstáculo, todo el código está desplegado.'",
+          "3. '¿Puede alguien ayudarme con la configuración del contenedor de Docker?'",
+          "4. 'Estoy esperando la aprobación del pull request por parte del desarrollador senior.'"
+        ]
+      },
+      {
+        "seccion": "Sección 4: Redacción Guiada: Tu Propia Intervención en el Stand-up",
+        "tipo": "redaccion",
+        "instruccion": "Redacta un párrafo continuo de 5 oraciones simulando tu turno en el stand-up matutino de una startup de software en Tallin. Incluye: (1) Saludo al equipo, (2) Qué terminaste ayer, (3) En qué ticket trabajarás hoy, (4) Un bloqueo real o hipotético, y (5) Confirmación de disponibilidad.",
+        "items": [
+          "Oración 1 (Saludo cordial): 'Tere hommikust tiim...'",
+          "Oración 2 (Ayer completado): 'Eile sain valmis...'",
+          "Oración 3 (Hoy en curso): 'Täna ma tegelen / keskendun...'",
+          "Oración 4 (Estado de bloqueos): 'Takistuste osas...' o 'Mul on üks takistus...'",
+          "Oración 5 (Cierre ágil): 'Kui kellelgi on küsimusi, kirjutage mulle Slacki.'"
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "En el stand-up: 'Eile ma...' usa pretérito (lõpetasin, tegin, uurisin); 'Täna ma...' usa presente con régimen comitativo (tegelen -ga) o ilativo (keskendun -le); 'Takistused' usa la construcción posesiva 'Mul on takistus' o 'Takistusi pole'.",
+      "errores_comunes": "Evita decir *'täna ma teen tulevikus'* (no existe futuro con auxiliares tipo will en estonio; el presente basta). No olvides que 'tegelema' siempre rige caso comitativo (-ga), nunca partitivo.",
+      "consejo_estudio": "Practica tu intervención frente al espejo o grabándote en una nota de voz de 30 segundos. En las empresas estonias se valora la brevedad, la claridad y no divagar."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "IT_02: Code Review y Pull Requests sin Fricción",
+    "descripcion": "Aprenderás a redactar descripciones de Pull Requests, dar feedback respetuoso y constructivo en GitHub/GitLab y negociar cambios de código en estonio.",
+    "puente": "Una vez que reportas en el stand-up que has terminado una tarea, el siguiente paso indispensable del flujo de trabajo es someter tu código a revisión de tus compañeros."
+  },
   "ejercicios": [
     {
-      "tipo": "opcion_multiple",
-      "instruccion": "Elige la traducción correcta de 'arvuti'",
-      "pregunta": "¿Qué significa 'arvuti'?",
+      "id": "it01_ex1",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cuál es el régimen gramatical correcto para el verbo 'tegelema' (ocuparse de / trabajar en)?",
       "opciones": [
-        "ordenador",
-        "libro",
-        "estudiante",
-        "servidor"
+        "Exige caso comitativo (-ga)",
+        "Exige caso inesivo (-s)",
+        "Exige caso partitivo (-t / -d)",
+        "Exige caso elativo (-st)"
       ],
-      "respuesta_correcta": "ordenador",
-      "feedback": "¡Excelente! 'arvuti' significa 'ordenador'."
+      "respuesta_correcta": "Exige caso comitativo (-ga)",
+      "explicacion": "El verbo 'tegelema' siempre rige comitativo: 'Ma tegelen koodi kirjutamisega' (Me ocupo de escribir código)."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Completa la frase con la forma correcta del verbo olema (olen/oled/on)",
-      "pregunta": "Mina _____ arendaja. (Yo soy desarrollador/a)",
-      "respuesta_correcta": "olen",
-      "feedback": "Para la primera persona del singular (mina/ma), la forma conjugada de 'olema' es 'olen'."
+      "id": "it01_ex2",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cómo se dice de forma natural y profesional 'Por mi parte no hay bloqueos técnicos'?",
+      "opciones": [
+        "Minu poolt takistusi ei ole.",
+        "Mina ei oma ühtegi blokeeringut.",
+        "Minu takistus on null piletit.",
+        "Ma ei taha takistada kedagi."
+      ],
+      "respuesta_correcta": "Minu poolt takistusi ei ole.",
+      "explicacion": "'Minu poolt takistusi ei ole' es la expresión idiomática estándar en las reuniones ágiles de startups estonias."
     },
     {
-      "tipo": "verdadero_falso",
-      "instruccion": "Responde si la siguiente afirmación es correcta",
-      "pregunta": "En estonio, el caso genitivo (omastav) indica posesión y sirve como base para construir los demás casos de la declinación.",
+      "id": "it01_ex3",
+      "tipo": "fill_in",
+      "pregunta": "Completa con la posposición adecuada: 'Eile ma töötasin uue funktsiooni _______.'",
       "opciones": [
-        "Verdadero",
-        "Falso"
+        "kallal",
+        "peal",
+        "juurde",
+        "jaoks"
       ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "¡Exacto! El genitivo es crucial porque a partir de su raíz se forman 11 de los 14 casos del idioma."
+      "respuesta_correcta": "kallal",
+      "explicacion": "La locución verbal 'töötama millegi kallal' significa trabajar intensamente en o sobre un proyecto o ticket."
+    },
+    {
+      "id": "it01_ex4",
+      "tipo": "multiple_choice",
+      "pregunta": "Si necesitas que tu Scrum Master desbloquee un acceso al servidor de producción, ¿qué dices?",
+      "opciones": [
+        "Mul on takistus: ma ootan ligipääsu toodanguserverile.",
+        "Ma tahan toodanguserverit eile õhtul.",
+        "Server ei ole minu sõber täna.",
+        "Kood on valmis ja ma lähen koju."
+      ],
+      "respuesta_correcta": "Mul on takistus: ma ootan ligipääsu toodanguserverile.",
+      "explicacion": "Esta frase formula el bloqueo con precisión técnica ('takistus') y el régimen correcto ('ligipääs toodanguserverile')."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La letra Ä representa una vocal abierta anterior no redondeada. La letra Õ es una vocal posterior alta no redondeada propia del estonio.",
-    "ejemplos_audio": [
-      "arvuti [[ˈɑrvuti]]",
-      "eesti keel [ˈeːsti ˈkeːl]"
-    ]
-  },
-  "referencias": "Diccionario Sõnaveeb / Keeletee - Ministerio de Educación de Estonia"
+  ]
 }

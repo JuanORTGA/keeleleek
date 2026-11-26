@@ -1,211 +1,332 @@
 {
   "id_leccion": "L086",
-  "nivel": "C1",
-  "modulo": "Módulo 6 – Palabras Avanzadas y Cultura",
-  "titulo": "Voz pasiva impersonal avanzada (pretérito compuesto y pluscuamperfecto pasivos)",
+  "nivel": "B1",
+  "modulo": "B1: Rumbo a la Certificación Oficial HARNO",
+  "titulo": "Cofre de Resumen A2: Consolidando los Casos y el Pasado",
   "objetivos": [
-    "Redactar flujos de trabajo secuenciales e históricos de eventos de red en reportes de auditoría técnica."
+    "Consolidar la matriz maestra de los 14 casos gramaticales del estonio en singular y plural.",
+    "Dominar la tríada espacial de casos interiores (-sse, -s, -st) y exteriores (-le, -l, -lt) respondiendo a Kuhu?, Kus? y Kust?.",
+    "Revisar los casos abstractos funcionales: Translatiiv (-ks), Essiiv (-na), Abessiiv (-ta) y Komitatiiv (-ga).",
+    "Dominar la conjugación del pasado simple (lihtminevik) con el infijo '-si- / -i-': rääkisin, tegin, tulin.",
+    "Dominar el pretérito perfecto (täisminevik) con 'olen/oled/on' + participio activo pasado en '-nud'."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Del Cofre A1 (L085) a la Fortaleza de Casos y Tiempos de A2",
+    "resumen": "En L085 blindamos los fundamentos de pronunciación, presentes y el Trío de Oro (Nominativo, Genitivo, Partitivo).",
+    "conexion": "El nivel A2 es el corazón estructural del idioma estonio. Para que ningún examinador de HARNO te haga dudar, en esta lección revisaremos la matriz completa de los 14 casos: las tres preguntas de lugar (Kuhu? Kus? Kust?), los casos comitativo (-ga) y abesivo (-ta), y la conjugación segura del pasado simple (lihttulevik / lihtminevik: tegin, tegid, tegi) y perfecto (olen teinud)."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEn las lecciones L063 y L069 aprendimos a utilizar el presente pasivo (*tehakse*) y el pasado simple pasivo (*tehti*). En esta lección avanzada dominaremos las formas impersonales compuestas de pasado (perfectivas).\n\nEn el desarrollo de software, equivalen a **analizar el historial de transacciones confirmadas o la línea de tiempo de confirmaciones (Auditing logs / Commit timeline)**: evaluamos qué procesos *habían sido ejecutados* antes de que ocurriera un fallo del sistema o qué tareas *han sido completadas* con éxito hasta el instante del reporte actual.\n\nAnalizaremos la morfología de ambos tiempos compuestos:\n\n**1. Pretérito Compuesto Pasivo (Present Perfect Passive):**\nDescribe una acción finalizada cuyos efectos o estado continúan vigentes en el presente.\n- **Estructura afirmativa:** Auxiliar **`on`** (o *ovat* si el sustantivo plural rige concordancia implícita en casos complejos, aunque habitualmente se mantiene *on* invariable) + participio pasivo pasado terminado en **`-tud`** / **`-dud`**:\n  - *Kood **on** juba **kirjutatud**.* (El código ya ha sido escrito / se ha escrito).\n- **Estructura negativa:** Se utiliza el auxiliar **`pole`** (o *ei ole*) seguido del participio:\n  - *Koodi **pole** veel **kirjutatud**.* (El código aún no ha sido escrito).\n\n**2. Pluscuamperfecto Pasivo (Past Perfect Passive):**\nDescribe una acción que ya había sido completada en el pasado antes de que ocurriera otro evento o hito pasado.\n- **Estructura afirmativa:** Auxiliar **`oli`** (singular) o **`olid`** (plural) + participio pasivo pasado en **`-tud`** / **`-dud`**:\n  - *Andmed **olid** pilve **salvestatud**, kui server kokku jooksis.* (Los datos habían sido guardados en la nube cuando el servidor crasheó. *olid* concuerda con *andmed* en plural).\n- **Estructura negativa:** Se utiliza el auxiliar **`polnud`** (o *ei olnud*) seguido del participio:\n  - *Andmeid **polnud** veel **salvestatud**.* (Los datos no habían sido guardados todavía).\n\n```\n   Pretérito Compuesto: [ on ]     + [ parandatud ]  ──► Se ha corregido (Estado actual)\n   Pluscuamperfecto:    [ oli ]    + [ parandatud ]  ──► Se había corregido (Antes de otro evento)\n   Negativo Compuesto:  [ pole ]   + [ parandatud ]  ──► No se ha corregido\n   Negativo Pluscuam.:  [ polnud ] + [ parandatud ]  ──► No se había corregido\n```\n\n#### Vocabulario nuevo\n- **täisminevik** (pretérito compuesto): *täisminevik* (forma nominativa) (pronunciación: [tæis-mi-ne-vik])\n- **enneminevik** (pretérito pluscuamperfecto): *enneminevik* (forma nominativa) (pronunciación: [en-ne-mi-ne-vik])\n- **on testitud** (ha sido probado / se ha testeado): *on testitud* (pronunciación: [on tes-ti-tud])\n- **oli loodud** (había sido creado): *oli loodud* (pasado de *looma*) (pronunciación: [o-li loː-dud])\n- **polnud saadetud** (no había sido enviado): *polnud saadetud* (pronunciación: [pol-nut sɑː-de-tud])\n\n#### Ejemplos\n1. **Kõik vajalikud failid on juba uude serverisse kopeeritud.** (Todos los archivos necesarios ya han sido copiados al servidor nuevo. *on kopeeritud* = Compuesto pasivo).\n2. **Süsteemi tõrge oli parandatud enne toote esitluse algust.** (El fallo del sistema había sido reparado antes del inicio de la presentación del producto. *oli parandatud* = Pluscuamperfecto pasivo).\n3. **Seda uut tarkvara pole veel meie tiimis täielikult testitud.** (Este software nuevo todavía no ha sido probado por completo en nuestro equipo.)\n4. **Logifailid polnud administraatorile saadetud, kui viga ilmus.** (Los archivos de registro no habían sido enviados al administrador cuando apareció el error. *polnud saadetud* = Pluscuamperfecto pasivo negativo).\n5. **Uus andmebaas on loodud uute turvalisuse seadistustega.** (Se ha creado la base de datos nueva con las configuraciones de seguridad nuevas. *on loodud* = Compuesto pasivo).\n6. **Kõik andmed olid salvestatud, seega midagi olulist ei kadunud.** (Todos los datos habían sido guardados, por lo tanto nada importante se perdió. *olid salvestatud* = Pluscuamperfecto pasivo).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas andmed on (compuesto) juba pilve saadetud? (Laura, ¿han sido los datos ya enviados a la nube?)\n* **Laura:** Jah, kõik andmed on edukalt saadetud ja failid on pilves salvestatud. (Sí, todos los datos han sido enviados con éxito y los archivos están guardados en la nube.)\n* **Martin:** Kas süsteem oli (pluscuamperfecto) parandatud, kui koosolek täna algas? (¿Había sido reparado el sistema cuando comenzó la reunión hoy?)\n* **Laura:** Jah, server oli parandatud ja kõik testid olid tehtud enne koosoleku algust. (Sí, el servidor había sido reparado y todas las pruebas habían sido hechas antes del inicio de la reunión.)\n\n---",
+    "texto": "### La Bóveda de Nivel A2: Los 14 Casos y la Narración del Pasado\n\nEl nivel A2 es donde el estudiante adquiere la arquitectura declinatoria completa del estonio. La prueba de certificación oficial evalúa intensamente si sabes ubicarte en el espacio y si puedes narrar experiencias pasadas con fluidez.\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│               LA MATRIZ ESPACIAL DE LOS CASOS ESTONIOS                  │\n├──────────────┬──────────────────────────┬────────────────────────────────┤\n│  Pregunta    │  Casos Interiores        │  Casos Exteriores              │\n├──────────────┼──────────────────────────┼────────────────────────────────┤\n│  KUHU?       │  Sisseütlev (-sse)       │  Alaleütlev (-le)              │\n│  (¿Hacia     │  kooli (a la escuela)    │  lauale (a la mesa)            │\n│  dónde?)     │  linnasse (a la ciudad)  │  tänavale (a la calle)         │\n├──────────────┼──────────────────────────┼────────────────────────────────┤\n│  KUS?        │  Seesütlev (-s)          │  Alalütlev (-l)                │\n│  (¿Dónde     │  koolis (en la escuela)  │  laual (en la mesa)            │\n│  estático?)  │  linnas (en la ciudad)   │  tänaval (en la calle)         │\n├──────────────┼──────────────────────────┼────────────────────────────────┤\n│  KUST?       │  Seestütlev (-st)        │  Alaltütlev (-lt)              │\n│  (¿De dónde? │  koolist (de la escuela) │  laualt (de la mesa)           │\n│  origen)     │  linnast (de la ciudad)  │  tänavalt (de la calle)        │\n└─────────────┴──────────────────────────┴────────────────────────────────┘\n```\n\n### Los Casos Abstractos de Mayor Rendimiento\n- **Komitatiiv (-ga = con):** *sõbraga* (con un amigo), *bussiga* (en autobús - instrumentos y medios de transporte).\n- **Abessiiv (-ta = sin):** *suhkruta* (sin azúcar), *vigadeta* (sin errores).\n- **Translatiiv (-ks = cambio de estado / para / plazo):** *eestlaseks* (convertirse en estonio), *homseks* (para mañana).\n- **Essiiv (-na = en calidad de / como):** *õpetajana* (como profesor), *lapsena* (de niño).\n\n### El Pasado en Estonio: Simple vs. Perfecto\n1. **Pretérito Simple (Lihtminevik - acción puntual en momento concreto del pasado):**\n   - *Eile ma **töötasin** kaua ja **tulin** hilja koju.* (Ayer trabajé mucho y vine tarde a casa).\n   - **Negación:** *ma **ei töötanud***, *ma **ei tulnud*** (*ei* + participio en *-nud*).\n2. **Pretérito Perfecto (Täisminevik - experiencia vital con relevancia en el presente):**\n   - *Ma **olen elanud** Eestis kolm aastat.* (He vivido en Estonia tres años).\n   - **Negación:** *Ma **ei ole / pole käinud** veel Saaremaal.* (Aún no he estado en Saaremaa).",
     "ejemplos": [
       {
-        "estonio": "täisminevik",
-        "traduccion": "pretérito compuesto",
-        "nota_fonetica": "[täisminevik]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Eelmisel aastal kolisin ma perega Tartust Tallinna.",
+        "traduccion": "El año pasado me mudé con mi familia de Tartu a Tallinn.",
+        "nota_fonetica": "[eel-mi-sel aas-tal ko-li-sin ma pe-re-ga tar-tust tal-lin-na]",
+        "contexto": "Relato biográfico en la entrevista oral de HARNO",
+        "porque_cambia": "Pretérito simple 'kolisin' + Comitativo 'perega' + Seestütlev 'Tartust' + Ilativo 'Tallinna'."
       },
       {
-        "estonio": "enneminevik",
-        "traduccion": "pretérito pluscuamperfecto",
-        "nota_fonetica": "[enneminevik]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas sa oled juba kunagi Viljandi pärimusmuusika festivalil käinud?",
+        "traduccion": "¿Has estado ya alguna vez en el festival de música tradicional de Viljandi?",
+        "nota_fonetica": "[kas sa o-led yu-ba ku-na-gi vil-yan-di pae-ri-mus-muu-si-ka fes-ti-va-lil kaei-nud]",
+        "contexto": "Pregunta de interacción cultural típica de examen",
+        "porque_cambia": "Pretérito perfecto de experiencia: 'oled ... käinud' + caso Adesivo 'festivalil'."
       },
       {
-        "estonio": "on testitud",
-        "traduccion": "ha sido probado / se ha testeado",
-        "nota_fonetica": "[on testitud]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ma joon kohvi alati piimaga, aga ilma suhkruta.",
+        "traduccion": "Tomo café siempre con leche, pero sin azúcar.",
+        "nota_fonetica": "[ma yoon koh-vi a-la-ti pii-ma-ga a-ga il-ma suhk-ru-ta]",
+        "contexto": "Expresando preferencias gastronómicas cotidianas",
+        "porque_cambia": "Casos opuestos: Komitatiiv 'piimaga' (-ga) vs. Abessiiv 'suhkruta' (-ta)."
       },
       {
-        "estonio": "oli loodud",
-        "traduccion": "había sido creado",
-        "nota_fonetica": "[oli loodud]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Pärast ülikooli lõpetamist töötas ta viis aastat ajakirjanikuna.",
+        "traduccion": "Después de graduarse en la universidad trabajó cinco años como periodista.",
+        "nota_fonetica": "[pae-rast ue-li-koo-li leop-pe-ta-mist teoeoe-tas ta viis aas-tat a-ya-kir-ya-ni-ku-na]",
+        "contexto": "Descripción del currículum y trayectoria laboral",
+        "porque_cambia": "Caso Essivo de profesión: 'ajakirjanikuna' (-na) + pasado simple 'töötas'."
       },
       {
-        "estonio": "polnud saadetud",
-        "traduccion": "no había sido enviado",
-        "nota_fonetica": "[polnud saadetud]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Me jõudsime bussijaama õigel ajal ja ei jäänud rongist maha.",
+        "traduccion": "Llegamos a la estación de autobuses a tiempo y no perdimos el tren.",
+        "nota_fonetica": "[me yeou-dsi-me bus-si-yaa-ma eoy-gel a-yal ya ey yaea-nud ron-gist ma-ha]",
+        "contexto": "Anécdota de viaje y puntualidad en el transporte",
+        "porque_cambia": "Pretérito simple afirmativo 'jõudsime' y negativo 'ei jäänud'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Voz pasiva impersonal avanzada (pretérito compuesto y pluscuamperfecto pasivos)",
+        "titulo": "Resumen Integral de los Casos Semánticos de A2",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Caso",
+          "Terminación",
+          "Pregunta",
+          "Ejemplo Práctico",
+          "Traducción"
         ],
         "filas": [
           [
-            "täisminevik",
-            "täisminevik",
-            "pretérito compuesto"
+            "Inesivo (Seesütlev)",
+            "-s",
+            "Kus?",
+            "Tallinnas, majas",
+            "en Tallinn, en la casa"
           ],
           [
-            "enneminevik",
-            "enneminevik",
-            "pretérito pluscuamperfecto"
+            "Elativo (Seestütlev)",
+            "-st",
+            "Kust?",
+            "Tallinnast, majast",
+            "de Tallinn, de la casa"
           ],
           [
-            "on testitud",
-            "on testitud",
-            "ha sido probado / se ha testeado"
+            "Ilativo (Sisseütlev)",
+            "-sse / vokaal",
+            "Kuhu?",
+            "linnasse, koju",
+            "a la ciudad, a casa"
           ],
           [
-            "oli loodud",
-            "oli loodud",
-            "había sido creado"
+            "Adesivo (Alalütlev)",
+            "-l",
+            "Kus?",
+            "tänaval, laual",
+            "en la calle, en la mesa"
           ],
           [
-            "polnud saadetud",
-            "polnud saadetud",
-            "no había sido enviado"
+            "Ablativo (Alaltütlev)",
+            "-lt",
+            "Kust?",
+            "tänavalt, laualt",
+            "de la calle, de la mesa"
+          ],
+          [
+            "Allativo (Alaleütlev)",
+            "-le",
+            "Kuhu?",
+            "tänavale, lauale",
+            "a la calle, a la mesa"
+          ],
+          [
+            "Traslativo (Rajav)",
+            "-ks",
+            "Kelleks?",
+            "arstiks, suureks",
+            "en médico, en grande"
+          ],
+          [
+            "Essivo (Olev)",
+            "-na",
+            "Kellena?",
+            "õpetajana, lapsena",
+            "como profesor, de niño"
+          ],
+          [
+            "Abesivo (Ilmaütlev)",
+            "-ta",
+            "Ilma kelleta?",
+            "suhkruta, autota",
+            "sin azúcar, sin coche"
+          ],
+          [
+            "Comitativo (Kaasaütlev)",
+            "-ga",
+            "Kellega?",
+            "sõbraga, bussiga",
+            "con el amigo, en bus"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "täisminevik",
-      "traduccion": "pretérito compuesto",
-      "pronunciacion_ipa": "[täisminevik]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "täisminevik",
-        "genitivo": "täisminevik",
-        "partitivo": "täisminevik"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "minevik",
+      "traduccion": "el pasado (tiempo verbal)",
+      "ejemplo": "Räägime minevikus toimunud sündmustest.",
+      "audio": "minevik"
     },
     {
-      "palabra": "enneminevik",
-      "traduccion": "pretérito pluscuamperfecto",
-      "pronunciacion_ipa": "[enneminevik]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "enneminevik",
-        "genitivo": "enneminevik",
-        "partitivo": "enneminevik"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kolisin",
+      "traduccion": "me mudé (de kolima)",
+      "ejemplo": "Kolisin uude korterisse.",
+      "audio": "kolisin"
     },
     {
-      "palabra": "on testitud",
-      "traduccion": "ha sido probado / se ha testeado",
-      "pronunciacion_ipa": "[on testitud]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "on testitud",
-        "genitivo": "on testitud",
-        "partitivo": "on testitud"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "töötasin",
+      "traduccion": "trabajé (de töötama)",
+      "ejemplo": "Töötasin eile õhtuni.",
+      "audio": "tootasin"
     },
     {
-      "palabra": "oli loodud",
-      "traduccion": "había sido creado",
-      "pronunciacion_ipa": "[oli loodud]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "oli loodud",
-        "genitivo": "oli loodud",
-        "partitivo": "oli loodud"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "käinud",
+      "traduccion": "ido / visitado (participio)",
+      "ejemplo": "Olen käinud Tartus.",
+      "audio": "kainud"
     },
     {
-      "palabra": "polnud saadetud",
-      "traduccion": "no había sido enviado",
-      "pronunciacion_ipa": "[polnud saadetud]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "polnud saadetud",
-        "genitivo": "polnud saadetud",
-        "partitivo": "polnud saadetud"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "teinud",
+      "traduccion": "hecho (participio de tegema)",
+      "ejemplo": "Olen oma töö teinud.",
+      "audio": "teinud"
+    },
+    {
+      "palabra": "bussiga",
+      "traduccion": "en autobús (comitativo)",
+      "ejemplo": "Sõidan tööle bussiga.",
+      "audio": "bussiga"
+    },
+    {
+      "palabra": "suhkruta",
+      "traduccion": "sin azúcar (abesivo)",
+      "ejemplo": "Palun musta kohvi suhkruta.",
+      "audio": "suhkruta"
+    },
+    {
+      "palabra": "ajakirjanikuna",
+      "traduccion": "como periodista (essivo)",
+      "ejemplo": "Ta töötas ajakirjanikuna.",
+      "audio": "ajakirjanikuna"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Relatando Mis Primeros Días en Estonia",
+      "contexto": "El examinador pide al candidato que relate cómo fue su llegada al país.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Eksamineerija",
+          "texto": "Rääkige palun, millal te Eestisse saabusite ja kuidas te kohanesite?",
+          "traduccion": "Cuénteme por favor, ¿cuándo llegó a Estonia y cómo se adaptó?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Kandidaat",
+          "texto": "Saabusin Tallinna kaks aastat tagasi sügisel. Alguses elasin ma üürikorteris kesklinnas ja sõitsin tööle trammiga.",
+          "traduccion": "Llegué a Tallinn hace dos años en otoño. Al principio viví en un piso de alquiler en el centro y viajaba al trabajo en tranvía."
+        },
+        {
+          "personaje": "Eksamineerija",
+          "texto": "Kas te olete juba ka teistes Eesti linnades käinud?",
+          "traduccion": "¿Ha estado ya también en otras ciudades de Estonia?"
+        },
+        {
+          "personaje": "Kandidaat",
+          "texto": "Jah, olen käinud rongiga Tartus ja suvel puhkasin nädal aega Pärnus perega rannas.",
+          "traduccion": "Sí, he estado en tren en Tartu y en verano descansé una semana en Pärnu con mi familia en la playa."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: Los 14 Casos y la Narración del Pasado",
+    "instrucciones": "Resuelve a mano en tu cuaderno estos 4 ejercicios para consolidar los casos locales y el dominio del tiempo pretérito.",
+    "secciones": [
+      {
+        "seccion": "1. La Tríada Espacial (Kuhu? Kus? Kust?)",
+        "tipo": "analisis",
+        "instruccion": "Completa las 3 formas de lugar para cada sustantivo en tu cuaderno.",
+        "items": [
+          "1. Tallinn -> ¿A dónde? (Tallinna) / ¿Dónde? (___________) / ¿De dónde? (___________)",
+          "2. kool -> ¿A dónde? (kooli) / ¿Dónde? (___________) / ¿De dónde? (___________)",
+          "3. rand -> ¿A dónde? (randa) / ¿Dónde? (___________) / ¿De dónde? (___________)",
+          "4. laud -> ¿A dónde? (lauale) / ¿Dónde? (___________) / ¿De dónde? (___________)"
+        ]
+      },
+      {
+        "seccion": "2. Conversión de Presente a Pretérito Simple y Perfecto",
+        "tipo": "transformacion",
+        "instruccion": "Transforma cada oración en presente a su forma en pretérito simple (lihtminevik) y en perfecto (täisminevik).",
+        "items": [
+          "1. 'Ma ostan uue auto.' -> Pasado simple: Ma _________________ / Perfecto: Olen _____________",
+          "2. 'Me räägime eesti keelt.' -> Pasado simple: Me ____________ / Perfecto: Oleme ____________",
+          "3. 'Ta tuleb koosolekule.' -> Pasado simple: Ta ______________ / Perfecto: On _______________",
+          "4. 'Ma ei tea seda.' -> Pasado negativo: Ma ei ____________________________________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción de Casos Abstractos (-ga, -ta, -ks, -na)",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio usando los sufijos abstractos correctos.",
+        "items": [
+          "1. Viajo todos los días al trabajo en tranvía y con mis amigos.",
+          "2. Por favor, deme un café negro sin azúcar y sin leche.",
+          "3. De niño viví en un pequeño pueblo del sur de Estonia.",
+          "4. Esta tarea debe estar completamente terminada para el viernes."
+        ]
+      },
+      {
+        "seccion": "4. Una Historia de Mis Vacaciones Pasadas",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno 4 oraciones narrando un viaje o fin de semana pasado usando el pretérito simple y al menos 3 casos de lugar distintos.",
+        "items": [
+          "Línea 1 (año o mes pasado + destino): Eelmisel aastal reisisin ma ...",
+          "Línea 2 (con quién y medio de transporte): Sõitsin sinna ... ja minu kõrval oli ...",
+          "Línea 3 (actividades realizadas): Seal me käisime ... ja külastasime ...",
+          "Línea 4 (conclusión y regreso): Puhkus oli väga tore ja pühapäeval tulime tagasi ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Kuhu? (-sse / -le). Kus? (-s / -l). Kust? (-st / -lt). Pasado simple: raíz + -sin, -sid, -s, -sime, -site, -sid (töötasin, rääkisin). Pasado perfecto: olen + participio en -nud (olen rääkinud). Negación de pasado: ei + forma en -nud (ei rääkinud).",
+      "errores_comunes": "Olvidar que la negación del pasado siempre lleva la terminación '-nud': no digas *'ma ei rääkisin'*, sino 'ma ei rääkinud'.",
+      "consejo_estudio": "Asocia la terminación '-nud' con el participio de pasado negativo: 'ei teinud', 'ei näinud', 'ei käinud'. Es uno de los comodines que más puntos te otorgará en la prueba oficial."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Cofre de Resumen B1: Modos, Pasiva y Sintaxis Compleja (L087)",
+    "descripcion": "Los 14 casos y los tiempos del pasado están completamente consolidados.",
+    "puente": "En L087 coronaremos el repaso con la cumbre de B1: el condicional diplomático (-ks), el imperativo (-ge/-ke), la voz pasiva impersonal (-takse/-dakse), las posposiciones y las conjunciones con coma obligatoria."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la opción que traduzca de forma correcta: \"Los archivos habían sido enviados\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Cómo se dice 'en autobús' en estonio utilizando el caso instrumental adecuado?",
       "opciones": [
-        "- a) *Failid on saadetud.* (presente compuesto)"
+        "bussiga (Comitativo -ga)",
+        "bussis (Inesivo)",
+        "bussile (Allativo)",
+        "bussita (Abesivo)"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! El pluscuamperfecto pasivo plural para failid requiere el auxiliar 'olid' más el participio en -tud\"*.-"
+      "respuesta_correcta": 0,
+      "explicacion": "Los medios de transporte se expresan preferentemente en caso Comitativo (-ga): bussiga, rongiga, autoga."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el auxiliar de negación pasiva en presente compuesto (*pole*) para completar: \"El código no ha sido probado todavía\".",
-      "pregunta": "Frase: `Koodi ____________ veel testitud.`",
-      "respuesta_correcta": "pole",
-      "feedback": "Entrada esperada: `pole` (o `ei ole`). Feedback: *\"¡Correcto! 'pole' es la contracción estándar para la negación compuesta pasiva\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Elige la forma negativa del pretérito simple: 'Eile ma _____ (no vine) koosolekule'.",
+      "opciones": [
+        "ei tulnud",
+        "ei tulin",
+        "pole tulnud",
+        "ei tule"
+      ],
+      "respuesta_correcta": "ei tulnud",
+      "explicacion": "La negación del pretérito simple se construye con 'ei' + el participio activo pasado en '-nud': 'ei tulnud'."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué caso responde a la pregunta de procedencia '¿De dónde?' hacia el exterior (ej. de la mesa, de la calle)?",
+      "opciones": [
+        "Ablativo - Alaltütlev (-lt)",
+        "Elativo - Seestütlev (-st)",
+        "Adesivo - Alalütlev (-l)",
+        "Inesivo - Seesütlev (-s)"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "El caso Ablativo (terminación '-lt') responde a la pregunta 'Kust?' en superficies o exteriores: laualt, tänavalt."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une la forma verbal pasiva con el estado histórico del proceso en la base de datos.",
-      "pregunta": "- `on tehtud` -> `Transacción completada en el ciclo actual (Se ha hecho / Compuesto)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el control de auditoría de transacciones pasadas en C1\"*.-"
+      "pregunta": "¿La oración 'Olen elanud Eestis kolm aastat' está formulada en pretérito perfecto (täisminevik)?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. Combina el presente auxiliar 'olen' con el participio en '-nud' ('elanud') para indicar una experiencia continuada."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "täisminevik [[täisminevik]]",
-      "enneminevik [[enneminevik]]",
-      "on testitud [[on testitud]]",
-      "oli loodud [[oli loodud]]",
-      "polnud saadetud [[polnud saadetud]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

@@ -1,237 +1,309 @@
 {
   "id_leccion": "L021",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Plural en Nominativo y Genitivo",
+  "nivel": "A1",
+  "modulo": "A1: Ubicación y Posesión",
+  "titulo": "Multiplicando Palabras: Plurales en Nominativo y Genitivo",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Plural en Nominativo y Genitivo"
+    "Aprender a formar colecciones de sustantivos en plural (mitmus).",
+    "Consolidar la regla universal del plural en Nominativo: Genitivo singular + '-d' (majad, raamatud, kassid).",
+    "Aprender el Genitivo Plural con las terminaciones '-de' y '-te' para expresar posesión colectiva (majade, õpetajate).",
+    "Comprender cómo el Genitivo Plural actúa como base para los casos de ubicación plural."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L011 - L019)",
+    "resumen": "A lo largo de los módulos anteriores aprendimos los casos en singular: 'maja' (casa), 'majas' (en la casa), 'laual' (en la mesa) y 'Mul on' (yo tengo).",
+    "conexion": "Pero en la vida real no interactuamos con un solo objeto aislado: tenemos colecciones de cosas. En esta lección aprendemos a multiplicar las palabras al plural en sus dos formas maestras: el Nominativo Plural (-d) para los sujetos y el Genitivo Plural (-de / -te) para posesiones de grupo."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "Multiplicar el Sujeto: El Plural con '-d'",
+      "texto": "Como vimos al inicio del Trío de Oro, formar el sujeto en plural en estonio es muy regular: tomas la **segunda forma (Genitivo singular)** y le añades la letra **`-d`**:\n\n• *auto* (coche) → *auto* + **d** = **autod** (coches)\n• *kass* (Gen: kassi) → *kassi* + **d** = **kassid** (gatos)\n• *raamat* (Gen: raamatu) → *raamatu* + **d** = **raamatud** (libros)\n• *maja* (casa) → *maja* + **d** = **majad** (casas)"
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "El Genitivo Plural: Posesión Colectiva (-de / -te)",
+      "encabezados": [
+        "Palabra Base",
+        "Genitivo Singular",
+        "Genitivo Plural (-de / -te)",
+        "Significado en Español"
+      ],
+      "filas": [
+        [
+          "maja (casa)",
+          "maja",
+          "majade",
+          "de las casas"
+        ],
+        [
+          "auto (coche)",
+          "auto",
+          "autode",
+          "de los coches"
+        ],
+        [
+          "kool (escuela)",
+          "kooli",
+          "koolide",
+          "de las escuelas"
+        ],
+        [
+          "õpetaja (profesor)",
+          "õpetaja",
+          "õpetajate",
+          "de los profesores"
+        ],
+        [
+          "inimene (persona)",
+          "inimese",
+          "inimeste",
+          "de las personas"
+        ]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "Regla de Oro: ¿Cuándo '-de' y cuándo '-te'?",
+      "texto": "• La inmensa mayoría de palabras regulares con vocal simple añaden **`-de`**: *maja → majade*, *auto → autode*, *linn (linna) → linnade*.\n• Las palabras terminadas en '-ne' (como *inimene*) o con formas compuestas añaden **`-te`**: *inimeste* (de las personas), *õpetajate* (de los profesores)."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Posesión en Cadena con Genitivo Plural",
+      "texto": "Al igual que en singular, el poseedor plural va siempre antes del objeto:\n• *Sõprade autod* = Los coches de los amigos.\n• *Majade aknad* = Las ventanas de las casas.\n• *Õpilaste raamatud* = Los libros de los estudiantes."
+    }
   ],
   "explicacion": {
-    "texto": "#### Explicación teórica\nHasta ahora hemos declinado palabras exclusivamente en su forma singular. Para trabajar con colecciones de objetos en estonio, debemos aprender a declarar y manipular el **plural (mitmus)**. \n\nEn programación, esto equivale a transformar un **objeto simple en un Array o Lista de objetos** (`User` -> `User[]` o `List<User>`).\n\nEl plural de los dos primeros casos gramaticales se rige por las siguientes reglas:\n\n1. **Plural en Nominativo (Sujetos Plurales):**\n   Para formar el sujeto en plural, tomamos el **Genitivo singular** de la palabra (segunda forma) y le añadimos la terminación **`-d`**.\n   - *auto* (Gen. singular) -> *auto* + **`d`** = *autod* (los coches).\n   - *kass* (gato) -> Gen. singular: *kassi* -> *kassi* + **`d`** = *kassid* (los gatos).\n\n2. **Plural en Genitivo (Posesión Plural / Base de Plurales):**\n   El Genitivo plural indica pertenencia de múltiples poseedores y responde a *kelle? / mille?* (de quiénes / de qué cosas). Además, es la **\"clase base\"** para construir los casos locativos en plural. La terminación más común para formarlo es **`-de`** o **`-te`** que se añade a la raíz:\n   - Palabras terminadas en vocal simple: Gen. singular + **`-de`**.\n     - *maja* (casa) -> Gen. singular: *maja* -> Gen. plural: *maja* + **`de`** = *majade* (de las casas).\n   - Palabras con raíces complejas o consonánticas: añaden **`-te`** o sufren cambios vocálicos.\n     - *inimene* (persona) -> Gen. plural: *inimeste* (de las personas).\n\n```\nSingular:  [maja] (Nom)  ->  [maja] (Gen)\nPlural:    [majad] (Nom) ->  [majade] (Gen)\n```\n\nTen muy en cuenta que la alternancia de consonantes fuertes y débiles (gradación) se aplica al pasar a estas raíces de plural, por lo que siempre debes verificar las formas base de la palabra.\n\n#### Vocabulario nuevo\n- **mitmus** (plural): *mitmus, mitmuse, mitmust* (pronunciación: [mit-mus])\n- **ainsus** (singular): *ainsus, ainsuse, ainsust* (pronunciación: [ains-us])\n- **auto** (coche): *auto, auto, autot* (pronunciación: [ɑu-to])\n- **lahendus** (solución): *lahendus, lahenduse, lahendust* (pronunciación: [la-hen-dus])\n- **võti** (llave): *võti, võtme, võtit* (pronunciación: [vet-ti])\n- **fail** (archivo): *fail, faili, faili* (pronunciación: [fɑil])\n\n#### Ejemplos\n1. **Need failid (Nom. pl.) on rikutud.** (Estos archivos están corruptos.)\n2. **Meil on vaja andmebaaside (Gen. pl.) paroole.** (Necesitamos las contraseñas de las bases de datos.)\n3. **Uued lahendused (Nom. pl.) on väga head.** (Las nuevas soluciones son muy buenas.)\n4. **Võtmed on laua peal.** (Las llaves están sobre la mesa.)\n5. **Arendajate (Gen. pl.) sülearvutid on kohal.** (Los portátiles de los desarrolladores están aquí.)\n6. **Selle tarkvara vigade (Gen. pl.) nimekiri on pikk.** (La lista de errores de este software es larga.)\n\n#### Diálogo contextualizado\n* **Jaan:** Kas sa tead nende arvutite (Gen. pl.) paroole? (¿Sabes las contraseñas de estos ordenadores?)\n* **Mari:** Jah, paroolid (Nom. pl.) on kirjas selles tabelis. (Sí, las contraseñas están escritas en esta tabla.)\n* **Jaan:** Kas kõik arvutid on võrgus? (¿Están todos los ordenadores en la red?)\n* **Mari:** Jah, arvutid on ühendatud ja failid laadivad. (Sí, los ordenadores están conectados y los archivos están cargando.)\n\n---",
+    "texto": "El plural de los sustantivos en caso Nominativo se forma añadiendo '-d' al Genitivo singular. El Genitivo plural indica posesión colectiva (¿de quiénes?) y se forma con las terminaciones '-de' o '-te'.",
     "ejemplos": [
       {
-        "estonio": "mitmus",
-        "traduccion": "plural",
-        "nota_fonetica": "[mitmus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tere! Need uued raamatud on minu töölaual.",
+        "traduccion": "¡Hola! Estos libros nuevos están sobre mi mesa de trabajo.",
+        "nota_fonetica": "[TE-re need uued RAA-ma-tud on MI-nu TÖÖ-lau-al]",
+        "porque_cambia": "Sujeto en nominativo plural ('need uued raamatud') con adesivo 'töölaual' (L018)."
       },
       {
-        "estonio": "ainsus",
-        "traduccion": "singular",
-        "nota_fonetica": "[ainsus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Meie õpetajate tunnid on väga huvitavad, aitäh!",
+        "traduccion": "¡Las clases de nuestros profesores son muy interesantes, gracias!",
+        "nota_fonetica": "[MEI-e Õ-pe-ta-ja-te TUN-nid on VÆ-ga HU-vi-ta-vad ai-tæh]",
+        "porque_cambia": "Genitivo plural 'õpetajate' (de los profesores) modificando a 'tunnid' (clases)."
       },
       {
-        "estonio": "auto",
-        "traduccion": "coche",
-        "nota_fonetica": "[auto]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kus on minu korteri võtmed? — Need on seal.",
+        "traduccion": "¿Dónde están las llaves de mi apartamento? — Están allí.",
+        "nota_fonetica": "[kus on MI-nu KOR-te-ri VÕT-med — need on seal]",
+        "porque_cambia": "Plural en '-d' de 'võti' (Gen: võtme + d = võtmed) y 'seal' (L005)."
       },
       {
-        "estonio": "lahendus",
-        "traduccion": "solución",
-        "nota_fonetica": "[lahendus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
-      },
-      {
-        "estonio": "võti",
-        "traduccion": "llave",
-        "nota_fonetica": "[võti]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
-      },
-      {
-        "estonio": "fail",
-        "traduccion": "archivo",
-        "nota_fonetica": "[fail]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Sõprade majad on vanad, aga väga ilusad.",
+        "traduccion": "Las casas de los amigos son antiguas, pero muy hermosas.",
+        "nota_fonetica": "[SÕP-ra-de MA-jad on VA-nad A-ga VÆ-ga I-lu-sad]",
+        "porque_cambia": "Genitivo plural 'sõprade' (de los amigos) + nominativo plural 'majad'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Plural en Nominativo y Genitivo",
+        "titulo": "Resumen Comparativo: Singular vs Plural",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Caso",
+          "Forma Singular",
+          "Forma Plural",
+          "Función"
         ],
         "filas": [
           [
-            "mitmus",
-            "mitmus",
-            "plural"
+            "Nominativo (Sujeto)",
+            "raamat (el libro)",
+            "raamatud (los libros)",
+            "¿Quién o qué hace la acción?"
           ],
           [
-            "ainsus",
-            "ainsus",
-            "singular"
-          ],
-          [
-            "auto",
-            "auto",
-            "coche"
-          ],
-          [
-            "lahendus",
-            "lahendus",
-            "solución"
-          ],
-          [
-            "võti",
-            "võti",
-            "llave"
-          ],
-          [
-            "fail",
-            "fail",
-            "archivo"
+            "Genitivo (Posesión)",
+            "raamatu (del libro)",
+            "raamatute (de los libros)",
+            "¿De quién es la posesión?"
           ]
         ]
       }
     ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    "notes_culturales": "En la arquitectura residencial de ciudades como Tallin o Tartu, los edificios de apartamentos de madera histórica se conocen colectivamente como 'Tallinna majad' (las casas de Tallin). Expresar la arquitectura en plural es parte del orgullo patrimonial estonio."
   },
   "vocabulario": [
     {
       "palabra": "mitmus",
       "traduccion": "plural",
-      "pronunciacion_ipa": "[mitmus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "mitmus",
-        "genitivo": "mitmuse",
-        "partitivo": "mitmust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "pronunciacion_ipa": "[ˈmit.mus]",
+      "tipo": "sustantivo (Gen: mitmuse)",
+      "frase_ejemplo": "Sõna on mitmuses.",
+      "traduccion_ejemplo": "La palabra está en plural."
     },
     {
       "palabra": "ainsus",
       "traduccion": "singular",
-      "pronunciacion_ipa": "[ainsus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "ainsus",
-        "genitivo": "ainsuse",
-        "partitivo": "ainsust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "pronunciacion_ipa": "[ˈɑin.sus]",
+      "tipo": "sustantivo (Gen: ainsuse)",
+      "frase_ejemplo": "See on ainsuse vorm.",
+      "traduccion_ejemplo": "Esta es la forma del singular."
     },
     {
-      "palabra": "auto",
-      "traduccion": "coche",
-      "pronunciacion_ipa": "[auto]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "auto",
-        "genitivo": "auto",
-        "partitivo": "autot"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "uks",
+      "traduccion": "puerta",
+      "pronunciacion_ipa": "[uks]",
+      "tipo": "sustantivo (Gen: ukse, Pl: uksed)",
+      "frase_ejemplo": "Uksed on avatud.",
+      "traduccion_ejemplo": "Las puertas están abiertas."
     },
     {
-      "palabra": "lahendus",
-      "traduccion": "solución",
-      "pronunciacion_ipa": "[lahendus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "lahendus",
-        "genitivo": "lahenduse",
-        "partitivo": "lahendust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "aken",
+      "traduccion": "ventana",
+      "pronunciacion_ipa": "[ˈɑ.ken]",
+      "tipo": "sustantivo (Gen: akna, Pl: aknad)",
+      "frase_ejemplo": "Majal on suured aknad.",
+      "traduccion_ejemplo": "La casa tiene grandes ventanas."
     },
     {
-      "palabra": "võti",
-      "traduccion": "llave",
-      "pronunciacion_ipa": "[võti]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "võti",
-        "genitivo": "võtme",
-        "partitivo": "võtit"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "fail",
-      "traduccion": "archivo",
-      "pronunciacion_ipa": "[fail]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "fail",
-        "genitivo": "faili",
-        "partitivo": "faili"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "kõik",
+      "traduccion": "todos / todo / todas",
+      "pronunciacion_ipa": "[kɤik]",
+      "tipo": "pronombre indefinido",
+      "frase_ejemplo": "Kõik autod on uued.",
+      "traduccion_ejemplo": "Todos los coches son nuevos."
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Organizando los Materiales de la Oficina",
+      "contexto": "Dos coordinadores verifican que los equipos de trabajo tengan sus recursos listos.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Kadri",
+          "estonio": "Tere! Kas kõik uued sülearvutid on kohal?",
+          "traduccion": "¡Hola! ¿Están aquí todos los nuevos ordenadores portátiles?",
+          "audio_url": null
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Lauri",
+          "estonio": "Tere, Kadri! Jah, arendajate arvutid on laual ja valmis.",
+          "traduccion": "¡Hola, Kadri! Sí, los ordenadores de los desarrolladores están en la mesa y listos.",
+          "audio_url": null
+        },
+        {
+          "personaje": "Kadri",
+          "estonio": "Aitäh! Ja kus on teiste tubade võtmed?",
+          "traduccion": "¡Gracias! ¿Y dónde están las llaves de las otras habitaciones?",
+          "audio_url": null
+        },
+        {
+          "personaje": "Lauri",
+          "estonio": "Need võtmed on administraatori käes kapis.",
+          "traduccion": "Esas llaves están en manos del administrador en el armario.",
+          "audio_url": null
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Töövihik: Tarea Escrita para el Cuaderno",
+    "instrucciones": "Toma tu cuaderno de estonio y tu bolígrafo. Hoy vas a entrenar a mano la creación de pares de plurales: Nominativo (-d) y Genitivo (-de / -te).",
+    "secciones": [
+      {
+        "titulo": "1. Fábrica de Pares de Plural",
+        "descripcion": "Copia las siguientes 5 palabras y completa las dos columnas de plural (Sujeto y Posesión):",
+        "tipo": "tabla_escritura",
+        "items": [
+          "a) maja (casa) → Nom Plural: majad | Gen Plural: majade",
+          "b) auto (coche) → Nom Plural: autod | Gen Plural: autode",
+          "c) kool (escuela, Gen: kooli) → Nom Plural: koolid | Gen Plural: ____________",
+          "d) linn (ciudad, Gen: linna) → Nom Plural: linnad | Gen Plural: ____________",
+          "e) õpetaja (profesor) → Nom Plural: õpetajad | Gen Plural: ____________"
+        ]
+      },
+      {
+        "titulo": "2. Posesiones Colectivas en Cadena",
+        "descripcion": "Traduce al estonio colocando el Genitivo Plural primero (dueños en plural + objeto):",
+        "tipo": "transformacion",
+        "items": [
+          "a) 'Los coches de los amigos' → Sõprade autod",
+          "b) 'Las puertas de las casas' → ________________________________________",
+          "c) 'Las llaves de las habitaciones' → __________________________________",
+          "d) 'Los libros de los profesores' → ____________________________________"
+        ]
+      },
+      {
+        "titulo": "3. Traducción y Conexión de Ingredientes",
+        "descripcion": "Traduce al estonio en tu cuaderno usando plurales y casos aprendidos:",
+        "tipo": "traduccion_escrita",
+        "items": [
+          "a) '¡Hola! Todas las ventanas de la casa son grandes y hermosas, gracias.'",
+          "b) '¿Dónde están las llaves de los coches? — Están en la mesa.'",
+          "c) 'Los nuevos estudiantes estudian estonio todos los días.'",
+          "d) 'Las clases de los profesores son muy interesantes.'"
+        ]
+      },
+      {
+        "titulo": "4. Escribe 2 Frases sobre Cosas Colectivas de tu Entorno",
+        "descripcion": "Escribe en tu cuaderno 2 oraciones en plural usando 'Need on...' (Estos/as son...):",
+        "tipo": "redaccion_personal",
+        "items": [
+          "Ejemplo: Need on minu sõprade raamatud.",
+          "Tu frase 1: Need on ...",
+          "Tu frase 2: Need on ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "• Sujeto en plural (Nominativo) = Genitivo singular + '-d' (majad, autod).\n• Posesión en plural (Genitivo) = terminación '-de' o '-te' (majade, autode, õpetajate).\n• El poseedor plural va SIEMPRE antes: sõprade autod (los coches de los amigos).",
+      "consejo_estudio": "Léete los pares en voz alta: 'maja - majad - majade' para acostumbrar tu oído a la cadencia del plural estonio."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Próximo Ingrediente: Ubicaciones Colectivas (L023)",
+    "resumen": "Ya dominas los plurales en Nominativo (-d) y Genitivo (-de / -te).",
+    "conexion": "En la lección final del Módulo 4 (L023) uniremos los plurales con los casos locativos: aprenderás a decir 'en las casas' (majades), 'de las tiendas' (poodidest) y 'hacia las ciudades' (linnadesse)."
+  },
   "ejercicios": [
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Convierte el sustantivo singular \"archivo\" (*fail*) al Nominativo plural (*failid*) para que funcione como sujeto.",
-      "pregunta": "Frase: `Uued ____________ (fail) on salvestatud.`",
-      "respuesta_correcta": "failid",
-      "feedback": "Entrada esperada: `failid`. Feedback: *\"¡Correcto! Genitivo 'faili' + '-d' = 'failid' (archivos)\"*."
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la forma del Genitivo Plural de la palabra 'maja' (casa) para decir 'de las casas'?",
+      "opciones": [
+        "Majad",
+        "Majade",
+        "Majast",
+        "Majas"
+      ],
+      "respuesta_correcta": 1,
+      "explicacion": "El Genitivo Plural de 'maja' se forma añadiendo la terminación '-de' a la raíz: 'majade' (de las casas)."
     },
     {
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la traducción correcta para: \"Las contraseñas de las aplicaciones\". (aplicación: *rakendus*, Gen. plural: *rakenduste*).",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Cómo se dice 'Los coches de los amigos' en estonio respetando el orden posesivo?",
       "opciones": [
-        "- a) *Rakenduse paroolid.*"
+        "Autod sõbrad",
+        "Sõprade autod",
+        "Autod de sõbrad",
+        "Sõpradest autod"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! 'Rakenduste' es el Genitivo plural de aplicación, y se coloca antes del objeto\"*."
+      "respuesta_correcta": 1,
+      "explicacion": "El poseedor en Genitivo Plural va siempre en primer lugar: 'Sõprade autod' (los coches de los amigos)."
     },
     {
       "tipo": "verdadero_falso",
-      "instruccion": "Empareja la forma singular en Genitivo con su respectivo Nominativo plural.",
-      "pregunta": "- Gen. Singular `seadme` (del dispositivo) -> Nom. Plural `seadmed`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al completar las uniones: *\"¡Muy bien! Dominas la relación entre la raíz singular y el sujeto plural\"*."
+      "pregunta": "Para formar el plural en caso Nominativo (sujeto) se toma la raíz del Genitivo singular y se le añade la terminación '-d'.",
+      "respuesta_correcta": true,
+      "explicacion": "¡Verdadero! Esa es la regla universal: Genitivo singular + '-d' = Nominativo plural (raamat → raamatu + d = raamatud)."
+    },
+    {
+      "id": "l021_ex4",
+      "tipo": "fill_in",
+      "pregunta": "Completa la frase de posesión afirmativa: 'Minul _______ (olema) kaks kassi.'",
+      "opciones": [
+        "on",
+        "olen",
+        "oleme",
+        "olid"
+      ],
+      "respuesta_correcta": "on",
+      "explicacion": "La estructura de posesión 'kellel on mis' utiliza siempre el verbo 'on' invariable para la posesión presente: 'Minul on kaks kassi'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "mitmus [[mitmus]]",
-      "ainsus [[ainsus]]",
-      "auto [[auto]]",
-      "lahendus [[lahendus]]",
-      "võti [[võti]]",
-      "fail [[fail]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

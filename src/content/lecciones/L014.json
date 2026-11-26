@@ -1,237 +1,303 @@
 {
   "id_leccion": "L014",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Partitivo: objeto parcial, cantidades, negaciones",
+  "nivel": "A1",
+  "modulo": "A1: El Trío de Oro (Nom, Gen, Part)",
+  "titulo": "La Famosa Porción: Partitivo para Medir el Mundo",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Partitivo: objeto parcial, cantidades, negaciones"
+    "Dominar el Partitivo (Osastav kääne): el tercer y más fascinante miembro del Trío de Oro.",
+    "Aprender a responder a las preguntas 'Keda?' (¿A quién?) y 'Mida?' (¿Qué?).",
+    "Dominar la regla de los números cardinales: a partir del número 2, el sustantivo va SIEMPRE en Partitivo singular.",
+    "Aprender a pedir comida y bebida de forma natural (kohvi, teed, leiba, vett).",
+    "Practicar la escritura de listas de compras y pedidos a mano en el cuaderno."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L001 - L013)",
+    "resumen": "En las lecciones L012 y L013 dominamos los dos primeros vértices del triángulo: el Nominativo (sujeto puro: 'maja, raamat') y el Genitivo (posesión y raíz en vocal: 'maja, raamatu').",
+    "conexion": "Hoy completamos el Trío de Oro con el Partitivo (*Osastav*). Se llama así porque se enfoca en una 'parte' o 'porción' de algo. Es el caso que usarás cada vez que vayas a un supermercado, pidas en una cafetería o cuentes cosas con números."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "¿Qué significa 'Partitivo'? La Lógica de la Porción",
+      "texto": "Cuando bebes café, no te bebes todo el café existente en el planeta: tomas una porción de café. En estonio, esa idea de materia incontable o cantidad parcial exige el caso **Partitivo** (*Osastav kääne*).\n\nResponde a dos preguntas clave:\n• **Keda?** = ¿A quién? (objeto directo de persona: *Ma armastan sind* = te amo)\n• **Mida?** = ¿Qué? (objeto directo de cosa: *Ma joon kohvi* = tomo café)"
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "Las 3 Grandes Reglas de Oro del Partitivo",
+      "encabezados": [
+        "Regla",
+        "¿Cuándo se usa?",
+        "Ejemplo en Estonio",
+        "Significado en Español"
+      ],
+      "filas": [
+        [
+          "1. Con Números (2 en adelante)",
+          "Cualquier cifra mayor que 1 pide Partitivo singular",
+          "kaks kohvi / kolm raamatut",
+          "dos cafés / tres libros"
+        ],
+        [
+          "2. Con Comida y Bebida",
+          "Sustancias que se consumen en porciones",
+          "Ma söön leiba ja joon vett.",
+          "Como pan y bebo agua."
+        ],
+        [
+          "3. En la Negación de Existencia",
+          "Cuando algo 'no hay' o 'no se tiene'",
+          "Mul ei ole aega / autot.",
+          "No tengo tiempo / coche."
+        ]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "¡Ojo al Dato Curioso! Número + Partitivo Singular",
+      "texto": "En español decimos: *'dos libros'* (plural). En estonio decimos literalmente: *'dos de libro'* (número + **Partitivo singular**):\n• 1 libro = üks raamat (Nominativo singular)\n• 2 libros = kaks raamatut (Partitivo singular, ¡no plural!)\n• 5 libros = viis raamatut (Partitivo singular)"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "¿Cómo termina el Partitivo Singular?",
+      "texto": "Según la palabra, el Partitivo singular puede terminar en:\n1. **Vocal** (a, e, i, u): *leib → leiba*, *kohv → kohvi*.\n2. **Terminación -t**: *raamat → raamatut*, *auto → autot*, *keel → keelt*.\n3. **Terminación -d**: *tee → teed*, *töö → tööd*, *vesi → vett*."
+    }
   ],
   "explicacion": {
-    "texto": "#### Explicación teórica\nEl caso **Partitivo (Osastav kääne)** responde a las preguntas **keda?** (¿a quién?) y **mida?** (¿qué?). Es uno de los casos más distintivos y retadores del estonio porque no tiene un equivalente directo en español.\n\nPara un programador, una buena analogía es comparar el Partitivo con un **flujo de datos (stream) o una consulta con límite (LIMIT en SQL)**. A diferencia del Genitivo o Nominativo, que tratan con el objeto en su totalidad o como una entidad estática y cerrada, el Partitivo indica que estamos interactuando con una **porción indeterminada** del objeto, que la acción está en curso, o que el objeto directamente no existe en nuestro ámbito.\n\nEl Partitivo tiene tres reglas de uso fundamentales que debes memorizar:\n\n1. **Cantidades y Números:** En estonio, cualquier número cardinal mayor que 1 (como *kaks*, *kolm*, etc.) o palabra de cantidad (como *palju* - mucho, o *veidi* - un poco) exige que el sustantivo que le sigue esté en **Partitivo singular**.\n   - *üks arvuti* (un ordenador - Nominativo singular)\n   - *kaks arvutit* (dos ordenadores - Partitivo singular)\n\n2. **Oraciones Negativas:** Cuando negamos la presencia de algo o la acción sobre un objeto, el sustantivo que representa dicho objeto siempre pasa al caso **Partitivo**.\n   - *Mul on telefon.* (Tengo teléfono - Nominativo)\n   - *Mul ei ole telefoni.* (No tengo teléfono - Partitivo singular de *telefon*)\n\n3. **Acciones Incompletas o en Progreso:** Si estamos realizando una acción sobre un objeto pero no la hemos terminado (por ejemplo, tomar un sorbo de café o estar escribiendo un archivo), el objeto va en Partitivo.\n   - *Ma joon kohvi.* (Estoy bebiendo café - Partitivo de *kohv*)\n\nLas terminaciones del Partitivo singular varían según la palabra: pueden terminar en vocal, en **`-t`**, o en **`-d`**. Al ser irregulares en su raíz, constituyen la tercera forma básica obligatoria del vocabulario.\n\n#### Vocabulario nuevo\n- **osastav** (partitivo): *osastav, osastava, osastavat* (pronunciación: [o-sas-tav])\n- **number** (número / cantidad): *number, numbri, numbrit* (pronunciación: [num-ber])\n- **eitama** (negar): *eitama / eitada* (presente: *eitan*) (pronunciación: [ei-ta-ma])\n- **kohv** (café): *kohv, kohvi, kohvi* (pronunciación: [kohv])\n- **tee** (té / camino): *tee, tee, teed* (pronunciación: [teː])\n- **raamat** (libro): *raamat, raamatu, raamatut* (pronunciación: [raː-mat])\n\n#### Ejemplos\n1. **Laual on kolm arvutit.** (En la mesa hay tres ordenadores.)\n2. **Mul ei ole uut parooli.** (No tengo la contraseña nueva.)\n3. **Kas sa tahad kuuma teed?** (¿Quieres té caliente?)\n4. **Minu sõbral on palju tööd.** (Mi amigo tiene mucho trabajo. *tööd* es partitivo de *töö*).\n5. **Ma loen huvitavat raamatut.** (Estoy leyendo un libro interesante.)\n6. **Meil ei ole täna koosolekut.** (Hoy no tenemos reunión. *koosolekut* es partitivo de *koosolek*).\n\n#### Diálogo contextualizado\n* **Martin:** Laura, kas sul on aega? Mul on üks küsimus. (Laura, ¿tienes tiempo? Tengo una pregunta.)\n* **Laura:** Vabandust, Martin. Mul ei ole praegu üldse aega. (Lo siento, Martin. No tengo nada de tiempo ahora.)\n* **Martin:** Olgu. Kas sa tahad tassikest kohvi või teed? (Está bien. ¿Quieres una tacita de café o té?)\n* **Laura:** Kohvi, palun. Mul on vaja energiat! (Café, por favor. ¡Necesito energía!)\n\n---",
+    "texto": "El Partitivo (Osastav) expresa cantidades parciales, objetos incontables, números a partir del 2 y objetos en oraciones negativas. Responde a 'Keda?' (¿A quién?) o 'Mida?' (¿Qué?). Sus terminaciones más habituales en singular son vocal alargada, '-t' o '-d'.",
     "ejemplos": [
       {
-        "estonio": "osastav",
-        "traduccion": "partitivo",
-        "nota_fonetica": "[osastav]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Tere! Üks must kohv ja kaks teed, palun.",
+        "traduccion": "¡Hola! Un café solo y dos tés, por favor.",
+        "nota_fonetica": "[TE-re üks must kohv ja kaks teed PA-lun]",
+        "porque_cambia": "'Üks kohv' (nominativo con 1) vs 'kaks teed' (partitivo singular con 2)."
       },
       {
-        "estonio": "number",
-        "traduccion": "número / cantidad",
-        "nota_fonetica": "[number]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ma joon hommikul kuuma kohvi ja söön leiba.",
+        "traduccion": "Por la mañana bebo café caliente y como pan.",
+        "nota_fonetica": "[ma joon HOM-mi-kul KUU-ma KOH-vi ja söön LEI-ba]",
+        "porque_cambia": "Objetos en proceso continuo de consumo: 'kohvi' y 'leiba' en partitivo."
       },
       {
-        "estonio": "eitama",
-        "traduccion": "negar",
-        "nota_fonetica": "[eitama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Mul ei ole praegu üldse aega, vabandust!",
+        "traduccion": "No tengo nada de tiempo ahora, ¡lo siento!",
+        "nota_fonetica": "[mul ei O-le PRÆE-gu ÜLD-se AE-ga VA-ban-dust]",
+        "porque_cambia": "Negación con 'ei ole' (L009) que exige 'aega' (partitivo de 'aeg') y 'praegu' (L005)."
       },
       {
-        "estonio": "kohv",
-        "traduccion": "café",
-        "nota_fonetica": "[kohv]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
-      },
-      {
-        "estonio": "tee",
-        "traduccion": "té / camino",
-        "nota_fonetica": "[tee]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
-      },
-      {
-        "estonio": "raamat",
-        "traduccion": "libro",
-        "nota_fonetica": "[raamat]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Meie loeme seda huvitavat raamatut, aitäh!",
+        "traduccion": "Nosotros estamos leyendo este libro interesante, ¡gracias!",
+        "nota_fonetica": "[MEI-e LOE-me SE-da HU-vi-ta-vat RAA-ma-tut ai-tæh]",
+        "porque_cambia": "Todo el bloque del objeto directo está en partitivo: seda + huvitavat + raamatut."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Partitivo: objeto parcial, cantidades, negaciones",
+        "titulo": "Las 3 Terminaciones del Partitivo Singular",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Terminación",
+          "Palabra Base (Nom)",
+          "Partitivo Singular",
+          "Frase de Uso"
         ],
         "filas": [
           [
-            "osastav",
-            "osastav",
-            "partitivo"
+            "Vocal (-a / -i)",
+            "leib (pan) / kohv (café)",
+            "leiba / kohvi",
+            "Palun leiba ja kohvi."
           ],
           [
-            "number",
-            "number",
-            "número / cantidad"
+            "Terminación -t",
+            "raamat (libro) / auto (coche)",
+            "raamatut / autot",
+            "Mul on kolm raamatut."
           ],
           [
-            "eitama",
-            "eitama / eitada",
-            "negar"
-          ],
-          [
-            "kohv",
-            "kohv",
-            "café"
-          ],
-          [
-            "tee",
-            "tee",
-            "té / camino"
-          ],
-          [
-            "raamat",
-            "raamat",
-            "libro"
+            "Terminación -d",
+            "tee (té) / vesi (agua)",
+            "teed / vett",
+            "Kaks teed ja klaas vett."
           ]
         ]
       }
     ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    "notes_culturales": "En cualquier cafetería o restaurante de Estonia, pedir con educación es tan simple como decir la cantidad + partitivo + *palun* (por favor): 'Kaks kohvi, palun!' (¡Dos cafés, por favor!). Es la frase más útil y universal del día a día."
   },
   "vocabulario": [
     {
       "palabra": "osastav",
-      "traduccion": "partitivo",
-      "pronunciacion_ipa": "[osastav]",
+      "traduccion": "partitivo (caso de la porción)",
+      "pronunciacion_ipa": "[ˈo.sɑs.tɑv]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "osastav",
-        "genitivo": "osastava",
-        "partitivo": "osastavat"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "Osastav vastab küsimusele mida.",
+      "traduccion_ejemplo": "El partitivo responde a la pregunta qué."
     },
     {
-      "palabra": "number",
-      "traduccion": "número / cantidad",
-      "pronunciacion_ipa": "[number]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "number",
-        "genitivo": "numbri",
-        "partitivo": "numbrit"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "mida",
+      "traduccion": "¿qué? (en partitivo / objeto)",
+      "pronunciacion_ipa": "[ˈmi.dɑ]",
+      "tipo": "pronombre interrogativo",
+      "frase_ejemplo": "Mida sa soovid?",
+      "traduccion_ejemplo": "¿Qué deseas?"
     },
     {
-      "palabra": "eitama",
-      "traduccion": "negar",
-      "pronunciacion_ipa": "[eitama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "eitama / eitada",
-        "genitivo": "eitama / eitada",
-        "partitivo": "eitama / eitada"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "palun",
+      "traduccion": "por favor / de nada / adelante",
+      "pronunciacion_ipa": "[ˈpɑ.lun]",
+      "tipo": "interjección de cortesía",
+      "frase_ejemplo": "Üks kohv, palun!",
+      "traduccion_ejemplo": "¡Un café, por favor!"
     },
     {
-      "palabra": "kohv",
-      "traduccion": "café",
-      "pronunciacion_ipa": "[kohv]",
+      "palabra": "vesi",
+      "traduccion": "agua",
+      "pronunciacion_ipa": "[ˈve.si]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kohv",
-        "genitivo": "kohvi",
-        "partitivo": "kohvi"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "Ma joon külma vett.",
+      "traduccion_ejemplo": "Bebo agua fría."
     },
     {
-      "palabra": "tee",
-      "traduccion": "té / camino",
-      "pronunciacion_ipa": "[tee]",
+      "palabra": "aeg",
+      "traduccion": "tiempo / hora",
+      "pronunciacion_ipa": "[ɑe̯g]",
       "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "tee",
-        "genitivo": "tee",
-        "partitivo": "teed"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "raamat",
-      "traduccion": "libro",
-      "pronunciacion_ipa": "[raamat]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "raamat",
-        "genitivo": "raamatu",
-        "partitivo": "raamatut"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "frase_ejemplo": "Mul on aega.",
+      "traduccion_ejemplo": "Tengo tiempo."
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Pidiendo en la Cafetería del Barrio Portuario",
+      "contexto": "Dos amigos piden bebidas y merienda en un café de Noblessner en Tallin.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "personaje": "Teenindaja",
+          "estonio": "Tere! Mida teile sobib?",
+          "traduccion": "¡Hola! ¿Qué desean tomar?",
+          "audio_url": null
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "personaje": "Marko",
+          "estonio": "Tere! Mulle üks must kohv ja minu sõbrale kaks teed, palun.",
+          "traduccion": "¡Hola! Para mí un café solo y para mi amigo dos tés, por favor.",
+          "audio_url": null
+        },
+        {
+          "personaje": "Teenindaja",
+          "estonio": "Kas te soovite ka midagi süüa?",
+          "traduccion": "¿Desean también algo de comer?",
+          "audio_url": null
+        },
+        {
+          "personaje": "Marko",
+          "estonio": "Jah, palun kaks värsket saiakest ja üks klaas vett, aitäh!",
+          "traduccion": "Sí, por favor dos bollos frescos y un vaso de agua, ¡gracias!",
+          "audio_url": null
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Töövihik: Tarea Escrita para el Cuaderno",
+    "instrucciones": "Abre tu libreta de notas de estonio. Hoy entrenaremos a mano la regla de los números cardinales y los pedidos con Partitivo.",
+    "secciones": [
+      {
+        "titulo": "1. El Contador de Cantidades (Número + Partitivo)",
+        "descripcion": "Escribe en tu cuaderno las siguientes frases aplicando el Partitivo singular con el número indicado:",
+        "tipo": "completar",
+        "items": [
+          "a) 1 café → üks kohv (Nominativo)",
+          "b) 2 cafés → kaks ____________ (kohv)",
+          "c) 3 libros → kolm ____________ (raamat)",
+          "d) 4 tés → neli ____________ (tee)",
+          "e) 5 casas → viis ____________ (maja)"
+        ]
+      },
+      {
+        "titulo": "2. Diálogo de Cafetería a Mano",
+        "descripcion": "Escribe en tu cuaderno un minipedido de cafetería para ti y un amigo usando las palabras 'Tere!', 'Palun' y 'Aitäh!':",
+        "tipo": "redaccion_guiada",
+        "items": [
+          "Línea 1: Saludo formal nórdico.",
+          "Línea 2: Tu pedido con números y partitivo (kaks kohvi ja üks vesi, palun).",
+          "Línea 3: Agradecimiento cálido de despedida."
+        ]
+      },
+      {
+        "titulo": "3. Transformador de la Ausencia (Negativo con Partitivo)",
+        "descripcion": "Pasa las siguientes afirmaciones a oraciones negativas usando 'ei ole' y el sustantivo en Partitivo singular:",
+        "tipo": "transformacion",
+        "items": [
+          "a) Mul on aeg (Tengo tiempo) → Mul ei ole aega.",
+          "b) Mul on auto (Tengo coche) → Mul ei ole _______________________________",
+          "c) Mul on raamat (Tengo libro) → Mul ei ole ___________________________",
+          "d) Meil on kohv (Tenemos café) → Meil ei ole ___________________________"
+        ]
+      },
+      {
+        "titulo": "4. Tu Lista de Supermercado Nórdico",
+        "descripcion": "Escribe una lista de 3 alimentos que compras usando 'Ma ostan...' (Yo compro) seguido de comida en Partitivo:",
+        "tipo": "redaccion_personal",
+        "items": [
+          "Ejemplo: Ma ostan värsket leiba.",
+          "Línea 1: Ma ostan ...",
+          "Línea 2: Ma ostan ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "• Partitivo (Osastav) = caso de la porción y cantidad (responde a Keda? / Mida?).\n• Del número 2 en adelante: SIEMPRE pide Partitivo singular (kaks kohvi, viis autot).\n• Comida y bebida continua van en partitivo: joon vett, söön leiba.\n• En frases negativas de existencia: mul ei ole + partitivo.",
+      "consejo_estudio": "Practica decir en voz alta 'üks kohv' (singular) y 'kaks kohvi' (partitivo) para interiorizar el cambio de sonido."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Próximo Ingrediente: El Triángulo Mágico (L015)",
+    "resumen": "¡Ya conoces a los 3 protagonistas: Nominativo (1), Genitivo (2) y Partitivo (3)!",
+    "conexion": "En la lección L015 cerramos el Módulo 3 con la clase cumbre: El Triángulo Mágico. Aprenderás la técnica definitiva para memorizar cualquier palabra estonia con sus 3 formas base, desbloqueando para siempre los 14 casos."
+  },
   "ejercicios": [
     {
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la frase negativa correcta para expresar \"No tengo ordenador\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Qué caso exige un número cardinal a partir del 2 en adelante (ej. 'kaks ...')?",
       "opciones": [
-        "- a) *Mul ei ole arvuti.* (Nominativo)"
+        "Nominativo plural",
+        "Genitivo singular",
+        "Partitivo singular",
+        "Inesivo plural"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta: *\"¡Excelente! La negación requiere el objeto en caso partitivo ('arvutit')\"*."
+      "respuesta_correcta": 2,
+      "explicacion": "En estonio, cualquier cifra mayor que 1 (kaks, kolm, viis...) exige siempre que el sustantivo esté en Partitivo singular: 'kaks raamatut', 'kolm kohvi'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el sustantivo en la forma correcta (Partitivo singular) después del número *kaks* (dos).",
-      "pregunta": "Frase: `Mul on kaks ____________ (sustantivo: telefon, partitivo: telefoni).`",
-      "respuesta_correcta": "telefoni",
-      "feedback": "Entrada esperada: `telefoni`. Feedback: *\"¡Correcto! Los números mayores de uno siempre se acompañan de la forma en partitivo singular\"*."
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se dice 'No tengo tiempo' en estonio usando el caso Partitivo?",
+      "opciones": [
+        "Mul ei ole aeg",
+        "Mul ei ole aega",
+        "Mul ei ole aegaid",
+        "Ma ei ole aeg"
+      ],
+      "respuesta_correcta": 1,
+      "explicacion": "En oraciones negativas de pertenencia o existencia se utiliza el Partitivo singular de 'aeg', que es 'aega': 'Mul ei ole aega'."
     },
     {
       "tipo": "verdadero_falso",
-      "instruccion": "Conecta la expresión en español con su traducción lógica en estonio.",
-      "pregunta": "- *Un libro* -> `Üks raamat` (Nominativo)",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al completarlo: *\"¡Fantástico! Ya dominas las reglas de cantidad y negación en partitivo\"*."
+      "pregunta": "Para pedir 'un café' dices 'üks kohv', pero para pedir 'dos cafés' dices 'kaks kohvi'.",
+      "respuesta_correcta": true,
+      "explicacion": "¡Verdadero! Con el número 1 se usa Nominativo ('üks kohv'), pero con el número 2 se usa Partitivo singular ('kaks kohvi')."
+    },
+    {
+      "id": "l014_ex4",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cómo cambia la consonante 't' al pasar del grado fuerte al grado débil en palabras como 'mõte' (pensamiento)?",
+      "opciones": [
+        "Pasa a 'tt' en fuerte y 't' o desaparece en débil ('mõte' → 'mõtte').",
+        "Pasa a 'b'.",
+        "Pasa a 'k'.",
+        "No cambia."
+      ],
+      "respuesta_correcta": "Pasa a 'tt' en fuerte y 't' o desaparece en débil ('mõte' → 'mõtte').",
+      "explicacion": "La gradación consonántica (astmevaheldus) regula la alternancia de cantidad y oclusión en k, p, t."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "osastav [[osastav]]",
-      "number [[number]]",
-      "eitama [[eitama]]",
-      "kohv [[kohv]]",
-      "tee [[tee]]",
-      "raamat [[raamat]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

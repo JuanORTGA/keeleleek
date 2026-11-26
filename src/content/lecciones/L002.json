@@ -1,183 +1,293 @@
 {
   "id_leccion": "L002",
-  "nivel": "INTRO",
-  "modulo": "Fundamentos Esenciales",
-  "titulo": "Más pronunciación y el acento",
+  "nivel": "A1",
+  "modulo": "A1: ¡Tere! Primeros Pasos",
+  "titulo": "Pronombres Personales y el Verbo OLEMA (Ser / Estar)",
   "objetivos": [
-    "Estudiar los fundamentos de la clase: Más pronunciación y el acento.",
-    "Aprender el vocabulario y términos específicos relacionados.",
-    "Completar la práctica escrita para el cuaderno y las pruebas interactivas."
+    "Aprender los pronombres personales en sus formas completas y coloquiales cortas (Ma, Sa, Ta).",
+    "Dominar la conjugación en presente del verbo OLEMA (ser / estar).",
+    "Formular tus primeras oraciones completas combinando el saludo de L001 con el verbo.",
+    "Presentar tu profesión u origen básico en estonio."
+  ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes de la Clase Anterior (L001)",
+    "resumen": "En la Lección 1 cocinamos la base fonética: las 9 vocales (especialmente la Õ y la Ä), el acento tónico en la primera sílaba y los saludos esenciales: 'Tere!' (¡Hola!) y 'Aitäh!' (¡Gracias!).",
+    "conexion": "Hoy tomamos esos saludos y les agregamos los pronombres personales y el verbo OLEMA (ser/estar) para poder decir quién eres, cómo te llamas y cómo estás."
+  },
+  "secciones": [
+    {
+      "tipo": "introduccion",
+      "titulo": "El Verbo Rey del Estonio: OLEMA",
+      "texto": "Al igual que el inglés 'to be' o el alemán 'sein', en estonio un único verbo cumple las funciones de SER y de ESTAR: el verbo OLEMA. Se utiliza tanto para decir quién eres ('Ma olen Kaspar'), tu profesión ('Ta on arst') o tu ubicación ('Me oleme Tallinnas')."
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "Pronombres Personales y Conjugación de OLEMA en Presente",
+      "encabezados": [
+        "Pronombre (Largo / Corto)",
+        "Conjugación OLEMA",
+        "Pronunciación IPA",
+        "Significado en Español"
+      ],
+      "filas": [
+        [
+          "Mina / ma",
+          "olen",
+          "[ma O-len]",
+          "Yo soy / yo estoy"
+        ],
+        [
+          "Sina / sa",
+          "oled",
+          "[sa O-led]",
+          "Tú eres / tú estás"
+        ],
+        [
+          "Tema / ta",
+          "on",
+          "[ta on]",
+          "Él / Ella es / está"
+        ],
+        [
+          "Meie / me",
+          "oleme",
+          "[me O-le-me]",
+          "Nosotros somos / estamos"
+        ],
+        [
+          "Teie / te",
+          "olete",
+          "[te O-le-te]",
+          "Ustedes son / están (o Usted formal)"
+        ],
+        [
+          "Nemad / nad",
+          "on",
+          "[nad on]",
+          "Ellos / Ellas son / están"
+        ]
+      ]
+    },
+    {
+      "tipo": "nota",
+      "titulo": "Regla de Oro: Formas Cortas Coloquiales",
+      "texto": "En la vida diaria en Estonia casi nadie dice 'Mina olen' a menos que quiera enfatizar ('¡YO soy!'). Lo natural, fluido y estándar es usar las formas cortas: 'Ma olen...', 'Sa oled...', 'Ta on...'. Fíjate también que para la 3ª persona singular ('ta on') y la 3ª persona plural ('nad on') el verbo es exactamente el mismo: 'on'."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Sin Género Gramatical",
+      "texto": "Una ventaja maravillosa del idioma estonio: NO existe el género gramatical. No hay masculino ni femenino. El pronombre 'tema' (o 'ta') sirve indistintamente para 'él' y para 'ella'. ¡Una preocupación menos al hablar!"
+    }
   ],
   "explicacion": {
-    "texto": "# Clase L002: Más Pronunciación, Palatalización y Acento Tónico\n\nEn esta lección profundizaremos en las particularidades fonéticas del estonio que suelen ser difíciles para hispanohablantes.\n\n## 1. El Acento Tónico\nEn estonio, la regla del acento es extremadamente regular: **la primera sílaba de la palabra siempre lleva el acento principal (tónica).**\n* *Tallinn* [Tál-linn]\n* *arvuti* [Ár-vu-ti]\n* *tarkvaraprogramm* [Tárk-va-ra-pro-gramm]\n\n## 2. La Palatalización (Palatalisatsioon)\nConsiste en suavizar las consonantes d, t, l, n, s al pronunciarlas pegando el dorso de la lengua al paladar duro.\n* *palk* (tronco - no palatalizado) vs *palk* (salario - palatalizado).\n\n---\n\n### Ejercicios para el Cuaderno\n1. Transcribe estas palabras y marque en mayúsculas la sílaba tónica: *raamat, õpetaja, sülearvuti*.\n2. Escribe una nota explicando con tus palabras qué es la palatalización en estonio.\n3. Pronuncia y copia en tu cuaderno las palabras: *kann* (juguete) y *kann* (jarra).\n",
+    "texto": "El verbo OLEMA sirve tanto para ser como para estar. Usa las formas cortas en el día a día: ma olen, sa oled, ta on, me oleme, te olete, nad on.",
     "ejemplos": [
       {
-        "estonio": "Atsent ja rõhk on esimesel silbil.",
-        "traduccion": "El acento está en la primera sílaba.",
-        "nota_fonetica": "[rɤhk]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'rõhk'"
+        "estonio": "Tere! Ma olen Kaspar.",
+        "traduccion": "¡Hola! Yo soy Kaspar.",
+        "nota_fonetica": "[TE-re ma O-len KAS-par]",
+        "porque_cambia": "Fórmula combinada: Saludo de L001 + Pronombre corto + Olen."
       },
       {
-        "estonio": "Sõnas on kaks silpi.",
-        "traduccion": "Hay dos sílabas en la palabra.",
-        "nota_fonetica": "[silp]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'silp'"
+        "estonio": "Kas sa oled siin?",
+        "traduccion": "¿Estás tú aquí?",
+        "nota_fonetica": "[kas sa O-led siin]",
+        "porque_cambia": "Uso de 'sa oled' para preguntar ubicación actual."
       },
       {
-        "estonio": "Eesti keeles on palatalisatsioon ehk pehmendus.",
-        "traduccion": "El estonio tiene palatalización o suavizado.",
-        "nota_fonetica": "[pehmedus]",
-        "contexto": "Práctica académica y profesional en Tallin",
-        "porque_cambia": "Uso del caso gramatical o conjugación de 'pehmendus'"
-      }
-    ],
-    "tablas": [
+        "estonio": "Ta on väga hea sõber.",
+        "traduccion": "Él/Ella es un muy buen amigo.",
+        "nota_fonetica": "[ta on VÆ-ga hea SÕ-ber]",
+        "porque_cambia": "Reutiliza las vocales ä ('väga') y õ ('sõber') que aprendimos en L001."
+      },
       {
-        "titulo": "Muestrario de Casos: 'rõhk'",
-        "encabezados": [
-          "Caso",
-          "Singular",
-          "Significado"
-        ],
-        "filas": [
-          [
-            "Nominativo (Nimetav)",
-            "rõhk",
-            "acento / presión"
-          ],
-          [
-            "Genitivo (Omastav)",
-            "rõhu",
-            "de acento / presión"
-          ],
-          [
-            "Partitivo (Osastav)",
-            "rõhku",
-            "a/con/de acento / presión"
-          ]
-        ]
+        "estonio": "Me oleme Tallinnas, aitäh!",
+        "traduccion": "Nosotros estamos en Tallin, ¡gracias!",
+        "nota_fonetica": "[me O-le-me TAL-lin-nas ai-tæh]",
+        "porque_cambia": "Reutiliza 'aitäh' de L001 combinado con 'me oleme'."
       }
-    ],
-    "notes_culturales": "En Estonia, el lenguaje técnico e informático convive de forma cotidiana debido a la completa digitalización de la administración pública y su fuerte ecosistema de startups tecnológicas."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "rõhk",
-      "traduccion": "acento / presión",
-      "pronunciacion_ipa": "[rɤhk]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "rõhk",
-        "genitivo": "rõhu",
-        "partitivo": "rõhku"
-      },
-      "frase_ejemplo": "Atsent ja rõhk on esimesel silbil.",
-      "traduccion_ejemplo": "El acento está en la primera sílaba."
+      "palabra": "ma / mina",
+      "traduccion": "yo",
+      "pronunciacion_ipa": "[ma] / [mi-na]",
+      "tipo": "pronombre",
+      "ejemplo": "Ma olen siin. (Yo estoy aquí.)"
     },
     {
-      "palabra": "silp",
-      "traduccion": "sílaba",
-      "pronunciacion_ipa": "[silp]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "silp",
-        "genitivo": "silbi",
-        "partitivo": "silpi"
-      },
-      "frase_ejemplo": "Sõnas on kaks silpi.",
-      "traduccion_ejemplo": "Hay dos sílabas en la palabra."
+      "palabra": "sa / sina",
+      "traduccion": "tú",
+      "pronunciacion_ipa": "[sa] / [si-na]",
+      "tipo": "pronombre",
+      "ejemplo": "Sa oled tubli! (¡Tú eres genial / aplicado!)"
     },
     {
-      "palabra": "pehmendus",
-      "traduccion": "palatalización / suavizado",
-      "pronunciacion_ipa": "[pehmedus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "pehmendus",
-        "genitivo": "pehmenduse",
-        "partitivo": "pehmendust"
-      },
-      "frase_ejemplo": "Eesti keeles on palatalisatsioon ehk pehmendus.",
-      "traduccion_ejemplo": "El estonio tiene palatalización o suavizado."
+      "palabra": "ta / tema",
+      "traduccion": "él / ella",
+      "pronunciacion_ipa": "[ta] / [te-ma]",
+      "tipo": "pronombre",
+      "ejemplo": "Ta on arst. (Él/Ella es médico.)"
     },
     {
-      "palabra": "hääldama",
-      "traduccion": "pronunciar",
-      "pronunciacion_ipa": "[hæːldɑmɑ]",
+      "palabra": "olen",
+      "traduccion": "soy / estoy (yo)",
+      "pronunciacion_ipa": "[o-len]",
       "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "hääldada",
-        "genitivo": "hääldan",
-        "partitivo": "hääldab"
-      },
-      "frase_ejemplo": "Kuidas sa seda hääldad?",
-      "traduccion_ejemplo": "¿Cómo pronuncias eso?"
+      "ejemplo": "Ma olen valmis. (Estoy listo.)"
+    },
+    {
+      "palabra": "oled",
+      "traduccion": "eres / estás (tú)",
+      "pronunciacion_ipa": "[o-led]",
+      "tipo": "verbo",
+      "ejemplo": "Kus sa oled? (¿Dónde estás?)"
+    },
+    {
+      "palabra": "on",
+      "traduccion": "es / está / hay",
+      "pronunciacion_ipa": "[on]",
+      "tipo": "verbo",
+      "ejemplo": "See on hea. (Esto es bueno.)"
+    },
+    {
+      "palabra": "tudeng",
+      "traduccion": "estudiante universitario",
+      "pronunciacion_ipa": "[tu-deng]",
+      "tipo": "sustantivo",
+      "ejemplo": "Ma olen Tartu Ülikooli tudeng. (Soy estudiante de la Universidad de Tartu.)"
+    },
+    {
+      "palabra": "siin",
+      "traduccion": "aquí",
+      "pronunciacion_ipa": "[siin]",
+      "tipo": "adverbio",
+      "ejemplo": "Buss on siin. (El autobús está aquí.)"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación práctica sobre Más pronunciación y el acento",
-      "contexto": "Dos profesionales hablan en su oficina en Tallin",
+      "contexto": "Presentándose en la oficina o universidad en Tallin",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas see kood töötab?",
-          "traduccion": "¡Hola! ¿Cómo funciona este código?",
-          "tiempo": "presente"
+          "personaje": "Marten",
+          "estonio": "Tere! Mina olen Marten. Kas sa oled uus tudeng?",
+          "espanol": "¡Hola! Yo soy Marten. ¿Eres el nuevo estudiante?",
+          "nota": "Combina Tere de L001 con Mina olen de hoy."
         },
         {
-          "personaje": "Laura",
-          "estonio": "See töötab hästi. Kontrollime koos.",
-          "traduccion": "Funciona bien. Revisemos juntos.",
-          "tiempo": "presente"
+          "personaje": "Sofia",
+          "estonio": "Tere, Marten! Jah, ma olen Sofia. Ma olen siin uus.",
+          "espanol": "¡Hola, Marten! Sí, yo soy Sofia. Soy nueva aquí.",
+          "nota": "Respuesta con 'Jah' de L001 y 'ma olen'."
+        },
+        {
+          "personaje": "Marten",
+          "estonio": "Väga meeldiv, Sofia! Tere tulemast!",
+          "espanol": "¡Mucho gusto, Sofia! ¡Bienvenida!",
+          "nota": "Tere tulemast = bienvenido/a."
         }
-      ],
-      "notes_gramaticales": "El verbo 'töötama' (trabajar/funcionar) se conjuga en tercera persona singular como 'töötab'."
+      ]
     }
   ],
-  "ejercicios": [
-    {
-      "tipo": "opcion_multiple",
-      "instruccion": "Elige la traducción correcta para la palabra de esta lección: 'rõhk'",
-      "pregunta": "¿Cuál es el significado de 'rõhk'?",
-      "opciones": [
-        "acento / presión",
-        "computadora",
-        "perro",
-        "libro"
-      ],
-      "respuesta_correcta": "acento / presión",
-      "feedback": "¡Excelente! 'rõhk' significa 'acento / presión'."
-    },
-    {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe la palabra 'rõhk' en el espacio en blanco.",
-      "pregunta": "En estonio se escribe: ________ (rõhk).",
-      "respuesta_correcta": "rõhk",
-      "feedback": "¡Muy bien escrito! La palabra es 'rõhk'."
-    },
-    {
-      "tipo": "verdadero_falso",
-      "instruccion": "Responde si la afirmación es correcta.",
-      "pregunta": "¿La traducción de 'rõhk' es 'acento / presión'?",
-      "opciones": [
-        "Verdadero",
-        "Falso"
-      ],
-      "respuesta_correcta": "Verdadero",
-      "feedback": "¡Correcto! 'rõhk' se traduce exactamente como 'acento / presión'."
-    }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "Recuerda que en estonio la primera sílaba siempre lleva el acento tónico principal y la duración de las letras cambia el significado de la palabra.",
-    "examples_audio": [
-      "rõhk [[rɤhk]]",
-      "silp [[silp]]",
-      "pehmendus [[pehmedus]]",
-      "hääldama [[hæːldɑmɑ]]"
+  "tarea_cuaderno": {
+    "titulo": "Töövihik L002 · Ficha Práctica de Cuaderno",
+    "instrucciones": "Escribe las respuestas a mano en tu libreta. Conjugar verbos a mano ayuda a interiorizar las terminaciones personales (-n, -d, -me, -te).",
+    "secciones": [
+      {
+        "titulo": "Ejercicio 1: Tabla de Conjugación a Mano",
+        "descripcion": "Dibuja en tu cuaderno una tabla de 6 filas y copia la conjugación completa del presente de OLEMA con sus pronombres cortos:",
+        "ejercicios": [
+          "1. ma -> olen (yo soy/estoy)",
+          "2. sa -> oled (tú eres/estás)",
+          "3. ta -> on (él/ella es/está)",
+          "4. me -> oleme (nosotros somos/estamos)",
+          "5. te -> olete (ustedes son/están)",
+          "6. nad -> on (ellos/ellas son/están)"
+        ]
+      },
+      {
+        "titulo": "Ejercicio 2: Rellenar los Huecos",
+        "descripcion": "Copia las siguientes oraciones en tu libreta completando con la forma correcta del verbo OLEMA (olen, oled, on, oleme, olete):",
+        "ejercicios": [
+          "a) Tere! Ma _____ Kaspar.",
+          "b) Kas sa _____ valmis?",
+          "c) Ta _____ väga hea sõber.",
+          "d) Me _____ Tallinnas.",
+          "e) Nemad _____ siin."
+        ]
+      },
+      {
+        "titulo": "Ejercicio 3: Fusión de Ingredientes (L001 + L002)",
+        "descripcion": "Traduce al estonio en tu libreta integrando lo aprendido en la Lección 1 y en la Lección 2:",
+        "ejercicios": [
+          "a) '¡Hola! Yo soy [tu nombre].' -> (Pista: Tere! Ma...)",
+          "b) '¡Gracias, muy bien!' -> (Pista: Aitäh, ... de L001)",
+          "c) 'Nosotros estamos aquí, gracias.' -> (Pista: Me oleme...)"
+        ]
+      },
+      {
+        "titulo": "Ejercicio 4: Redacción Libre de 3 Líneas",
+        "descripcion": "Escribe un breve párrafo presentándote a ti y a un amigo o colega:",
+        "ejercicios": [
+          "Línea 1: Saluda y di quién eres tú ('Tere! Ma olen...').",
+          "Línea 2: Di quién es tu acompañante ('Ta on [nombre], ta on [profesión/amigo]').",
+          "Línea 3: Cierra con cortesía ('Aitäh!')."
+        ]
+      }
     ]
   },
-  "referencias": "EIS / Keeleleek Educational Guide for IT Professionals"
+  "siguiente_ingrediente": {
+    "titulo": "Lección L003: La Negación (Ei ole) y Preguntas con KAS",
+    "descripcion": "En la siguiente clase aprenderemos a decir que NO en estonio ('Ma ei ole...') y cómo hacer preguntas directas usando la partícula mágica KAS ('¿Eres tú Kaspar?'). Seguiremos reutilizando todo lo aprendido en L001 y L002."
+  },
+  "ejercicios": [
+    {
+      "id": "e1",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se conjuga el verbo OLEMA para la primera persona 'ma' (yo)?",
+      "opciones": [
+        "olen",
+        "oled",
+        "on",
+        "oleme"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "'Ma olen' significa 'yo soy' o 'yo estoy'."
+    },
+    {
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Para decir 'Él o ella es estudiante', completamos: 'Ta _____ tudeng.'",
+      "respuesta_correcta": "on",
+      "pista": "Forma fija de tercera persona singular del verbo olema."
+    },
+    {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Existe distinción de género (él vs ella) en los pronombres estonios?",
+      "opciones": [
+        "No, 'tema' o 'ta' se usa indistintamente para él y para ella",
+        "Sí, hay pronombres masculinos, femeninos y neutros",
+        "Solo existe para profesiones",
+        "Depende de si la palabra termina en vocal o consonante"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "El idioma estonio carece por completo de género gramatical: 'ta' sirve para ambos sexos."
+    },
+    {
+      "id": "l002_ex4",
+      "tipo": "multiple_choice",
+      "pregunta": "¿Cómo se pronuncia la vocal estonia 'õ'?",
+      "opciones": [
+        "Con los labios en posición de 'o' pero la lengua retrasada hacia 'e' (vocal semicerrada posterior no redondeada [ɤ]).",
+        "Exactamente igual que la 'o' española.",
+        "Como una 'u' francesa redondeada.",
+        "Como una consonante nasal."
+      ],
+      "respuesta_correcta": "Con los labios en posición de 'o' pero la lengua retrasada hacia 'e' (vocal semicerrada posterior no redondeada [ɤ]).",
+      "explicacion": "La 'õ' es el fonema característico del estonio [ɤ], pronunciado sin redondear los labios mientras el dorso lingual se sitúa en la parte posterior del paladar."
+    }
+  ]
 }

@@ -1,211 +1,313 @@
 {
   "id_leccion": "L048",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Comparativo: -m, kui + comparativo",
+  "nivel": "A2",
+  "modulo": "A2: Describiendo el Mundo",
+  "titulo": "Más Alto, Más Rápido: Comparativos con el Sufijo -M",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Comparativo: -m, kui + comparativo"
+    "Aprender a formar el grado comparativo de superioridad (keskvõrre) añadiendo el sufijo -m a la raíz genitiva del adjetivo.",
+    "Dominar las formas comparativas más usadas: suurem (más grande), kiirem (más rápido), odavam (más barato), kallim (más caro) y vanem (más viejo/mayor).",
+    "Aprender el único gran comparativo irregular del idioma: hea (bueno) -> parem (mejor).",
+    "Construir comparaciones completas usando la conjunción 'kui' (que) y estructuras de igualdad con 'sama ... kui' (tan ... como)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L025, L026 y L047)",
+    "resumen": "En L047 aprendimos los adjetivos calificativos esenciales (suur, odav, kallis, kiire, hea). Ya sabemos describir cualidades absolutas.",
+    "conexion": "Pero en la vida real siempre estamos comparando: '¿Cuál teléfono es mejor?', '¿Qué tren es más rápido?', '¿Dónde es más barato vivir?'. En estonio no necesitas dos palabras como en español ('más grande'); basta con pegarle la letra '-m' al Genitivo del adjetivo. Hoy dominarás este mecanismo elegante."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nPara evaluar la relación de valor entre dos objetos en estonio, utilizamos el **grado comparativo (keskvõrre)** de los adjetivos. \n\nEn términos de lógica de programación, el comparativo equivale a implementar **operadores relacionales de comparación (`>`, `<`, `!=`)**: evaluamos el valor de una propiedad de un objeto en relación con otro de su misma clase.\n\nPara formar el comparativo de un adjetivo en estonio, seguimos una regla muy regular y directa: tomamos el **Genitivo singular** del adjetivo (segunda forma básica) y le añadimos el sufijo **`-m`**:\n\n- *kiire* (rápido) -> Genitivo: *kiire* -> Comparativo: *kiire* + **`m`** = **kiirem** (más rápido).\n- *suur* (grande) -> Genitivo: *suure* -> Comparativo: *suure* + **`m`** = **suurem** (más grande).\n- *uus* (nuevo) -> Genitivo: *uue* -> Comparativo: *uue* + **`m`** = **uuem** (más nuevo).\n\nPara enlazar los dos términos de la comparación (\"A es más rápido que B\"), utilizamos la conjunción **kui** (que):\n- *See server on **kiirem kui** teine server.* (Este servidor es más rápido que el otro servidor).\n\n**Declinación de los adjetivos comparativos:**\nLos adjetivos comparativos se pueden declinar en todos los casos gramaticales. Su raíz de declinación se obtiene reemplazando la `-m` final por el sufijo **`-ma-`**. A partir de esta raíz, se añaden las terminaciones habituales de los casos:\n- Nominativo: *suurem* (más grande)\n- Genitivo: *suurema* (del más grande)\n- Inesivo: *suuremas* (en el más grande)\n- Comitativo: *suurema* + *ga* = *suuremaag*? No, *suuremaga* (con el más grande. Aquí sí lleva `-ga` porque el comparativo en sí actúa como un adjetivo ordinario, y el sustantivo que le sigue no está presente o se declina en conjunto).\n\n```\nComparativo: [suurem]  ──► Reemplaza \"-m\" por \"-ma-\"  ──► Raíz: [suurema-]\nDeclinación: [suurema-] + -s (Inesivo) = [suuremas] (en el más grande)\n```\n\n#### Vocabulario nuevo\n- **keskvõrre** (comparativo): *keskvõrre, keskvõrde, keskvõrret* (pronunciación: [kesk-ver-re])\n- **kui** (que / como - conjunción): *kui* (pronunciación: [kui])\n- **kiirem** (más rápido): *kiirem, kiirema, kiiremat* (pronunciación: [kiː-rem])\n- **suurem** (más grande): *suurem, suurema, suuremat* (pronunciación: [suː-rem])\n- **parem** (mejor - comparativo irregular de *hea*): *parem, parema, paremat* (pronunciación: [pa-rem])\n\n#### Ejemplos\n1. **Uus arvuti on palju kiirem kui minu vana sülearvuti.** (El ordenador nuevo es mucho más rápido que mi portátil viejo.)\n2. **Me vajame paremat andmebaasi lahendust.** (Necesitamos una mejor solución de base de datos. *paremat* = Partitivo comparativo).\n3. **See monitor on suurem kui teine kuvar.** (Este monitor es más grande que el otro monitor.)\n4. **Arendaja töötab suuremas kontoris.** (El desarrollador trabaja en una oficina más grande. *suuremas* = Inesivo comparativo).\n5. **Kas see uus tarkvara on parem kui vana versioon?** (¿Es este nuevo software mejor que la versión vieja?)\n6. **Me liigume kiirema andmeedastuse poole.** (Nos movemos hacia una transmisión de datos más rápida. *kiirema* = Genitivo comparativo).\n\n#### Diálogo contextualizado\n* **Martin:** Kas uus andmeserver on kiirem kui vana süsteem? (¿El servidor de datos nuevo es más rápido que el sistema viejo?)\n* **Laura:** Jah, see on palju kiirem ja me töötame nüüd parema võrguga (Comitativo). (Sí, es mucho más rápido y ahora trabajamos con una red mejor.)\n* **Martin:** Kas andmebaasi maht on ka suurem? (¿La capacidad de la base de datos también es más grande?)\n* **Laura:** Jah, andmebaas on suurem ja salvestab faile palju kiiremini. (Sí, la base de datos es más grande y guarda archivos mucho más rápido.)\n\n---",
+    "texto": "### La Fórmula Mágica del Comparativo (Keskvõrre)\n\nEn español decimos *'más alto'*, *'más rápido'* o *'más caro'*. En estonio, el comparativo de superioridad es **una sola palabra que termina en la letra `-m`**.\n\nLa regla de oro para construirlo se basa en el ingrediente maestro que aprendiste en el Triángulo Mágico (L015):\n\n$$\\mathbf{\\text{Comparativo}} = \\mathbf{\\text{Genitivo singular del adjetivo}} + \\mathbf{-m}$$\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         FÁBRICA DE COMPARATIVOS EN ESTONIO                  │\n├──────────────┬──────────────────┬──────────────┬────────────┤\n│  Nominativo  │  Genitivo (+ -m) │  Comparativo │ Significado│\n├──────────────┼──────────────────┼──────────────┼────────────┤\n│  suur        │  suure-          │  suurem      │ más grande │\n│  kiire       │  kiire-          │  kiirem      │ más rápido │\n│  ilus        │  ilusa-          │  ilusam      │ más bonito │\n│  odav        │  odava-          │  odavam      │ más barato │\n│  kallis      │  kalli-          │  kallim      │ más caro   │\n│  vana        │  vana-           │  vanem       │ más viejo  │\n│  noor        │  noore-          │  noorem      │ más joven  │\n│  soe         │  sooja-          │  soojem      │ más cálido │\n├──────────────┼──────────────────┼──────────────┼────────────┤\n│  hea         │  (Irregular)     │  PAREM       │ MEJOR      │\n└──────────────┴──────────────────┴──────────────┴────────────┘\n```\n\n> [!IMPORTANT]\n> **El Único Irregular Absoluto: HEA -> PAREM**\n> Al igual que en español no decimos *'más bueno'* sino *'mejor'*, en estonio el adjetivo **hea** (bueno) se transforma en **parem** (mejor). Su antónimo **halb** (malo) es regular: *halvem* (peor).\n\n### Cómo Comparar Dos Elementos con 'KUI'\nPara comparar dos cosas en una oración, usa la conjunción **`kui`** (que equivale a nuestro *'que'* comparativo):\n- *Tallinn on **suurem kui** Tartu.* (Tallinn es más grande que Tartu).\n- *Rong on **kiirem kui** buss.* (El tren es más rápido que el autobús).\n- *See arvuti on **kallim kui** teine.* (Esta computadora es más cara que la otra).\n\n### Comparación de Igualdad: 'SAMA ... KUI' (Tan ... como)\nSi dos cosas tienen el mismo nivel de una cualidad, usa el adjetivo en su forma base acompañado de **`sama ... kui`**:\n- *See kohvik on **sama hea kui** teine.* (Este café es tan bueno como el otro).\n- *Ta on **sama pikk kui** tema vend.* (Él es tan alto como su hermano).",
     "ejemplos": [
       {
-        "estonio": "keskvõrre",
-        "traduccion": "comparativo",
-        "nota_fonetica": "[keskvõrre]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kiirrong on palju kiirem kui tavaline buss.",
+        "traduccion": "El tren de alta velocidad es mucho más rápido que el autobús común.",
+        "nota_fonetica": "[kiir-rong on pal-yu kii-rem kui ta-va-li-ne buss]",
+        "contexto": "Eligiendo cómo viajar de Tallinn a Tartu",
+        "porque_cambia": "Comparativo de kiire (kiirem) + kui."
       },
       {
-        "estonio": "kui",
-        "traduccion": "que / como - conjunción",
-        "nota_fonetica": "[kui]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "See hotell on odavam, aga teine on palju mugavam.",
+        "traduccion": "Este hotel es más barato, pero el otro es mucho más cómodo.",
+        "nota_fonetica": "[see ho-tell on o-da-vam a-ga tei-ne on pal-yu mu-ga-vam]",
+        "contexto": "Reservando alojamiento de vacaciones",
+        "porque_cambia": "Comparativos paralelos: odav -> odavam y mugav -> mugavam."
       },
       {
-        "estonio": "kiirem",
-        "traduccion": "más rápido",
-        "nota_fonetica": "[kiirem]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Värske kohv maitseb hommikul paremini kui tee.",
+        "traduccion": "El café fresco sabe mejor por la mañana que el té.",
+        "nota_fonetica": "[vaers-ke kohv mait-seb hom-mi-kul pa-re-mi-ni kui tee]",
+        "contexto": "Preferencia en el desayuno",
+        "porque_cambia": "Adverbio comparativo irregular de hea (parem / paremini)."
       },
       {
-        "estonio": "suurem",
-        "traduccion": "más grande",
-        "nota_fonetica": "[suurem]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Minu vanem vend elab ja töötab Soomes.",
+        "traduccion": "Mi hermano mayor vive y trabaja en Finlandia.",
+        "nota_fonetica": "[mi-nu va-nem vend e-lab ya teoe-tab soo-mes]",
+        "contexto": "Hablando sobre la familia",
+        "porque_cambia": "Comparativo 'vanem' (más viejo / mayor) acompañando a vend (hermano)."
       },
       {
-        "estonio": "parem",
-        "traduccion": "mejor - comparativo irregular de *hea*",
-        "nota_fonetica": "[parem]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Täna on ilm veidi soojem kui eile.",
+        "traduccion": "Hoy el clima está un poco más cálido que ayer.",
+        "nota_fonetica": "[tae-na on ilm vey-di soo-yem kui ey-le]",
+        "contexto": "Comentando el cambio de estación en primavera",
+        "porque_cambia": "Comparativo de soe (soojem: cambio vocálico en raíz) + kui eile."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Comparativo: -m, kui + comparativo",
+        "titulo": "Tabla Maestra de Comparativos Clave en Estonio",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Positivo (Forma base)",
+          "Genitivo",
+          "Comparativo (-m)",
+          "Significado en Español"
         ],
         "filas": [
           [
-            "keskvõrre",
-            "keskvõrre",
-            "comparativo"
+            "suur (grande)",
+            "suure",
+            "suurem",
+            "más grande / mayor"
           ],
           [
-            "kui",
-            "kui",
-            "que / como - conjunción"
+            "väike (pequeño)",
+            "väikse",
+            "väiksem",
+            "más pequeño / menor"
           ],
           [
-            "kiirem",
+            "kiire (rápido)",
+            "kiire",
             "kiirem",
             "más rápido"
           ],
           [
-            "suurem",
-            "suurem",
-            "más grande"
+            "aeglane (lento)",
+            "aeglase",
+            "aeglasem",
+            "más lento"
           ],
           [
-            "parem",
-            "parem",
-            "mejor - comparativo irregular de *hea*"
+            "odav (barato)",
+            "odava",
+            "odavam",
+            "más barato / económico"
+          ],
+          [
+            "kallis (caro)",
+            "kalli",
+            "kallim",
+            "más caro / costoso"
+          ],
+          [
+            "hea (bueno)",
+            "hea",
+            "PAREM",
+            "MEJOR"
+          ],
+          [
+            "halb (malo)",
+            "halva",
+            "halvem",
+            "PEOR"
+          ],
+          [
+            "tark (listo/inteligente)",
+            "targa",
+            "targem",
+            "más inteligente"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "keskvõrre",
-      "traduccion": "comparativo",
-      "pronunciacion_ipa": "[keskvõrre]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "keskvõrre",
-        "genitivo": "keskvõrde",
-        "partitivo": "keskvõrret"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
-    },
-    {
-      "palabra": "kui",
-      "traduccion": "que / como - conjunción",
-      "pronunciacion_ipa": "[kui]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kui",
-        "genitivo": "kui",
-        "partitivo": "kui"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "suurem",
+      "traduccion": "más grande / mayor",
+      "ejemplo": "See korter on palju suurem kui eelmine.",
+      "audio": "suurem"
     },
     {
       "palabra": "kiirem",
       "traduccion": "más rápido",
-      "pronunciacion_ipa": "[kiirem]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "kiirem",
-        "genitivo": "kiirema",
-        "partitivo": "kiiremat"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "ejemplo": "Lennuk on kiirem kui rong.",
+      "audio": "kiirem"
     },
     {
-      "palabra": "suurem",
-      "traduccion": "más grande",
-      "pronunciacion_ipa": "[suurem]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "suurem",
-        "genitivo": "suurema",
-        "partitivo": "suuremat"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "odavam",
+      "traduccion": "más barato",
+      "ejemplo": "Turul on köögivili odavam kui poes.",
+      "audio": "odavam"
+    },
+    {
+      "palabra": "kallim",
+      "traduccion": "más caro / costoso",
+      "ejemplo": "Kesklinnas on korterid kallimad.",
+      "audio": "kallim"
     },
     {
       "palabra": "parem",
-      "traduccion": "mejor - comparativo irregular de *hea*",
-      "pronunciacion_ipa": "[parem]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "parem",
-        "genitivo": "parema",
-        "partitivo": "paremat"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "traduccion": "mejor (comparativo de hea)",
+      "ejemplo": "See lahendus on palju parem.",
+      "audio": "parem"
+    },
+    {
+      "palabra": "kui",
+      "traduccion": "que (en comparaciones) / cuando",
+      "ejemplo": "Ta on pikem kui mina.",
+      "audio": "kui"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Tehnika valimine poes (Eligiendo tecnología en la tienda)",
+      "contexto": "Kristo y Anneli comparan dos computadoras portátiles en una tienda de electrónica.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Kristo",
+          "texto": "Vaata neid kahte sülearvutit! See must arvuti on palju kergem ja ilusam.",
+          "traduccion": "¡Mira estas dos portátiles! Esta computadora negra es mucho más ligera y bonita (kergem ja ilusam).",
+          "audio": "Vaata neid kahte sülearvutit! See must arvuti on palju kergem ja ilusam."
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Anneli",
+          "texto": "Jah, aga see hõbedane mudel on võimsam ja sellel on kiirem protsessor.",
+          "traduccion": "Sí, pero este modelo plateado es más potente (võimsam) y tiene un procesador más rápido (kiirem).",
+          "audio": "Jah, aga see hõbedane mudel on võimsam ja sellel on kiirem protsessor."
+        },
+        {
+          "hablante": "Kristo",
+          "texto": "Kumb neist on odavam?",
+          "traduccion": "¿Cuál de los dos es más barato? (odavam)",
+          "audio": "Kumb neist on odavam?"
+        },
+        {
+          "hablante": "Anneli",
+          "texto": "Must on veidi odavam, aga hõbedane on pikaajaliselt palju parem investeering.",
+          "traduccion": "La negra es un poco más barata (odavam), pero la plateada es a largo plazo una inversión mucho mejor (parem).",
+          "audio": "Must on veidi odavam, aga hõbedane on pikaajaliselt palju parem investeering."
+        },
+        {
+          "hablante": "Kristo",
+          "texto": "Sul on õigus. Ostame parema arvuti!",
+          "traduccion": "Tienes razón. ¡Compremos la mejor computadora!",
+          "audio": "Sul on õigus. Ostame parema arvuti!"
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: La Balanza de los Comparativos",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Dibuja una balanza de dos platos y completa a mano cada una de las actividades comparativas.",
+    "secciones": [
+      {
+        "seccion": "1. Fábrica de Comparativos con Sufijo -M",
+        "tipo": "analisis",
+        "instruccion": "Toma el Genitivo de cada adjetivo y fórjale su forma comparativa terminada en -m en tu cuaderno.",
+        "items": [
+          "a) suur (Gen: suure-) -> Comparativo: _______ (Significado: _______)",
+          "b) kiire (Gen: kiire-) -> Comparativo: _______ (Significado: _______)",
+          "c) odav (Gen: odava-) -> Comparativo: _______ (Significado: _______)",
+          "d) kallis (Gen: kalli-) -> Comparativo: _______ (Significado: _______)",
+          "e) hea -> *Comparativo IRREGULAR: _______ (Significado: _______)"
+        ]
+      },
+      {
+        "seccion": "2. Duelo de Comparaciones con 'KUI'",
+        "tipo": "transformacion",
+        "instruccion": "Construye oraciones comparativas completas uniendo los dos términos con 'on [comparativo] kui'.",
+        "items": [
+          "1. (Tallinn / suur / Tartu) -> __________________________________________________",
+          "2. (Rong / kiire / buss) -> ____________________________________________________",
+          "3. (Suvi / soe / talv) -> ______________________________________________________",
+          "4. (See korter / odav / kesklinna korter) -> ___________________________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Decisiones y Preferencias",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando con precisión el comparativo sintético y 'kui'.",
+        "items": [
+          "1. Este teléfono nuevo es mejor y más rápido que el anterior.",
+          "2. Mi hermano mayor vive en Tartu y mi hermana menor en Pärnu.",
+          "3. Hoy el té caliente sabe mejor que el agua fría.",
+          "4. Vivir en el campo es más tranquilo y más barato que en la capital."
+        ]
+      },
+      {
+        "seccion": "4. Mi Gran Comparativa Personal",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno un párrafo de 4 oraciones comparando dos cosas de tu vida real (tu ciudad actual vs. tu ciudad natal, dos empleos o dos comidas).",
+        "items": [
+          "Línea 1 (Tamaño o clima): X on suurem / soojem kui Y.",
+          "Línea 2 (Velocidad o costo): X on kiirem / odavam kui Y.",
+          "Línea 3 (Calidad con parem): Mulle meeldib X rohkem, sest see on parem kui Y.",
+          "Línea 4 (Igualdad con sama ... kui): Kuid mõlemad on sama huvitavad kui ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Fórmula: Genitivo singular + -m = Comparativo (suurem, kiirem, ilusam, odavam, kallim). La única excepción irregular indispensable es: hea -> parem (mejor). Para enlazar dos elementos usa 'kui' (Tallinn on suurem kui Tartu).",
+      "errores_comunes": "Decir 'rohkem suur' intentando traducir literalmente 'más grande'. En estonio NUNCA se usa 'rohkem' para comparar adjetivos; siempre se usa la forma en -m ('suurem').",
+      "consejo_estudio": "Aprende los términos familiares de edad: 'vanem vend' (hermano mayor), 'noorem õde' (hermana menor). La palabra 'vanemad' (en plural) significa literalmente 'los mayores' = ¡los padres!"
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: El Número Uno con Kõige (L049)",
+    "descripcion": "Ya sabes decir 'más grande' (suurem) y 'mejor' (parem).",
+    "puente": "En la lección L049 aprenderás a coronar al campeón: el Superlativo Absoluto. Descubrirás la palabra mágica 'kõige' para decir 'el más grande de todos' (kõige suurem) o 'el mejor del mundo' (kõige parem)."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la frase correcta en comparativo para: \"Este monitor es más grande que el portátil\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Cómo se forma el comparativo de superioridad para la mayoría de los adjetivos en estonio?",
       "opciones": [
-        "- a) *See kuvar on suurem kui sülearvuti.*"
+        "Añadiendo el sufijo '-m' a la raíz del Genitivo singular",
+        "Poniendo la palabra 'rohkem' antes del adjetivo",
+        "Duplicando la primera consonante de la palabra",
+        "Añadiendo el sufijo '-sse' al final del adjetivo"
       ],
-      "respuesta_correcta": "a",
-      "feedback": "Opción a es correcta. Feedback: *\"¡Excelente! La conjunción 'kui' es obligatoria para establecer el punto de comparación\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "En estonio, el comparativo es sintético y se forma añadiendo '-m' al Genitivo singular: suur -> suure -> suurem (más grande)."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el comparativo en Inesivo (*suuremas*) para completar: \"Trabajo en una habitación más grande\". (grande: *suur*, comparativo inesivo: *suuremas*).",
-      "pregunta": "Frase: `Ma töötan ____________ (suur) toas.`",
-      "respuesta_correcta": "suuremas",
-      "feedback": "Entrada esperada: `suuremas`. Feedback: *\"¡Perfecto! La raíz del comparativo es suurema-, a la que añadimos -s para el inesivo ('suuremas')\"*."
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Escribe el comparativo irregular de 'hea' (bueno): 'See uus kohv on palju _____ kui eilne'.",
+      "opciones": [
+        "parem",
+        "heam",
+        "rohkem hea",
+        "parim"
+      ],
+      "respuesta_correcta": "parem",
+      "explicacion": "'Hea' (bueno) es irregular y su comparativo es 'parem' (mejor)."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué palabra se utiliza para conectar dos elementos en una comparación (equivalente al 'que' comparativo)?",
+      "opciones": [
+        "kui",
+        "et",
+        "sest",
+        "aga"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "La conjunción 'kui' se usa en comparaciones: 'Tallinn on suurem kui Tartu' (Tallinn es más grande que Tartu)."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Asocia el adjetivo en grado positivo con su respectivo comparativo.",
-      "pregunta": "- `hea` (bueno) -> `parem` (mejor - irregular)",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Identificas con precisión los cambios vocálicos y sufijos del comparativo\"*."
+      "pregunta": "¿Es correcto decir 'See auto on rohkem kallis kui teine' en lugar de 'See auto on kallim kui teine'?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 1,
+      "explicacion": "Es Falso. En estonio no se debe traducir literalmente 'más caro' como 'rohkem kallis'; la forma gramaticalmente correcta y nativa es 'kallim'."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "keskvõrre [[keskvõrre]]",
-      "kui [[kui]]",
-      "kiirem [[kiirem]]",
-      "suurem [[suurem]]",
-      "parem [[parem]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

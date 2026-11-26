@@ -1,211 +1,310 @@
 {
   "id_leccion": "L042",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Verbos con cambio de raíz (vokaalivaheldus): sööma/söön/sõi",
+  "nivel": "A2",
+  "modulo": "A2: El Mundo del Pasado",
+  "titulo": "Gimnasia Vocálica: Verbos con Cambio de Raíz (Sööma / Sõin)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Verbos con cambio de raíz (vokaalivaheldus): sööma/söön/sõi"
+    "Descubrir el fenómeno de la alternancia vocálica (vokaalivaheldus) en el pasado simple de verbos monosilábicos.",
+    "Dominar los 6 grandes verbos de cambio vocálico: sööma (sõin), jooma (jõin), saama (sain), jääma (jäin), tooma (tõin) y looma (lõin).",
+    "Comprender la terminación especial de 3a persona singular en estos verbos: simplemente terminan en vocal -i (ta sõi, ta jõi, ta sai, ta jäi).",
+    "Aplicar con seguridad tanto su conjugación afirmativa como su forma negativa con -nud (ei söönud, ei joonud, ei saanud)."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L038 y L041)",
+    "resumen": "En L038 aprendimos que la mayoría de los verbos añaden el infijo -si- en pasado (töötasin, rääkisid, elas).",
+    "conexion": "Pero los verbos más antiguos, cortos y esenciales de la lengua (comer, beber, recibir, quedarse, traer) no usan -si-. En su lugar, hacen una elegante 'gimnasia vocálica': transforman su vocal larga en una vocal corta acompañada de la letra 'i'. Hoy dominarás este patrón para hablar de lo que comiste, bebiste o recibiste ayer sin vacilar."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEn el idioma estonio, existe un grupo de verbos con raíces monosílabas muy cortas que experimentan una alteración en su vocal al cambiar de tiempo verbal. A este fenómeno morfológico lo denominamos **alternancia vocálica (vokaalivaheldus)**.\n\nHaciendo una analogía con la programación orientada a objetos, este comportamiento es equivalente a una **mutación de estado interno de la clase (Internal Property Mutation)**: la vocal principal que define la clase base (el infinitivo) se reescribe o altera dinámicamente dependiendo del método (presente o pasado) que estemos invocando.\n\nAnalizaremos la firma y los tres estados clave de los tres verbos más comunes de este grupo:\n\n| Significado | Infinitivo -ma | Infinitivo -da | Presente (Raíz/Yo) | Pasado Simple (Yo) |\n|---|---|---|---|---|\n| **Comer** | *sööma* | *süüa* (Irregular) | **`söön`** (raíz: *söö-*) | **`sõin`** (vocal cambia a *õi*) |\n| **Beber** | *jooma* | *juua* (Irregular) | **`joon`** (raíz: *joo-*) | **`jõin`** (vocal cambia a *õi*) |\n| **Crear** | *looma* | *luua* (Irregular) | **`loon`** (raíz: *loo-*) | **`loin`** (vocal cambia a *oi*) |\n\nLas terminaciones personales del presente afirmativo (`-n`, `-d`, `-b`...) y del pasado simple (`-sin`, `-sid`, `-s`...) se añaden directamente a estas raíces mutadas:\n- Presente: *Ma joon* (Yo bebo) -> Pasado: *Ma jõin* (Yo bebí).\n- Presente: *Ta sööb* (Él come) -> Pasado: *Ta sõi* (Él comió).\n- Presente: *Me loome* (Nosotros creamos) -> Pasado: *Me loime* (Nosotros creamos [en pasado]).\n\n#### Vocabulario nuevo\n- **sööma** (comer): *sööma / süüa* (presente: *söön*) (pronunciación: [seː-ma / syː-a])\n- **jooma** (beber): *jooma / juua* (presente: *joon*) (pronunciación: [yoː-ma / yu-a])\n- **looma** (crear / fundar): *looma / luua* (presente: *loon*) (pronunciación: [loː-ma / lu-a])\n- **vokaalivaheldus** (alternancia vocálica): *vokaalivaheldus, vokaalivahelduse, vokaalivaheldust* (pronunciación: [vo-kɑː-li-va-hel-dus])\n- **disain** (diseño): *disain, disaini, disaini* (pronunciación: [di-sɑin])\n\n#### Ejemplos\n1. **Ma joon igal hommikul tassi kuuma kohvi.** (Bebo una taza de café caliente cada mañana.)\n2. **Me sööme kolleegidega lõunat kontoris.** (Comemos el almuerzo con los colegas en la oficina.)\n3. **Arendaja loob uut andmebaasi.** (El desarrollador está creando una base de datos nueva.)\n4. **Eile ma sõin kala ja jõin head eesti õlut.** (Ayer comí pescado y bebí buena cerveza estonia. *sõin* y *jõin* = Pasados).\n5. **Disainer lõi uue mobiilirakenduse disaini.** (El diseñador creó el diseño de la nueva aplicación móvil. *lõi* = Pasado de *looma*).\n6. **Kas sa jood teed või kohvi?** (¿Bebes té o café?)\n\n#### Diálogo contextualizado\n* **Martin:** Mida te koosoleku ajal sööte ja joote? (¿Qué coméis y bebéis durante la reunión?)\n* **Laura:** Me joome tavaliselt vett ja sööme puuvilju (Partitivo Plural). (Bebemos agua usualmente y comemos frutas.)\n* **Martin:** Kas disainer loob juba uue projekti ikoone? (¿Está el diseñador creando ya los iconos del nuevo proyecto?)\n* **Laura:** Jah, ta lõi (pasado) esimesed ikoonid eile õhtul. (Sí, él creó los primeros iconos ayer por la tarde.)\n\n---",
+    "texto": "### La Gimnasia Vocálica del Pasado Simple\n\nLos verbos cuya raíz en presente termina en vocal larga o diptongo (*söö-*, *joo-*, *saa-*, *jää-*, *too-*) pertenecen a una de las familias más fascinantes del idioma. En pasado simple (**lihtminevik**), en lugar de añadir `-sin`, **acortan su vocal y le pegan una `-i-`**:\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│         EL MAPA DE LA GIMNASIA VOCÁLICA                     │\n├──────────────┬──────────────────┬───────────────────────────┤\n│  Infinitivo  │  Cambio de Vocal │  Conjugación en Pasado    │\n├──────────────┼──────────────────┼───────────────────────────┤\n│  sööma       │  öö  ->  õ + i   │  ma sõin, sa sõid, ta sõi │\n│  (comer)     │                  │  me sõime, te sõite, nad sõid│\n├──────────────┼──────────────────┼───────────────────────────┤\n│  jooma       │  oo  ->  õ + i   │  ma jõin, sa jõid, ta jõi │\n│  (beber)     │                  │  me jõime, te jõite, nad jõid│\n├──────────────┼──────────────────┼───────────────────────────┤\n│  saama       │  aa  ->  a + i   │  ma sain, sa said, ta sai │\n│  (recibir)   │                  │  me saime, te saite, nad said│\n├──────────────┼──────────────────┼───────────────────────────┤\n│  jääma       │  ää  ->  ä + i   │  ma jäin, sa jäid, ta jäi │\n│  (quedarse)  │                  │  me jäime, te jäite, nad jäid│\n├──────────────┼──────────────────┼───────────────────────────┤\n│  tooma       │  oo  ->  õ + i   │  ma tõin, sa tõid, ta tõi │\n│  (traer)     │                  │  me tõime, te tõite, nad tõid│\n└──────────────┴──────────────────┴───────────────────────────┘\n```\n\n### ¡Ojo con la Tercera Persona Singular (Ta)! \nEn los verbos regulares de L038, la tercera persona terminaba en `-s` (*ta töötas, ta elas*). ¡Pero en esta familia especial de gimnasia vocálica, **la tercera persona termina simplemente en `-i`**!\n- *Ta sõi* (Él comió)\n- *Ta jõi* (Él bebió)\n- *Ta sai* (Él recibió / consiguió)\n- *Ta jäi* (Él se quedó)\n- *Ta tõi* (Él trajo)\n\n### La Negación en Pasado Sigue Siendo Invariable (-nud)\nA pesar de la gimnasia vocálica del afirmativo, en la negación regresamos a la raíz con vocal larga más el participio en **`-nud`** que aprendiste en L038 y L039:\n- *Ma ei söönud* (Yo no comí)\n- *Sa ei joonud* (Tú no bebiste)\n- *Ta ei saanud* (Él no recibió / no pudo)\n- *Me ei jäänud* (Nosotros no nos quedamos)\n- *Nad ei toonud* (Ellos no trajeron)",
     "ejemplos": [
       {
-        "estonio": "sööma",
-        "traduccion": "comer",
-        "nota_fonetica": "[sööma]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Eile hommikul sõin ma putru ja jõin musta kohvi.",
+        "traduccion": "Ayer por la mañana comí avena y bebí café negro.",
+        "nota_fonetica": "[ey-le hom-mi-kul seoyn ma put-ru ya yeoyn mus-ta koh-vi]",
+        "contexto": "Contando lo que tomaste de desayuno",
+        "porque_cambia": "Pasado de sööma (sõin) y jooma (jõin) con primera persona (-in)."
       },
       {
-        "estonio": "jooma",
-        "traduccion": "beber",
-        "nota_fonetica": "[jooma]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Ta sai eile oma uue passi kätte.",
+        "traduccion": "Él/Ella recibió ayer su pasaporte nuevo en mano.",
+        "nota_fonetica": "[ta sai ey-le o-ma uue pas-si kaet-te]",
+        "contexto": "Trámite completado en la oficina de policía y migración",
+        "porque_cambia": "Tercera persona singular de saama (sai) terminada en -i."
       },
       {
-        "estonio": "looma",
-        "traduccion": "crear / fundar",
-        "nota_fonetica": "[looma]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Väsimuse tõttu jäin ma eile koju ja puhkasin.",
+        "traduccion": "Debido al cansancio me quedé ayer en casa y descansé.",
+        "nota_fonetica": "[vae-si-mu-se teot-tu yaein ma ey-le ko-yu ya puh-ka-sin]",
+        "contexto": "Explicando por qué no fuiste a un evento",
+        "porque_cambia": "Primera persona singular de jääma (jäin) + locativo illativo (koju)."
       },
       {
-        "estonio": "vokaalivaheldus",
-        "traduccion": "alternancia vocálica",
-        "nota_fonetica": "[vokaalivaheldus]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Sõber tõi mulle sünnipäevaks ilusa kingituse.",
+        "traduccion": "Un amigo me trajo un hermoso regalo de cumpleaños.",
+        "nota_fonetica": "[seoe-ber teoy mul-le suen-ni-pae-vaks i-lu-sa kin-gi-tu-se]",
+        "contexto": "Agradeciendo un detalle de celebración",
+        "porque_cambia": "Tercera persona singular de tooma (tõi) + alativo (mulle)."
       },
       {
-        "estonio": "disain",
-        "traduccion": "diseño",
-        "nota_fonetica": "[disain]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Me ei saanud eile õhtul piletit osta, sest kassa oli kinni.",
+        "traduccion": "Nosotros no pudimos comprar el boleto ayer por la noche porque la taquilla estaba cerrada.",
+        "nota_fonetica": "[me ey saa-nud ey-le eoh-tul pi-le-tit os-ta sest kas-sa o-li kin-ni]",
+        "contexto": "Incidente al intentar ir al concierto",
+        "porque_cambia": "Negación en pasado 'ei saanud' rige infinitivo -DA 'osta'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Verbos con cambio de raíz (vokaalivaheldus): sööma/söön/sõi",
+        "titulo": "Tabla de Alternancia Vocálica en Pasado Simple (Lihtminevik)",
         "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
+          "Verbo",
+          "Yo (Ma)",
+          "Tú (Sa)",
+          "Él/Ella (Ta)",
+          "Nosotros (Me)",
+          "Negación (Ei...)"
         ],
         "filas": [
           [
-            "sööma",
-            "sööma / süüa",
-            "comer"
+            "sööma (comer)",
+            "sõin",
+            "sõid",
+            "sõi",
+            "sõime",
+            "ei söönud"
           ],
           [
-            "jooma",
-            "jooma / juua",
-            "beber"
+            "jooma (beber)",
+            "jõin",
+            "jõid",
+            "jõi",
+            "jõime",
+            "ei joonud"
           ],
           [
-            "looma",
-            "looma / luua",
-            "crear / fundar"
+            "saama (recibir/poder)",
+            "sain",
+            "said",
+            "sai",
+            "saime",
+            "ei saanud"
           ],
           [
-            "vokaalivaheldus",
-            "vokaalivaheldus",
-            "alternancia vocálica"
+            "jääma (quedarse)",
+            "jäin",
+            "jäid",
+            "jäi",
+            "jäime",
+            "ei jäänud"
           ],
           [
-            "disain",
-            "disain",
-            "diseño"
+            "tooma (traer)",
+            "tõin",
+            "tõid",
+            "tõi",
+            "tõime",
+            "ei toonud"
+          ],
+          [
+            "looma (crear)",
+            "lõin",
+            "lõid",
+            "lõi",
+            "lõime",
+            "ei loonud"
           ]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "sööma",
-      "traduccion": "comer",
-      "pronunciacion_ipa": "[sööma]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "sööma / süüa",
-        "genitivo": "sööma / süüa",
-        "partitivo": "sööma / süüa"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "sõin",
+      "traduccion": "comí (pasado de sööma)",
+      "ejemplo": "Lõunaks sõin ma maitsvat suppi.",
+      "audio": "sõin"
     },
     {
-      "palabra": "jooma",
-      "traduccion": "beber",
-      "pronunciacion_ipa": "[jooma]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "jooma / juua",
-        "genitivo": "jooma / juua",
-        "partitivo": "jooma / juua"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "jõin",
+      "traduccion": "bebí (pasado de jooma)",
+      "ejemplo": "Januga jõin ma kaks klaasi vett.",
+      "audio": "jõin"
     },
     {
-      "palabra": "looma",
-      "traduccion": "crear / fundar",
-      "pronunciacion_ipa": "[looma]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "looma / luua",
-        "genitivo": "looma / luua",
-        "partitivo": "looma / luua"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "sain",
+      "traduccion": "recibí / pude (pasado de saama)",
+      "ejemplo": "Sain eile hea uudise.",
+      "audio": "sain"
     },
     {
-      "palabra": "vokaalivaheldus",
-      "traduccion": "alternancia vocálica",
-      "pronunciacion_ipa": "[vokaalivaheldus]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "vokaalivaheldus",
-        "genitivo": "vokaalivahelduse",
-        "partitivo": "vokaalivaheldust"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "jäin",
+      "traduccion": "me quedé (pasado de jääma)",
+      "ejemplo": "Jäin eile vihmaga koju.",
+      "audio": "jäin"
     },
     {
-      "palabra": "disain",
-      "traduccion": "diseño",
-      "pronunciacion_ipa": "[disain]",
-      "tipo": "sustantivo",
-      "casos_relevantes": {
-        "nominativo": "disain",
-        "genitivo": "disaini",
-        "partitivo": "disaini"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "tõi",
+      "traduccion": "trajo (pasado de tooma)",
+      "ejemplo": "Kuller tõi paki ära.",
+      "audio": "tõi"
+    },
+    {
+      "palabra": "kätte saama",
+      "traduccion": "recibir en mano / conseguir",
+      "ejemplo": "Kas sa said kirja kätte?",
+      "audio": "kätte saama"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Eilne õhtusöök (La cena de ayer)",
+      "contexto": "Rasmus y Anete hablan sobre su cena en un restaurante estonio tradicional.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Rasmus",
+          "texto": "Anete, kus te eile õhtust sõite?",
+          "traduccion": "Anete, ¿dónde cenasteis ayer? (sõite)",
+          "audio": "Anete, kus te eile õhtust sõite?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Anete",
+          "texto": "Me käisime vanalinnas ühes hubases restoranis. Mina sõin kala ja sõber sõi suppi.",
+          "traduccion": "Fuimos a un restaurante acogedor en el casco antiguo. Yo comí pescado (sõin) y mi amigo comió sopa (sõi).",
+          "audio": "Me käisime vanalinnas ühes hubases restoranis. Mina sõin kala ja sõber sõi suppi."
+        },
+        {
+          "hablante": "Rasmus",
+          "texto": "Kas te jõite ka kohalikku marjaveini?",
+          "traduccion": "¿Bebisteis también vino de bayas local? (jõite)",
+          "audio": "Kas te jõite ka kohalikku marjaveini?"
+        },
+        {
+          "hablante": "Anete",
+          "texto": "Jah, me jõime klaasi marjaveini ja pärast tõi ettekandja meile kohvi.",
+          "traduccion": "Sí, bebimos una copa de vino de bayas (jõime) y luego el camarero nos trajo café (tõi).",
+          "audio": "Jah, me jõime klaasi marjaveini ja pärast tõi ettekandja meile kohvi."
+        },
+        {
+          "hablante": "Rasmus",
+          "texto": "Kõlab väga maitsvalt! Kas arve sai ka hea?",
+          "traduccion": "¡Suena delicioso! ¿Y la cuenta estuvo bien? (sai)",
+          "audio": "Kõlab väga maitsvalt! Kas arve sai ka hea?"
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: El Gimnasio de las Vocales en Pasado",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Dibuja las flechas de transformación vocálica (öö -> õi, oo -> õi, aa -> ai, ää -> äi) y completa a mano cada sección.",
+    "secciones": [
+      {
+        "seccion": "1. Laboratorio de Alternancia Vocálica",
+        "tipo": "analisis",
+        "instruccion": "Escribe en tu cuaderno la forma de pasado simple (lihtminevik) en primera persona (ma) y tercera persona (ta) para los 6 verbos dados.",
+        "items": [
+          "a) sööma (comer) -> Ma _______, Ta _______",
+          "b) jooma (beber) -> Ma _______, Ta _______",
+          "c) saama (recibir/poder) -> Ma _______, Ta _______",
+          "d) jääma (quedarse) -> Ma _______, Ta _______",
+          "e) tooma (traer) -> Ma _______, Ta _______",
+          "f) looma (crear) -> Ma _______, Ta _______"
+        ]
+      },
+      {
+        "seccion": "2. Transformación de Presente a Pasado",
+        "tipo": "transformacion",
+        "instruccion": "Convierte las siguientes oraciones en presente a pasado simple afirmativo y luego a negativo.",
+        "items": [
+          "1. Ma joon igal hommikul teed -> Eile ma ___________________ | Eile ma ei ___________________",
+          "2. Ta sööb magustoiduks kooki -> Eile ta ___________________ | Eile ta ei ___________________",
+          "3. Me saame uue kirja -> Eile me ___________________ | Eile me ei ___________________",
+          "4. Nad jäävad pärast tööd linna -> Eile nad ___________________ | Eile nad ei ___________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Acciones Pasadas",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando con precisión el cambio vocálico.",
+        "items": [
+          "1. Ayer me comí una manzana deliciosa y me bebí un vaso de agua.",
+          "2. Él se quedó en casa el domingo porque llovía.",
+          "3. Mi colega me trajo los documentos de la oficina.",
+          "4. Nosotros no pudimos venir ayer a la fiesta."
+        ]
+      },
+      {
+        "seccion": "4. Mi Menú y Jornada de Ayer",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno un relato de 4 oraciones detallando qué comiste, qué bebiste, qué recibiste y dónde te quedaste ayer.",
+        "items": [
+          "Línea 1 (sööma): Eile sõin ma hommikuks ... ja lõunaks ...",
+          "Línea 2 (jooma): Päeval jõin ma ...",
+          "Línea 3 (saama): Õhtul sain ma ... (un mensaje, llamada o noticia).",
+          "Línea 4 (jääma): Pärast seda jäin ma koju ja ..."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "sööma -> sõin/sõi; jooma -> jõin/jõi; saama -> sain/sai; jääma -> jäin/jäi; tooma -> tõin/tõi. La tercera persona singular (ta) termina en -i (sin -s). La negación recupera la vocal larga: ei söönud, ei joonud, ei saanud.",
+      "errores_comunes": "Añadir una -s a la tercera persona diciendo 'ta sõis' o 'ta jõis' (¡ERROR!). La forma correcta es únicamente con -i: 'ta sõi', 'ta jõi'.",
+      "consejo_estudio": "Canta mentalmente la pareja: 'söön täna, sõin eile' (como hoy, comí ayer) y 'joon täna, jõin eile' (bebo hoy, bebí ayer)."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "Siguiente Ingrediente: Los Tres Rebeldes (L043)",
+    "descripcion": "Has dominado la gimnasia vocálica de los verbos monosilábicos.",
+    "puente": "En la lección L043 conocerás a los tres verbos más rebeldes e irregulares del idioma estonio: minema (ir), tulema (venir) y olema (ser/estar). ¡Aprenderás sus formas únicas de presente, pasado y participio para cerrar el Módulo 6 con maestría!"
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la frase correcta en pasado simple para: \"Ayer comí pescado\".",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Cómo se conjuga el verbo 'sööma' (comer) para la tercera persona del singular (ta) en pasado simple?",
       "opciones": [
-        "- a) *Eile ma söön kala.* (presente)"
+        "sõi",
+        "sõis",
+        "söös",
+        "söösin"
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! El pasado del verbo sööma es sõin (comí)\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "En los verbos con alternancia vocálica, la tercera persona singular termina directamente en '-i': 'ta sõi' (él comió)."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el infinitivo irregular en -da del verbo \"sööma\" (*süüa*) para completar: \"Quiero comer\".",
-      "pregunta": "Frase: `Ma tahan midagi ____________ (sööma).`",
-      "respuesta_correcta": "süüa",
-      "feedback": "Entrada esperada: `süüa`. Feedback: *\"¡Correcto! El infinitivo -da del verbo sööma es süüa\"*.-"
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Completa la frase con la forma de pasado de 'jooma' (beber): 'Eile õhtul _____ me sõpradega teed'.",
+      "opciones": [
+        "jõime",
+        "joome",
+        "jõisime",
+        "joonud"
+      ],
+      "respuesta_correcta": "jõime",
+      "explicacion": "La primera persona del plural de pasado para jooma es 'jõime' (nosotros bebimos)."
     },
     {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la forma negativa correcta para 'Ayer él no se quedó en casa'?",
+      "opciones": [
+        "Eile ta ei jäänud koju.",
+        "Eile ta ei jäi koju.",
+        "Eile ta mitte jäi koju.",
+        "Eile ta ei jää koju."
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "En la negación del pasado simple se usa 'ei' + el participio en '-nud': 'ei jäänud'."
+    },
+    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Une la forma conjugada del verbo *jooma* con el tiempo gramatical que representa.",
-      "pregunta": "- `ma joon` -> `Presente (Bebo / Bebo mañana)`",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Identificas con precisión los tres estados de alternancia vocálica\"*."
+      "pregunta": "¿Es correcto decir 'Ma sain eile oma uue arvuti kätte' para 'Ayer recibí mi nueva computadora'?",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. 'Sain' es la primera persona de pasado del verbo saama (recibir/conseguir)."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "sööma [[sööma]]",
-      "jooma [[jooma]]",
-      "looma [[looma]]",
-      "vokaalivaheldus [[vokaalivaheldus]]",
-      "disain [[disain]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

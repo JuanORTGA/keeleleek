@@ -7,7 +7,8 @@ import {
   Quote, Heading, List, Eye, Edit3, Calendar, Sparkles,
   Camera, Layers, ArrowRight, ExternalLink, HelpCircle,
   Bookmark, Clock, Compass, Grid, Leaf, Trees, Upload, ImagePlus, Copy,
-  Table, ListOrdered, Minus, Lightbulb, FileText, Wand2, ArrowUpRight, Zap
+  Table, ListOrdered, Minus, Lightbulb, FileText, Wand2, ArrowUpRight, Zap,
+  CheckCircle2, FileEdit
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import ReactMarkdown from 'react-markdown';
@@ -500,12 +501,14 @@ Desde la creación de la tarjeta de identidad digital hasta la residencia electr
                         {cleanCategory(post.categoria)}
                       </div>
                       {post.publicado ? (
-                        <div className="absolute top-3 right-3 bg-emerald-500 text-white text-[9px] font-mono font-bold px-2 py-0.5 rounded-full shadow-2xs">
-                          Publicado
+                        <div className="absolute top-3 right-3 bg-white/95 backdrop-blur-md text-emerald-700 border border-emerald-200/80 text-[10px] font-mono font-bold px-2.5 py-0.5 rounded-full shadow-xs flex items-center gap-1.5 uppercase tracking-wider">
+                          <CheckCircle2 size={11} className="text-emerald-600 shrink-0" />
+                          <span>Publicado</span>
                         </div>
                       ) : (
-                        <div className="absolute top-3 right-3 bg-amber-500 text-white text-[9px] font-mono font-bold px-2 py-0.5 rounded-full shadow-2xs">
-                          Borrador
+                        <div className="absolute top-3 right-3 bg-white/95 backdrop-blur-md text-amber-700 border border-amber-200/80 text-[10px] font-mono font-bold px-2.5 py-0.5 rounded-full shadow-xs flex items-center gap-1.5 uppercase tracking-wider">
+                          <FileEdit size={11} className="text-amber-600 shrink-0" />
+                          <span>Borrador</span>
                         </div>
                       )}
                     </div>
@@ -949,14 +952,16 @@ Desde la creación de la tarjeta de identidad digital hasta la residencia electr
                       onClick={() => applyTemplate('cultural')}
                       className="px-2.5 py-1 bg-white hover:bg-[#0072CE] text-slate-700 hover:text-white rounded-lg font-mono text-[10.5px] font-bold border border-[#CCE7EB] transition-all shadow-2xs cursor-pointer flex items-center gap-1"
                     >
-                      <span>🌲 Naturaleza & Tradición</span>
+                      <Trees size={12} className="inline text-emerald-700" strokeWidth={1.5} />
+                      <span>Naturaleza & Tradición</span>
                     </button>
                     <button
                       type="button"
                       onClick={() => applyTemplate('tech')}
                       className="px-2.5 py-1 bg-white hover:bg-[#0072CE] text-slate-700 hover:text-white rounded-lg font-mono text-[10.5px] font-bold border border-[#CCE7EB] transition-all shadow-2xs cursor-pointer flex items-center gap-1"
                     >
-                      <span>💻 e-Estonia & Startups</span>
+                      <Zap size={12} className="inline text-[#0072CE]" strokeWidth={1.5} />
+                      <span>e-Estonia & Startups</span>
                     </button>
                   </div>
 
@@ -1006,8 +1011,8 @@ Desde la creación de la tarjeta de identidad digital hasta la residencia electr
                   <div className="space-y-2.5">
                     <div className="flex items-center justify-between">
                       <label className="text-[11px] font-mono font-bold text-[#002244] flex items-center gap-1.5">
-                        <span className="w-2 h-2 rounded-full bg-[#0072CE]"></span>
-                        <span>1. Foto Hero Portada (Columna Derecha):</span>
+                        <span className="w-4 h-4 rounded-md bg-[#0072CE]/10 text-[#0072CE] text-[10px] font-mono font-bold flex items-center justify-center shrink-0">1</span>
+                        <span>Foto Hero Portada (Columna Derecha):</span>
                       </label>
                       {currentPost.imagen_destacada && (
                         <button
@@ -1081,8 +1086,8 @@ Desde la creación de la tarjeta de identidad digital hasta la residencia electr
                   <div className="space-y-2.5 pt-3 border-t border-slate-100">
                     <div className="flex items-center justify-between">
                       <label className="text-[11px] font-mono font-bold text-[#002244] flex items-center gap-1.5">
-                        <span className="w-2 h-2 rounded-full bg-[#0072CE]"></span>
-                        <span>2. Foto Banner Inferior (Junto a Cita):</span>
+                        <span className="w-4 h-4 rounded-md bg-[#0072CE]/10 text-[#0072CE] text-[10px] font-mono font-bold flex items-center justify-center shrink-0">2</span>
+                        <span>Foto Banner Inferior (Junto a Cita):</span>
                       </label>
                       {currentPost.imagen_secundaria && (
                         <button
@@ -1156,8 +1161,8 @@ Desde la creación de la tarjeta de identidad digital hasta la residencia electr
                   <div className="space-y-2.5 pt-3 border-t border-slate-100">
                     <div className="flex items-center justify-between">
                       <label className="text-[11px] font-mono font-bold text-[#002244] flex items-center gap-1.5">
-                        <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-                        <span>3. Fotos Dentro del Contenido:</span>
+                        <span className="w-4 h-4 rounded-md bg-emerald-50 text-emerald-700 text-[10px] font-mono font-bold flex items-center justify-center shrink-0">3</span>
+                        <span>Fotos Dentro del Contenido:</span>
                       </label>
                     </div>
 
@@ -1229,9 +1234,9 @@ Desde la creación de la tarjeta de identidad digital hasta la residencia electr
                     {previewSummary}
                   </p>
                   <div className="text-xs font-mono text-slate-400 pt-2 border-t border-slate-100 flex items-center gap-3">
-                    <span>⏱ {currentPost.tiempo_lectura || 8} min de lectura</span>
+                    <span className="flex items-center gap-1.5"><Clock size={12} strokeWidth={1.5} /> {currentPost.tiempo_lectura || 8} min de lectura</span>
                     <span>•</span>
-                    <span>📅 {currentPost.fecha_publicacion}</span>
+                    <span className="flex items-center gap-1.5"><Calendar size={12} strokeWidth={1.5} /> {currentPost.fecha_publicacion}</span>
                   </div>
                 </div>
 
@@ -1247,10 +1252,10 @@ Desde la creación de la tarjeta de identidad digital hasta la residencia electr
                   <p className="text-xs text-slate-600 leading-relaxed">{previewSummary}</p>
                 </div>
                 <div className="lg:col-span-8 bg-[#E3F5F7] p-6 rounded-2xl border border-[#CCE7EB] grid grid-cols-4 gap-2 text-center">
-                  <div className="font-mono text-[10px] font-bold text-[#002244]">🌱 Naturaleza</div>
-                  <div className="font-mono text-[10px] font-bold text-[#002244]">⊞ Funcionalidad</div>
-                  <div className="font-mono text-[10px] font-bold text-[#002244]">🍃 Sostenibilidad</div>
-                  <div className="font-mono text-[10px] font-bold text-[#002244]">✦ Estética nórdica</div>
+                  <div className="font-mono text-[10px] font-bold text-[#002244]">Naturaleza</div>
+                  <div className="font-mono text-[10px] font-bold text-[#002244]">Funcionalidad</div>
+                  <div className="font-mono text-[10px] font-bold text-[#002244]">Sostenibilidad</div>
+                  <div className="font-mono text-[10px] font-bold text-[#002244]">Estética nórdica</div>
                 </div>
               </div>
 

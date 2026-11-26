@@ -1,211 +1,253 @@
 {
   "id_leccion": "L037",
-  "nivel": "B1",
-  "modulo": "Módulo 4 – Adjetivos, Adverbios y Pronombres",
-  "titulo": "Verbos con infinitivo en -da: tegema, nägema, tulema",
+  "nivel": "A1",
+  "modulo": "A1: Verbos en Presente (-ma / -da)",
+  "titulo": "Ruta -DA: Verbos con Infinitivo en -da (Tegema, Süüa)",
   "objetivos": [
-    "Dominar los conceptos avanzados de la lección: Verbos con infinitivo en -da: tegema, nägema, tulema"
+    "Dominar las terminaciones y variantes del segundo infinitivo estonio: -da, -ta y la vocal -a.",
+    "Aprender las formas irregulares y monosilábicas de mayor frecuencia: süüa (comer), juua (beber), teha (hacer), olla (ser/estar), tulla (venir) e minna (ir).",
+    "Dominar las estructuras modales con tahtma (querer), oskama (saber), saama (poder) y võima (tener permiso).",
+    "Construir expresiones impersonales elegantes con adjetivos: 'On hea ...-da', 'On vaja ...-da', 'On tore ...-da' y 'Mulle meeldib ...-da'."
   ],
+  "ingrediente_anterior": {
+    "titulo": "Ingredientes Anteriores de la Sopa (L035 y L036)",
+    "resumen": "En las lecciones anteriores vimos el duelo entre los dos infinitivos y exploramos a fondo el infinitivo en -MA con su familia locativa (-ma, -mas, -mast, -mata) vinculada al movimiento físico y al espacio.",
+    "conexion": "Hoy conquistamos la otra mitad del reino verbal: la Ruta -DA. Si -MA es el verbo del cuerpo y del desplazamiento físico, -DA es el verbo de la mente, el deseo, la habilidad y el juicio de valor. Con esta lección cerramos con broche de oro el Módulo 5."
+  },
   "explicacion": {
-    "texto": "#### Explicación teórica\nEn el idioma estonio, existen tres verbos de uso constante que presentan irregularidades notables en su conjugación y, sobre todo, en sus formas de **infinitivo en -da**: *tegema* (hacer/crear), *nägema* (ver/percibir) y *tulema* (venir/llegar).\n\nAl igual que en programación trabajamos con **funciones con comportamientos heredados específicos (custom overrides)**, estos tres verbos requieren que memorices sus transformaciones de raíz al conjugarse en presente y al pasar al infinitivo en `-da`:\n\n1. **tegema** (hacer):\n   - Infinitivo en -ma: *tegema*\n   - Infinitivo en -da: **teha** (Irregular)\n   - Raíz de presente: **`tee-`** -> *teen, teed, teeb, teeme, teete, teevad*.\n2. **nägema** (ver):\n   - Infinitivo en -ma: *nägema*\n   - Infinitivo en -da: **näha** (Irregular)\n   - Raíz de presente: **`näe-`** -> *näen, näed, näeb, näeme, näete, näevad*.\n3. **tulema** (venir):\n   - Infinitivo en -ma: *tulema*\n   - Infinitivo en -da: **tulla** (Irregular)\n   - Raíz de presente: **`tule-`** -> *tulen, tuled, tuleb, tuleme, tulete, tulevad*.\n\n```\nVerbo    | Infinitivo -ma | Infinitivo -da | Presente (Yo)\n---------|----------------|----------------|--------------\nHacer    | tegema         | teha           | teen\nVer      | nägema         | näha           | näen\nVenir    | tulema         | tulla          | tulen\n```\n\nEstas formas en infinitivo `-da` (*teha*, *näha*, *tulla*) se emplean cuando actúan como el verbo secundario tras verbos que exigen esta interfaz, como *tahtma* (querer) u *oskama* (saber hacer):\n- *Ma tahan tööd **teha**.* (Quiero hacer trabajo).\n- *Ma oskan koodi **näha**.* (Sé ver el código).\n- *Sa võid siia **tulla**.* (Puedes venir aquí).\n\n#### Vocabulario nuevo\n- **tegema** (hacer / programar / crear): *tegema / teha* (presente: *teen*) (pronunciación: [te-ge-ma / te-ha])\n- **nägema** (ver): *nägema / näha* (presente: *näen*) (pronunciación: [næ-ge-ma / næ-ha])\n- **tulema** (venir): *tulema / tulla* (presente: *tulen*) (pronunciación: [tu-le-ma / tul-la])\n- **oskama** (saber hacer): *oskama / osata* (presente: *oskan*) (pronunciación: [os-ka-ma])\n- **meeldima** (gustar): *meeldima / meeldida* (presente: *meeldib*) (pronunciación: [meːl-di-ma])\n\n#### Ejemplos\n1. **Ma tahan uut tarkvara teha.** (Quiero hacer un software nuevo. *teha* = Infinitivo -da).\n2. **Kas sa võid homme minu kontorisse tulla?** (¿Puedes venir mañana a mi oficina? *tulla* = Infinitivo -da).\n3. **Arendaja ei näe viga ekraanil.** (El desarrollador no ve el error en la pantalla. *nägema* en presente).\n4. **Mulle meeldib suurt süsteemi näha.** (Me gusta ver un sistema grande. *näha* = Infinitivo -da).\n5. **Juhan teeb täna uue veebilehe valmis.** (Juhan terminará de hacer la página web nueva hoy. *teeb* = Presente de *tegema*).\n6. **Me tuleme koosolekule kell kümme.** (Nosotros venimos a la reunión a las diez. *tuleme* = Presente de *tulema*).\n\n#### Diálogo contextualizado\n* **Martin:** Kas sa tahad uut disaini näha (da-inf)? (¿Quieres ver el diseño nuevo?)\n* **Laura:** Jah, ma tahan seda näha. Kas me saame seda koos teha (da-inf)? (Sí, quiero verlo. ¿Podemos hacerlo juntos?)\n* **Martin:** Jah, muidugi. Tule (Imperativo de *tulema*) minu laua juurde. (Sí, claro. Ven a mi mesa.)\n* **Laura:** Olgu, ma tulen. (Está bien, voy.)\n\n---",
+    "texto": "### La Anatomía del Infinitivo en -DA\n\nEl infinitivo en -DA (a menudo llamado *segundo infinitivo* o *infinitivo en -da*) no siempre termina en las letras 'd-a'. Según la estructura fonética de la raíz, se manifiesta en tres formas hermanas:\n\n1. **Terminación estándar `-da`**:\n   - Raíces que terminan en vocal corta: *elama* -> **elada**; *lugema* -> **lugeda**; *rääkima* -> **rääkida**; *kirjutama* -> **kirjutada**.\n\n2. **Terminación reforzada `-ta`**:\n   - Raíces con ciertas consonantes o alternancia fuerte: *vaatama* -> **vaadata**; *õppima* -> **õppida**; *hakkama* -> **hakata**; *töötama* -> **töötada**.\n\n3. **Terminación asimilada monosilábica `-a`** (¡Los verbos más frecuentes del idioma!):\n   - *sööma* (comer) -> **süüa**\n   - *jooma* (beber) -> **juua**\n   - *tegema* (hacer) -> **teha**\n   - *nägema* (ver) -> **näha**\n   - *olema* (ser/estar) -> **olla**\n   - *tulema* (venir) -> **tulla**\n   - *minema* (ir) -> **minna**\n\n```\n┌─────────────────────────────────────────────────────────────┐\n│            LOS TRES REINOS DEL INFINITIVO EN -DA            │\n├──────────────────────────┬──────────────────────────────────┤\n│  1. Verbos Modales       │  • Ma tahan magada (Quiero dor)  │\n│     (Deseo, Habilidad,   │  • Ma oskan eesti keelt rääkida  │\n│      Permiso, Poder)     │  • Kas ma saan aidata? (¿Puedo?) │\n│                          │  • Kas tohib küsida? (¿Se puede?)│\n├──────────────────────────┼──────────────────────────────────┤\n│  2. Emociones y Gustos   │  • Mulle meeldib reisida (Gusta) │\n│                          │  • Ma armastan muusikat kuulata  │\n├──────────────────────────┼──────────────────────────────────┤\n│  3. Juicios Impersonales │  • On vaja tööd teha (Hace falta)│\n│     (On + Adjetivo)      │  • On tore sind näha! (Lindo ver)│\n│                          │  • Eestis on hea elada (Bueno viv)│\n└──────────────────────────┴──────────────────────────────────┘\n```\n\n### La Fórmula Mágica: *On + Adjetivo + Infinitivo en -DA*\nEn estonio, cuando evalúas una acción usando el verbo *on* (es/está) seguido de una cualidad, esa acción SIEMPRE se expresa en infinitivo -DA:\n- *On meeldiv teiega tuttavaks saada.* (Es un placer conocerle a usted).\n- *Siin on vaikne töötada.* (Aquí es tranquilo trabajar).\n- *Seda sõna on raske hääldada.* (Esta palabra es difícil de pronunciar).\n- *Täna on vaja poodi minna.* (Hoy hace falta ir a la tienda).",
     "ejemplos": [
       {
-        "estonio": "tegema",
-        "traduccion": "hacer / programar / crear",
-        "nota_fonetica": "[tegema]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Mulle meeldib vabal ajal raamatuid lugeda.",
+        "traduccion": "Me gusta leer libros en mi tiempo libre.",
+        "nota_fonetica": "[mul-le meel-dib va-bal a-yal raa-ma-tuid lu-ge-da]",
+        "contexto": "Conversando sobre pasatiempos",
+        "porque_cambia": "Estructura 'mulle meeldib' exige infinitivo en -DA: 'lugeda'."
       },
       {
-        "estonio": "nägema",
-        "traduccion": "ver",
-        "nota_fonetica": "[nägema]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Kas sa tahad täna õhtul midagi head süüa?",
+        "traduccion": "¿Quieres comer algo rico esta noche?",
+        "nota_fonetica": "[kas sa ta-had tae-na eoh-tul mi-da-gi head suue-a]",
+        "contexto": "Proponiendo una cena en pareja o con amigos",
+        "porque_cambia": "Verbo de deseo 'tahad' rige la forma irregular en -a: 'süüa'."
       },
       {
-        "estonio": "tulema",
-        "traduccion": "venir",
-        "nota_fonetica": "[tulema]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "On väga meeldiv teiega tuttavaks saada!",
+        "traduccion": "¡Es un gran placer conocerle a usted!",
+        "nota_fonetica": "[on vae-ga meel-div tei-e-ga tut-ta-vaks saa-da]",
+        "contexto": "Fórmula de cortesía formal en una reunión de negocios",
+        "porque_cambia": "Construcción impersonal con 'on meeldiv' + infinitivo -DA 'saada'."
       },
       {
-        "estonio": "oskama",
-        "traduccion": "saber hacer",
-        "nota_fonetica": "[oskama]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Me ei saa praegu sellest projektist rääkida.",
+        "traduccion": "No podemos hablar de este proyecto en este momento.",
+        "nota_fonetica": "[me ey saa prae-gu sel-lest pro-yek-tist raea-ki-da]",
+        "contexto": "Reunión confidencial de trabajo",
+        "porque_cambia": "Modal de posibilidad 'ei saa' rige infinitivo -DA 'rääkida'."
       },
       {
-        "estonio": "meeldima",
-        "traduccion": "gustar",
-        "nota_fonetica": "[meeldima]",
-        "contexto": "Entorno profesional y técnico en Estonia",
-        "porque_cambia": "Declinación según el caso"
+        "estonio": "Täna on vaja see vana kood ümber teha.",
+        "traduccion": "Hoy hace falta rehacer este código viejo.",
+        "nota_fonetica": "[tae-na on va-ya see va-na kood uem-ber te-ha]",
+        "contexto": "Planificación de sprint de programación",
+        "porque_cambia": "Expresión de necesidad 'on vaja' rige el infinitivo irregular 'teha'."
       }
     ],
     "tablas": [
       {
-        "titulo": "Estructura de: Verbos con infinitivo en -da: tegema, nägema, tulema",
-        "encabezados": [
-          "Concepto",
-          "Estonio",
-          "Español"
-        ],
+        "titulo": "Diccionario de Transformación: Infinitivo -MA -> Infinitivo -DA",
+        "encabezados": ["Infinitivo -MA", "Infinitivo -DA", "Significado en Español", "Construcción Frecuente"],
         "filas": [
-          [
-            "tegema",
-            "tegema / teha",
-            "hacer / programar / crear"
-          ],
-          [
-            "nägema",
-            "nägema / näha",
-            "ver"
-          ],
-          [
-            "tulema",
-            "tulema / tulla",
-            "venir"
-          ],
-          [
-            "oskama",
-            "oskama / osata",
-            "saber hacer"
-          ],
-          [
-            "meeldima",
-            "meeldima / meeldida",
-            "gustar"
-          ]
+          ["rääkima", "rääkida", "hablar", "Oskan rääkida (Sé hablar)"],
+          ["elama", "elada", "vivir", "Siin on hea elada (Aquí es bueno vivir)"],
+          ["töötama", "töötada", "trabajar", "Tahan töötada (Quiero trabajar)"],
+          ["õppima", "õppida", "estudiar", "Mulle meeldib õppida (Me gusta estudiar)"],
+          ["lugema", "lugeda", "leer", "On vaja lugeda (Hace falta leer)"],
+          ["sööma", "süüa", "comer", "Tahan süüa (Quiero comer)"],
+          ["jooma", "juua", "beber", "Võin vett juua? (¿Puedo beber agua?)"],
+          ["tegema", "teha", "hacer", "Saan seda teha (Puedo hacer esto)"],
+          ["olema", "olla", "ser / estar", "On tore siin olla (Es lindo estar aquí)"],
+          ["minema", "minna", "ir", "Tahan linna minna (Quiero ir a la ciudad)"],
+          ["tulema", "tulla", "venir", "Kas tohib tulla? (¿Se permite venir?)"]
         ]
       }
-    ],
-    "notes_culturales": "En Estonia, el ecosistema de startups tecnológicas fomenta el uso híbrido de términos técnicos estonios e ingleses."
+    ]
   },
   "vocabulario": [
     {
-      "palabra": "tegema",
-      "traduccion": "hacer / programar / crear",
-      "pronunciacion_ipa": "[tegema]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "tegema / teha",
-        "genitivo": "tegema / teha",
-        "partitivo": "tegema / teha"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "teha",
+      "traduccion": "hacer (infinitivo -da de tegema)",
+      "ejemplo": "Mida sa tahad täna teha?",
+      "audio": "teha"
     },
     {
-      "palabra": "nägema",
-      "traduccion": "ver",
-      "pronunciacion_ipa": "[nägema]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "nägema / näha",
-        "genitivo": "nägema / näha",
-        "partitivo": "nägema / näha"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "süüa",
+      "traduccion": "comer (infinitivo -da de sööma)",
+      "ejemplo": "Mul on kõht tühi, tahan süüa.",
+      "audio": "süüa"
     },
     {
-      "palabra": "tulema",
-      "traduccion": "venir",
-      "pronunciacion_ipa": "[tulema]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "tulema / tulla",
-        "genitivo": "tulema / tulla",
-        "partitivo": "tulema / tulla"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "juua",
+      "traduccion": "beber (infinitivo -da de jooma)",
+      "ejemplo": "Palun anna mulle vett juua.",
+      "audio": "juua"
     },
     {
-      "palabra": "oskama",
-      "traduccion": "saber hacer",
-      "pronunciacion_ipa": "[oskama]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "oskama / osata",
-        "genitivo": "oskama / osata",
-        "partitivo": "oskama / osata"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "olla",
+      "traduccion": "ser / estar (infinitivo -da de olema)",
+      "ejemplo": "Tahaksin alati rahulik olla.",
+      "audio": "olla"
     },
     {
-      "palabra": "meeldima",
-      "traduccion": "gustar",
-      "pronunciacion_ipa": "[meeldima]",
-      "tipo": "verbo",
-      "casos_relevantes": {
-        "nominativo": "meeldima / meeldida",
-        "genitivo": "meeldima / meeldida",
-        "partitivo": "meeldima / meeldida"
-      },
-      "frase_ejemplo": "See on näidislause.",
-      "traduccion_ejemplo": "Esta es una frase de ejemplo."
+      "palabra": "minna",
+      "traduccion": "ir (infinitivo -da de minema)",
+      "ejemplo": "On aeg koju minna.",
+      "audio": "minna"
+    },
+    {
+      "palabra": "tulla",
+      "traduccion": "venir (infinitivo -da de tulema)",
+      "ejemplo": "Kas sa saad homme peole tulla?",
+      "audio": "tulla"
     }
   ],
   "dialogos": [
     {
-      "titulo": "Conversación en la oficina",
-      "contexto": "Hablando sobre el desarrollo de software",
+      "titulo": "Restoranis lauda valimas (Eligiendo mesa en el restaurante)",
+      "contexto": "Liis y Oliver llegan a un restaurante en la plaza del ayuntamiento de Tallinn.",
       "lineas": [
         {
-          "personaje": "Martin",
-          "estonio": "Tere! Kuidas kood edeneb?",
-          "traduccion": "¡Hola! ¿Cómo va el código?",
-          "tiempo": "presente"
+          "hablante": "Liis",
+          "texto": "Tere õhtust! Kas siin aknaservas on vaba lauda?",
+          "traduccion": "¡Buenas tardes! ¿Hay mesa libre aquí junto a la ventana?",
+          "audio": "Tere õhtust! Kas siin aknaservas on vaba lauda?"
         },
         {
-          "personaje": "Laura",
-          "estonio": "Kõik töötab suurepäraselt.",
-          "traduccion": "Todo funciona excelentemente.",
-          "tiempo": "presente"
+          "hablante": "Kelner",
+          "texto": "Jah, muidugi! Siin on väga mugav istuda ja vanalinna vaadata.",
+          "traduccion": "¡Sí, por supuesto! Aquí es muy cómodo sentarse (istuda) y mirar el casco antiguo (vaadata).",
+          "audio": "Jah, muidugi! Siin on väga mugav istuda ja vanalinna vaadata."
+        },
+        {
+          "hablante": "Oliver",
+          "texto": "Suurepärane. Mida sa soovid juua, Liis?",
+          "traduccion": "Excelente. ¿Qué deseas beber, Liis? (juua)",
+          "audio": "Suurepärane. Mida sa soovid juua, Liis?"
+        },
+        {
+          "hablante": "Liis",
+          "texto": "Ma tahan sooja teed juua ja midagi kerget süüa.",
+          "traduccion": "Quiero beber té caliente (juua) y comer algo ligero (süüa).",
+          "audio": "Ma tahan sooja teed juua ja midagi kerget süüa."
+        },
+        {
+          "hablante": "Kelner",
+          "texto": "Väga hea, ma saan teile kohe menüü tuua.",
+          "traduccion": "Muy bien, puedo traerles el menú enseguida. (tuua)",
+          "audio": "Väga hea, ma saan teile kohe menüü tuua."
         }
       ]
     }
   ],
+  "tarea_cuaderno": {
+    "titulo": "Tarea para el Cuaderno: La Gran Maestría del Infinitivo -DA",
+    "instrucciones": "Abre tu cuaderno físico de estonio. Esta es la última clase del Módulo 5, así que realizaremos una integración total de la teoría y la práctica escrita a mano.",
+    "secciones": [
+      {
+        "seccion": "1. Laboratorio de Conversión de Infinitivos",
+        "tipo": "analisis",
+        "instruccion": "Escribe en tu cuaderno la forma en -DA para cada uno de los verbos dados en forma -MA. Marca con asterisco los monosilábicos irregulares.",
+        "items": [
+          "a) elama -> _______ | töötama -> _______",
+          "b) rääkima -> _______ | lugema -> _______",
+          "c) sööma -> *_______ | jooma -> *_______",
+          "d) tegema -> *_______ | olema -> *_______",
+          "e) minema -> *_______ | tulema -> *_______"
+        ]
+      },
+      {
+        "seccion": "2. Construcción con Verbos Modales",
+        "tipo": "transformacion",
+        "instruccion": "Completa cada oración en tu cuaderno usando la forma -DA adecuada según el sentido.",
+        "items": [
+          "1. Ma tahan täna õhtul sõpradega restorani (minema) -> ____________________________________",
+          "2. Kas sa oskad seda vana laulu (laulma / laulda)? -> ____________________________________",
+          "3. Me ei saa homme koosolekule (tulema) -> _______________________________________________",
+          "4. Ta tahab pärast tööd natuke (magama) -> ________________________________________________"
+        ]
+      },
+      {
+        "seccion": "3. Traducción Activa de Expresiones Impersonales",
+        "tipo": "traduccion_activa",
+        "instruccion": "Traduce al estonio aplicando la estructura 'On + adjetivo + infinitivo en -DA'.",
+        "items": [
+          "1. Es muy agradable vivir en Estonia.",
+          "2. Es difícil hablar estonio sin cometer errores.",
+          "3. Hace falta comprar pan y queso en la tienda.",
+          "4. Es bueno saber la respuesta correcta."
+        ]
+      },
+      {
+        "seccion": "4. Ensayo Personal de Culminación de Módulo",
+        "tipo": "redaccion",
+        "instruccion": "Escribe en tu cuaderno un texto integrador de 5 oraciones usando verbos en presente, objetos en genitivo/partitivo y el doble infinitivo.",
+        "items": [
+          "Oración 1 (Presente habitual): Qué haces habitualmente en la semana.",
+          "Oración 2 (Gusto con meeldib + DA): Qué actividad disfrutas hacer en tu tiempo libre.",
+          "Oración 3 (Obligación con pean + MA): Qué tarea tienes que completar obligatoriamente.",
+          "Oración 4 (Deseo con tahan + DA): Qué meta o deseo quieres cumplir este año.",
+          "Oración 5 (Juicio impersonal con On + DA): Una reflexión tuya sobre aprender estonio (ej. On huvitav / On tore...)."
+        ]
+      }
+    ],
+    "guia_apoyo": {
+      "resumen_rapido": "Formas -DA esenciales: süüa, juua, teha, olla, tulla, minna. Se usan obligatoriamente con tahtma, oskama, saama, võima, meeldima y fórmulas impersonales 'on vaja / on hea / on tore'.",
+      "errores_comunes": "Confundir 'minema' (-MA) con 'minna' (-DA). Cuando dices 'Quiero ir' dices 'Ma tahan minna' (con -DA), pero cuando dices 'Voy a dormir' dices 'Lähen magama' (con -MA).",
+      "consejo_estudio": "Crea tarjetas de memoria (flashcards) para los 6 irregulares de oro: sööma/süüa, jooma/juua, tegema/teha, olema/olla, tulema/tulla, minema/minna."
+    }
+  },
+  "siguiente_ingrediente": {
+    "titulo": "¡Módulo 5 Conquistado! Siguiente Ingrediente: El Mundo del Pasado (L038)",
+    "descripcion": "¡Felicidades! Has dominado el presente, el objeto directo y los dos infinitivos del estonio.",
+    "puente": "En la próxima lección (L038), cruzaremos la frontera hacia el Nivel A2 y abriremos el Módulo 6: El Mundo del Pasado (Lihtminevik). Aprenderás a contar anécdotas, viajes e historias de lo que viviste en el pasado."
+  },
   "ejercicios": [
     {
+      "id": "e1",
       "tipo": "opcion_multiple",
-      "instruccion": "Selecciona la traducción correcta al estonio para la frase: *\"Quiero hacer esto\"*.",
-      "pregunta": "Opciones:",
+      "pregunta": "¿Cuál es la forma correcta del infinitivo en -DA para el verbo 'sööma' (comer)?",
+      "opciones": ["süüa", "sööda", "sööta", "söön"],
+      "respuesta_correcta": 0,
+      "explicacion": "'Sööma' es un verbo monosilábico cuya forma en -DA es irregular y se convierte en 'süüa' (al igual que jooma -> juua)."
+    },
+    {
+      "id": "e2",
+      "tipo": "completar",
+      "pregunta": "Completa con la forma en -DA adecuada: 'On väga tore sind jälle _____ (nägema)'.",
+      "opciones": ["näha", "nägema", "nähkuda", "näen"],
+      "respuesta_correcta": "näha",
+      "explicacion": "La expresión impersonal 'on tore' rige el infinitivo en -DA, cuya forma irregular para nägema es 'näha'."
+    },
+    {
+      "id": "e3",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se dice correctamente en estonio 'Quiero ir al cine'?",
       "opciones": [
-        "- a) *Ma tahan seda tegema.*"
+        "Ma tahan minna kinno.",
+        "Ma tahan minema kinno.",
+        "Ma lähen minna kinno.",
+        "Ma pean minna kinno."
       ],
-      "respuesta_correcta": "b",
-      "feedback": "Opción b es correcta. Feedback: *\"¡Excelente! El verbo 'tahtma' (querer) exige la forma en infinitivo -da, que para tegema es 'teha'\"*."
+      "respuesta_correcta": 0,
+      "explicacion": "'Tahtma' (tahan) exige siempre el infinitivo en -DA, que para minema es 'minna': 'Ma tahan minna kinno'."
     },
     {
-      "tipo": "rellenar_hueco",
-      "instruccion": "Escribe el infinitivo irregular en -da del verbo \"tulema\" (*tulla*) para completar la frase: \"Puedes venir\".",
-      "pregunta": "Frase: `Sa võid ____________ (tulema) siia.`",
-      "respuesta_correcta": "tulla",
-      "feedback": "Entrada esperada: `tulla`. Feedback: *\"¡Correcto! El infinitivo en -da de tulema es tulla\"*."
-    },
-    {
+      "id": "e4",
       "tipo": "verdadero_falso",
-      "instruccion": "Asocia el infinitivo en -ma con la conjugación en presente de 3ª persona singular.",
-      "pregunta": "- `tegema` -> `teeb` (Él hace)",
-      "respuesta_correcta": "Verdadero",
-      "feedback": "Al emparejar correctamente: *\"¡Estupendo! Dominas el presente de los tres verbos irregulares clave\"*."
+      "pregunta": "¿Es correcto decir 'Mulle meeldib eesti keelt õppida' para expresar 'Me gusta aprender estonio'?",
+      "opciones": ["Verdadero", "Falso"],
+      "respuesta_correcta": 0,
+      "explicacion": "Es Verdadero. La construcción 'mulle meeldib' exige de manera obligatoria el infinitivo en -DA ('õppida')."
     }
-  ],
-  "pronunciacion_especial": {
-    "reglas": "La entonación cae siempre en la primera sílaba de la palabra en estonio.",
-    "ejemplos_audio": [
-      "tegema [[tegema]]",
-      "nägema [[nägema]]",
-      "tulema [[tulema]]",
-      "oskama [[oskama]]",
-      "meeldima [[meeldima]]"
-    ]
-  },
-  "referencias": "Keeleleek Technical Study Guide"
+  ]
 }

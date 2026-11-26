@@ -167,47 +167,47 @@ export const AdminExamenes = () => {
   );
 
   return (
-    <div className="p-8 space-y-6 max-w-7xl mx-auto">
-      {/* Header */}
-      <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+    <div className="p-6 md:p-10 space-y-8 max-w-7xl mx-auto font-sans text-left">
+      {/* Header Estilo Pinterest Board */}
+      <div className="bg-white border border-[#E5E5E5] rounded-[32px] p-6 sm:p-8 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-6">
         <div>
-          <span className="font-sans text-[10px] text-[#0072CE] font-bold tracking-widest uppercase mb-1 block">
-            Evaluación y Exámenes
-          </span>
-          <h1 className="text-3xl font-bold text-slate-900 tracking-tight mb-2 flex items-center gap-2">
-            <List className="text-[#0072CE] w-6 h-6" />
-            Gestor de Exámenes
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0072CE]/10 text-[#0072CE] text-xs font-bold uppercase tracking-wider mb-2">
+            <List size={14} />
+            <span>Evaluación & Certificaciones</span>
+          </div>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+            Gestor de Exámenes & Banco de Preguntas
           </h1>
-          <p className="text-sm text-slate-500 mt-1">
-            Administra las evaluaciones de cada módulo y el banco de preguntas.
+          <p className="text-slate-500 text-xs sm:text-sm mt-1 max-w-xl">
+            Administra las evaluaciones curriculares de cada módulo, porcentaje de aprobación y preguntas autocalificadas.
           </p>
         </div>
         
-        <div className="flex items-center gap-3 w-full md:w-auto bg-white p-2 rounded-full border border-slate-100 shadow-sm">
-          <div className="relative w-full md:w-64">
-            <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" size={16} />
+        <div className="flex items-center gap-3 flex-wrap">
+          <div className="flex items-center gap-2 bg-[#E9E9E9] rounded-full px-4 py-2 w-full sm:w-64">
+            <Search className="text-slate-500" size={15} />
             <input
               type="text"
               placeholder={activeTab === 'examenes' ? "Buscar exámenes..." : "Buscar preguntas..."}
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              className="pl-11 pr-4 py-2 bg-transparent text-sm w-full outline-none"
+              className="bg-transparent text-xs text-slate-800 placeholder-slate-500 w-full focus:outline-none font-medium"
             />
           </div>
           {!isModalOpen && (
             <div className="flex gap-2">
               <button 
-                className="bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider flex items-center transition-all shadow-sm whitespace-nowrap" 
+                className="bg-[#E9E9E9] hover:bg-[#D9D9D9] text-slate-800 px-5 py-2.5 rounded-full text-xs font-bold flex items-center transition-all cursor-pointer whitespace-nowrap" 
                 onClick={() => setEditingExamen({ id: 'new', titulo: '', descripcion: '', duracion_min: 20, nota_minima: 70, nivel_mcer: 'A1', modulo_id: '' })}
               >
-                <Plus size={16} className="mr-2 text-[#0072CE]" />
+                <Plus size={15} className="mr-1.5 text-[#0072CE]" />
                 Nuevo Examen
               </button>
               <button 
-                className="bg-black hover:bg-slate-800 text-white px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider flex items-center transition-all shadow-md hover:shadow-lg whitespace-nowrap" 
+                className="bg-[#111111] hover:bg-[#0072CE] text-white px-5 py-2.5 rounded-full text-xs font-bold flex items-center transition-all shadow-xs cursor-pointer whitespace-nowrap" 
                 onClick={() => setIsModalOpen(true)}
               >
-                <Plus size={16} className="mr-2" />
+                <Plus size={15} className="mr-1.5" />
                 Importar Preguntas
               </button>
             </div>
@@ -239,27 +239,29 @@ export const AdminExamenes = () => {
         )}
       </AnimatePresence>
 
-      {/* Tabs */}
-      <div className="flex items-center gap-4 border-b border-slate-200">
+      {/* Tabs Estilo Pills de Pinterest */}
+      <div className="flex items-center gap-2 bg-[#E9E9E9] p-1.5 rounded-full w-fit">
         <button
           onClick={() => setActiveTab('examenes')}
-          className={`px-4 py-3 text-sm font-bold border-b-2 transition-colors flex items-center gap-2 ${
+          className={`px-5 py-2 rounded-full text-xs font-bold transition-all flex items-center gap-2 ${
             activeTab === 'examenes' 
-              ? 'border-[#0072CE] text-[#0072CE]' 
-              : 'border-transparent text-slate-500 hover:text-slate-800'
+              ? 'bg-[#111111] text-white shadow-xs' 
+              : 'text-slate-700 hover:text-slate-900'
           }`}
         >
-          <List size={18} /> Exámenes Registrados
+          <List size={15} /> 
+          <span>Exámenes Registrados ({examenes.length})</span>
         </button>
         <button
           onClick={() => setActiveTab('preguntas')}
-          className={`px-4 py-3 text-sm font-bold border-b-2 transition-colors flex items-center gap-2 ${
+          className={`px-5 py-2 rounded-full text-xs font-bold transition-all flex items-center gap-2 ${
             activeTab === 'preguntas' 
-              ? 'border-[#0072CE] text-[#0072CE]' 
-              : 'border-transparent text-slate-500 hover:text-slate-800'
+              ? 'bg-[#111111] text-white shadow-xs' 
+              : 'text-slate-700 hover:text-slate-900'
           }`}
         >
-          <Database size={18} /> Banco de Preguntas
+          <Database size={15} /> 
+          <span>Banco de Preguntas ({preguntas.length})</span>
         </button>
       </div>
 
@@ -402,7 +404,7 @@ export const AdminExamenes = () => {
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
-              className="bg-white border border-slate-200 rounded-[24px] p-6 md:p-8 shadow-2xl max-w-lg w-full space-y-6 relative overflow-hidden"
+              className="bg-white border border-slate-200 rounded-[24px] p-6 md:p-8 shadow-xs border border-slate-200/80 max-w-lg w-full space-y-6 relative overflow-hidden"
             >
               <div className="absolute top-0 left-0 right-0 h-1 bg-[#0072CE]"></div>
               
@@ -493,7 +495,7 @@ export const AdminExamenes = () => {
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
-              className="bg-white border border-slate-200 rounded-[24px] p-6 md:p-8 shadow-2xl max-w-lg w-full space-y-6 relative overflow-hidden"
+              className="bg-white border border-slate-200 rounded-[24px] p-6 md:p-8 shadow-xs border border-slate-200/80 max-w-lg w-full space-y-6 relative overflow-hidden"
             >
               <div className="absolute top-0 left-0 right-0 h-1 bg-[#0072CE]"></div>
               

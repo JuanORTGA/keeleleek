@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { useAdminEjercicios } from '../../hooks/useAdminEjercicios';
-import { Search, Plus, Filter, Loader2, Edit2, Trash2, PenTool } from 'lucide-react';
+import { Search, Plus, Filter, Loader2, Edit2, Trash2, PenTool, BookOpen } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Card from '../../components/ui/Card';
 import Input from '../../components/ui/Input';
@@ -50,36 +51,45 @@ export const AdminEjercicios = () => {
   );
 
   return (
-    <div className="p-8 space-y-6 max-w-7xl mx-auto">
-      {/* Header */}
-      <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+    <div className="p-6 md:p-10 space-y-8 max-w-7xl mx-auto font-sans text-left">
+      {/* Header Estilo Pinterest Board */}
+      <div className="bg-white border border-[#E5E5E5] rounded-[32px] p-6 sm:p-8 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-6">
         <div>
-          <span className="font-sans text-[10px] text-[#0072CE] font-bold tracking-widest uppercase mb-1 block">
-            Módulo de Práctica
-          </span>
-          <h1 className="text-3xl font-bold text-slate-900 tracking-tight mb-2 flex items-center gap-2">
-            <PenTool className="text-[#0072CE] w-6 h-6" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0072CE]/10 text-[#0072CE] text-xs font-bold uppercase tracking-wider mb-2">
+            <PenTool size={14} />
+            <span>Ejercicios & Práctica Interactiva</span>
+          </div>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight flex items-center gap-2">
             Gestor de Ejercicios
           </h1>
-          <p className="text-sm text-slate-500 mt-1">
-            Administra los ejercicios prácticos para cada lección.
+          <p className="text-slate-500 text-xs sm:text-sm mt-1 max-w-xl">
+            Administra los ejercicios prácticos para cada lección, preguntas de opción múltiple y completar espacios.
           </p>
+          <div className="mt-3">
+            <Link
+              to="/admin/cuadernos"
+              className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#E9E9E9] text-slate-700 text-xs font-bold hover:bg-[#D9D9D9] transition-colors"
+            >
+              <BookOpen size={13} />
+              <span>Ir al Gestor de Cuadernos (Töövihik) →</span>
+            </Link>
+          </div>
         </div>
         
-        <div className="flex items-center gap-3 w-full md:w-auto bg-white p-2 rounded-full border border-slate-100 shadow-sm">
-          <div className="relative w-full md:w-64">
-            <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" size={16} />
+        <div className="flex items-center gap-3 flex-wrap">
+          <div className="flex items-center gap-2 bg-[#E9E9E9] rounded-full px-4 py-2 w-full sm:w-64">
+            <Search className="text-slate-500" size={15} />
             <input
               type="text"
               placeholder="Buscar ejercicios..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              className="pl-11 pr-4 py-2 bg-transparent text-sm w-full outline-none"
+              className="bg-transparent text-xs text-slate-800 placeholder-slate-500 w-full focus:outline-none font-medium"
             />
           </div>
           {!isModalOpen && (
             <button 
-              className="bg-black hover:bg-slate-800 text-white px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider flex items-center transition-all shadow-md hover:shadow-lg whitespace-nowrap" 
+              className="bg-[#111111] hover:bg-[#0072CE] text-white px-6 py-2.5 rounded-full text-xs font-bold flex items-center transition-all shadow-xs whitespace-nowrap cursor-pointer" 
               onClick={handleNew}
             >
               <Plus size={16} className="mr-2" />

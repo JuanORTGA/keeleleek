@@ -411,11 +411,9 @@ export const BlogPost = ({ post: propPost, postLoading: propLoading, error: prop
                   </td>
                 ),
                 hr: () => (
-                  <div className="my-8 flex items-center justify-center gap-2 select-none">
+                  <div className="my-8 flex items-center justify-center gap-3 select-none">
                     <span className="h-px bg-[#CCE7EB] flex-1"></span>
-                    <span className="w-2 h-2 rounded-full bg-[#0072CE]/30"></span>
-                    <span className="w-2.5 h-2.5 rounded-full bg-[#0072CE]"></span>
-                    <span className="w-2 h-2 rounded-full bg-[#0072CE]/30"></span>
+                    <span className="text-[11px] font-mono font-bold tracking-widest text-[#0072CE]/50">✦</span>
                     <span className="h-px bg-[#CCE7EB] flex-1"></span>
                   </div>
                 ),

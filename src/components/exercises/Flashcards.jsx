@@ -98,9 +98,9 @@ export const Flashcards = ({ words, onComplete }) => {
         >
           {/* Front (Estonian) */}
           <div className="absolute inset-0 backface-hidden w-full h-full">
-            <div className="w-full h-full bg-white rounded-3xl shadow-lg shadow-slate-200/50 border-2 border-slate-100 flex flex-col items-center justify-center p-8 transition-transform group-hover:-translate-y-1 group-hover:shadow-xl group-hover:shadow-[#0072CE]/10">
+            <div className="w-full h-full bg-white rounded-3xl shadow-2xs border border-slate-200/70 shadow-slate-200/50 border-2 border-slate-100 flex flex-col items-center justify-center p-8 transition-transform group-hover:-translate-y-1 group-hover:shadow-xs border border-slate-200/80 group-hover:shadow-[#0072CE]/10">
               <span className="text-xs font-bold text-slate-400 tracking-widest uppercase mb-6 flex items-center gap-2">
-                <div className="w-2 h-2 rounded-full bg-[#0072CE]" />
+                <span className="px-1.5 py-0.5 rounded-md bg-[#0072CE]/10 text-[#0072CE] font-mono text-[10px] font-bold">ET</span>
                 Estonio
               </span>
               <h2 className="text-4xl md:text-5xl font-extrabold text-slate-900 text-center">
@@ -119,9 +119,9 @@ export const Flashcards = ({ words, onComplete }) => {
 
           {/* Back (Spanish) */}
           <div className="absolute inset-0 backface-hidden w-full h-full rotate-y-180">
-            <div className="w-full h-full bg-[#0072CE] text-white rounded-3xl shadow-lg shadow-[#0072CE]/30 border-2 border-[#0072CE] flex flex-col items-center justify-center p-8">
+            <div className="w-full h-full bg-[#0072CE] text-white rounded-3xl shadow-2xs border border-slate-200/70 shadow-[#0072CE]/30 border-2 border-[#0072CE] flex flex-col items-center justify-center p-8">
               <span className="text-xs font-bold text-blue-200 tracking-widest uppercase mb-6 flex items-center gap-2">
-                <div className="w-2 h-2 rounded-full bg-white" />
+                <span className="px-1.5 py-0.5 rounded-md bg-white/20 text-white font-mono text-[10px] font-bold">ES</span>
                 Español
               </span>
               <h2 className="text-3xl md:text-4xl font-bold text-center leading-tight">
