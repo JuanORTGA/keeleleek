@@ -1,0 +1,1051 @@
+{
+  "version": "1.0",
+  "generado": "2026-11-28",
+  "fuente": "src/data/grammarData.js",
+  "total_temas": 61,
+  "total_elementos_clasificados": 67,
+  "niveles": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "nodos": [
+    {
+      "slug": "nimetav",
+      "numero": 1,
+      "nombre_et": "Nimetav",
+      "nombre_es": "Nominativo",
+      "nivel": "A1",
+      "categoria": "casos",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "omastav",
+      "numero": 2,
+      "nombre_et": "Omastav",
+      "nombre_es": "Genitivo",
+      "nivel": "A1",
+      "categoria": "casos",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "nimetav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "osastav",
+      "numero": 3,
+      "nombre_et": "Osastav",
+      "nombre_es": "Partitivo",
+      "nivel": "A1",
+      "categoria": "casos",
+      "introduccion": "A1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "nimetav",
+        "omastav"
+      ],
+      "subfases": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "sisseytlev",
+      "numero": 4,
+      "nombre_et": "Sisseütlev",
+      "nombre_es": "Illativo",
+      "nivel": "A1",
+      "categoria": "casos",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "omastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "seesytlev",
+      "numero": 5,
+      "nombre_et": "Seesütlev",
+      "nombre_es": "Inesivo",
+      "nivel": "A1",
+      "categoria": "casos",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "omastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "seestytlev",
+      "numero": 6,
+      "nombre_et": "Seestütlev",
+      "nombre_es": "Elativo",
+      "nivel": "A1",
+      "categoria": "casos",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "omastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "alaleutlev",
+      "numero": 7,
+      "nombre_et": "Alaleütlev",
+      "nombre_es": "Alativo",
+      "nivel": "A2",
+      "categoria": "casos",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "omastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "alalytlev",
+      "numero": 8,
+      "nombre_et": "Alalütlev",
+      "nombre_es": "Adesivo",
+      "nivel": "A2",
+      "categoria": "casos",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "omastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "alaltutlev",
+      "numero": 9,
+      "nombre_et": "Alaltütlev",
+      "nombre_es": "Ablativo",
+      "nivel": "A2",
+      "categoria": "casos",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "omastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "saav",
+      "numero": 10,
+      "nombre_et": "Saav",
+      "nombre_es": "Translativo",
+      "nivel": "B1",
+      "categoria": "casos",
+      "introduccion": "B1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "omastav",
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "rajav",
+      "numero": 11,
+      "nombre_et": "Rajav",
+      "nombre_es": "Terminativo",
+      "nivel": "B1",
+      "categoria": "casos",
+      "introduccion": "B1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "omastav",
+        "osastav",
+        "saav",
+        "olev",
+        "ilmautlev",
+        "kaasaütlev"
+      ],
+      "subfases": null,
+      "roik": true,
+      "revisar": false
+    },
+    {
+      "slug": "olev",
+      "numero": 12,
+      "nombre_et": "Olev",
+      "nombre_es": "Esivo",
+      "nivel": "B1",
+      "categoria": "casos",
+      "introduccion": "B1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "omastav",
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": true,
+      "revisar": false
+    },
+    {
+      "slug": "ilmautlev",
+      "numero": 13,
+      "nombre_et": "Ilmaütlev",
+      "nombre_es": "Abesivo",
+      "nivel": "A2",
+      "categoria": "casos",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "omastav",
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": true,
+      "revisar": false
+    },
+    {
+      "slug": "kaasaütlev",
+      "numero": 14,
+      "nombre_et": "Kaasaütlev",
+      "nombre_es": "Comitativo",
+      "nivel": "A1",
+      "categoria": "casos",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "omastav",
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": true,
+      "revisar": false
+    },
+    {
+      "slug": "tuupsona-maja",
+      "numero": 1,
+      "nombre_et": "Tüüpsõna MAJA (Casa)",
+      "nombre_es": "Patrón Vocálico Regular Bísilabo sin Gradación",
+      "nivel": "A1",
+      "categoria": "declinacion",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "omastav",
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "tuupsona"
+    },
+    {
+      "slug": "tuupsona-linn",
+      "numero": 2,
+      "nombre_et": "Tüüpsõna LINN (Ciudad)",
+      "nombre_es": "Patrón Monosílabo en Consonante Fuerte con Vocal Temática (-a / -i)",
+      "nivel": "A1",
+      "categoria": "declinacion",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "omastav",
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "tuupsona"
+    },
+    {
+      "slug": "tuupsona-inimene-ne",
+      "numero": 3,
+      "nombre_et": "Sufiks -NE → -SE (INIMENE / EESTLANE)",
+      "nombre_es": "Personas, Nacionalidades y Adjetivos Terminados en -NE",
+      "nivel": "A1",
+      "categoria": "declinacion",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "omastav",
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "tuupsona"
+    },
+    {
+      "slug": "tuupsona-kott-kass",
+      "numero": 4,
+      "nombre_et": "Nõrgenev Astmevaheldus (KOTT)",
+      "nombre_es": "Gradación Cuantitativa Debilitante (Grado Fuerte → Grado Débil)",
+      "nivel": "A1",
+      "categoria": "declinacion",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "omastav",
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "tuupsona"
+    },
+    {
+      "slug": "tuupsona-server-arvuti",
+      "numero": 5,
+      "nombre_et": "Tehnilised Laensõnad (SERVER / ARVUTI)",
+      "nombre_es": "Declinación de Términos Internacionales, Startups y Léxico IT",
+      "nivel": "A2",
+      "categoria": "declinacion",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "omastav",
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "tuupsona"
+    },
+    {
+      "slug": "tuupsona-kusimus-us",
+      "numero": 6,
+      "nombre_et": "Abstraktsed Nimisõnad -US (KÜSIMUS / VASTUS)",
+      "nombre_es": "Sustantivos Abstractos, Administrativos y Técnicos en -US",
+      "nivel": "A2",
+      "categoria": "declinacion",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "omastav",
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "tuupsona"
+    },
+    {
+      "slug": "tuupsona-tuba-jogi",
+      "numero": 7,
+      "nombre_et": "Laadivaheldus (TUBA / JÕGI)",
+      "nombre_es": "Gradación Cualitativa: Caída o Mutación de Consonante (b/g/d → ∅)",
+      "nivel": "A2",
+      "categoria": "declinacion",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "omastav",
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "tuupsona"
+    },
+    {
+      "slug": "tuupsona-vesi-uus",
+      "numero": 8,
+      "nombre_et": "Tüvemuutused (VESI / UUS)",
+      "nombre_es": "Palabras Antiguas en -si / -s con Mutación de Raíz",
+      "nivel": "A2",
+      "categoria": "declinacion",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "omastav",
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "tuupsona"
+    },
+    {
+      "slug": "tuupsona-mote-sobra",
+      "numero": 9,
+      "nombre_et": "Tugevnev Astmevaheldus (MÕTE)",
+      "nombre_es": "Gradación Fortalecedora Inversa (Grado Débil → Grado Fuerte)",
+      "nivel": "B1",
+      "categoria": "declinacion",
+      "introduccion": "B1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "omastav",
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "tuupsona"
+    },
+    {
+      "slug": "luhike-sisseytlev",
+      "numero": 101,
+      "nombre_et": "Lühike Sisseütlev",
+      "nombre_es": "El Illativo Corto Fonético",
+      "nivel": "A2",
+      "categoria": "locativos",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "sisseytlev"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "tagasonad-ruumis-triad",
+      "numero": 103,
+      "nombre_et": "Kohasuhete Tagasõnad (Alla / All / Alt)",
+      "nombre_es": "Posposiciones Espaciales en Tríada (Debajo, Encima, Delante, Detrás, Junto a)",
+      "nivel": "A2",
+      "categoria": "locativos",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "seesytlev",
+        "alalytlev"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "posposicion"
+    },
+    {
+      "slug": "ruumi-susteem",
+      "numero": 102,
+      "nombre_et": "Ruumi Süsteem",
+      "nombre_es": "Criterios Ontológicos: Interior vs Exterior",
+      "nivel": "B1",
+      "categoria": "locativos",
+      "introduccion": "B1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "seesytlev",
+        "alalytlev"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "posposicion"
+    },
+    {
+      "slug": "kaassonad-rektsioon",
+      "numero": 104,
+      "nombre_et": "Kaassõnade Rektsioon (Tagasõnad ja Eessõnad)",
+      "nombre_es": "Preposiciones y Posposiciones de Régimen (Genitivo vs Partitivo vs Elativo)",
+      "nivel": "B1",
+      "categoria": "locativos",
+      "introduccion": "B1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "omastav",
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "posposicion"
+    },
+    {
+      "slug": "ma-da-infinitivid",
+      "numero": 201,
+      "nombre_et": "-MA vs -DA Infinitivid",
+      "nombre_es": "La Dualidad de Infinitivos",
+      "nivel": "A1",
+      "categoria": "verbos",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "olevik-ja-eitamine"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "neli-pohivormi",
+      "numero": 202,
+      "nombre_et": "Neli Põhivormi",
+      "nombre_es": "Las 4 Formas Básicas del Verbo",
+      "nivel": "A1",
+      "categoria": "verbos",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "olevik-ja-eitamine"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "olevik-ja-eitamine",
+      "numero": 203,
+      "nombre_et": "Olevik ja Eitamine",
+      "nombre_es": "Presente Indicativo y Ley de Negación",
+      "nivel": "A1",
+      "categoria": "verbos",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "nimetav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "lihtminevik",
+      "numero": 204,
+      "nombre_et": "Lihtminevik",
+      "nombre_es": "Pasado Simple (Pretérito Indefinido)",
+      "nivel": "A2",
+      "categoria": "verbos",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "olevik-ja-eitamine"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "tulevik-aspekt",
+      "numero": 205,
+      "nombre_et": "Tulevik ja Aspekt",
+      "nombre_es": "Expresión del Futuro y Aspecto Verbal",
+      "nivel": "A2",
+      "categoria": "verbos",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "olevik-ja-eitamine"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "tingiv-ja-kaskiv",
+      "numero": 206,
+      "nombre_et": "Tingiv ja Käskiv Kõneviis",
+      "nombre_es": "Modos Condicional e Imperativo",
+      "nivel": "A2",
+      "categoria": "verbos",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "olevik-ja-eitamine"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "uhendverbid-partiklid",
+      "numero": 207,
+      "nombre_et": "Ühend- ja Väljendverbid (Ära, Välja, Üles, Aru saama)",
+      "nombre_es": "Verbos Compuestos con Partículas Separables y Expresiones Idiomáticas",
+      "nivel": "A2",
+      "categoria": "verbos",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "olevik-ja-eitamine"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "taisminevik",
+      "numero": 208,
+      "nombre_et": "Täisminevik",
+      "nombre_es": "Pasado Perfecto Compuesto (Pretérito Perfecto)",
+      "nivel": "B1",
+      "categoria": "verbos",
+      "introduccion": "B1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "lihtminevik"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "enneminevik",
+      "numero": 209,
+      "nombre_et": "Enneminevik",
+      "nombre_es": "Pasado Pluscuamperfecto",
+      "nivel": "B1",
+      "categoria": "verbos",
+      "introduccion": "B1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "lihtminevik"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "umbisikuline",
+      "numero": 210,
+      "nombre_et": "Umbisikuline Tegumood",
+      "nombre_es": "La Voz Impersonal Pasiva",
+      "nivel": "B1",
+      "categoria": "verbos",
+      "introduccion": "B1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "olevik-ja-eitamine"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "ma-tegevusnimed-mas-mast-mata",
+      "numero": 211,
+      "nombre_et": "MA-Tegevusnime Käänded (-mas, -mast, -maks, -mata)",
+      "nombre_es": "Formas Declinadas del Infinitivo -MA (Estar haciendo, Venir de hacer, Sin hacer)",
+      "nivel": "B1",
+      "categoria": "verbos",
+      "introduccion": "B1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "ma-da-infinitivid"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "kesksonad-v-tav-nud-tud",
+      "numero": 212,
+      "nombre_et": "Kesksõnad: -V, -TAV, -NUD ja -TUD",
+      "nombre_es": "Los 4 Participios y Adjetivos Verbales (Activo y Pasivo en Presente y Pasado)",
+      "nivel": "B2",
+      "categoria": "verbos",
+      "introduccion": "B2",
+      "dominio_productivo": "B2",
+      "prereqs": [
+        "taisminevik"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "kaudne-koneviis-vat",
+      "numero": 213,
+      "nombre_et": "Kaudne Kõneviis (-vat / olevat)",
+      "nombre_es": "Modo Indirecto o Cuotativo («Dicen que... / Según cuentan...»)",
+      "nivel": "B2",
+      "categoria": "verbos",
+      "introduccion": "B2",
+      "dominio_productivo": "B2",
+      "prereqs": [
+        "olevik-ja-eitamine"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "isikulised-asesonad",
+      "numero": 301,
+      "nombre_et": "Isikulised Asesõnad",
+      "nombre_es": "Pronombres Personales (Forma Larga vs Corta)",
+      "nivel": "A1",
+      "categoria": "pronombres",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "pronombre"
+    },
+    {
+      "slug": "posesivo-oma",
+      "numero": 302,
+      "nombre_et": "Refleksiivne Asesõna OMA",
+      "nombre_es": "La Regla de Oro del Posesivo Propio OMA",
+      "nivel": "A1",
+      "categoria": "pronombres",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "omastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "pronombre"
+    },
+    {
+      "slug": "naitavad-asesonad",
+      "numero": 303,
+      "nombre_et": "Näitavad Asesõnad",
+      "nombre_es": "Pronombres Demostrativos (See vs Need)",
+      "nivel": "A1",
+      "categoria": "pronombres",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "nimetav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "pronombre"
+    },
+    {
+      "slug": "iseseisvad-omastavad",
+      "numero": 304,
+      "nombre_et": "Iseseisvad Omastavad Asesõnad",
+      "nombre_es": "Posesivos Independientes («El mío, el tuyo, ¿de quién es?»)",
+      "nivel": "A2",
+      "categoria": "pronombres",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "omastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "pronombre"
+    },
+    {
+      "slug": "kusivad-asesonad",
+      "numero": 305,
+      "nombre_et": "Küsivad ja Siduvad Asesõnad",
+      "nombre_es": "Interrogativos y Relativos (Kes, Mis, Milline, Kumb)",
+      "nivel": "A2",
+      "categoria": "pronombres",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "nimetav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "pronombre"
+    },
+    {
+      "slug": "maaramaata-asesonad",
+      "numero": 306,
+      "nombre_et": "Määramata ja Eitavad Asesõnad",
+      "nombre_es": "Indefinidos y Negativos (Keegi, Miski, Mitte keegi)",
+      "nivel": "A2",
+      "categoria": "pronombres",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "nimetav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "pronombre"
+    },
+    {
+      "slug": "enesekohased-ise-ennast-teineteist",
+      "numero": 307,
+      "nombre_et": "Enesekohased ja Vastastikused Asesõnad",
+      "nombre_es": "Pronombres Reflexivos y Recíprocos (Ise, Ennast / End, Teineteist / Üksteist)",
+      "nivel": "B1",
+      "categoria": "pronombres",
+      "introduccion": "B1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "nimetav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "tipo": "pronombre"
+    },
+    {
+      "slug": "osasihitis-partitiiv",
+      "numero": 1,
+      "nombre_et": "Osasihitis (Osastav)",
+      "nombre_es": "El Objeto Parcial: Acción en Proceso o Cantidad Indefinida",
+      "nivel": "A1",
+      "categoria": "objeto",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "eitav-sihitis",
+      "numero": 2,
+      "nombre_et": "Eitav Sihitis (Ei + Osastav)",
+      "nombre_es": "La Ley de Oro del Objeto en Oraciones Negativas",
+      "nivel": "A1",
+      "categoria": "objeto",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "partitiiviverbid",
+      "numero": 3,
+      "nombre_et": "Sihitise Partitiiviverbid",
+      "nombre_es": "Verbos de Emoción, Percepción y Atención (Siempre Partitivo)",
+      "nivel": "A2",
+      "categoria": "objeto",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "osasihitis-partitiiv"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "taissihitis-omastav",
+      "numero": 4,
+      "nombre_et": "Täissihitis Omastavas",
+      "nombre_es": "El Objeto Total Singular en Genitivo (Acción Concluida)",
+      "nivel": "A2",
+      "categoria": "objeto",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "omastav",
+        "osasihitis-partitiiv"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "taissihitis-nimetav",
+      "numero": 5,
+      "nombre_et": "Täissihitis Nimetavas",
+      "nombre_es": "El Objeto Total en Nominativo (Plural, Imperativo e Impersonal)",
+      "nivel": "B1",
+      "categoria": "objeto",
+      "introduccion": "B1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "taissihitis-omastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "aspekti-vastandus",
+      "numero": 6,
+      "nombre_et": "Aspekti Vastandus ja Afiksid",
+      "nombre_es": "Contrastes de Aspecto y Partículas Perfectivas (ära, läbi, valmis)",
+      "nivel": "B1",
+      "categoria": "objeto",
+      "introduccion": "B1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "taissihitis-omastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "sihitise-otsustuspuu",
+      "numero": 7,
+      "nombre_et": "Sihitise Algoritm",
+      "nombre_es": "El Árbol de Decisión de 4 Pasos para Diagnosticar el Objeto",
+      "nivel": "B1",
+      "categoria": "objeto",
+      "introduccion": "B1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "taissihitis-omastav",
+        "taissihitis-nimetav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "lause-svo-kas-eitus",
+      "numero": 1,
+      "nombre_et": "Põhilause: SVO, Kas-Küsimus ja Eitus",
+      "nombre_es": "Estructura Básica de la Oración, Preguntas con KAS y Negación",
+      "nivel": "A1",
+      "categoria": "sintaxis",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "nimetav",
+        "omastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "omamine-mul-on-struktuur",
+      "numero": 2,
+      "nombre_et": "Omamise Struktuur: Mul on vs Mul ei ole",
+      "nombre_es": "El Verbo «Tener» en Estonio: Posesión en Presente, Pasado y Futuro",
+      "nivel": "A1",
+      "categoria": "sintaxis",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "omastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false,
+      "nota": "Estructura A1 con caso formal A2; el alumno aprende el chunk antes de sistematizar el caso."
+    },
+    {
+      "slug": "arvsonad-partitiivi-reegel",
+      "numero": 3,
+      "nombre_et": "Arvsõnad ja Hulgasõnad + Osastav Ainsus",
+      "nombre_es": "Los Números y la Regla del Partitivo Singular (1 Auto vs 2 Autot)",
+      "nivel": "A1",
+      "categoria": "sintaxis",
+      "introduccion": "A1",
+      "dominio_productivo": "A1",
+      "prereqs": [
+        "osastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "sonajarg-v2-reegel",
+      "numero": 4,
+      "nombre_et": "Sõnajärg: V2-Reegel (Tegusõna 2. Kohal)",
+      "nombre_es": "La Regla V2 del Orden de las Palabras (El Verbo Siempre en 2.ª Posición)",
+      "nivel": "A2",
+      "categoria": "sintaxis",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "lause-svo-kas-eitus"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "omadussonad-vordlemine",
+      "numero": 5,
+      "nombre_et": "Omadussõnad: Ühildumine, Keskvõrre (-m) ja Ülivõrre (kõige -m / -im)",
+      "nombre_es": "Adjetivos: Concordancia de Caso y Grados Comparativo y Superlativo",
+      "nivel": "A2",
+      "categoria": "sintaxis",
+      "introduccion": "A2",
+      "dominio_productivo": "A2",
+      "prereqs": [
+        "omastav"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "verbiraam-lause-lopp",
+      "numero": 6,
+      "nombre_et": "Verbiraam: Infinitiivi, Kesksõna ja Abimäärsõna Asukoht",
+      "nombre_es": "El Marco Verbal (Verbiraam): Qué Va al Final de la Oración Estonia",
+      "nivel": "B1",
+      "categoria": "sintaxis",
+      "introduccion": "B1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "sonajarg-v2-reegel"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    },
+    {
+      "slug": "sidesonad-korvallaused-koma",
+      "numero": 7,
+      "nombre_et": "Sidesõnad, Kõrvallaused ja Komareeglid (Et, Sest, Kui, Kuigi, Aga vs Vaid)",
+      "nombre_es": "Conectores, Oraciones Subordinadas y la Regla Obligatoria de la Coma",
+      "nivel": "B1",
+      "categoria": "sintaxis",
+      "introduccion": "B1",
+      "dominio_productivo": "B1",
+      "prereqs": [
+        "lause-svo-kas-eitus"
+      ],
+      "subfases": null,
+      "roik": false,
+      "revisar": false
+    }
+  ],
+  "reglas_roik": {
+    "casos": [
+      "rajav",
+      "olev",
+      "ilmautlev",
+      "kaasaütlev"
+    ],
+    "nivel_introduccion": "B1",
+    "nota": "Adjetivo se congela en genitivo singular. No se enseña antes de B1."
+  }
+}
