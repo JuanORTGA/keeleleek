@@ -2075,9 +2075,10 @@ CREATE POLICY "Authenticated users can read vocabulario_global"
   USING (auth.role() = 'authenticated' AND activo = TRUE);
 
 DROP POLICY IF EXISTS "Service role full access vocabulario_global" ON vocabulario_global;
-CREATE POLICY "Service role full access vocabulario_global"
+DROP POLICY IF EXISTS "Admins can manage vocabulario_global" ON vocabulario_global;
+CREATE POLICY "Admins can manage vocabulario_global"
   ON vocabulario_global FOR ALL
-  USING (auth.role() = 'authenticated');
+  USING (is_admin()) WITH CHECK (is_admin());
 
 -- ── DATOS INICIALES (SEED) ───────────────
 -- Poblamos con las 15 palabras del seed, incluyendo sus formas JSONB
@@ -2201,16 +2202,19 @@ CREATE POLICY "Authenticated users can read vocabulario_leccion"
   ON vocabulario_leccion FOR SELECT USING (auth.role() = 'authenticated');
 
 DROP POLICY IF EXISTS "Service role can insert vocabulario_leccion" ON vocabulario_leccion;
-CREATE POLICY "Service role can insert vocabulario_leccion"
-  ON vocabulario_leccion FOR INSERT WITH CHECK (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can insert vocabulario_leccion" ON vocabulario_leccion;
+CREATE POLICY "Admins can insert vocabulario_leccion"
+  ON vocabulario_leccion FOR INSERT WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can update vocabulario_leccion" ON vocabulario_leccion;
-CREATE POLICY "Service role can update vocabulario_leccion"
-  ON vocabulario_leccion FOR UPDATE USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can update vocabulario_leccion" ON vocabulario_leccion;
+CREATE POLICY "Admins can update vocabulario_leccion"
+  ON vocabulario_leccion FOR UPDATE USING (is_admin()) WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can delete vocabulario_leccion" ON vocabulario_leccion;
-CREATE POLICY "Service role can delete vocabulario_leccion"
-  ON vocabulario_leccion FOR DELETE USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can delete vocabulario_leccion" ON vocabulario_leccion;
+CREATE POLICY "Admins can delete vocabulario_leccion"
+  ON vocabulario_leccion FOR DELETE USING (is_admin());
 
 -- ── DATOS INICIALES (SEED) ───────────────
 -- Asignamos palabras a las 3 lecciones demo
@@ -2523,8 +2527,9 @@ CREATE POLICY "Authenticated users can read ejemplos_pool"
   ON ejemplos_pool FOR SELECT USING (auth.role() = 'authenticated' AND activo = TRUE);
 
 DROP POLICY IF EXISTS "Service role can manage ejemplos_pool" ON ejemplos_pool;
-CREATE POLICY "Service role can manage ejemplos_pool"
-  ON ejemplos_pool FOR ALL USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can manage ejemplos_pool" ON ejemplos_pool;
+CREATE POLICY "Admins can manage ejemplos_pool"
+  ON ejemplos_pool FOR ALL USING (is_admin()) WITH CHECK (is_admin());
 
 -- ── DATOS INICIALES (SEED) ───────────────
 INSERT INTO ejemplos_pool
