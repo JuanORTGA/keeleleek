@@ -180,22 +180,28 @@ ALTER TABLE examenes_realizados ENABLE ROW LEVEL SECURITY;
 -- =====================================================================
 
 CREATE OR REPLACE FUNCTION prevent_rol_escalation()
-RETURNS TRIGGER AS $$
+RETURNS TRIGGER 
+LANGUAGE plpgsql 
+SECURITY DEFINER
+SET search_path = public
+AS $$
 BEGIN
-  -- En INSERT: si el nuevo rol no es 'student' y el usuario actual no es admin, bloquear.
-  -- En UPDATE: si el rol cambia y el usuario actual no es admin, bloquear.
   IF TG_OP = 'INSERT' THEN
-    IF NEW.rol IS DISTINCT FROM 'student' AND NOT is_admin() THEN
+    IF NEW.rol IS DISTINCT FROM 'student' 
+       AND NOT is_admin() 
+       AND COALESCE(auth.role(), '') IS DISTINCT FROM 'service_role' THEN
       RAISE EXCEPTION 'Only admins can assign non-student roles on insert';
     END IF;
   ELSIF TG_OP = 'UPDATE' THEN
-    IF NEW.rol IS DISTINCT FROM OLD.rol AND NOT is_admin() THEN
+    IF NEW.rol IS DISTINCT FROM OLD.rol 
+       AND NOT is_admin() 
+       AND COALESCE(auth.role(), '') IS DISTINCT FROM 'service_role' THEN
       RAISE EXCEPTION 'Only admins can change user role';
     END IF;
   END IF;
   RETURN NEW;
 END;
-$$ LANGUAGE plpgsql SECURITY DEFINER;
+$$;
 
 DROP TRIGGER IF EXISTS prevent_rol_escalation_insert ON users;
 CREATE TRIGGER prevent_rol_escalation_insert
@@ -217,12 +223,12 @@ DROP POLICY IF EXISTS "Users can update their own profile" ON users;
 CREATE POLICY "Users can update their own profile"
   ON users FOR UPDATE
   USING (auth.uid() = id)
-  WITH CHECK (auth.uid() = id AND rol = 'student');
+  WITH CHECK (auth.uid() = id AND (rol = 'student' OR is_admin()));
 
 DROP POLICY IF EXISTS "System can insert new profile" ON users;
 CREATE POLICY "System can insert new profile"
   ON users FOR INSERT
-  WITH CHECK (auth.uid() = id AND rol = 'student');
+  WITH CHECK (auth.uid() = id AND (rol = 'student' OR is_admin()));
 
 -- 2. Progreso Usuario Policies
 DROP POLICY IF EXISTS "Users can manage their own lesson progress" ON progreso_usuario;
