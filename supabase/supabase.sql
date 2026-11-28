@@ -1030,23 +1030,26 @@ CREATE POLICY "Authenticated users can read palabras"
   ON palabras FOR SELECT
   USING (auth.role() = 'authenticated');
 
--- Solo service_role puede insertar palabras
+-- Solo administradores pueden insertar palabras
 DROP POLICY IF EXISTS "Service role can insert palabras" ON palabras;
-CREATE POLICY "Service role can insert palabras"
+DROP POLICY IF EXISTS "Admins can insert palabras" ON palabras;
+CREATE POLICY "Admins can insert palabras"
   ON palabras FOR INSERT
-  WITH CHECK (auth.role() = 'authenticated');
+  WITH CHECK (is_admin());
 
--- Solo service_role puede actualizar palabras
+-- Solo administradores pueden actualizar palabras
 DROP POLICY IF EXISTS "Service role can update palabras" ON palabras;
-CREATE POLICY "Service role can update palabras"
+DROP POLICY IF EXISTS "Admins can update palabras" ON palabras;
+CREATE POLICY "Admins can update palabras"
   ON palabras FOR UPDATE
-  USING (auth.role() = 'authenticated');
+  USING (is_admin()) WITH CHECK (is_admin());
 
--- Solo service_role puede eliminar palabras
+-- Solo administradores pueden eliminar palabras
 DROP POLICY IF EXISTS "Service role can delete palabras" ON palabras;
-CREATE POLICY "Service role can delete palabras"
+DROP POLICY IF EXISTS "Admins can delete palabras" ON palabras;
+CREATE POLICY "Admins can delete palabras"
   ON palabras FOR DELETE
-  USING (auth.role() = 'authenticated');
+  USING (is_admin());
 
 -- ── DATOS INICIALES (SEED) ───────────────
 -- 15 palabras esenciales del estonio con IDs fijos para referencia en otras tablas
@@ -1131,19 +1134,22 @@ CREATE POLICY "Authenticated users can read casos_palabras"
   USING (auth.role() = 'authenticated');
 
 DROP POLICY IF EXISTS "Service role can insert casos_palabras" ON casos_palabras;
-CREATE POLICY "Service role can insert casos_palabras"
+DROP POLICY IF EXISTS "Admins can insert casos_palabras" ON casos_palabras;
+CREATE POLICY "Admins can insert casos_palabras"
   ON casos_palabras FOR INSERT
-  WITH CHECK (auth.role() = 'authenticated');
+  WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can update casos_palabras" ON casos_palabras;
-CREATE POLICY "Service role can update casos_palabras"
+DROP POLICY IF EXISTS "Admins can update casos_palabras" ON casos_palabras;
+CREATE POLICY "Admins can update casos_palabras"
   ON casos_palabras FOR UPDATE
-  USING (auth.role() = 'authenticated');
+  USING (is_admin()) WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can delete casos_palabras" ON casos_palabras;
-CREATE POLICY "Service role can delete casos_palabras"
+DROP POLICY IF EXISTS "Admins can delete casos_palabras" ON casos_palabras;
+CREATE POLICY "Admins can delete casos_palabras"
   ON casos_palabras FOR DELETE
-  USING (auth.role() = 'authenticated');
+  USING (is_admin());
 
 -- ── DATOS INICIALES (SEED) ───────────────
 -- Los 14 casos de "kass" (gato), "maja" (casa) y "ema" (madre)
@@ -1266,19 +1272,22 @@ CREATE POLICY "Authenticated users can read definiciones_palabras"
   USING (auth.role() = 'authenticated');
 
 DROP POLICY IF EXISTS "Service role can insert definiciones_palabras" ON definiciones_palabras;
-CREATE POLICY "Service role can insert definiciones_palabras"
+DROP POLICY IF EXISTS "Admins can insert definiciones_palabras" ON definiciones_palabras;
+CREATE POLICY "Admins can insert definiciones_palabras"
   ON definiciones_palabras FOR INSERT
-  WITH CHECK (auth.role() = 'authenticated');
+  WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can update definiciones_palabras" ON definiciones_palabras;
-CREATE POLICY "Service role can update definiciones_palabras"
+DROP POLICY IF EXISTS "Admins can update definiciones_palabras" ON definiciones_palabras;
+CREATE POLICY "Admins can update definiciones_palabras"
   ON definiciones_palabras FOR UPDATE
-  USING (auth.role() = 'authenticated');
+  USING (is_admin()) WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can delete definiciones_palabras" ON definiciones_palabras;
-CREATE POLICY "Service role can delete definiciones_palabras"
+DROP POLICY IF EXISTS "Admins can delete definiciones_palabras" ON definiciones_palabras;
+CREATE POLICY "Admins can delete definiciones_palabras"
   ON definiciones_palabras FOR DELETE
-  USING (auth.role() = 'authenticated');
+  USING (is_admin());
 
 -- ── DATOS INICIALES (SEED) ───────────────
 -- Fichas extendidas para 5 palabras clave del seed inicial
@@ -1422,19 +1431,22 @@ CREATE POLICY "Authenticated users can read fonetica"
   USING (auth.role() = 'authenticated');
 
 DROP POLICY IF EXISTS "Service role can insert fonetica" ON fonetica;
-CREATE POLICY "Service role can insert fonetica"
+DROP POLICY IF EXISTS "Admins can insert fonetica" ON fonetica;
+CREATE POLICY "Admins can insert fonetica"
   ON fonetica FOR INSERT
-  WITH CHECK (auth.role() = 'authenticated');
+  WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can update fonetica" ON fonetica;
-CREATE POLICY "Service role can update fonetica"
+DROP POLICY IF EXISTS "Admins can update fonetica" ON fonetica;
+CREATE POLICY "Admins can update fonetica"
   ON fonetica FOR UPDATE
-  USING (auth.role() = 'authenticated');
+  USING (is_admin()) WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can delete fonetica" ON fonetica;
-CREATE POLICY "Service role can delete fonetica"
+DROP POLICY IF EXISTS "Admins can delete fonetica" ON fonetica;
+CREATE POLICY "Admins can delete fonetica"
   ON fonetica FOR DELETE
-  USING (auth.role() = 'authenticated');
+  USING (is_admin());
 
 -- ── DATOS INICIALES (SEED) ───────────────
 -- Vocales estonianas (9), consonantes clave y sonidos especiales
@@ -1578,16 +1590,22 @@ CREATE POLICY "Authenticated users can read verbos"
   ON verbos FOR SELECT USING (auth.role() = 'authenticated');
 
 DROP POLICY IF EXISTS "Service role can insert verbos" ON verbos;
-CREATE POLICY "Service role can insert verbos"
-  ON verbos FOR INSERT WITH CHECK (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can insert verbos" ON verbos;
+CREATE POLICY "Admins can insert verbos"
+  ON verbos FOR INSERT
+  WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can update verbos" ON verbos;
-CREATE POLICY "Service role can update verbos"
-  ON verbos FOR UPDATE USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can update verbos" ON verbos;
+CREATE POLICY "Admins can update verbos"
+  ON verbos FOR UPDATE
+  USING (is_admin()) WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can delete verbos" ON verbos;
-CREATE POLICY "Service role can delete verbos"
-  ON verbos FOR DELETE USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can delete verbos" ON verbos;
+CREATE POLICY "Admins can delete verbos"
+  ON verbos FOR DELETE
+  USING (is_admin());
 
 -- ── DATOS INICIALES VERBOS (SEED) ────────
 INSERT INTO verbos (id, palabra_id, infinitivo, infinitivo_da, raiz, raiz_presente, tipo_conjugacion, traduccion, es_irregular, notas, nivel)
@@ -1676,16 +1694,22 @@ CREATE POLICY "Authenticated users can read conjugaciones"
   ON conjugaciones FOR SELECT USING (auth.role() = 'authenticated');
 
 DROP POLICY IF EXISTS "Service role can insert conjugaciones" ON conjugaciones;
-CREATE POLICY "Service role can insert conjugaciones"
-  ON conjugaciones FOR INSERT WITH CHECK (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can insert conjugaciones" ON conjugaciones;
+CREATE POLICY "Admins can insert conjugaciones"
+  ON conjugaciones FOR INSERT
+  WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can update conjugaciones" ON conjugaciones;
-CREATE POLICY "Service role can update conjugaciones"
-  ON conjugaciones FOR UPDATE USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can update conjugaciones" ON conjugaciones;
+CREATE POLICY "Admins can update conjugaciones"
+  ON conjugaciones FOR UPDATE
+  USING (is_admin()) WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can delete conjugaciones" ON conjugaciones;
-CREATE POLICY "Service role can delete conjugaciones"
-  ON conjugaciones FOR DELETE USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can delete conjugaciones" ON conjugaciones;
+CREATE POLICY "Admins can delete conjugaciones"
+  ON conjugaciones FOR DELETE
+  USING (is_admin());
 
 -- ── DATOS INICIALES CONJUGACIONES (SEED) ─
 -- Presente de indicativo de olema (ser/estar) — verbo más importante
@@ -1773,16 +1797,22 @@ CREATE POLICY "Authenticated users can read palabras_compuestas"
   ON palabras_compuestas FOR SELECT USING (auth.role() = 'authenticated');
 
 DROP POLICY IF EXISTS "Service role can insert palabras_compuestas" ON palabras_compuestas;
-CREATE POLICY "Service role can insert palabras_compuestas"
-  ON palabras_compuestas FOR INSERT WITH CHECK (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can insert palabras_compuestas" ON palabras_compuestas;
+CREATE POLICY "Admins can insert palabras_compuestas"
+  ON palabras_compuestas FOR INSERT
+  WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can update palabras_compuestas" ON palabras_compuestas;
-CREATE POLICY "Service role can update palabras_compuestas"
-  ON palabras_compuestas FOR UPDATE USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can update palabras_compuestas" ON palabras_compuestas;
+CREATE POLICY "Admins can update palabras_compuestas"
+  ON palabras_compuestas FOR UPDATE
+  USING (is_admin()) WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can delete palabras_compuestas" ON palabras_compuestas;
-CREATE POLICY "Service role can delete palabras_compuestas"
-  ON palabras_compuestas FOR DELETE USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can delete palabras_compuestas" ON palabras_compuestas;
+CREATE POLICY "Admins can delete palabras_compuestas"
+  ON palabras_compuestas FOR DELETE
+  USING (is_admin());
 
 -- ── DATOS INICIALES (SEED) ───────────────
 INSERT INTO palabras_compuestas
@@ -1865,16 +1895,22 @@ CREATE POLICY "Authenticated users can read temas"
   ON temas FOR SELECT USING (auth.role() = 'authenticated');
 
 DROP POLICY IF EXISTS "Service role can insert temas" ON temas;
-CREATE POLICY "Service role can insert temas"
-  ON temas FOR INSERT WITH CHECK (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can insert temas" ON temas;
+CREATE POLICY "Admins can insert temas"
+  ON temas FOR INSERT
+  WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can update temas" ON temas;
-CREATE POLICY "Service role can update temas"
-  ON temas FOR UPDATE USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can update temas" ON temas;
+CREATE POLICY "Admins can update temas"
+  ON temas FOR UPDATE
+  USING (is_admin()) WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can delete temas" ON temas;
-CREATE POLICY "Service role can delete temas"
-  ON temas FOR DELETE USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can delete temas" ON temas;
+CREATE POLICY "Admins can delete temas"
+  ON temas FOR DELETE
+  USING (is_admin());
 
 -- ── DATOS INICIALES TEMAS (SEED) ─────────
 INSERT INTO temas (id, nombre, descripcion, icono, color, orden)
@@ -1923,12 +1959,16 @@ CREATE POLICY "Authenticated users can read palabras_temas"
   ON palabras_temas FOR SELECT USING (auth.role() = 'authenticated');
 
 DROP POLICY IF EXISTS "Service role can insert palabras_temas" ON palabras_temas;
-CREATE POLICY "Service role can insert palabras_temas"
-  ON palabras_temas FOR INSERT WITH CHECK (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can insert palabras_temas" ON palabras_temas;
+CREATE POLICY "Admins can insert palabras_temas"
+  ON palabras_temas FOR INSERT
+  WITH CHECK (is_admin());
 
 DROP POLICY IF EXISTS "Service role can delete palabras_temas" ON palabras_temas;
-CREATE POLICY "Service role can delete palabras_temas"
-  ON palabras_temas FOR DELETE USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can delete palabras_temas" ON palabras_temas;
+CREATE POLICY "Admins can delete palabras_temas"
+  ON palabras_temas FOR DELETE
+  USING (is_admin());
 
 -- ── DATOS INICIALES (SEED) ───────────────
 -- Asignación de las 15 palabras seed a sus temas
@@ -2247,8 +2287,10 @@ CREATE POLICY "Authenticated users can read audio_palabras"
   ON audio_palabras FOR SELECT USING (auth.role() = 'authenticated');
 
 DROP POLICY IF EXISTS "Service role can manage audio_palabras" ON audio_palabras;
-CREATE POLICY "Service role can manage audio_palabras"
-  ON audio_palabras FOR ALL USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can manage audio_palabras" ON audio_palabras;
+CREATE POLICY "Admins can manage audio_palabras"
+  ON audio_palabras FOR ALL
+  USING (is_admin()) WITH CHECK (is_admin());
 
 -- (Sin seed: los audios se cargan en Supabase Storage durante el desarrollo)
 
@@ -2304,8 +2346,10 @@ CREATE POLICY "Authenticated users can read audio_oraciones"
   ON audio_oraciones FOR SELECT USING (auth.role() = 'authenticated');
 
 DROP POLICY IF EXISTS "Service role can manage audio_oraciones" ON audio_oraciones;
-CREATE POLICY "Service role can manage audio_oraciones"
-  ON audio_oraciones FOR ALL USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can manage audio_oraciones" ON audio_oraciones;
+CREATE POLICY "Admins can manage audio_oraciones"
+  ON audio_oraciones FOR ALL
+  USING (is_admin()) WITH CHECK (is_admin());
 
 -- (Sin seed: se carga durante el desarrollo del contenido)
 
@@ -2352,8 +2396,10 @@ CREATE POLICY "Authenticated users can read audio_letras"
   ON audio_letras FOR SELECT USING (auth.role() = 'authenticated');
 
 DROP POLICY IF EXISTS "Service role can manage audio_letras" ON audio_letras;
-CREATE POLICY "Service role can manage audio_letras"
-  ON audio_letras FOR ALL USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can manage audio_letras" ON audio_letras;
+CREATE POLICY "Admins can manage audio_letras"
+  ON audio_letras FOR ALL
+  USING (is_admin()) WITH CHECK (is_admin());
 
 -- (Sin seed: se carga durante el desarrollo del contenido)
 
@@ -2397,8 +2443,10 @@ CREATE POLICY "Authenticated users can read audio_ejemplos"
   ON audio_ejemplos FOR SELECT USING (auth.role() = 'authenticated');
 
 DROP POLICY IF EXISTS "Service role can manage audio_ejemplos" ON audio_ejemplos;
-CREATE POLICY "Service role can manage audio_ejemplos"
-  ON audio_ejemplos FOR ALL USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can manage audio_ejemplos" ON audio_ejemplos;
+CREATE POLICY "Admins can manage audio_ejemplos"
+  ON audio_ejemplos FOR ALL
+  USING (is_admin()) WITH CHECK (is_admin());
 
 -- (Sin seed: se carga durante el desarrollo del contenido)
 
