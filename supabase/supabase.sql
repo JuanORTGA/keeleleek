@@ -371,24 +371,16 @@ CREATE OR REPLACE TRIGGER set_timestamp_blog_posts
 -- RLS
 ALTER TABLE blog_posts ENABLE ROW LEVEL SECURITY;
 
--- Los usuarios pueden leer posts publicados
+-- Los usuarios pueden leer posts publicados (y admins borradores)
 DROP POLICY IF EXISTS "Public can read published posts" ON blog_posts;
-CREATE POLICY "Public can read published posts"
-  ON blog_posts FOR SELECT
-  USING (publicado = TRUE);
+CREATE POLICY "Public can read published posts" ON blog_posts FOR SELECT
+  USING (publicado = TRUE OR is_admin());
 
--- Permitir que los administradores autenticados tengan control total
 DROP POLICY IF EXISTS "Authenticated users can manage blog_posts" ON blog_posts;
-CREATE POLICY "Authenticated users can manage blog_posts"
-  ON blog_posts FOR ALL
-  USING (auth.role() = 'authenticated')
-  WITH CHECK (auth.role() = 'authenticated');
-
--- Los administradores (service_role) pueden hacer todo
 DROP POLICY IF EXISTS "Service role can manage blog_posts" ON blog_posts;
-CREATE POLICY "Service role can manage blog_posts"
-  ON blog_posts FOR ALL
-  USING (auth.role() = 'authenticated');
+DROP POLICY IF EXISTS "Admins can manage blog_posts" ON blog_posts;
+CREATE POLICY "Admins can manage blog_posts" ON blog_posts FOR ALL
+  USING (is_admin()) WITH CHECK (is_admin());
 
 
 -- ==========================================
@@ -550,48 +542,21 @@ DROP POLICY IF EXISTS "Service role can read all lecciones" ON lecciones;
 DROP POLICY IF EXISTS "Admins can read all lecciones" ON lecciones;
 CREATE POLICY "Admins can read all lecciones"
   ON lecciones FOR SELECT
-  USING (
-    EXISTS (
-      SELECT 1 FROM public.users
-      WHERE users.id = auth.uid() AND users.rol = 'admin'
-    )
-  );
+  USING (is_admin());
 
--- Solo administradores pueden insertar lecciones
+-- Administradores pueden gestionar TODAS las lecciones (INSERT, UPDATE, DELETE)
+DROP POLICY IF EXISTS "Admin insert lecciones" ON lecciones;
+DROP POLICY IF EXISTS "Admin update lecciones" ON lecciones;
+DROP POLICY IF EXISTS "Admin delete lecciones" ON lecciones;
 DROP POLICY IF EXISTS "Service role can insert lecciones" ON lecciones;
-DROP POLICY IF EXISTS "Admins can insert lecciones" ON lecciones;
-CREATE POLICY "Admins can insert lecciones"
-  ON lecciones FOR INSERT
-  WITH CHECK (
-    EXISTS (
-      SELECT 1 FROM public.users
-      WHERE users.id = auth.uid() AND users.rol = 'admin'
-    )
-  );
-
--- Solo administradores pueden actualizar lecciones
 DROP POLICY IF EXISTS "Service role can update lecciones" ON lecciones;
-DROP POLICY IF EXISTS "Admins can update lecciones" ON lecciones;
-CREATE POLICY "Admins can update lecciones"
-  ON lecciones FOR UPDATE
-  USING (
-    EXISTS (
-      SELECT 1 FROM public.users
-      WHERE users.id = auth.uid() AND users.rol = 'admin'
-    )
-  );
-
--- Solo administradores pueden eliminar lecciones
 DROP POLICY IF EXISTS "Service role can delete lecciones" ON lecciones;
+DROP POLICY IF EXISTS "Admins can insert lecciones" ON lecciones;
+DROP POLICY IF EXISTS "Admins can update lecciones" ON lecciones;
 DROP POLICY IF EXISTS "Admins can delete lecciones" ON lecciones;
-CREATE POLICY "Admins can delete lecciones"
-  ON lecciones FOR DELETE
-  USING (
-    EXISTS (
-      SELECT 1 FROM public.users
-      WHERE users.id = auth.uid() AND users.rol = 'admin'
-    )
-  );
+DROP POLICY IF EXISTS "Admins can manage lecciones" ON lecciones;
+CREATE POLICY "Admins can manage lecciones" ON lecciones FOR ALL
+  USING (is_admin()) WITH CHECK (is_admin());
 
 -- ── DATOS INICIALES (SEED) ───────────────
 -- 3 lecciones de demostración vinculadas al módulo "Saludos y Presentaciones"
@@ -2989,9 +2954,16 @@ CREATE TABLE IF NOT EXISTS listas_estudio (
 
 ALTER TABLE listas_estudio ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en listas_estudio" ON listas_estudio;
-CREATE POLICY "Permitir lectura general en listas_estudio" ON listas_estudio FOR SELECT USING (true);
+DROP POLICY IF EXISTS "Users can read own or public lists" ON listas_estudio;
+CREATE POLICY "Users can read own or public lists" ON listas_estudio FOR SELECT
+  USING (es_publica = TRUE OR auth.uid() = usuario_id OR is_admin());
+
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en listas_estudio" ON listas_estudio;
-CREATE POLICY "Permitir gestión completa service_role en listas_estudio" ON listas_estudio FOR ALL USING (is_admin()) WITH CHECK (is_admin());
+DROP POLICY IF EXISTS "Admins can manage listas_estudio" ON listas_estudio;
+DROP POLICY IF EXISTS "Users can manage own lists" ON listas_estudio;
+CREATE POLICY "Users can manage own lists" ON listas_estudio FOR ALL
+  USING (auth.uid() = usuario_id OR is_admin())
+  WITH CHECK (auth.uid() = usuario_id OR is_admin());
 
 -- ══════════════════════════════════════════════════════════════════════════
 -- TABLA 37: listas_palabras
@@ -3008,9 +2980,37 @@ CREATE TABLE IF NOT EXISTS listas_palabras (
 
 ALTER TABLE listas_palabras ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Permitir lectura general en listas_palabras" ON listas_palabras;
-CREATE POLICY "Permitir lectura general en listas_palabras" ON listas_palabras FOR SELECT USING (true);
+DROP POLICY IF EXISTS "Users can read words from own or public lists" ON listas_palabras;
+CREATE POLICY "Users can read words from own or public lists" ON listas_palabras FOR SELECT
+  USING (
+    EXISTS (
+      SELECT 1 FROM listas_estudio
+      WHERE listas_estudio.id = listas_palabras.lista_id
+        AND (listas_estudio.es_publica = TRUE OR listas_estudio.usuario_id = auth.uid())
+    )
+    OR is_admin()
+  );
+
 DROP POLICY IF EXISTS "Permitir gestión completa service_role en listas_palabras" ON listas_palabras;
-CREATE POLICY "Permitir gestión completa service_role en listas_palabras" ON listas_palabras FOR ALL USING (is_admin()) WITH CHECK (is_admin());
+DROP POLICY IF EXISTS "Admins can manage listas_palabras" ON listas_palabras;
+DROP POLICY IF EXISTS "Users can manage words in own lists" ON listas_palabras;
+CREATE POLICY "Users can manage words in own lists" ON listas_palabras FOR ALL
+  USING (
+    EXISTS (
+      SELECT 1 FROM listas_estudio
+      WHERE listas_estudio.id = listas_palabras.lista_id
+        AND listas_estudio.usuario_id = auth.uid()
+    )
+    OR is_admin()
+  )
+  WITH CHECK (
+    EXISTS (
+      SELECT 1 FROM listas_estudio
+      WHERE listas_estudio.id = listas_palabras.lista_id
+        AND listas_estudio.usuario_id = auth.uid()
+    )
+    OR is_admin()
+  );
 
 
 -- ╔══════════════════════════════════════════════════════════════════════════╗
