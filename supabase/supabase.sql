@@ -407,23 +407,26 @@ CREATE POLICY "Permitir lectura general en modulos"
   ON modulos FOR SELECT
   USING (true);
 
--- Solo el rol de servicio (admin / sistema backend) puede insertar
+-- Solo administradores pueden insertar
 DROP POLICY IF EXISTS "Service role can insert modulos" ON modulos;
-CREATE POLICY "Service role can insert modulos"
+DROP POLICY IF EXISTS "Admins can insert modulos" ON modulos;
+CREATE POLICY "Admins can insert modulos"
   ON modulos FOR INSERT
-  WITH CHECK (auth.role() = 'authenticated');
+  WITH CHECK (is_admin());
 
--- Solo el rol de servicio puede actualizar
+-- Solo administradores pueden actualizar
 DROP POLICY IF EXISTS "Service role can update modulos" ON modulos;
-CREATE POLICY "Service role can update modulos"
+DROP POLICY IF EXISTS "Admins can update modulos" ON modulos;
+CREATE POLICY "Admins can update modulos"
   ON modulos FOR UPDATE
-  USING (auth.role() = 'authenticated');
+  USING (is_admin()) WITH CHECK (is_admin());
 
--- Solo el rol de servicio puede eliminar
+-- Solo administradores pueden eliminar
 DROP POLICY IF EXISTS "Service role can delete modulos" ON modulos;
-CREATE POLICY "Service role can delete modulos"
+DROP POLICY IF EXISTS "Admins can delete modulos" ON modulos;
+CREATE POLICY "Admins can delete modulos"
   ON modulos FOR DELETE
-  USING (auth.role() = 'authenticated');
+  USING (is_admin());
 
 -- ── DATOS INICIALES (SEED) ───────────────
 -- 5 módulos de demostración que cubren los primeros niveles del curso.
