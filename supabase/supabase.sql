@@ -3374,23 +3374,12 @@ CREATE POLICY "Lectura publica de contenido diario activo"
 
 -- 2. Gestión total exclusiva para administradores autenticados o service_role
 DROP POLICY IF EXISTS "Gestion total de contenido diario para admin" ON contenido_diario;
-CREATE POLICY "Gestion total de contenido diario para admin"
-  ON contenido_diario FOR ALL
-  TO authenticated
-  USING (
-    auth.role() = 'service_role' OR EXISTS (
-      SELECT 1 FROM users
-      WHERE users.id = auth.uid()
-      AND users.role = 'admin'
-    )
-  )
-  WITH CHECK (
-    auth.role() = 'service_role' OR EXISTS (
-      SELECT 1 FROM users
-      WHERE users.id = auth.uid()
-      AND users.role = 'admin'
-    )
-  );
+DROP POLICY IF EXISTS "Admins can manage contenido_diario" ON contenido_diario;
+CREATE POLICY "Admins can manage contenido_diario"
+  ON contenido_diario
+  FOR ALL
+  USING (is_admin())
+  WITH CHECK (is_admin());
 
 -- ══════════════════════════════════════════════════════════════════════════
 -- FASE 9: LIMPIEZA DE TABLAS PINTEREST-LIKE
