@@ -288,18 +288,16 @@ FOR EACH ROW
 EXECUTE FUNCTION trigger_set_timestamp();
 
 -- Function to sync users profile on sign up in auth schema
--- NOTA DE SEGURIDAD: Todo usuario registrado recibe por defecto rol = 'student'.
--- Para otorgar permisos de administrador a una cuenta, ejecute manualmente en el SQL Editor:
--- UPDATE public.users SET rol = 'admin' WHERE email = 'tu_correo@ejemplo.com';
+-- =====================================================================
+-- P3b.1-fix: Sincronización de nuevo usuario blindada a rol='student'
+-- =====================================================================
+-- NOTA: Todos los usuarios se crean con rol='student'.
+-- Para promover a admin, ejecutar manualmente desde el SQL Editor del dashboard de Supabase:
+--   UPDATE public.users SET rol = 'admin' WHERE email = 'admin@ejemplo.com';
+-- El trigger prevent_rol_escalation permite esta operación porque se ejecuta con service_role.
 CREATE OR REPLACE FUNCTION public.handle_new_user()
-RETURNS TRIGGER AS $
-DECLARE
-  assigned_role text := 'student';
+RETURNS TRIGGER AS $$
 BEGIN
-  IF NEW.raw_app_meta_data->>'role' = 'admin' THEN
-    assigned_role := 'admin';
-  END IF;
-
   INSERT INTO public.users (id, email, nombre_usuario, nivel_actual, racha_dias, puntos_totales, rol)
   VALUES (
     NEW.id,
@@ -308,19 +306,19 @@ BEGIN
     'A1',
     0,
     0,
-    assigned_role
+    'student'
   )
   ON CONFLICT (id) DO UPDATE
   SET email = EXCLUDED.email,
       nombre_usuario = EXCLUDED.nombre_usuario;
-  
+
   INSERT INTO public.configuracion_usuario (user_id, tema, idioma_blog, notificaciones)
   VALUES (NEW.id, 'dark', 'es', TRUE)
   ON CONFLICT (user_id) DO NOTHING;
-  
+
   RETURN NEW;
 END;
-$ LANGUAGE plpgsql SECURITY DEFINER;
+$$ LANGUAGE plpgsql SECURITY DEFINER SET search_path = public;
 
 -- Trigger for automatic user sync
 CREATE OR REPLACE TRIGGER on_auth_user_created
