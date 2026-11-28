@@ -174,18 +174,55 @@ ALTER TABLE configuracion_usuario ENABLE ROW LEVEL SECURITY;
 ALTER TABLE ejercicios_realizados ENABLE ROW LEVEL SECURITY;
 ALTER TABLE examenes_realizados ENABLE ROW LEVEL SECURITY;
 
--- 1. Users Policies
+-- 1. Users Policies & Blindaje de Roles (P3b.0)
+-- =====================================================================
+-- P3b.0: Blindaje contra escalada de privilegios en users.rol
+-- =====================================================================
+
+CREATE OR REPLACE FUNCTION prevent_rol_escalation()
+RETURNS TRIGGER AS $$
+BEGIN
+  -- En INSERT: si el nuevo rol no es 'student' y el usuario actual no es admin, bloquear.
+  -- En UPDATE: si el rol cambia y el usuario actual no es admin, bloquear.
+  IF TG_OP = 'INSERT' THEN
+    IF NEW.rol IS DISTINCT FROM 'student' AND NOT is_admin() THEN
+      RAISE EXCEPTION 'Only admins can assign non-student roles on insert';
+    END IF;
+  ELSIF TG_OP = 'UPDATE' THEN
+    IF NEW.rol IS DISTINCT FROM OLD.rol AND NOT is_admin() THEN
+      RAISE EXCEPTION 'Only admins can change user role';
+    END IF;
+  END IF;
+  RETURN NEW;
+END;
+$$ LANGUAGE plpgsql SECURITY DEFINER;
+
+DROP TRIGGER IF EXISTS prevent_rol_escalation_insert ON users;
+CREATE TRIGGER prevent_rol_escalation_insert
+  BEFORE INSERT ON users
+  FOR EACH ROW
+  EXECUTE FUNCTION prevent_rol_escalation();
+
+DROP TRIGGER IF EXISTS prevent_rol_escalation_update ON users;
+CREATE TRIGGER prevent_rol_escalation_update
+  BEFORE UPDATE ON users
+  FOR EACH ROW
+  EXECUTE FUNCTION prevent_rol_escalation();
+
 DROP POLICY IF EXISTS "Users can select their own profile" ON users;
 CREATE POLICY "Users can select their own profile" ON users
   FOR SELECT USING (auth.uid() = id);
 
 DROP POLICY IF EXISTS "Users can update their own profile" ON users;
-CREATE POLICY "Users can update their own profile" ON users
-  FOR UPDATE USING (auth.uid() = id);
+CREATE POLICY "Users can update their own profile"
+  ON users FOR UPDATE
+  USING (auth.uid() = id)
+  WITH CHECK (auth.uid() = id AND rol = 'student');
 
 DROP POLICY IF EXISTS "System can insert new profile" ON users;
-CREATE POLICY "System can insert new profile" ON users
-  FOR INSERT WITH CHECK (auth.uid() = id);
+CREATE POLICY "System can insert new profile"
+  ON users FOR INSERT
+  WITH CHECK (auth.uid() = id AND rol = 'student');
 
 -- 2. Progreso Usuario Policies
 DROP POLICY IF EXISTS "Users can manage their own lesson progress" ON progreso_usuario;
