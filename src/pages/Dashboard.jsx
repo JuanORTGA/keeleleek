@@ -545,21 +545,23 @@ export const Dashboard = () => {
           </div>
         </div>
 
-        {/* CARD 2: PÄEVA PIN · FRASE DEL DÍA (Captura 3 y 4) */}
-        <div className="lg:col-span-4 rounded-[28px] bg-[#FDFBF7] border border-[#EFE8DC] p-6 sm:p-7 flex flex-col justify-between shadow-xs text-left">
+        {/* CARD 2: PÄEVA LAUSE · FRASE DEL DÍA */}
+        <div className="lg:col-span-4 rounded-2xl bg-white border border-slate-200/90 p-6 sm:p-7 flex flex-col justify-between shadow-xs text-left">
           {/* Header con botón Guardar */}
           <div className="flex items-center justify-between">
-            <div className="flex items-center gap-1.5 text-xs font-bold text-slate-700">
-              <Volume2 size={14} className="text-[#0072CE]" />
-              <span>{currentLang === 'en' ? 'Pin of the Day · Daily Phrase' : currentLang === 'et' ? 'Päeva pin · Päeva lause' : 'Päeva Pin · Frase del Día'}</span>
+            <div className="flex items-center gap-2">
+              <span className="w-1.5 h-4 bg-[#0072CE] rounded-full inline-block" />
+              <span className="text-[11px] font-bold uppercase tracking-wider text-[#002848]">
+                {currentLang === 'en' ? 'Daily Phrase' : currentLang === 'et' ? 'Päeva lause' : 'Frase del Día'}
+              </span>
             </div>
 
             <button
               type="button"
               onClick={() => setIsSavedQuote(!isSavedQuote)}
-              className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer shadow-xs active:scale-95 ${isSavedQuote
-                  ? 'bg-emerald-600 text-white'
-                  : 'bg-[#0072CE] hover:bg-[#0058A3] text-white'
+              className={`px-3 py-1 rounded-md text-xs font-bold transition-all cursor-pointer border ${isSavedQuote
+                  ? 'bg-emerald-50 border-emerald-300 text-emerald-700'
+                  : 'bg-white hover:bg-slate-50 border-slate-200 text-slate-700 hover:text-[#0072CE]'
                 }`}
             >
               {isSavedQuote
@@ -729,7 +731,7 @@ export const Dashboard = () => {
       </div>
 
       {/* ─────────────────────────────────────────────────────────────
-          4. MOSAICO AUTÉNTICO TIPO PINTEREST (Directo sin títulos y separado de arriba a abajo)
+          4. FICHAS BÁLTICAS DE INMERSIÓN LINGÜÍSTICA (KEELELEEK KAARDID)
           ───────────────────────────────────────────────────────────── */}
       <div className="columns-1 sm:columns-2 md:columns-3 lg:columns-4 gap-6 sm:gap-7 pt-2">
         {filteredCards.map((card) => {
@@ -744,296 +746,186 @@ export const Dashboard = () => {
                 className="break-inside-avoid mb-6 sm:mb-8 group relative"
                 onClick={() => navigate(card.link)}
               >
-                  <div className="rounded-[28px] overflow-hidden bg-white border border-slate-200/80 shadow-xs hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col">
-                    {/* Contenedor de la Imagen con badges y controles estilo Pinterest */}
-                    <div className={`relative w-full ${card.imageAspect || 'aspect-[4/3]'} overflow-hidden bg-slate-100`}>
-                      <img
-                        src={card.image}
-                        alt={card.estonio}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                        loading="lazy"
-                      />
-
-                      {/* Gradiente sutil superior e inferior para botones flotantes */}
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30 opacity-70 group-hover:opacity-90 transition-opacity" />
-
-                      {/* Badge superior izquierdo */}
-                      <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/60 text-white text-[11px] font-bold backdrop-blur-md border border-white/10">
-                        {cardTrans.tag} · {card.level}
+                <div className="rounded-2xl overflow-hidden bg-white border border-slate-200/90 shadow-xs hover:shadow-lg transition-all duration-300 cursor-pointer flex flex-col hover:border-[#0072CE]/40">
+                  {/* Encabezado Técnico de Alto Contraste */}
+                  <div className="px-4 py-3 border-b border-slate-100 flex items-center justify-between gap-2 bg-slate-50/70">
+                    <div className="flex items-center gap-2 min-w-0">
+                      <span className="w-1.5 h-3.5 bg-[#0072CE] rounded-xs shrink-0" />
+                      <span className="text-[11px] font-bold text-[#002848] uppercase tracking-wider truncate">
+                        {cardTrans.tag}
                       </span>
+                    </div>
+                    {card.level && (
+                      <span className="px-2 py-0.5 rounded-sm bg-[#EBF3F9] text-[#0072CE] text-[10px] font-mono font-bold tracking-tight shrink-0 border border-[#D4E6F4]">
+                        {card.level}
+                      </span>
+                    )}
+                  </div>
 
-                      {/* Botón Guardar superior derecho estilo Pinterest */}
-                      <button
-                        type="button"
-                        onClick={(e) => handleToggleSaveCard(e, card)}
-                        className={`absolute top-3 right-3 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all shadow-md active:scale-95 cursor-pointer backdrop-blur-xs ${isSaved
-                            ? 'bg-emerald-600 text-white'
-                            : 'bg-[#0072CE] hover:bg-[#0058A3] text-white'
-                          }`}
-                      >
-                        {isSaved
-                          ? (currentLang === 'en' ? 'Saved' : currentLang === 'et' ? 'Salvestatud' : 'Guardado')
-                          : (currentLang === 'en' ? 'Save' : currentLang === 'et' ? 'Salvesta' : 'Guardar')}
-                      </button>
+                  {/* Imagen nítida en visor estructurado sin filtros ni textos encima */}
+                  <div className={`relative w-full ${card.imageAspect || 'aspect-[4/3]'} overflow-hidden bg-slate-100`}>
+                    <img
+                      src={card.image}
+                      alt={card.estonio}
+                      className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-500"
+                      loading="lazy"
+                    />
+                  </div>
 
-                      {/* Botón de 3 puntos (...) en la esquina inferior derecha como en Pinterest */}
-                      <div className="absolute bottom-3 right-3">
+                  {/* Contenido Lingüístico */}
+                  <div className="p-4 space-y-2 text-left bg-white flex-1 flex flex-col justify-between">
+                    <div>
+                      <div className="flex items-baseline justify-between gap-2">
+                        <h4 className="text-xl font-black text-[#111111] tracking-tight leading-snug">
+                          {card.estonio}
+                        </h4>
                         <button
                           type="button"
                           onClick={(e) => {
                             e.stopPropagation();
-                            setActiveMenuId(isMenuOpen ? null : card.id);
+                            handlePlayAudio(e, card.estonio);
                           }}
-                          className="w-8 h-8 rounded-full bg-white/90 hover:bg-white text-slate-800 flex items-center justify-center shadow-md backdrop-blur-xs transition-transform active:scale-90 cursor-pointer"
-                          title="Más opciones"
+                          className="p-1.5 rounded-md hover:bg-slate-100 text-[#0072CE] transition-colors cursor-pointer shrink-0"
+                          title="Pronunciación nativa (et-EE)"
                         >
-                          <MoreHorizontal size={16} />
+                          <Volume2 size={16} />
                         </button>
-
-                        {/* Menú flotante de los 3 puntos */}
-                        {isMenuOpen && (
-                          <>
-                            <div
-                              className="fixed inset-0 z-40"
-                              onClick={(e) => {
-                                e.stopPropagation();
-                                setActiveMenuId(null);
-                              }}
-                            />
-                            <div
-                              onClick={(e) => e.stopPropagation()}
-                              className="absolute right-0 bottom-10 w-48 bg-white rounded-2xl shadow-2xl border border-slate-200 py-2 z-50 text-left text-xs font-bold text-slate-800 animate-in fade-in zoom-in-95"
-                            >
-                              <button
-                                type="button"
-                                onClick={(e) => handleCopyText(e, card.estonio)}
-                                className="w-full px-3.5 py-2 hover:bg-slate-50 flex items-center gap-2 cursor-pointer"
-                              >
-                                <Copy size={13} className="text-slate-500" />
-                                <span>{currentLang === 'en' ? 'Copy Estonian' : currentLang === 'et' ? 'Kopeeri tekst' : 'Copiar estonio'}</span>
-                              </button>
-                              <button
-                                type="button"
-                                onClick={(e) => {
-                                  handlePlayAudio(e, card.estonio);
-                                  setActiveMenuId(null);
-                                }}
-                                className="w-full px-3.5 py-2 hover:bg-slate-50 flex items-center gap-2 cursor-pointer"
-                              >
-                                <Volume2 size={13} className="text-[#0072CE]" />
-                                <span>{currentLang === 'en' ? 'Pronunciation' : currentLang === 'et' ? 'Hääldus' : 'Pronunciación'}</span>
-                              </button>
-                              <button
-                                type="button"
-                                onClick={(e) => {
-                                  handleToggleSaveCard(e, card);
-                                  setActiveMenuId(null);
-                                }}
-                                className="w-full px-3.5 py-2 hover:bg-slate-50 flex items-center gap-2 cursor-pointer"
-                              >
-                                <Bookmark size={13} className="text-amber-500" />
-                                <span>
-                                  {isSaved
-                                    ? (currentLang === 'en' ? 'Remove from saved' : currentLang === 'et' ? 'Eemalda salvestustest' : 'Quitar guardado')
-                                    : (currentLang === 'en' ? 'Save to SRS' : currentLang === 'et' ? 'Salvesta kordamisse' : 'Guardar en SRS')}
-                                </span>
-                              </button>
-                              <div className="border-t border-slate-100 my-1" />
-                              <button
-                                type="button"
-                                onClick={() => {
-                                  setActiveMenuId(null);
-                                  navigate(card.link);
-                                }}
-                                className="w-full px-3.5 py-2 hover:bg-slate-50 flex items-center gap-2 text-[#0072CE] cursor-pointer"
-                              >
-                                <ExternalLink size={13} />
-                                <span>{currentLang === 'en' ? 'Open lesson' : currentLang === 'et' ? 'Ava tund' : 'Abrir lección'}</span>
-                              </button>
-                            </div>
-                          </>
-                        )}
                       </div>
 
-                      {/* Botón flotante de audio sobre la foto */}
-                      <button
-                        type="button"
-                        onClick={(e) => handlePlayAudio(e, card.estonio)}
-                        className="absolute bottom-3 left-3 w-8 h-8 rounded-full bg-white/90 hover:bg-white text-slate-800 flex items-center justify-center shadow-md backdrop-blur-xs transition-transform active:scale-90 cursor-pointer"
-                        title="Escuchar audio"
-                      >
-                        <Volume2 size={15} />
-                      </button>
-                    </div>
-
-                    {/* Texto descriptivo debajo de la foto */}
-                    <div className="p-4 space-y-1 text-left">
-                      <h4 className="text-base font-black text-slate-900 tracking-tight leading-snug">
-                        {card.estonio}
-                      </h4>
                       <span className="text-[11px] font-mono text-[#0072CE] font-bold block">
                         {card.fonetica}
                       </span>
-                      <p className="text-xs font-bold text-slate-700 pt-0.5">
+
+                      <p className="text-xs font-bold text-slate-800 pt-1">
                         {cardTrans.text}
                       </p>
+
                       <p className="text-[11px] text-slate-500 leading-relaxed pt-0.5 line-clamp-2">
                         {cardTrans.context}
                       </p>
                     </div>
-                  </div>
-                </div>
-              );
-            }
 
-            {/* PIN EDITORIAL TIPO TARJETA CROMÁTICA PINTEREST */}
-            return (
-              <div
-                key={card.id}
-                className="break-inside-avoid mb-6 sm:mb-8 group relative"
-                onClick={() => navigate(card.link)}
-              >
-                <div
-                  className={`rounded-[28px] ${card.palette} p-5 sm:p-6 min-h-[190px] flex flex-col justify-between shadow-xs hover:shadow-xl transition-all duration-300 cursor-pointer relative text-left`}
-                >
-                  {/* Header del Pin con Badge y Botón Guardar */}
-                  <div className="flex items-center justify-between">
-                    <span className={`px-3 py-1 rounded-full ${card.badgeBg} text-[11px] font-bold backdrop-blur-xs`}>
-                      {cardTrans.tag} · {card.level}
-                    </span>
+                    {/* Barra de Acciones Funcionales */}
+                    <div className="pt-3 border-t border-slate-100 flex items-center justify-between mt-2">
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          handleToggleSaveCard(e, card);
+                        }}
+                        className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-bold transition-all cursor-pointer border ${isSaved
+                            ? 'bg-emerald-50 border-emerald-300 text-emerald-700'
+                            : 'bg-white hover:bg-slate-50 border-slate-200 text-slate-700 hover:text-[#0072CE]'
+                          }`}
+                      >
+                        <Bookmark size={12} className={isSaved ? 'fill-emerald-600' : ''} />
+                        <span>
+                          {isSaved
+                            ? (currentLang === 'en' ? 'Saved' : currentLang === 'et' ? 'Salvestatud' : 'Guardado')
+                            : (currentLang === 'en' ? 'Save' : currentLang === 'et' ? 'Salvesta' : 'Guardar')}
+                        </span>
+                      </button>
 
-                    <button
-                      type="button"
-                      onClick={(e) => handleToggleSaveCard(e, card)}
-                      className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer shadow-xs active:scale-95 ${isSaved
-                          ? 'bg-emerald-600 text-white'
-                          : 'bg-[#0072CE] hover:bg-[#0058A3] text-white'
-                        }`}
-                    >
-                      {isSaved
-                        ? (currentLang === 'en' ? 'Saved' : currentLang === 'et' ? 'Salvestatud' : 'Guardado')
-                        : (currentLang === 'en' ? 'Save' : currentLang === 'et' ? 'Salvesta' : 'Guardar')}
-                    </button>
-                  </div>
-
-                  {/* Contenido Lingüístico */}
-                  <div className="my-3 space-y-1">
-                    <h4 className="text-2xl font-black tracking-tight leading-snug">
-                      {card.estonio}
-                    </h4>
-                    <span className={`text-xs font-mono block ${card.accentColor}`}>
-                      {card.fonetica}
-                    </span>
-                    <p className="text-xs font-bold opacity-90 pt-1">
-                      {cardTrans.text}
-                    </p>
-                    <p className="text-[11px] opacity-75 leading-relaxed pt-0.5 line-clamp-2">
-                      {cardTrans.context}
-                    </p>
-                  </div>
-
-                  {/* Footer Interactivo con Botón de Audio y 3 Puntos (...) */}
-                  <div className="flex items-center justify-between text-xs pt-3 border-t border-current/10">
-                    <button
-                      type="button"
-                      onClick={(e) => handlePlayAudio(e, card.estonio)}
-                      className="flex items-center gap-1.5 font-bold hover:opacity-80 transition-opacity cursor-pointer"
-                    >
-                      <Volume2 size={14} />
-                      <span>{currentLang === 'en' ? 'Pronunciation' : currentLang === 'et' ? 'Hääldus' : 'Pronunciación'}</span>
-                    </button>
-
-                    <div className="flex items-center gap-2">
-                      {/* Botón 3 puntos (...) de Pinterest */}
-                      <div className="relative">
-                        <button
-                          type="button"
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            setActiveMenuId(isMenuOpen ? null : card.id);
-                          }}
-                          className="p-1 rounded-full hover:bg-current/10 transition-colors cursor-pointer"
-                          title="Más opciones"
-                        >
-                          <MoreHorizontal size={15} />
-                        </button>
-
-                        {/* Menú flotante de los 3 puntos para tarjetas editoriales */}
-                        {isMenuOpen && (
-                          <>
-                            <div
-                              className="fixed inset-0 z-40"
-                              onClick={(e) => {
-                                e.stopPropagation();
-                                setActiveMenuId(null);
-                              }}
-                            />
-                            <div
-                              onClick={(e) => e.stopPropagation()}
-                              className="absolute right-0 bottom-8 w-48 bg-white rounded-2xl shadow-2xl border border-slate-200 py-2 z-50 text-left text-xs font-bold text-slate-800 animate-in fade-in zoom-in-95"
-                            >
-                              <button
-                                type="button"
-                                onClick={(e) => handleCopyText(e, card.estonio)}
-                                className="w-full px-3.5 py-2 hover:bg-slate-50 flex items-center gap-2 cursor-pointer"
-                              >
-                                <Copy size={13} className="text-slate-500" />
-                                <span>{currentLang === 'en' ? 'Copy Estonian' : currentLang === 'et' ? 'Kopeeri tekst' : 'Copiar estonio'}</span>
-                              </button>
-                              <button
-                                type="button"
-                                onClick={(e) => {
-                                  handlePlayAudio(e, card.estonio);
-                                  setActiveMenuId(null);
-                                }}
-                                className="w-full px-3.5 py-2 hover:bg-slate-50 flex items-center gap-2 cursor-pointer"
-                              >
-                                <Volume2 size={13} className="text-[#0072CE]" />
-                                <span>{currentLang === 'en' ? 'Pronunciation' : currentLang === 'et' ? 'Hääldus' : 'Pronunciación'}</span>
-                              </button>
-                              <button
-                                type="button"
-                                onClick={(e) => {
-                                  handleToggleSaveCard(e, card);
-                                  setActiveMenuId(null);
-                                }}
-                                className="w-full px-3.5 py-2 hover:bg-slate-50 flex items-center gap-2 cursor-pointer"
-                              >
-                                <Bookmark size={13} className="text-amber-500" />
-                                <span>
-                                  {isSaved
-                                    ? (currentLang === 'en' ? 'Remove from saved' : currentLang === 'et' ? 'Eemalda salvestustest' : 'Quitar guardado')
-                                    : (currentLang === 'en' ? 'Save to SRS' : currentLang === 'et' ? 'Salvesta kordamisse' : 'Guardar en SRS')}
-                                </span>
-                              </button>
-                              <div className="border-t border-slate-100 my-1" />
-                              <button
-                                type="button"
-                                onClick={() => {
-                                  setActiveMenuId(null);
-                                  navigate(card.link);
-                                }}
-                                className="w-full px-3.5 py-2 hover:bg-slate-50 flex items-center gap-2 text-[#0072CE] cursor-pointer"
-                              >
-                                <ExternalLink size={13} />
-                                <span>{currentLang === 'en' ? 'Open lesson' : currentLang === 'et' ? 'Ava tund' : 'Abrir lección'}</span>
-                              </button>
-                            </div>
-                          </>
-                        )}
-                      </div>
-
-                      <div className="flex items-center gap-1 font-bold group-hover:translate-x-0.5 transition-transform">
+                      <span className="inline-flex items-center gap-1 text-xs font-bold text-[#0072CE] group-hover:translate-x-0.5 transition-transform">
                         <span>{currentLang === 'en' ? 'Study' : currentLang === 'et' ? 'Õpi' : 'Estudiar'}</span>
                         <ArrowUpRight size={13} />
-                      </div>
+                      </span>
                     </div>
                   </div>
                 </div>
               </div>
             );
-          })}
-        </div>
+          }
+
+          {/* FICHA EDITORIAL BÁLTICA */}
+          return (
+            <div
+              key={card.id}
+              className="break-inside-avoid mb-6 sm:mb-8 group relative"
+              onClick={() => navigate(card.link)}
+            >
+              <div
+                className={`rounded-2xl ${card.palette} p-5 sm:p-6 min-h-[220px] flex flex-col justify-between shadow-xs hover:shadow-lg transition-all duration-300 cursor-pointer relative text-left border border-slate-200/90 hover:border-[#0072CE]/40`}
+              >
+                {/* Header Báltico con Acento */}
+                <div className="flex items-center justify-between border-b border-current/10 pb-3">
+                  <div className="flex items-center gap-2">
+                    <span className="w-1.5 h-3.5 bg-[#0072CE] rounded-xs shrink-0" />
+                    <span className="text-[11px] font-bold uppercase tracking-wider opacity-90 truncate max-w-[140px]">
+                      {cardTrans.tag}
+                    </span>
+                  </div>
+
+                  {card.level && (
+                    <span className={`px-2 py-0.5 rounded-sm ${card.badgeBg} text-[10px] font-mono font-bold border border-current/15`}>
+                      {card.level}
+                    </span>
+                  )}
+                </div>
+
+                {/* Contenido Lingüístico */}
+                <div className="my-3 space-y-1.5 flex-1">
+                  <div className="flex items-baseline justify-between gap-2">
+                    <h4 className="text-2xl font-black tracking-tight leading-snug">
+                      {card.estonio}
+                    </h4>
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        handlePlayAudio(e, card.estonio);
+                      }}
+                      className="p-1.5 rounded-md hover:bg-black/5 dark:hover:bg-white/10 transition-colors cursor-pointer shrink-0"
+                      title="Pronunciación nativa (et-EE)"
+                    >
+                      <Volume2 size={16} />
+                    </button>
+                  </div>
+
+                  <span className={`text-xs font-mono font-bold block ${card.accentColor}`}>
+                    {card.fonetica}
+                  </span>
+
+                  <p className="text-xs font-bold opacity-90 pt-1">
+                    {cardTrans.text}
+                  </p>
+
+                  <p className="text-[11px] opacity-75 leading-relaxed pt-0.5 line-clamp-2">
+                    {cardTrans.context}
+                  </p>
+                </div>
+
+                {/* Footer Funcional */}
+                <div className="flex items-center justify-between text-xs pt-3 border-t border-current/10 mt-2">
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      handleToggleSaveCard(e, card);
+                    }}
+                    className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-bold transition-all cursor-pointer border ${isSaved
+                        ? 'bg-emerald-500/15 border-emerald-500/30 text-emerald-600'
+                        : 'bg-black/5 hover:bg-black/10 border-black/10'
+                      }`}
+                  >
+                    <Bookmark size={12} className={isSaved ? 'fill-emerald-600' : ''} />
+                    <span>
+                      {isSaved
+                        ? (currentLang === 'en' ? 'Saved' : currentLang === 'et' ? 'Salvestatud' : 'Guardado')
+                        : (currentLang === 'en' ? 'Save' : currentLang === 'et' ? 'Salvesta' : 'Guardar')}
+                    </span>
+                  </button>
+
+                  <div className="flex items-center gap-1 font-bold group-hover:translate-x-0.5 transition-transform text-[#0072CE]">
+                    <span>{currentLang === 'en' ? 'Study' : currentLang === 'et' ? 'Õpi' : 'Estudiar'}</span>
+                    <ArrowUpRight size={13} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
     </div>
   );
 };

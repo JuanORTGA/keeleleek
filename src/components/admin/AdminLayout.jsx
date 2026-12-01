@@ -159,12 +159,12 @@ export const AdminLayout = () => {
   return (
     <div className="flex h-screen overflow-hidden bg-white text-[#111111] font-sans selection:bg-[#0072CE]/20">
       {/* =================================================================== */}
-      {/* 1. RIEL LATERAL ESTÁTICO DE PINTEREST PARA ADMIN (72px fijo)        */}
+      {/* 1. RIEL LATERAL DE NAVEGACIÓN KEELELEEK ADMIN (72px fijo)           */}
       {/* =================================================================== */}
-      <aside className="w-[72px] h-screen bg-white border-r border-[#EFEFEF] flex flex-col items-center justify-between py-3.5 select-none z-40 relative flex-shrink-0">
+      <aside className="w-[72px] h-screen bg-white border-r border-slate-200/90 flex flex-col items-center justify-between py-3.5 select-none z-40 relative flex-shrink-0">
         {/* PARTE SUPERIOR: Logo + Botón Flyout de Módulos */}
         <div className="flex flex-col items-center gap-1.5 w-full">
-          {/* Logo Pin Azul de Estonia (#0072CE) */}
+          {/* Emblema Keeleleek (#0072CE) */}
           <div
             className="relative flex items-center justify-center mb-1"
             onMouseEnter={() => setHoveredId('admin-logo')}
@@ -172,9 +172,9 @@ export const AdminLayout = () => {
           >
             <Link
               to="/admin"
-              className="w-12 h-12 rounded-full hover:bg-[#F0F4F8] flex items-center justify-center transition-transform active:scale-95 cursor-pointer"
+              className="w-11 h-11 rounded-xl hover:bg-[#F0F7FD] flex items-center justify-center transition-transform active:scale-95 cursor-pointer"
             >
-              <div className="w-9 h-9 rounded-full bg-[#0072CE] text-white flex items-center justify-center shadow-xs relative overflow-hidden">
+              <div className="w-9 h-9 rounded-lg bg-[#0072CE] text-white flex items-center justify-center shadow-xs relative overflow-hidden">
                 <img
                   src="/images/logo.png"
                   alt="Keeleleek Logo"
@@ -188,13 +188,13 @@ export const AdminLayout = () => {
             </Link>
 
             {hoveredId === 'admin-logo' && (
-              <div className="fixed left-[78px] px-3 py-1.5 bg-[#111111] text-white text-xs font-bold rounded-xl shadow-xs border border-slate-200/80 whitespace-nowrap z-50 pointer-events-none">
+              <div className="fixed left-[78px] px-3 py-1.5 bg-[#111111] text-white text-xs font-bold rounded-lg shadow-xs border border-slate-700 whitespace-nowrap z-50 pointer-events-none">
                 Keeleleek Admin · Panel Central
               </div>
             )}
           </div>
 
-          {/* Botón de Menú Desplegable Completo de Pinterest */}
+          {/* Botón de Menú Desplegable de Gestores */}
           <div
             className="relative flex items-center justify-center"
             onMouseEnter={() => setHoveredId('admin-drawer-toggle')}
@@ -402,18 +402,18 @@ export const AdminLayout = () => {
       </AnimatePresence>
 
       {/* =================================================================== */}
-      {/* 3. CONTENIDO PRINCIPAL + HEADER DE PINTEREST PARA ADMIN             */}
+      {/* 3. CONTENIDO PRINCIPAL + HEADER KEELELEEK ADMIN                     */}
       {/* =================================================================== */}
       <main className="flex-1 flex flex-col h-full overflow-hidden relative text-left">
-        {/* Cabecera Superior con Buscador Omnipresente estilo Pinterest */}
-        <header className="h-[68px] bg-white px-6 sm:px-8 flex items-center justify-between gap-4 border-b border-[#EFEFEF] z-20 shrink-0 select-none">
-          {/* Lado Izquierdo: Botones Rápidos estilo Pinterest */}
-          <div className="hidden sm:flex items-center gap-2 shrink-0">
+        {/* Cabecera Superior con Buscador Técnico */}
+        <header className="h-[68px] bg-white px-6 sm:px-8 flex items-center justify-between gap-4 border-b border-slate-200/90 z-20 shrink-0 select-none">
+          {/* Lado Izquierdo: Navegación Rápida */}
+          <div className="hidden sm:flex items-center gap-1.5 shrink-0">
             <Link
               to="/admin"
-              className={`px-4 py-2.5 rounded-full text-xs font-bold transition-colors ${location.pathname === '/admin'
+              className={`px-3.5 py-2 rounded-lg text-xs font-bold transition-colors ${location.pathname === '/admin'
                   ? 'bg-[#111111] text-white'
-                  : 'text-[#111111] hover:bg-[#F0F0F0]'
+                  : 'text-[#002848] hover:bg-[#F0F7FD] hover:text-[#0072CE]'
                 }`}
             >
               Dashboard
@@ -421,9 +421,9 @@ export const AdminLayout = () => {
 
             <Link
               to="/admin/modulos"
-              className={`px-4 py-2.5 rounded-full text-xs font-bold transition-colors ${location.pathname.startsWith('/admin/modulos')
+              className={`px-3.5 py-2 rounded-lg text-xs font-bold transition-colors ${location.pathname.startsWith('/admin/modulos')
                   ? 'bg-[#0072CE] text-white'
-                  : 'text-[#111111] hover:bg-[#F0F0F0]'
+                  : 'text-[#002848] hover:bg-[#F0F7FD] hover:text-[#0072CE]'
                 }`}
             >
               Módulos
@@ -432,29 +432,29 @@ export const AdminLayout = () => {
             <button
               type="button"
               onClick={() => setDrawerOpen(true)}
-              className="px-3.5 py-2.5 rounded-full text-xs font-bold text-[#111111] hover:bg-[#F0F0F0] flex items-center gap-1 transition-colors cursor-pointer"
+              className="px-3.5 py-2 rounded-lg text-xs font-bold text-[#002848] hover:bg-[#F0F7FD] hover:text-[#0072CE] flex items-center gap-1 transition-colors cursor-pointer"
             >
               <span>Gestores</span>
-              <span className="text-[10px] text-[#5F5F5F]">▾</span>
+              <span className="text-[10px] text-slate-500">▾</span>
             </button>
           </div>
 
-          {/* Centro: Barra de Búsqueda Gris en Píldora de Pinterest */}
+          {/* Centro: Barra de Búsqueda Técnica */}
           <form onSubmit={handleGlobalSearch} className="flex-1 max-w-2xl">
-            <div className="w-full h-11 rounded-full bg-[#E9E9E9] hover:bg-[#E1E1E1] focus-within:bg-white focus-within:ring-4 focus-within:ring-[#0072CE]/20 focus-within:border-[#0072CE] border border-transparent flex items-center px-4 gap-2.5 transition-all">
-              <Search size={17} className="text-[#5F5F5F]" strokeWidth={2.4} />
+            <div className="w-full h-10 rounded-xl bg-[#F8FAFC] hover:bg-slate-100/80 focus-within:bg-white focus-within:ring-2 focus-within:ring-[#0072CE]/20 focus-within:border-[#0072CE] border border-slate-200/90 flex items-center px-3.5 gap-2.5 transition-all">
+              <Search size={16} className="text-slate-500" strokeWidth={2.2} />
               <input
                 type="text"
                 value={globalSearch}
                 onChange={(e) => setGlobalSearch(e.target.value)}
                 placeholder="Buscar módulos, lecciones, palabras o situaciones..."
-                className="flex-1 bg-transparent text-xs sm:text-[13.5px] font-medium text-[#111111] placeholder-[#5F5F5F] focus:outline-none"
+                className="flex-1 bg-transparent text-xs sm:text-[13.5px] font-medium text-[#111111] placeholder-slate-400 focus:outline-none"
               />
               {globalSearch && (
                 <button
                   type="button"
                   onClick={() => setGlobalSearch('')}
-                  className="w-5 h-5 rounded-full bg-[#5F5F5F] hover:bg-[#111111] text-white flex items-center justify-center cursor-pointer text-xs"
+                  className="w-5 h-5 rounded-md bg-slate-200 hover:bg-[#111111] text-slate-600 hover:text-white flex items-center justify-center cursor-pointer text-xs transition-colors"
                 >
                   ✕
                 </button>
@@ -464,19 +464,19 @@ export const AdminLayout = () => {
 
           {/* Lado Derecho: Acciones de Admin + Perfil */}
           <div className="flex items-center gap-2.5 shrink-0">
-            {/* Botón Negro de Pinterest para volver a la App */}
+            {/* Botón para volver al portal de estudiante */}
             <Link
               to="/dashboard"
-              className="hidden md:inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#111111] hover:bg-neutral-800 text-white text-xs font-bold transition-all shadow-xs cursor-pointer"
+              className="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#002848] hover:bg-[#111111] text-white text-xs font-bold transition-colors cursor-pointer"
             >
               <span>Ver App</span>
               <ArrowUpRight size={13} />
             </Link>
 
             {/* Perfil de Administrador en Azul Estonio (#0072CE) */}
-            <div className="flex items-center gap-2 pl-2 border-l border-[#EFEFEF]">
+            <div className="flex items-center gap-2 pl-2.5 border-l border-slate-200">
               <div
-                className="w-9 h-9 rounded-full bg-[#0072CE] text-white font-extrabold text-xs flex items-center justify-center shadow-2xs"
+                className="w-9 h-9 rounded-lg bg-[#0072CE] text-white font-extrabold text-xs flex items-center justify-center"
                 title={`Admin: ${adminName}`}
               >
                 {initial}

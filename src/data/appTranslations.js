@@ -86,7 +86,7 @@ export const appTranslations = {
     lessonsDone: "lecciones hechas",
     settingsAndProfile: "Ajustes & Perfil",
     configuration: "Configuración",
-    searchPlaceholderLong: "Buscar palabras en estonio, los 14 casos, frases, tableros A1–C1...",
+    searchPlaceholderLong: "Buscar palabras en estonio, los 14 casos, frases, módulos A1–C1...",
     clearAll: "Limpiar todo",
     readAll: "Leer todas",
     upToDate: "Al día",
@@ -99,7 +99,7 @@ export const appTranslations = {
     cat_dialogos: "Diálogos en Tallin",
     cat_it: "IT & Startups",
     cat_cultura: "Cultura Estonia",
-    cat_tableros: "Tableros de Curso",
+    cat_tableros: "Módulos de Curso",
 
     // Dashboard
     learningSpaceTag: "TU ESPACIO DE APRENDIZAJE",
@@ -232,13 +232,13 @@ export const appTranslations = {
     headerRuta: "Mi ruta",
     drawerTitle: "Vocabulario y Práctica",
     drawerSubtitle: "Keeleleek · Estudio Personalizado",
-    drawerTabBoards: "Tableros",
-    drawerTabSaved: "Guardados",
-    drawerTabNewCard: "+ Nueva Tarjeta",
+    drawerTabBoards: "Mazos",
+    drawerTabSaved: "SRS",
+    drawerTabNewCard: "+ Nueva Ficha",
     drawerTabTranslator: "Traductor",
     drawerWordEst: "Palabra o frase en Estonio",
     drawerWordMeaning: "Significado o nota en Español",
-    drawerBoardTarget: "Módulo o Tablero de destino",
+    drawerBoardTarget: "Mazo o Módulo de destino",
     drawerSaveSRS: "Guardar en mi Vocabulario SRS",
     drawerDirectActions: "ACCIONES DIRECTAS",
     drawerActionDrops: "Lanzar Sesión Visual Drops",
@@ -451,7 +451,7 @@ export const appTranslations = {
     examUnlockedNext: "¡Has aprobado el examen! Has desbloqueado el siguiente módulo.",
     examReviewLessons: "Repasa las lecciones y vuelve a intentarlo.",
 
-    // PinterestPinCard / LearningCard
+    // Fichas de Estudio / LearningCard
     cardAudioEt: "Audio ET",
     cardSavedInSRS: "Guardado en SRS ✓",
     cardAddToSRS: "Añadir al SRS",
@@ -460,7 +460,7 @@ export const appTranslations = {
     cardSlowSpeed: "Pronunciación lenta (0.7x)",
     cardSavedInSRSWord: "Palabra guardada en tu SRS",
     cardAddToSRSWord: "Añadir palabra al SRS",
-    cardShareTerm: "Copiar término o compartir Pin",
+    cardShareTerm: "Copiar término o compartir ficha",
     cardCopiedToast: "Copiado al portapapeles:",
     cardLoginToSave: "Inicia sesión para guardar en tu vocabulario SRS",
     cardAddedSuccess: "añadido a tu vocabulario SRS ✓",
@@ -468,7 +468,7 @@ export const appTranslations = {
     cardCompletedBadge: "Completado ✓",
     cardCardsCount: "tarjetas",
     cardCurricularDeck: "Mazo Curricular",
-    cardOpenBoard: "Abrir Tablero",
+    cardOpenBoard: "Abrir Módulo",
 
     // CasoDetalleView Extended
     casoPracticeWorkbook: "Practicar en Cuaderno",
@@ -771,7 +771,7 @@ export const appTranslations = {
     lessonsDone: "lessons completed",
     settingsAndProfile: "Settings & Profile",
     configuration: "Preferences",
-    searchPlaceholderLong: "Search words in Estonian, 14 cases, phrases, boards A1–C1...",
+    searchPlaceholderLong: "Search words in Estonian, 14 cases, phrases, modules A1–C1...",
     clearAll: "Clear all",
     readAll: "Mark all as read",
     upToDate: "Up to date",
@@ -784,7 +784,7 @@ export const appTranslations = {
     cat_dialogos: "Tallinn Dialogues",
     cat_it: "IT & Startups",
     cat_cultura: "Estonian Culture",
-    cat_tableros: "Course Boards",
+    cat_tableros: "Course Modules",
 
     // Dashboard
     learningSpaceTag: "YOUR LEARNING SPACE",
@@ -917,13 +917,13 @@ export const appTranslations = {
     headerRuta: "My Journey",
     drawerTitle: "Vocabulary & Practice",
     drawerSubtitle: "Keeleleek · Personalized Study",
-    drawerTabBoards: "Boards",
-    drawerTabSaved: "Saved",
+    drawerTabBoards: "Decks",
+    drawerTabSaved: "SRS",
     drawerTabNewCard: "+ New Card",
     drawerTabTranslator: "Translator",
     drawerWordEst: "Word or phrase in Estonian",
     drawerWordMeaning: "Meaning or note in English",
-    drawerBoardTarget: "Destination Board or Module",
+    drawerBoardTarget: "Destination Deck or Module",
     drawerSaveSRS: "Save to my SRS Vocabulary",
     drawerDirectActions: "DIRECT ACTIONS",
     drawerActionDrops: "Launch Visual Drops Session",
@@ -1136,7 +1136,7 @@ export const appTranslations = {
     examUnlockedNext: "You passed the exam! Next module unlocked.",
     examReviewLessons: "Review the lessons and try again.",
 
-    // PinterestPinCard / LearningCard
+    // Study Cards / LearningCard
     cardAudioEt: "Audio ET",
     cardSavedInSRS: "Saved in SRS ✓",
     cardAddToSRS: "Add to SRS",
@@ -1145,7 +1145,7 @@ export const appTranslations = {
     cardSlowSpeed: "Slow speed (0.7x)",
     cardSavedInSRSWord: "Word saved in your SRS",
     cardAddToSRSWord: "Add word to SRS",
-    cardShareTerm: "Copy term or share Pin",
+    cardShareTerm: "Copy term or share card",
     cardCopiedToast: "Copied to clipboard:",
     cardLoginToSave: "Sign in to save to your SRS vocabulary",
     cardAddedSuccess: "added to your SRS vocabulary ✓",
@@ -1153,7 +1153,7 @@ export const appTranslations = {
     cardCompletedBadge: "Completed ✓",
     cardCardsCount: "cards",
     cardCurricularDeck: "Curricular Deck",
-    cardOpenBoard: "Open Board",
+    cardOpenBoard: "Open Module",
 
     // CasoDetalleView Extended
     casoPracticeWorkbook: "Practice in Workbook",
@@ -1456,7 +1456,7 @@ export const appTranslations = {
     lessonsDone: "tundi läbitud",
     settingsAndProfile: "Seaded ja profiil",
     configuration: "Seadistus",
-    searchPlaceholderLong: "Otsi eesti sõnu, 14 käänet, väljendeid, tahvleid A1–C1...",
+    searchPlaceholderLong: "Otsi eesti sõnu, 14 käänet, väljendeid, mooduleid A1–C1...",
     clearAll: "Puhasta kõik",
     readAll: "Märgi loetuks",
     upToDate: "Ajakohane",
@@ -1469,7 +1469,7 @@ export const appTranslations = {
     cat_dialogos: "Tallinna dialoogid",
     cat_it: "IT ja idufirmad",
     cat_cultura: "Eesti kultuur",
-    cat_tableros: "Kursuse tahvlid",
+    cat_tableros: "Kursuse moodulid",
 
     // Dashboard
     learningSpaceTag: "SINU ÕPIRUUM",
@@ -1602,13 +1602,13 @@ export const appTranslations = {
     headerRuta: "Minu rada",
     drawerTitle: "Sõnavara ja Harjutused",
     drawerSubtitle: "Keeleleek · Personaalne Õpe",
-    drawerTabBoards: "Tahvlid",
-    drawerTabSaved: "Salvestatud",
-    drawerTabNewCard: "+ Uus Mälukaart",
+    drawerTabBoards: "Komplektid",
+    drawerTabSaved: "SRS",
+    drawerTabNewCard: "+ Uus Kaart",
     drawerTabTranslator: "Tõlkija",
     drawerWordEst: "Sõna või fraas eesti keeles",
     drawerWordMeaning: "Tähendus või selgitus sinu keeles",
-    drawerBoardTarget: "Sihtmoodul või tahvel",
+    drawerBoardTarget: "Sihtmoodul või komplekt",
     drawerSaveSRS: "Salvesta minu SRS-sõnavarasse",
     drawerDirectActions: "OTSETEGEVUSED",
     drawerActionDrops: "Käivita visuaalne Drops-sessioon",
@@ -1821,7 +1821,7 @@ export const appTranslations = {
     examUnlockedNext: "Sooritasid eksami edukalt! Järgmine moodul on avatud.",
     examReviewLessons: "Korda tunde ja proovi uuesti.",
 
-    // PinterestPinCard / LearningCard
+    // Õppekaardid / LearningCard
     cardAudioEt: "Heli ET",
     cardSavedInSRS: "Salvestatud SRS-i ✓",
     cardAddToSRS: "Lisa SRS-i",
@@ -1838,7 +1838,7 @@ export const appTranslations = {
     cardCompletedBadge: "Lõpetatud ✓",
     cardCardsCount: "kaarti",
     cardCurricularDeck: "Õppepakk",
-    cardOpenBoard: "Ava tahvel",
+    cardOpenBoard: "Ava moodul",
 
     // CasoDetalleView Extended
     casoPracticeWorkbook: "Harjuta töövihikus",

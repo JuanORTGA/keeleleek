@@ -770,35 +770,37 @@ export const Header = () => {
   return (
     <>
       <header className="h-[68px] bg-white px-4 sm:px-6 flex items-center justify-between gap-3 sticky top-0 z-30 select-none text-[#111111] border-b border-slate-100">
-        {/* Lado Izquierdo: Inicio, Mi ruta y los 3 iconos en azul (Exacto a la captura) */}
-        <div className="flex items-center gap-2 sm:gap-2.5 shrink-0 relative">
+        {/* Lado Izquierdo: Navegación principal y accesos rápidos de estudio */}
+        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0 relative">
           {/* Botón Inicio */}
           <button
             type="button"
             onClick={() => navigate('/dashboard')}
-            className={`transition-all cursor-pointer border-none font-bold text-sm ${
+            className={`transition-all cursor-pointer font-bold text-sm rounded-lg ${
               isInicioActive && !isRutaActive
-                ? 'px-4 py-2 rounded-full bg-[#111111] text-white shadow-xs'
-                : 'px-3 py-2 text-slate-900 hover:text-[#0072CE]'
+                ? 'px-3.5 py-2 bg-[#111111] text-white'
+                : 'px-3 py-2 text-[#002848] hover:text-[#0072CE] hover:bg-[#F0F7FD]'
             }`}
           >
             {t('headerInicio') || 'Inicio'}
           </button>
 
-          {/* Botón Mi ruta (Píldora azul sólida activa en la captura) */}
+          {/* Botón Mi ruta */}
           <button
             type="button"
             onClick={() => navigate('/ruta')}
-            className={`transition-all cursor-pointer border-none font-bold text-sm ${
+            className={`transition-all cursor-pointer font-bold text-sm rounded-lg ${
               isRutaActive
-                ? 'px-4 py-2 rounded-full bg-[#0072CE] text-white shadow-xs'
-                : 'px-3 py-2 text-slate-900 hover:text-[#0072CE]'
+                ? 'px-3.5 py-2 bg-[#0072CE] text-white'
+                : 'px-3 py-2 text-[#002848] hover:text-[#0072CE] hover:bg-[#F0F7FD]'
             }`}
           >
             {t('headerRuta') || 'Mi ruta'}
           </button>
 
-          {/* ICONO 1: [ ⊞ ] Cuadrícula azul (Tableros) */}
+          <div className="hidden sm:block w-px h-5 bg-slate-200 mx-1" />
+
+          {/* ICONO 1: [ ⊞ ] Mazos de Estudio */}
           <button
             type="button"
             onClick={() => {
@@ -809,17 +811,17 @@ export const Header = () => {
                 setShowCreateModal(true);
               }
             }}
-            className={`w-9 h-9 rounded-full flex items-center justify-center transition-colors cursor-pointer ${
+            className={`w-9 h-9 rounded-lg flex items-center justify-center transition-colors cursor-pointer border ${
               showCreateModal && pinterestPanelTab === 'tableros'
-                ? 'bg-blue-50 text-[#0072CE]'
-                : 'text-[#0072CE] hover:bg-blue-50/70'
+                ? 'bg-[#EBF3F9] border-[#0072CE]/40 text-[#0072CE]'
+                : 'border-transparent text-[#002848] hover:bg-[#F0F7FD] hover:text-[#0072CE]'
             }`}
-            title="Explorar Tableros de Aprendizaje"
+            title="Mis Mazos de Estudio"
           >
-            <LayoutGrid size={22} strokeWidth={2.3} />
+            <LayoutGrid size={20} strokeWidth={2.2} />
           </button>
 
-          {/* ICONO 2: [ + ] Cruz azul (Nuevo Pin / Acciones Directas) */}
+          {/* ICONO 2: [ + ] Nueva Ficha SRS / Acciones Rápidas */}
           <div className="relative">
             <button
               type="button"
@@ -831,35 +833,33 @@ export const Header = () => {
                   setShowCreateModal(true);
                 }
               }}
-              className={`w-9 h-9 rounded-full flex items-center justify-center transition-colors cursor-pointer ${
+              className={`w-9 h-9 rounded-lg flex items-center justify-center transition-colors cursor-pointer border ${
                 showCreateModal && pinterestPanelTab === 'nuevoPin'
-                  ? 'bg-blue-50 text-[#0072CE]'
-                  : 'text-[#0072CE] hover:bg-blue-50/70'
+                  ? 'bg-[#EBF3F9] border-[#0072CE]/40 text-[#0072CE]'
+                  : 'border-transparent text-[#002848] hover:bg-[#F0F7FD] hover:text-[#0072CE]'
               }`}
-              title="Añadir Pin / Acciones Rápidas"
+              title="Nueva Ficha SRS / Acciones Rápidas"
             >
-              <Plus size={24} strokeWidth={2.5} />
+              <Plus size={22} strokeWidth={2.3} />
             </button>
 
-            {/* PANEL DE APRENDIZAJE RÁPIDO (Al ras con el sidebar [72px] y navbar [68px], sin desenfoque de fondo) */}
+            {/* PANEL LATERAL DE ESTUDIO KEELELEEK */}
             {showCreateModal && (
               <>
-                {/* Capa transparente para cerrar al hacer clic afuera (sin desenfoque ni oscurecimiento) */}
                 <div
                   className="fixed inset-0 z-40 bg-transparent"
                   onClick={() => setShowCreateModal(false)}
                 />
 
-                {/* Panel acoplado al ras con el sidebar (left: 72px) y navbar (top: 68px), extendido hasta el fondo de la pantalla (bottom: 0) */}
-                <div className="fixed left-0 md:left-[72px] top-[68px] bottom-0 h-[calc(100vh-68px)] w-[320px] sm:w-[365px] bg-white rounded-r-none shadow-2xl border-r border-slate-200 z-50 text-left flex flex-col">
-                  {/* Encabezado contextual de Keeleleek */}
-                  <div className="shrink-0 flex items-center justify-between px-4 pt-4 pb-3 border-b border-slate-100">
+                <div className="fixed left-0 md:left-[72px] top-[68px] bottom-0 h-[calc(100vh-68px)] w-[320px] sm:w-[368px] bg-white shadow-xl border-r border-slate-200 z-50 text-left flex flex-col">
+                  {/* Encabezado institucional de Keeleleek */}
+                  <div className="shrink-0 flex items-center justify-between px-4 pt-4 pb-3 border-b border-slate-200/80 bg-slate-50/60">
                     <div className="flex items-center gap-2.5">
-                      <div className="w-8 h-8 rounded-full bg-[#0072CE] text-white flex items-center justify-center shadow-xs shrink-0">
-                        <BookOpen size={17} strokeWidth={2.4} />
+                      <div className="w-8 h-8 rounded-lg bg-[#0072CE] text-white flex items-center justify-center shrink-0">
+                        <BookOpen size={16} strokeWidth={2.3} />
                       </div>
                       <div>
-                        <h3 className="text-sm sm:text-base font-black text-slate-900 tracking-tight leading-tight">
+                        <h3 className="text-sm font-black text-[#111111] tracking-tight leading-tight">
                           {t('drawerTitle') || 'Vocabulario y Práctica'}
                         </h3>
                         <p className="text-[10.5px] text-slate-500 font-medium">
@@ -870,58 +870,61 @@ export const Header = () => {
                     <button
                       type="button"
                       onClick={() => setShowCreateModal(false)}
-                      className="w-7 h-7 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-500 hover:text-slate-800 flex items-center justify-center transition-colors cursor-pointer shrink-0"
+                      className="w-7 h-7 rounded-lg bg-white hover:bg-slate-100 border border-slate-200 text-slate-500 hover:text-[#111111] flex items-center justify-center transition-colors cursor-pointer shrink-0"
                       title={t('inspectorClosePanel') || 'Cerrar panel'}
                     >
                       <X size={15} />
                     </button>
                   </div>
 
-                  {/* Fila de píldoras: Tableros · Guardados (3) · + Nueva Tarjeta · Traductor */}
-                  <div className="shrink-0 flex items-center gap-1.5 px-4 py-2.5 overflow-x-auto no-scrollbar">
+                  {/* Barra de pestañas técnicas con indicador inferior Azul Báltico */}
+                  <div className="shrink-0 flex items-center border-b border-slate-200 px-3 bg-white overflow-x-auto no-scrollbar">
                     <button
                       type="button"
                       onClick={() => setPinterestPanelTab('tableros')}
-                      className={`px-2.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer shrink-0 ${
+                      className={`px-3 py-2.5 text-xs font-bold transition-colors cursor-pointer shrink-0 border-b-2 -mb-px ${
                         pinterestPanelTab === 'tableros'
-                          ? 'bg-[#111111] text-white shadow-xs'
-                          : 'bg-[#E9E9E9] text-slate-800 hover:bg-slate-200'
+                          ? 'border-[#0072CE] text-[#0072CE]'
+                          : 'border-transparent text-slate-600 hover:text-[#111111]'
                       }`}
                     >
-                      {t('drawerTabBoards') || 'Tableros'}
+                      {t('drawerTabBoards') || 'Mazos'}
                     </button>
 
                     <button
                       type="button"
                       onClick={() => setPinterestPanelTab('guardados')}
-                      className={`px-2.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer shrink-0 ${
+                      className={`px-3 py-2.5 text-xs font-bold transition-colors cursor-pointer shrink-0 border-b-2 -mb-px flex items-center gap-1.5 ${
                         pinterestPanelTab === 'guardados'
-                          ? 'bg-[#111111] text-white shadow-xs'
-                          : 'bg-[#E9E9E9] text-slate-800 hover:bg-slate-200'
+                          ? 'border-[#0072CE] text-[#0072CE]'
+                          : 'border-transparent text-slate-600 hover:text-[#111111]'
                       }`}
                     >
-                      {t('drawerTabSaved') || 'Guardados'} ({savedCount})
+                      <span>{t('drawerTabSaved') || 'SRS'}</span>
+                      <span className="px-1.5 py-0.5 rounded-sm bg-[#EBF3F9] text-[#0072CE] text-[10px] font-mono font-bold">
+                        {savedCount}
+                      </span>
                     </button>
 
                     <button
                       type="button"
                       onClick={() => setPinterestPanelTab('nuevoPin')}
-                      className={`px-2.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer shrink-0 ${
+                      className={`px-3 py-2.5 text-xs font-bold transition-colors cursor-pointer shrink-0 border-b-2 -mb-px ${
                         pinterestPanelTab === 'nuevoPin'
-                          ? 'bg-[#111111] text-white shadow-xs'
-                          : 'bg-[#E9E9E9] text-slate-800 hover:bg-slate-200'
+                          ? 'border-[#0072CE] text-[#0072CE]'
+                          : 'border-transparent text-slate-600 hover:text-[#111111]'
                       }`}
                     >
-                      {t('drawerTabNewCard') || '+ Nueva Tarjeta'}
+                      {t('drawerTabNewCard') || '+ Nueva Ficha'}
                     </button>
 
                     <button
                       type="button"
                       onClick={() => setPinterestPanelTab('traductor')}
-                      className={`px-2.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer shrink-0 ${
+                      className={`px-3 py-2.5 text-xs font-bold transition-colors cursor-pointer shrink-0 border-b-2 -mb-px ${
                         pinterestPanelTab === 'traductor'
-                          ? 'bg-[#111111] text-white shadow-xs'
-                          : 'bg-[#E9E9E9] text-slate-800 hover:bg-slate-200'
+                          ? 'border-[#0072CE] text-[#0072CE]'
+                          : 'border-transparent text-slate-600 hover:text-[#111111]'
                       }`}
                     >
                       {t('drawerTabTranslator') || 'Traductor'}
@@ -1118,7 +1121,7 @@ export const Header = () => {
                                 </span>
                               </div>
                             </div>
-                            <span className="px-2 py-0.5 rounded-full bg-slate-100 text-[10px] font-mono font-bold text-slate-600">
+                            <span className="px-2 py-0.5 rounded-sm bg-[#EBF3F9] border border-[#D4E6F4] text-[10px] font-mono font-bold text-[#0072CE]">
                               {board.badge}
                             </span>
                           </div>
@@ -1151,7 +1154,7 @@ export const Header = () => {
                               <button
                                 type="button"
                                 onClick={(e) => handlePlayAudio(e, item.palabra)}
-                                className="p-1.5 rounded-full hover:bg-white text-slate-600 hover:text-[#0072CE] transition-colors cursor-pointer shadow-2xs"
+                                className="p-1.5 rounded-md hover:bg-white border border-transparent hover:border-slate-200 text-slate-600 hover:text-[#0072CE] transition-colors cursor-pointer"
                                 title="Escuchar pronunciación"
                               >
                                 <Volume2 size={15} />
@@ -1427,7 +1430,7 @@ export const Header = () => {
             )}
           </div>
 
-          {/* ICONO 3: [ 🔖 3 ] Marcador azul con badge (Guardados) */}
+          {/* ICONO 3: Marcador de Vocabulario SRS */}
           <button
             type="button"
             onClick={() => {
@@ -1438,34 +1441,34 @@ export const Header = () => {
                 setShowCreateModal(true);
               }
             }}
-            className={`w-9 h-9 rounded-full flex items-center justify-center transition-colors cursor-pointer relative ${
+            className={`w-9 h-9 rounded-lg flex items-center justify-center transition-colors cursor-pointer relative border ${
               showCreateModal && pinterestPanelTab === 'guardados'
-                ? 'bg-blue-50 text-[#0072CE]'
-                : 'text-[#0072CE] hover:bg-blue-50/70'
+                ? 'bg-[#EBF3F9] border-[#0072CE]/40 text-[#0072CE]'
+                : 'border-transparent text-[#002848] hover:bg-[#F0F7FD] hover:text-[#0072CE]'
             }`}
-            title="Vocabulario Guardado SRS"
+            title="Vocabulario SRS Guardado"
           >
-            <Bookmark size={22} strokeWidth={2.3} />
-            <span className="absolute -top-0.5 -right-0.5 w-4 h-4 rounded-full bg-[#0072CE] text-white text-[10px] font-mono font-bold flex items-center justify-center shadow-xs">
+            <Bookmark size={20} strokeWidth={2.2} />
+            <span className="absolute -top-1 -right-1 min-w-[16px] h-4 px-1 rounded-sm bg-[#0072CE] text-white text-[10px] font-mono font-bold flex items-center justify-center">
               {savedCount}
             </span>
           </button>
         </div>
 
-        {/* BARRA DE BÚSQUEDA GLOBAL (Píldora amplia, centrado exacto a la captura) */}
+        {/* BARRA DE BÚSQUEDA ACADÉMICA KEELELEEK */}
         <div className="flex-1 max-w-3xl mx-2 relative">
           <form onSubmit={handleSearchSubmit} className="w-full">
             <div
-              className={`relative flex items-center w-full h-11 px-4.5 rounded-full transition-all duration-200 shadow-xs ${
+              className={`relative flex items-center w-full h-10 px-3.5 rounded-xl transition-all duration-200 ${
                 searchFocused
-                  ? 'bg-white shadow-md ring-3 ring-[#0072CE]/20 border-2 border-[#0072CE]'
-                  : 'bg-[#F0F7FD] hover:bg-[#E3EFFB] border border-[#BFDBFE]/80'
+                  ? 'bg-white shadow-sm ring-2 ring-[#0072CE]/20 border border-[#0072CE]'
+                  : 'bg-[#F8FAFC] hover:bg-slate-100/80 border border-slate-200/90'
               }`}
             >
               <Search
-                size={18}
-                className={`shrink-0 transition-colors mr-3 ${
-                  searchFocused ? 'text-[#0072CE]' : 'text-[#0072CE]/80'
+                size={17}
+                className={`shrink-0 transition-colors mr-2.5 ${
+                  searchFocused ? 'text-[#0072CE]' : 'text-slate-500'
                 }`}
               />
               <input
@@ -1479,25 +1482,25 @@ export const Header = () => {
                 placeholder={
                   t('searchPlaceholderLong') ||
                   (currentLang === 'en'
-                    ? 'Search words in Estonian, 14 cases, phrases, boards A1–C1...'
+                    ? 'Search words in Estonian, 14 cases, phrases, modules A1–C1...'
                     : currentLang === 'et'
-                    ? 'Otsi eesti sõnu, 14 käänet, väljendeid, tahvleid A1–C1...'
-                    : 'Buscar palabras en estonio, los 14 casos, frases, tableros A1–C1...')
+                    ? 'Otsi eesti sõnu, 14 käänet, väljendeid, mooduleid A1–C1...'
+                    : 'Buscar palabras en estonio, los 14 casos, frases, módulos A1–C1...')
                 }
-                className="w-full bg-transparent border-none outline-none text-xs sm:text-sm font-medium text-slate-800 placeholder:text-slate-400 font-sans"
+                className="w-full bg-transparent border-none outline-none text-xs sm:text-sm font-medium text-[#111111] placeholder:text-slate-400 font-sans"
               />
               {searchTerm ? (
                 <button
                   type="button"
                   onClick={() => setSearchTerm('')}
-                  className="p-1 rounded-full hover:bg-slate-200 text-slate-400 hover:text-slate-700 cursor-pointer mr-1"
+                  className="p-1 rounded-md hover:bg-slate-200 text-slate-400 hover:text-[#111111] cursor-pointer mr-1"
                   title="Borrar texto"
                 >
                   <X size={14} />
                 </button>
               ) : (
                 searchFocused && (
-                  <span className="hidden sm:inline-block text-[10px] font-mono font-bold text-slate-400 bg-slate-200/60 px-1.5 py-0.5 rounded border border-slate-300/40">
+                  <span className="hidden sm:inline-block text-[10px] font-mono font-bold text-slate-500 bg-slate-100 px-1.5 py-0.5 rounded-sm border border-slate-200">
                     Esc
                   </span>
                 )
@@ -1505,25 +1508,24 @@ export const Header = () => {
             </div>
           </form>
 
-          {/* Menú Flotante Pinterest de Resultados en Vivo y Sugerencias */}
+          {/* Panel de Resultados Académicos en Vivo */}
           {searchFocused && (
             <>
-              {/* Overlay 100% transparente para cerrar al hacer clic afuera (SIN oscurecer ni difuminar) */}
               <div
                 className="fixed inset-0 z-40"
                 onClick={() => setSearchFocused(false)}
               />
 
-              <div className="absolute left-0 right-0 top-12 bg-white rounded-2xl shadow-xl border border-slate-200/90 z-50 text-left overflow-hidden flex flex-col max-h-[460px] animate-in fade-in duration-150">
+              <div className="absolute left-0 right-0 top-12 bg-white rounded-xl shadow-xl border border-slate-200 z-50 text-left overflow-hidden flex flex-col max-h-[460px] animate-in fade-in duration-150">
                 {searchTerm.trim().length > 0 ? (
                   <>
-                    {/* Filtros Pinterest por categoría */}
-                    <div className="p-2.5 pb-2 bg-slate-50/80 border-b border-slate-100 flex items-center gap-1.5 overflow-x-auto no-scrollbar shrink-0">
+                    {/* Pestañas de filtro por categoría */}
+                    <div className="px-3 bg-slate-50/70 border-b border-slate-200 flex items-center gap-1 overflow-x-auto no-scrollbar shrink-0">
                       {[
                         { key: 'todos', label: `${t('searchTabAll') || 'Todos'} (${searchCategoryCounts.todos})` },
                         { key: 'casos', label: `${t('searchTabCases') || '14 Casos'} (${searchCategoryCounts.casos})` },
                         { key: 'vocab', label: `${t('searchTabVocab') || 'Vocabulario'} (${searchCategoryCounts.vocab})` },
-                        { key: 'guardados', label: `${t('searchTabSaved') || 'Tus Guardados'} (${searchCategoryCounts.guardados})` },
+                        { key: 'guardados', label: `${t('searchTabSaved') || 'SRS'} (${searchCategoryCounts.guardados})` },
                         { key: 'secciones', label: `${t('searchTabSections') || 'Secciones'} (${searchCategoryCounts.secciones})` }
                       ]
                         .filter((tab) => tab.key === 'todos' || searchCategoryCounts[tab.key] > 0)
@@ -1532,10 +1534,10 @@ export const Header = () => {
                             key={tab.key}
                             type="button"
                             onClick={() => setSearchFilterTab(tab.key)}
-                            className={`px-2.5 py-1 rounded-full text-[10.5px] font-bold whitespace-nowrap transition-all cursor-pointer ${
+                            className={`px-2.5 py-2 text-[11px] font-bold whitespace-nowrap transition-colors cursor-pointer border-b-2 -mb-px ${
                               searchFilterTab === tab.key
-                                ? 'bg-[#111111] text-white shadow-2xs'
-                                : 'bg-white text-slate-600 hover:bg-slate-200 border border-slate-200/80'
+                                ? 'border-[#0072CE] text-[#0072CE]'
+                                : 'border-transparent text-slate-600 hover:text-[#111111]'
                             }`}
                           >
                             {tab.label}
@@ -1543,16 +1545,16 @@ export const Header = () => {
                         ))}
                     </div>
 
-                    {/* Barra creativa de inserción de letras estonias */}
-                    <div className="px-3 py-1.5 bg-white border-b border-slate-100/80 flex items-center justify-between text-[11px] shrink-0">
-                      <span className="text-slate-400 font-semibold text-[10.5px]">{t('searchInsertLetter') || 'Insertar letra estonia:'}</span>
+                    {/* Barra de inserción de letras estonias */}
+                    <div className="px-3 py-1.5 bg-white border-b border-slate-100 flex items-center justify-between text-[11px] shrink-0">
+                      <span className="text-slate-500 font-semibold text-[10.5px]">{t('searchInsertLetter') || 'Insertar letra estonia:'}</span>
                       <div className="flex items-center gap-1">
                         {['õ', 'ä', 'ö', 'ü', 'š', 'ž'].map((c) => (
                           <button
                             key={c}
                             type="button"
                             onClick={() => handleInsertEstonianChar(c)}
-                            className="w-6 h-6 rounded-md bg-blue-50/80 hover:bg-[#0072CE] hover:text-white text-[#0072CE] font-bold text-xs flex items-center justify-center transition-colors cursor-pointer"
+                            className="w-6 h-6 rounded-sm bg-[#EBF3F9] hover:bg-[#0072CE] hover:text-white text-[#0072CE] border border-[#D4E6F4] font-bold text-xs flex items-center justify-center transition-colors cursor-pointer"
                           >
                             {c}
                           </button>
@@ -1565,14 +1567,14 @@ export const Header = () => {
                       {filteredSearchResults.length === 0 ? (
                         <div className="py-7 text-center px-4 space-y-2">
                           <p className="text-xs font-bold text-slate-700">{t('searchNoResults') || 'Sin coincidencias directas para'} "{searchTerm}"</p>
-                          <p className="text-[11px] text-slate-400">{t('searchNoResultsSub') || 'Puedes buscar en el vocabulario completo o pulsar Enter.'}</p>
+                          <p className="text-[11px] text-slate-500">{t('searchNoResultsSub') || 'Puedes buscar en el vocabulario completo o pulsar Enter.'}</p>
                           <button
                             type="button"
                             onClick={() => {
                               navigate(`/vocabulario?search=${encodeURIComponent(searchTerm)}`);
                               setSearchFocused(false);
                             }}
-                            className="px-3 py-1.5 rounded-xl bg-[#0072CE] text-white text-xs font-bold shadow-xs hover:bg-[#005bb0] cursor-pointer inline-flex items-center gap-1.5"
+                            className="px-3.5 py-1.5 rounded-lg bg-[#0072CE] text-white text-xs font-bold hover:bg-[#005bb0] cursor-pointer inline-flex items-center gap-1.5"
                           >
                             <span>{t('searchSearchInVocab') || 'Buscar en Vocabulario'}</span>
                             <ArrowUpRight size={13} />
@@ -1583,14 +1585,14 @@ export const Header = () => {
                           <div
                             key={r.id}
                             onClick={() => handleSelectSearchResult(r)}
-                            className="p-2.5 rounded-xl hover:bg-[#F0F7FD] border border-transparent hover:border-[#BFDBFE]/60 flex items-center justify-between transition-all cursor-pointer group"
+                            className="p-2.5 rounded-lg hover:bg-[#F0F7FD] border border-transparent hover:border-[#0072CE]/25 flex items-center justify-between transition-all cursor-pointer group"
                           >
                             <div className="flex items-center gap-3 min-w-0 pr-3">
-                              <div className="w-8 h-8 rounded-lg bg-slate-100 group-hover:bg-white group-hover:shadow-2xs flex items-center justify-center shrink-0 border border-slate-200/60 transition-colors">
+                              <div className="w-8 h-8 rounded-md bg-slate-100 group-hover:bg-white flex items-center justify-center shrink-0 border border-slate-200/80 transition-colors">
                                 {r.iconType === 'caso' ? (
                                   <BookOpen size={15} className="text-[#0072CE]" />
                                 ) : r.iconType === 'guardado' ? (
-                                  <Bookmark size={15} className="text-amber-600" />
+                                  <Bookmark size={15} className="text-[#002848]" />
                                 ) : r.iconType === 'vocab' ? (
                                   <Layers size={15} className="text-slate-600" />
                                 ) : (
@@ -1599,10 +1601,10 @@ export const Header = () => {
                               </div>
                               <div className="min-w-0">
                                 <div className="flex items-center gap-1.5 mb-0.5">
-                                  <h4 className="text-xs font-bold text-slate-900 group-hover:text-[#0072CE] truncate transition-colors">
+                                  <h4 className="text-xs font-bold text-[#111111] group-hover:text-[#0072CE] truncate transition-colors">
                                     {r.title}
                                   </h4>
-                                  <span className={`px-1.5 py-0.2 rounded-md text-[9.5px] font-bold font-mono uppercase tracking-wider ${r.badgeColor}`}>
+                                  <span className={`px-1.5 py-0.5 rounded-sm text-[9.5px] font-bold font-mono uppercase tracking-wider ${r.badgeColor}`}>
                                     {r.badge}
                                   </span>
                                 </div>
@@ -1621,7 +1623,7 @@ export const Header = () => {
                     </div>
 
                     {/* Pie de búsqueda */}
-                    <div className="py-2 px-3 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500 shrink-0">
+                    <div className="py-2 px-3 bg-slate-50 border-t border-slate-200/80 flex items-center justify-between text-[11px] text-slate-500 shrink-0">
                       <button
                         type="button"
                         onClick={handleSearchSubmit}
@@ -1634,13 +1636,16 @@ export const Header = () => {
                     </div>
                   </>
                 ) : (
-                  /* Vista inicial tipo Pinterest al hacer clic (SIN oscuro ni blur) */
-                  <div className="p-3.5 space-y-3">
-                    {/* Chips temáticos rápidos */}
+                  /* Vista inicial de accesos académicos rápidos */
+                  <div className="p-4 space-y-3.5">
+                    {/* Accesos temáticos estructurados */}
                     <div>
-                      <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-slate-400 block mb-2">
-                        {t('searchQuickExplore') || 'Explorar rápido en Keeleleek'}
-                      </span>
+                      <div className="flex items-center gap-2 mb-2.5">
+                        <span className="w-1 h-3 bg-[#0072CE] rounded-xs" />
+                        <span className="text-[10.5px] font-mono font-bold uppercase tracking-wider text-[#002848]">
+                          {t('searchQuickExplore') || 'Accesos rápidos de estudio'}
+                        </span>
+                      </div>
                       <div className="flex flex-wrap gap-1.5">
                         {[
                           { label: 'Los 14 Casos', query: 'caso' },
@@ -1658,7 +1663,7 @@ export const Header = () => {
                               setSearchTerm(chip.query);
                               setSearchFocused(true);
                             }}
-                            className="px-3 py-1 rounded-full bg-slate-100 hover:bg-[#EBF5FB] hover:text-[#0072CE] text-xs font-bold text-slate-700 transition-all cursor-pointer border border-transparent hover:border-[#BFDBFE]"
+                            className="px-2.5 py-1 rounded-md bg-white hover:bg-[#EBF3F9] hover:text-[#0072CE] text-xs font-semibold text-[#002848] transition-colors cursor-pointer border border-slate-200 hover:border-[#0072CE]/40"
                           >
                             {chip.label}
                           </button>
@@ -1667,15 +1672,15 @@ export const Header = () => {
                     </div>
 
                     {/* Letras estonias especiales */}
-                    <div className="pt-2 border-t border-slate-100 flex items-center justify-between">
-                      <span className="text-[11px] text-slate-500 font-medium">{t('searchEstonianKeys') || 'Teclas estonias rápidas:'}</span>
+                    <div className="pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                      <span className="text-[11px] text-slate-600 font-semibold">{t('searchEstonianKeys') || 'Caracteres estonios:'}</span>
                       <div className="flex items-center gap-1">
                         {['õ', 'ä', 'ö', 'ü', 'š', 'ž'].map((c) => (
                           <button
                             key={c}
                             type="button"
                             onClick={() => handleInsertEstonianChar(c)}
-                            className="w-7 h-7 rounded-lg bg-blue-50 hover:bg-[#0072CE] hover:text-white text-[#0072CE] font-bold text-xs flex items-center justify-center transition-colors cursor-pointer"
+                            className="w-7 h-7 rounded-md bg-[#EBF3F9] hover:bg-[#0072CE] hover:text-white text-[#0072CE] border border-[#D4E6F4] font-bold text-xs flex items-center justify-center transition-colors cursor-pointer"
                           >
                             {c}
                           </button>
@@ -1685,15 +1690,15 @@ export const Header = () => {
 
                     {/* Búsquedas recientes */}
                     {recentSearches.length > 0 && (
-                      <div className="pt-2 border-t border-slate-100">
+                      <div className="pt-2.5 border-t border-slate-100">
                         <div className="flex items-center justify-between mb-2">
-                          <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-slate-400">
+                          <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-slate-500">
                             {t('searchRecent') || 'Búsquedas recientes'}
                           </span>
                           <button
                             type="button"
                             onClick={() => setRecentSearches([])}
-                            className="text-[10px] text-slate-400 hover:text-red-500 font-semibold cursor-pointer"
+                            className="text-[10.5px] text-slate-400 hover:text-red-600 font-semibold cursor-pointer"
                           >
                             {t('searchClearHistory') || 'Borrar historial'}
                           </button>
@@ -1706,13 +1711,13 @@ export const Header = () => {
                                 setSearchTerm(item);
                                 setSearchFocused(true);
                               }}
-                              className="px-2.5 py-1 rounded-full bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-800 flex items-center gap-1.5 cursor-pointer transition-colors"
+                              className="px-2.5 py-1 rounded-md bg-slate-50 hover:bg-slate-100 border border-slate-200 text-xs font-medium text-slate-700 flex items-center gap-1.5 cursor-pointer transition-colors"
                             >
                               <span>{item}</span>
                               <button
                                 type="button"
                                 onClick={(e) => handleRemoveRecentSearch(e, item)}
-                                className="text-slate-400 hover:text-slate-700"
+                                className="text-slate-400 hover:text-[#111111]"
                               >
                                 <X size={11} />
                               </button>
@@ -1728,21 +1733,23 @@ export const Header = () => {
           )}
         </div>
 
-        {/* LADO DERECHO: Notificaciones, Selector de Idioma y Avatar (Exacto a la captura) */}
-        <div className="flex items-center gap-3 shrink-0">
-          {/* NOTIFICACIONES: Campana con micro-badge interactivo y panel enriquecido */}
+        {/* LADO DERECHO: Notificaciones, Selector de Idioma y Avatar */}
+        <div className="flex items-center gap-2.5 shrink-0">
+          {/* NOTIFICACIONES */}
           <div className="relative">
             <button
               type="button"
               onClick={() => setShowNotifications(!showNotifications)}
-              className={`w-9 h-9 rounded-full flex items-center justify-center transition-colors relative cursor-pointer ${
-                showNotifications ? 'bg-blue-50 text-[#0072CE]' : 'hover:bg-slate-100 text-slate-700'
+              className={`w-9 h-9 rounded-lg flex items-center justify-center transition-colors relative cursor-pointer border ${
+                showNotifications
+                  ? 'bg-[#EBF3F9] border-[#0072CE]/40 text-[#0072CE]'
+                  : 'border-transparent hover:bg-slate-100 text-[#002848]'
               }`}
               title="Centro de Notificaciones"
             >
-              <Bell size={19} strokeWidth={2} />
+              <Bell size={18} strokeWidth={2} />
               {unreadCount > 0 && (
-                <span className="absolute top-1 right-1 min-w-[16px] h-4 px-1 rounded-full bg-[#0072CE] text-white text-[10px] font-mono font-bold flex items-center justify-center shadow-xs">
+                <span className="absolute -top-1 -right-1 min-w-[16px] h-4 px-1 rounded-sm bg-[#0072CE] text-white text-[10px] font-mono font-bold flex items-center justify-center">
                   {unreadCount}
                 </span>
               )}
