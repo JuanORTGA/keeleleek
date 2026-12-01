@@ -41,7 +41,7 @@ Antes de editar cualquier archivo, todo agente debe respetar sin excepción:
 
 ### A. Bloques Pedagógico, Seguridad y Documentación (Cerrados en commits previos)
 - **P0–P2.1 (Pedagogía):** `AGENTS.md`, `CURRICULUM.md` (matriz maestra 12 columnas, 13 módulos, 14 casos, 7 fases del partitivo, 4 destrezas HARNO) y `src/data/grammarGraph.json` (grafo DAG acíclico de 61 temas gramaticales).
-- **P3a–P3b.3c (Seguridad RLS):** `supabase/supabase.sql` blindado (función `is_admin()`, trigger `prevent_rol_escalation` en `users`, `handle_new_user()` forzado a `'student'`, ~26 tablas endurecidas). *Nota operativa: pendiente de aplicar en Supabase Cloud cuando se reactive la base de datos remota (ver Sección 7).*
+- **P3a–P3b.3c (Seguridad RLS):** `supabase/supabase.sql` blindado (función `is_admin()`, trigger `prevent_rol_escalation` en `users`, `handle_new_user()` forzado a `'student'`, ~26 tablas endurecidas). *Nota operativa: pendiente de aplicar en Supabase Cloud cuando se reactive la base de datos remota (ver Sección 8).*
 - **P3c (Documentación):** `README.md` actualizado y sincronizado con el código real.
 
 ### B. Limpieza Visual — Ola 1 (Completada en esta sesión)
@@ -68,9 +68,12 @@ Se inició la transformación para eliminar la estética de "plantilla de IA" y 
 
 ---
 
-## 4. Sistema de Diseño Objetivo: "Minimalismo Nórdico Corporativo Keeleleek"
+## 4. Brief Creativo y Sistema de Diseño Objetivo: "Minimalismo Nórdico Corporativo Keeleleek"
 
-El objetivo es que toda la app tenga **identidad propia, contraste nítido y acabado profesional**, manteniendo el diseño y los colores actuales de la plataforma.
+### Visión del Creador (Brief Exacto)
+* **Identidad propia, cero copias:** La aplicación no debe parecerse a una copia de Pinterest ni a una red social. Pueden conservarse referencias estructurales mínimas cuando aporten usabilidad, pero el diseño debe ser **original y reconocible como Keeleleek**.
+* **Cero estética genérica de IA:** Eliminar por completo los "fonditos" borrosos/vegetales detrás de textos, las pastillas negras flotantes ultra-redondeadas (como el antiguo badge `e-Estonia Tech · B1` sobre fotos), los círculos decorativos sin función y los iconos `Sparkles` usados como adorno.
+* **Adaptación con mayor contraste:** Todo lo nuevo debe integrarse de forma natural al diseño actual de la app y respetar al 100% sus colores oficiales (`#0072CE`, `#002848` / `#111111`, `#FFFFFF`), logrando **mejor contraste, nitidez y jerarquía profesional** que marquen la diferencia.
 
 ### ❌ Lo que debemos ERRADICAR progresivamente
 | Elemento "IA / Informal" | Ejemplo en el código | Por qué se elimina |
@@ -120,7 +123,13 @@ Estos números fueron medidos directamente sobre `src/` al cierre de la Ola 1 pa
 | **10** | `src/pages/TraductorView.jsx` & `ItEstonioView.jsx` | 1 | 37 | 15 | 2 | Dar acabado técnico/corporativo (estilo herramienta profesional de traducción e ingeniería). |
 | **11** | `src/components/lesson/LessonViewer.jsx` | 0 | 13 | 11 | 2 | Homogeneizar radios y badges dentro del visor de lecciones. |
 | **12** | `src/components/ui/PinterestPinCard.jsx` & `LearningCard.jsx` | 0 | 14 | 2 | 2 | Verificar dónde se importan aún; alinear su diseño a Ficha Báltica y limpiar referencias a Pinterest. |
-| **13** | `src/components/layout/Sidebar.jsx` & `src/pages/Profile.jsx` | — | — | — | — | Revisar botones circulares, avatar/badges y coherencia con el nuevo Header. |
+| **13** | `src/components/ui/StatusBadge.jsx` | 1 | 1 | 0 | 0 | **Componente transversal:** reemplazar el icono `Sparkles` y cambiar la píldora `rounded-full` por badge geométrico `rounded-sm`/`rounded-md`. |
+| **14** | `src/components/FlashcardDetail.jsx` | 0 | 7 | 1 | 1 | Limpiar botones en píldora, radio exagerado y `backdrop-blur` del panel de detalle de palabra. |
+| **15** | `src/pages/LessonView.jsx` & `ExamView.jsx` | 0 | 10 | 2 | 0 | Homogeneizar badges y botones dentro del visor de lección y evaluación oficial. |
+| **16** | `src/pages/Login.jsx` & `Register.jsx` | 0 | 7 | 2 | 6 | Limpiar `backdrop-blur` y pastillas en pantallas de acceso/registro para una entrada sobria e institucional. |
+| **17** | `src/components/layout/Sidebar.jsx` | 0 | 1 | 0 | 0 | Solo 1 `rounded-full` residual; alinear con los botones geométricos `rounded-lg` del nuevo Header. |
+
+> **Vistas ya limpias (0 incidencias en auditoría):** `src/pages/Profile.jsx`, `src/pages/Blog.jsx` y `src/pages/BlogPostPage.jsx` ya tienen `0 Sparkles`, `0 rounded-full`, `0 rounded-3xl`, `0 backdrop-blur` y `0` menciones de Pinterest.
 
 ### Ola 4 — Panel de Administración (`/admin`) (Prioridad Baja / Consolidación)
 - `src/components/admin/AdminLayout.jsx`: sustituir el icono `Sparkles` de "Contenido Diario" por `CalendarDays` (o similar) y revisar los últimos 3 `rounded-full`.
@@ -128,24 +137,88 @@ Estos números fueron medidos directamente sobre `src/` al cierre de la Ola 1 pa
 
 ---
 
-## 6. Metodología Recomendada por Sesión
+## 6. Sincronización Admin ↔ Estudiante y Plan de Migración de `localStorage` para Producción
+
+Durante la auditoría del código se verificó la correspondencia 1 a 1 entre el panel `/admin` y el portal de estudiantes:
+
+### A. Módulos ya conectados a Supabase / Servicios (`src/services/`)
+| Módulo Admin | Vista Estudiante | Persistencia / Puente |
+| :--- | :--- | :--- |
+| `AdminModulos.jsx` | `RutaView.jsx` (`/ruta`) | Tabla `modulos` + `useLessonStore` |
+| `AdminLessonsList.jsx` / `AdminLessonEditor.jsx` | `LessonView.jsx` (`/leccion/:id`) | Tabla `lecciones` + `useLessonStore` |
+| `AdminExamenes.jsx` | `ExamView.jsx` (`/examen/:id`) | Tabla `examenes` + `useExamStore` |
+| `AdminBlog.jsx` | `Blog.jsx` (`/blog`) | Tabla `blog_posts` + `blogService` |
+| `AdminCuadernos.jsx` | `CuadernoView.jsx` (`/cuaderno`) | `cuadernos_gramatica` + `workbookService` |
+| `AdminGramatica.jsx` | `GramaticaView.jsx` (`/gramatica`) | `grammarService` |
+| `AdminVocabulary.jsx` | `VocabularioView.jsx` (`/vocabulario`) | Tabla `palabras` + `vocabularyService` |
+
+### B. Módulos aún apoyados en catálogos locales / `localStorage` (pendientes de migrar antes del lanzamiento)
+| Módulo Admin | Vista Estudiante | Estado Actual | Destino en Producción (Supabase) |
+| :--- | :--- | :--- | :--- |
+| `AdminDailyContent.jsx` | `Dashboard.jsx` | `INITIAL_DAILY_LEARNING_CONTENT` | Tabla `contenido_diario` (ya creada y blindada) |
+| `AdminSituaciones.jsx` | `SituacionesView.jsx` | `SITUACIONES_CATALOGO` | Tablas `dialogos` + `lineas_dialogo` |
+| `AdminMinigames.jsx` | `PracticaView.jsx` | `getMinigames()` / `saveMinigames()` (`localStorage`) | Tabla `practicas_interactivas` / servicio dedicado |
+| `AdminItEstonio.jsx` | `ItEstonioView.jsx` | `IT_COURSES_CATALOGO` | Tablas `modulos` + `lecciones` (nivel `PROG`) |
+
+### C. Qué pasará con `localStorage` al lanzar a Producción
+* **Deja de ser fuente de verdad para contenido editorial:** Todo lo que edite el Admin deberá escribir en PostgreSQL (Supabase) para que todos los estudiantes en cualquier dispositivo reciban las actualizaciones en tiempo real.
+* **Conserva 3 roles legítimos en producción:**
+  1. Sesión JWT de autenticación.
+  2. Preferencias de usuario (idioma de interfaz ES/EN/ET y tema).
+  3. Caché de respaldo *offline* (lectura rápida si el alumno pierde conexión temporalmente, sincronizando al volver a tener red).
+
+---
+
+## 7. Metodología Recomendada por Sesión
 
 Para avanzar rápido y sin romper nada en la otra PC:
 1. Trabajar **1 o 2 vistas por turno** (por ejemplo: primero `LandingPage.jsx`, luego `RutaView.jsx`, luego `VocabularioView.jsx`).
 2. Antes de editar cada vista, pedirle al agente una breve propuesta de los elementos específicos que va a reemplazar en esa vista.
 3. Tras cada bloque editado, correr `npm run build` y probar visualmente con `npm run dev`.
-4. Hacer **commits pequeños y atómicos** por vista o por ola (`style(ui): limpiar LandingPage y aplicar diseño nórdico corporativo`).
+4. Hacer **commits pequeños, atómicos y con mensajes descriptivos** por vista o por ola.
 
 ---
 
-## 7. Recordatorio Operativo (Base de Datos Supabase Cloud)
+## 8. Checklist Completo de Aplicación en Supabase Cloud (Cuando se reactive la DB)
 
-Este bloque es independiente del rediseño UI y sigue pendiente hasta que se reactive la base de datos en Supabase:
-1. Hacer backup completo (`pg_dump` o export desde dashboard).
-2. Ejecutar auditoría previa de administradores:
-   ```sql
-   SELECT id, email, rol, created_at FROM public.users WHERE rol IN ('admin','teacher') ORDER BY created_at;
-   ```
-3. Aplicar `supabase/supabase.sql` por secciones en el SQL Editor (no todo de golpe).
-4. Validar los 9 escenarios de seguridad en runtime.
-5. Ejecutar auditoría posterior de administradores.
+Este bloque es independiente del rediseño UI. El archivo `supabase/supabase.sql` ya está 100% blindado en local, pero **falta aplicarlo en la base de datos remota** siguiendo este orden estricto:
+
+### Paso 1 — Backup obligatorio
+Ejecutar `pg_dump` (o crear backup manual desde Supabase Dashboard → Database → Backups) y verificar que pesa `> 0 MB` antes de tocar nada.
+
+### Paso 2 — Auditoría previa de administradores (solo lectura)
+```sql
+SELECT id, email, rol, created_at FROM public.users WHERE rol IN ('admin','teacher') ORDER BY created_at;
+SELECT id, email, rol, created_at FROM public.users ORDER BY created_at DESC LIMIT 20;
+SELECT COUNT(*) FROM public.users;
+```
+
+### Paso 3 — Aplicar `supabase/supabase.sql` por secciones (nunca todo de golpe)
+Aplicar en el SQL Editor en este orden y comprobar tras cada bloque con `SELECT policyname, cmd, qual, with_check FROM pg_policies WHERE tablename = '...';`:
+* **3.1** Función `is_admin()` (`SECURITY DEFINER`, `STABLE`, `SET search_path = public`).
+* **3.2** Función `prevent_rol_escalation()` + triggers en `public.users`.
+* **3.3** Función `handle_new_user()` (simplificada, rol literal `'student'`, sin `raw_app_meta_data`).
+* **3.4** Policies de `users` (`INSERT` y `UPDATE` con `WITH CHECK` dual). *Si esta falla, detenerse.*
+* **3.5** Policies de `modulos` (P3a).
+* **3.6** Policies de `contenido_diario` (P3b.1).
+* **3.7** Policies de las 13 tablas de audio y léxico (P3b.3a).
+* **3.8** Policies de las 10 tablas de contenido, ejercicios, multimedia y `vocabulario_leccion` (P3b.3b).
+* **3.9** Policies de las 4 tablas especiales: `blog_posts`, `listas_estudio`, `listas_palabras` y `lecciones` (P3b.3c).
+
+### Paso 4 — Validar los 9 escenarios de seguridad en runtime
+| # | Escenario | Resultado Esperado |
+| :-: | :--- | :--- |
+| 1 | Registro normal (`/register`) | Éxito; usuario creado con `rol = 'student'`. |
+| 2 | Registro con `{ options: { data: { role: 'admin' } } }` | Éxito; usuario creado con `rol = 'student'` (ignora metadata). |
+| 3 | Estudiante actualiza su nombre en `/profile` | Éxito. |
+| 4 | Estudiante intenta escalar (`users.update({ rol: 'admin' })`) | **BLOQUEADO** por trigger + policy (`Only admins can change user role`). |
+| 5 | Admin actualiza su propio nombre en `/profile` | Éxito (`is_admin()` = `true`). |
+| 6 | Admin promueve a otro usuario desde SQL Editor | Éxito. |
+| 7 | Admin degrada rol a `'student'` | Éxito *(Nota: si el único admin se degrada, recuperar con `UPDATE public.users SET rol = 'admin' WHERE email = '...'` en SQL Editor)*. |
+| 8 | Script con `service_role` inserta usuario `'admin'` | Éxito (`COALESCE(auth.role(), '') IS DISTINCT FROM 'service_role'`). |
+| 9 | Creación vía Admin API con `app_metadata: { role: 'admin' }` | Crea `rol = 'student'` (`handle_new_user` simplificado). |
+
+### Paso 5 — Auditoría posterior y verificación funcional
+* Repetir las queries del Paso 2 y confirmar que no aparecieron cuentas `admin` / `teacher` no legítimas.
+* Probar en la app real: flujo de alumno (`/dashboard`, SRS, lección, examen), flujo de admin (`/admin/*`) y vista pública de `/blog`.
+* Si algo falla, restaurar el backup del Paso 1 (`pg_restore -c`).
